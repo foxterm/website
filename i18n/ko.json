@@ -123,8 +123,8 @@
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "UChat AI — macOS·iPhone·iPad용 네이티브 AI 에이전트 | 무료",
-      "description": "UChat AI는 Mac, iPhone, iPad를 위한 무료 100% 네이티브 AI 에이전트입니다. 자기 키로 연결해 파일, Git, 웹, PDF, 이미지, 오디오, 메모리를 '승인이 먼저'인 샌드박스에서 다룹니다. 셸 없음, 계정 없음, 텔레메트리 없음. swift-ai-sdk를 통해 28+ 모델 프로바이더를 지원합니다.",
-      "keywords": "UChat AI, 네이티브 AI 에이전트, macOS AI 앱, iOS AI 에이전트, OpenAI 클라이언트, Anthropic 클라이언트, Gemini, DeepSeek, OpenRouter, Ollama, 로컬 LLM, 내 API 키, AI 에이전트, 워크스페이스, 오프라인 OCR, 음성 받아쓰기, AI 채팅 앱, swift-ai-sdk, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
+      "description": "UChat AI는 Mac, iPhone, iPad를 위한 무료 100% 네이티브 AI 에이전트입니다. 자기 키로 연결해 파일, Git, 웹, PDF, 이미지, 오디오, 메모리를 '승인이 먼저'인 샌드박스에서 다룹니다. 셸 없음, 계정 없음, 텔레메트리 없음. 28+ 모델 프로바이더를 네이티브로 지원합니다.",
+      "keywords": "UChat AI, 네이티브 AI 에이전트, macOS AI 앱, iOS AI 에이전트, OpenAI 클라이언트, Anthropic 클라이언트, Gemini, DeepSeek, OpenRouter, Ollama, 로컬 LLM, 내 API 키, AI 에이전트, 워크스페이스, 오프라인 OCR, 음성 받아쓰기, AI 채팅 앱, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -146,7 +146,7 @@
       "twitter:description": "어떤 모델이든. 진짜 도구까지. 하나의 네이티브 에이전트. App Store에서 무료.",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "UChat AI 앱 아이콘",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI는 Mac, iPhone, iPad를 위한 무료 100% 네이티브 AI 에이전트입니다. 자기 키로 연결해 파일, Git, 웹, PDF, 이미지, 오디오, 메모리를 '승인이 먼저'인 샌드박스에서 다룹니다. 셸 없음, 계정 없음, 텔레메트리 없음. swift-ai-sdk를 통해 28+ 모델 프로바이더를 지원합니다.\",\"downloadUrl\":\"https://apps.apple.com/kr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI는 Mac, iPhone, iPad를 위한 무료 100% 네이티브 AI 에이전트입니다. 자기 키로 연결해 파일, Git, 웹, PDF, 이미지, 오디오, 메모리를 '승인이 먼저'인 샌드박스에서 다룹니다. 셸 없음, 계정 없음, 텔레메트리 없음. 28+ 모델 프로바이더를 네이티브로 지원합니다.\",\"downloadUrl\":\"https://apps.apple.com/kr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -1275,7 +1275,7 @@
         ["에이전트 + 워크스페이스"]
       ],
       "subtitle": [
-        "UChat AI는 Mac, iPhone, iPad를 위한 100% 네이티브 AI 에이전트로, swift-ai-sdk가 28+ 모델 프로바이더를 네이티브로 어댑트합니다. OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Ollama 등을 자기 키로 연결하고, 파일, Git, 웹, PDF, 이미지, 오디오까지 직접 처리하게 하세요. 셸 없음, 계정 없음, 텔레메트리 없음."
+        "UChat AI는 Mac, iPhone, iPad를 위한 100% 네이티브 AI 에이전트로, 28+ 모델 프로바이더를 네이티브로 어댑트합니다. OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Ollama 등을 자기 키로 연결하고, 파일, Git, 웹, PDF, 이미지, 오디오까지 직접 처리하게 하세요. 셸 없음, 계정 없음, 텔레메트리 없음."
       ],
       "cta": [
         {
@@ -1289,7 +1289,7 @@
       "items": [
         {
           "value": ["28+"],
-          "body": ["swift-ai-sdk가 지원하는 모델 프로바이더."]
+          "body": ["네이티브로 어댑트한 모델 프로바이더."]
         },
         {
           "value": ["$0"],
@@ -1321,7 +1321,7 @@
         {
           "title": ["모델도, 키도 내 것"],
           "body": [
-            "OpenAI, Anthropic, Google Gemini, xAI, Meta, Mistral, DeepSeek, Ollama 등 28+ 모델 프로바이더를 swift-ai-sdk가 어댑트합니다. 원하는 OpenAI 호환 엔드포인트도 가능. API 키는 키체인에 저장되어 프로바이더로 직접 전송됩니다."
+            "OpenAI, Anthropic, Google Gemini, xAI, Meta, Mistral, DeepSeek, Ollama 등 28+ 모델 프로바이더를 네이티브로 어댑트합니다. 원하는 OpenAI 호환 엔드포인트도 가능. API 키는 키체인에 저장되어 프로바이더로 직접 전송됩니다."
           ]
         },
         {
@@ -1382,7 +1382,7 @@
         "badge": ["공급자별 네이티브 연동 · 범용 호환 엔드포인트 아님"],
         "title": ["공급자마다 전용 어댑터가 있습니다"],
         "body": [
-          "swift-ai-sdk는 28+ 프로바이더 각각에 네이티브 어댑터를 제공합니다. Anthropic Messages, Google Gemini, xAI Responses, Bedrock Converse, Ollama, LM Studio, Together, OpenRouter, Alibaba, Hugging Face 등. 모델마다 Base URL과 컨텍스트 윈도우를 덮어쓸 수 있으며, 키는 키체인에 머문 채 프로바이더로 직접 전송됩니다. 중간에 FoxTerm 프록시는 없습니다."
+          "UChat AI는 28+ 프로바이더 각각에 네이티브 어댑터를 제공합니다. Anthropic Messages, Google Gemini, xAI Responses, Bedrock Converse, Ollama, LM Studio, Together, OpenRouter, Alibaba, Hugging Face 등. 모델마다 Base URL과 컨텍스트 윈도우를 덮어쓸 수 있으며, 키는 키체인에 머문 채 프로바이더로 직접 전송됩니다. 중간에 FoxTerm 프록시는 없습니다."
         ]
       }
     },
@@ -1428,7 +1428,7 @@
         {
           "q": ["어떤 프로바이더를 지원하나요?"],
           "a": [
-            "swift-ai-sdk를 통해 28+ 프로바이더 지원 — OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Cohere, Perplexity, Azure, Bedrock, Vertex, Together, Fireworks, Cerebras, OpenRouter, Ollama, LM Studio, Qwen, Kimi, Hugging Face 등, 그리고 모든 OpenAI 호환 엔드포인트. API 키는 직접 가져오며, 로컬 Ollama와 LM Studio는 키가 필요 없습니다."
+            "28+ 프로바이더를 네이티브로 지원 — OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Cohere, Perplexity, Azure, Bedrock, Vertex, Together, Fireworks, Cerebras, OpenRouter, Ollama, LM Studio, Qwen, Kimi, Hugging Face 등, 그리고 모든 OpenAI 호환 엔드포인트. API 키는 직접 가져오며, 로컬 Ollama와 LM Studio는 키가 필요 없습니다."
           ]
         },
         {
@@ -1607,9 +1607,9 @@
     },
     "models": {
       "title": ["지원 모델"],
-      "meta": ["28개 프로바이더 · swift-ai-sdk 예시 모델 ID"],
+      "meta": ["28개 프로바이더 · 대표 모델 ID"],
       "note": [
-        "swift-ai-sdk의 현재 어댑터에서 대표적인 모델 ID입니다. 프로바이더가 제공하는 모델은 무엇이든 사용할 수 있으며, 로컬 카탈로그는 Ollama, LM Studio, 사용자 지정 엔드포인트에서 가져옵니다."
+        "현재 어댑터에서 대표적인 모델 ID입니다. 프로바이더가 제공하는 모델은 무엇이든 사용할 수 있으며, 로컬 카탈로그는 Ollama, LM Studio, 사용자 지정 엔드포인트에서 가져옵니다."
       ]
     }
   }
