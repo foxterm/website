@@ -1415,7 +1415,7 @@
       "badge": ["Provedores"],
       "title": ["Funciona com os modelos que você já usa"],
       "lede": [
-        "Das nuvens de primeira linha a endpoints auto-hospedados — troque de provedor em segundos."
+        "28+ provedores de modelos, dos principais labs a runtimes locais — além de qualquer endpoint compatível com OpenAI."
       ],
       "groups": [
         {
@@ -1666,13 +1666,6 @@
       ],
       "note": [
         "O agente não tem terminal, nem shell, nem inicia processos. Sua única rota de execução é o Hermes, e o Hermes nunca sai do sandbox — sem leituras ou gravações fora do espaço de trabalho que você concede."
-      ]
-    },
-    "models": {
-      "title": ["MODELOS SUPORTADOS"],
-      "meta": ["28 provedores · IDs de modelos representativos"],
-      "note": [
-        "IDs representativos dos adaptadores atuais dos provedores. Qualquer modelo servido pelo seu provedor funciona; catálogos locais vêm do Ollama, LM Studio e dos seus próprios endpoints."
       ]
     }
   }

@@ -1436,7 +1436,7 @@
       "badge": ["Fournisseurs"],
       "title": ["Compatible avec les modèles que vous utilisez déjà"],
       "lede": [
-        "Des clouds de premier plan aux endpoints auto-hébergés — changez de fournisseur en quelques secondes."
+        "28+ fournisseurs de modèles, des grands labos aux runtimes locaux — plus tout point de terminaison compatible OpenAI."
       ],
       "groups": [
         {
@@ -1689,13 +1689,6 @@
       ],
       "note": [
         "L'agent n'a ni terminal, ni shell, ni lancement de processus. Son seul chemin d'exécution est Hermes, et Hermes ne quitte jamais la sandbox — aucune lecture ni écriture en dehors de l'espace de travail que vous accordez."
-      ]
-    },
-    "models": {
-      "title": ["MODÈLES PRIS EN CHARGE"],
-      "meta": ["28 fournisseurs · ID de modèles représentatifs"],
-      "note": [
-        "ID représentatifs des adaptateurs actuels des fournisseurs. Tout modèle servi par votre fournisseur fonctionne ; les catalogues locaux viennent d'Ollama, de LM Studio et de vos propres points de terminaison."
       ]
     }
   }

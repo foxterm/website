@@ -1433,7 +1433,7 @@
       "badge": ["Providers"],
       "title": ["Works with the Models You Already Use"],
       "lede": [
-        "From first-party clouds to self-hosted endpoints — switch providers in seconds."
+        "28+ model providers, from first-party labs to local runtimes — plus any OpenAI-compatible endpoint."
       ],
       "groups": [
         {
@@ -1682,13 +1682,6 @@
       ],
       "note": [
         "The agent has no terminal, no shell and no process launch. Its only execution path is Hermes, and Hermes never leaves the sandbox — no reads or writes outside the workspace you grant."
-      ]
-    },
-    "models": {
-      "title": ["SUPPORTED MODELS"],
-      "meta": ["28 providers · representative model IDs"],
-      "note": [
-        "Representative IDs from the current provider adapters. Any model your provider serves works; local catalogs come from Ollama, LM Studio and your own endpoints."
       ]
     }
   }

@@ -1419,7 +1419,7 @@
       "badge": ["Anbieter"],
       "title": ["Funktioniert mit den Modellen, die du schon nutzt"],
       "lede": [
-        "Von Erstanbieter-Clouds bis zu selbst gehosteten Endpunkten — Anbieterwechsel in Sekunden."
+        "28+ Modell-Provider – von den führenden Labs bis zu lokalen Runtimes, dazu jeder OpenAI-kompatible Endpunkt."
       ],
       "groups": [
         {
@@ -1671,13 +1671,6 @@
       ],
       "note": [
         "Der Agent hat kein Terminal, keine Shell und startet keine Prozesse. Sein einziger Ausführungspfad ist Hermes, und Hermes verlässt die Sandbox nie – kein Lesen oder Schreiben außerhalb des Workspace, den du gewährst."
-      ]
-    },
-    "models": {
-      "title": ["UNTERSTÜTZTE MODELLE"],
-      "meta": ["28 Provider · repräsentative Modell-IDs"],
-      "note": [
-        "Repräsentative IDs aus den aktuellen Provider-Adaptern. Jedes Modell, das dein Provider anbietet, funktioniert; lokale Kataloge kommen von Ollama, LM Studio und deinen eigenen Endpunkten."
       ]
     }
   }
