@@ -33,7 +33,6 @@
   } catch (e) {
     /* storage unavailable */
   }
-  if (dismissed) return;
 
   const hostname = window.location.hostname;
   const isCnDomain = hostname.endsWith(".cn");
@@ -255,6 +254,31 @@
     return targetPath + rest + search;
   }
 
+  // Point every App Store link at the visitor's own storefront. Apple's
+  // /us/ URL redirects Chinese visitors to the CN storefront homepage
+  // because the app has a localized Chinese name, so the app page would
+  // otherwise be unreachable from that link.
+  function applyStorefront(cc) {
+    const storefront = String(cc || "").toLowerCase();
+    if (!/^[a-z]{2}$/.test(storefront)) return;
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) {
+      try {
+        const url = new URL(a.getAttribute("href"), window.location.href);
+        if (!/\/id\d+/.test(url.pathname)) return;
+        const path = url.pathname.replace(
+          /^\/[a-z]{2}(?=\/|$)/i,
+          "/" + storefront,
+        );
+        if (!/^\/[a-z]{2}(?=\/|$)/i.test(path))
+          url.pathname = "/" + storefront + path;
+        else url.pathname = path;
+        a.setAttribute("href", url.origin + url.pathname + url.search);
+      } catch (e) {
+        /* ignore malformed links */
+      }
+    });
+  }
+
   async function init() {
     let cc = null;
     try {
@@ -276,6 +300,8 @@
     }
 
     if (!cc) return;
+    applyStorefront(cc);
+    if (dismissed) return;
 
     const box = createBanner();
 

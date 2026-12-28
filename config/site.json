@@ -44,70 +44,80 @@
       "htmlLang": "en",
       "label": "English",
       "locale": "en_US",
-      "hreflang": "en"
+      "hreflang": "en",
+      "storefront": "us"
     },
     "zh-hans": {
       "dir": "/zh-hans/",
       "htmlLang": "zh-Hans",
       "label": "简体中文",
       "locale": "zh_CN",
-      "hreflang": "zh-Hans"
+      "hreflang": "zh-Hans",
+      "storefront": "cn"
     },
     "zh-hant": {
       "dir": "/zh-hant/",
       "htmlLang": "zh-Hant",
       "label": "繁體中文",
       "locale": "zh_TW",
-      "hreflang": "zh-Hant"
+      "hreflang": "zh-Hant",
+      "storefront": "tw"
     },
     "ja": {
       "dir": "/ja/",
       "htmlLang": "ja",
       "label": "日本語",
       "locale": "ja_JP",
-      "hreflang": "ja"
+      "hreflang": "ja",
+      "storefront": "jp"
     },
     "de": {
       "dir": "/de/",
       "htmlLang": "de",
       "label": "Deutsch",
       "locale": "de_DE",
-      "hreflang": "de"
+      "hreflang": "de",
+      "storefront": "de"
     },
     "ru": {
       "dir": "/ru/",
       "htmlLang": "ru",
       "label": "Русский",
       "locale": "ru_RU",
-      "hreflang": "ru"
+      "hreflang": "ru",
+      "storefront": "ru"
     },
     "fr": {
       "dir": "/fr/",
       "htmlLang": "fr",
       "label": "Français",
       "locale": "fr_FR",
-      "hreflang": "fr"
+      "hreflang": "fr",
+      "storefront": "fr"
     },
     "es": {
       "dir": "/es/",
       "htmlLang": "es",
       "label": "Español",
       "locale": "es_ES",
-      "hreflang": "es"
+      "hreflang": "es",
+      "storefront": "es"
     },
     "ko": {
       "dir": "/ko/",
       "htmlLang": "ko",
       "label": "한국어",
       "locale": "ko_KR",
-      "hreflang": "ko"
+      "hreflang": "ko",
+      "storefront": "kr"
     },
     "pt-br": {
       "dir": "/pt-br/",
       "htmlLang": "pt-BR",
       "label": "Português (Brasil)",
       "locale": "pt_BR",
-      "hreflang": "pt-BR"
+      "hreflang": "pt-BR",
+      "storefront": "br"
     }
   },
   "pages": {
