@@ -18,8 +18,8 @@
         ["Contact Us"],
         ["Privacy Policy"],
         ["Terms of Service"],
-        ["Purchase Verifier"],
-        ["Purchase Verifier"],
+        [""],
+        [""],
         ["GitHub"],
         ["Blog"],
         ["Security Intel"]
@@ -59,7 +59,7 @@
     "index": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - SSH, VNC, SFTP, Docker & Podman Client for macOS & iOS | Terminal App",
-      "description": "FoxTerm is a privacy-first, high-performance terminal app for macOS and iOS. Features ultra-fast SSH, SFTP, Metal-accelerated VNC, real-time Linux telemetry, and visual Docker/Podman management. Zero telemetry. Free on iOS.",
+      "description": "FoxTerm is a privacy-first, high-performance terminal app for macOS and iOS. Features ultra-fast SSH, SFTP, Metal-accelerated VNC, real-time Linux telemetry, and visual Docker/Podman management. Zero telemetry. Completely free on macOS, iPhone and iPad.",
       "keywords": "SSH client macOS, SFTP client Mac, VNC client iOS, Docker manager, Podman manager, macOS terminal app, iOS SSH client, remote desktop Mac, server management tool, terminal emulator Mac, native SSH client, Metal accelerated terminal",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -70,7 +70,7 @@
       "og:locale": "en_US",
       "og:locale:alternate": "zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "FoxTerm | Universal SSH, VNC, SFTP, Docker for macOS & iOS",
-      "og:description": "Redefine your infrastructure control. FoxTerm unifies SSH, SFTP, VNC, and container management with zero telemetry. Native Swift & Metal performance.",
+      "og:description": "Redefine your infrastructure control. FoxTerm unifies SSH, SFTP, VNC, and container management with zero telemetry. Native Swift & Metal performance. Completely free on macOS, iPhone and iPad.",
       "og:url": "https://foxterm.app/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -79,10 +79,10 @@
       "og:image:alt": "FoxTerm - Native Terminal App for macOS & iOS",
       "twitter:card": "summary_large_image",
       "twitter:title": "FoxTerm - Next-Gen Terminal for macOS & iOS",
-      "twitter:description": "Master your cloud infrastructure with FoxTerm. Pro on Mac, free on iPhone and iPad. Zero telemetry. Native performance.",
+      "twitter:description": "Master your cloud infrastructure with FoxTerm — completely free on macOS, iPhone and iPad. Zero telemetry. Native performance.",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm Terminal App",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"Requires macOS 14.0 or later, iOS 17.0 or later.\",\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"FoxTerm Free\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Every feature unlocked for free; only the number of nodes (servers) is capped\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — Mac App Store Subscription\",\"category\":\"Subscription\",\"description\":\"Monthly or yearly subscription billed by Apple; unlimited nodes on macOS; the iOS app is free and needs no subscription\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — Notarized Edition (Activation Code)\",\"category\":\"DirectLicense\",\"description\":\"Direct, signed and notarized macOS build unlocked by an activation code purchased at pay.foxterm.app; Unlimited nodes; activation code applies to macOS notarized edition only\"}]},\"description\":\"Universal SSH, VNC, SFTP, Docker, and Podman management app for macOS and iOS with zero telemetry and native Swift/Metal performance.\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"High-performance SSH terminal, SFTP file manager, Metal-accelerated VNC remote desktop, Real-time system telemetry monitoring, Docker & Podman container management, Free full-featured iOS app with no node cap, Zero telemetry privacy protection, Apple Secure Enclave key protection\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://foxterm.app/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Features\",\"item\":\"https://foxterm.app/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Use Cases\",\"item\":\"https://foxterm.app/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architecture\",\"item\":\"https://foxterm.app/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Security\",\"item\":\"https://foxterm.app/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Pricing\",\"item\":\"https://foxterm.app/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"Download\",\"item\":\"https://foxterm.app/#download\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is FoxTerm?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm is an all-in-one, privacy-first server management application built natively for macOS and iOS. It unifies high-performance SSH terminal access, SFTP file management, Metal-accelerated VNC remote desktop, Linux system telemetry, and visual Docker/Podman container control.\"}},{\"@type\":\"Question\",\"name\":\"How does the FoxTerm Pro subscription work on Mac and iPhone/iPad?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The free version includes every feature; only the number of nodes (servers) is capped. Subscribing to FoxTerm Pro removes that cap for unlimited nodes on macOS; the iPhone and iPad app is completely free with no node cap, and configuration syncs seamlessly between devices via your private iCloud Container.\"}},{\"@type\":\"Question\",\"name\":\"How does FoxTerm protect server credentials and keys?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm operates under a strict zero-telemetry policy with 100% localized data encryption. Server credentials, passwords, and SSH private keys are isolated inside Apple Hardware Keychain and Secure Enclave. No connection logs or sensitive user data are ever collected, proxied, or sent to third-party servers.\"}},{\"@type\":\"Question\",\"name\":\"Can FoxTerm manage Docker and Podman containers without command-line interface?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. FoxTerm Pro provides a built-in visual dashboard for managing Docker and Podman containers, images, and volumes. It supports Rootless containers, real-time log streaming, and 1-click Exec Shell integration directly within the GUI.\"}},{\"@type\":\"Question\",\"name\":\"How is FoxTerm different from Electron-based terminal clients?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm is not an Electron wrapper. It is engineered from the ground up using Native Swift, Metal hardware acceleration, and C-native libraries (OpenSSL, libssh, libvncclient), delivering near-instant startup, ultra-low resource usage, and native iOS optimization.\"}},{\"@type\":\"Question\",\"name\":\"Which platforms and operating systems are supported?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm is built natively for Apple platforms: macOS 14.0 or later and iOS/iPadOS 17.0 or later, including iPhone and iPad. The iPhone and iPad app is completely free with no node cap, while Pro lifts the cap on macOS. There is no Windows, Android, or Linux desktop build.\"}},{\"@type\":\"Question\",\"name\":\"Which protocols and authentication methods are supported?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm supports SSH, SFTP, and VNC connections, and manages Docker and Podman engines over SSH. It supports modern ciphers and key types such as Ed25519, split-pane terminal sessions, command snippets, drag-and-drop SFTP transfers, and visual container, image, and volume management.\"}},{\"@type\":\"Question\",\"name\":\"Does FoxTerm collect data or route my connections through its servers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. FoxTerm connects directly from your device to your own servers and never proxies traffic. It enforces a strict zero-telemetry policy with no analytics, activity tracking, or connection logs. Credentials and keys are encrypted on-device and isolated inside Apple Keychain and Secure Enclave.\"}},{\"@type\":\"Question\",\"name\":\"How do I get Pro on macOS, and is iOS free?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There are two ways to get Pro on macOS. The Mac App Store edition is a monthly or yearly subscription billed by Apple, governed by Apple's policies, and unlocks Pro on macOS only — managed in your Apple ID subscription settings, with renewals and refunds handled by Apple. The notarized edition is a direct, signed macOS build unlocked with an activation code purchased at pay.foxterm.app; it applies to macOS only. The iPhone and iPad app is completely free on the App Store, with every feature and no node cap.\"}}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"Requires macOS 14.0 or later, iOS 17.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"Completely free; every feature and unlimited nodes included\"},\"description\":\"Universal SSH, VNC, SFTP, Docker, and Podman management app for macOS and iOS with zero telemetry and native Swift/Metal performance.\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"Completely free on macOS, iOS and iPadOS; unlimited nodes; zero telemetry; Secure Enclave key protection\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://foxterm.app/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Features\",\"item\":\"https://foxterm.app/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Use Cases\",\"item\":\"https://foxterm.app/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architecture\",\"item\":\"https://foxterm.app/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Security\",\"item\":\"https://foxterm.app/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Free\",\"item\":\"https://foxterm.app/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"Download\",\"item\":\"https://foxterm.app/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -147,8 +147,8 @@
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "Terms of Service - FoxTerm & UChat AI",
-      "description": "Terms of Service for FoxTerm and UChat AI. Licensing, acceptable use, subscriptions, AI provider responsibility and disclaimers.",
-      "keywords": "FoxTerm terms of service, EULA, license agreement, App Store terms, subscription terms, UChat AI",
+      "description": "Terms of Service for FoxTerm and UChat AI. Licensing, acceptable use, AI provider responsibility and disclaimers.",
+      "keywords": "FoxTerm terms of service, EULA, license agreement, App Store terms, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -158,11 +158,11 @@
       "og:locale": "en_US",
       "og:locale:alternate": "zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "Terms of Service - FoxTerm & UChat AI",
-      "og:description": "Terms of Service for FoxTerm and UChat AI. Licensing, acceptable use, subscriptions, AI provider responsibility and disclaimers.",
+      "og:description": "Terms of Service for FoxTerm and UChat AI. Licensing, acceptable use, AI provider responsibility and disclaimers.",
       "og:url": "https://foxterm.app/terms",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Terms of Service - FoxTerm\",\"url\":\"https://foxterm.app/terms\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"},\"description\":\"FoxTerm Terms of Service outlining license terms, acceptable use, subscriptions, and legal disclaimers.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://foxterm.app/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms of Service\",\"item\":\"https://foxterm.app/terms\"}]}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Terms of Service - FoxTerm\",\"url\":\"https://foxterm.app/terms\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"},\"description\":\"FoxTerm Terms of Service outlining free licensing, acceptable use, and legal disclaimers.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://foxterm.app/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms of Service\",\"item\":\"https://foxterm.app/terms\"}]}}"
     },
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
@@ -201,7 +201,7 @@
         ["Use Cases"],
         ["Architecture"],
         ["Security"],
-        ["Pricing"],
+        ["Free"],
         ["FAQ"],
         ["UChat AI"]
       ],
@@ -239,7 +239,7 @@
           "body": ["Telemetry, analytics, or third-party trackers"]
         },
         {
-          "body": ["on iPhone and iPad — every feature, no node cap"]
+          "body": ["on macOS, iPhone and iPad — every feature, no node cap"]
         }
       ]
     },
@@ -327,13 +327,9 @@
       "sandbox": {
         "title": ["Every build runs inside the App Sandbox"],
         "body": [
-          "The App Store edition and the notarized edition are both shipped with the App Sandbox entitlement: FoxTerm works inside its own container instead of roaming your Mac, and its configuration and session data live where the system isolates them. Server passwords and SSH private keys never exist as plain files — they are held in the Keychain and, where the hardware allows, sealed to the Secure Enclave."
+          "FoxTerm is shipped with the App Sandbox entitlement: it works inside its own container instead of roaming your Mac, and its configuration and session data live where the system isolates them. Server passwords and SSH private keys never exist as plain files — they are held in the Keychain and, where the hardware allows, sealed to the Secure Enclave."
         ],
-        "tags": [
-          ["App Sandbox"],
-          ["Keychain & Secure Enclave"],
-          ["Notarized & signed"]
-        ]
+        "tags": [["App Sandbox"], ["Keychain & Secure Enclave"], ["App Store"]]
       }
     },
     "features": {
@@ -378,10 +374,10 @@
           ]
         },
         {
-          "badge": ["iOS"],
-          "title": ["Free on iOS"],
+          "badge": ["FREE"],
+          "title": ["Free on macOS, iPhone & iPad"],
           "body": [
-            "The iPhone and iPad app is completely free — every feature, no node cap, no subscription or activation code. macOS is free to download too; Pro removes the node cap there."
+            "Every feature — SSH, SFTP, VNC, telemetry, and containers — is free on macOS, iPhone and iPad, with unlimited nodes. No subscriptions, activation codes, or in-app purchases."
           ]
         }
       ]
@@ -462,7 +458,7 @@
           ],
           [
             ["Platform coverage"],
-            ["✓ macOS + iOS — iOS free"],
+            ["✓ macOS + iOS — completely free"],
             ["✗ Desktop / Mobile Split"],
             ["~ Separate Purchases"]
           ]
@@ -470,77 +466,30 @@
       }
     },
     "pricing": {
-      "badge": ["Simple, Honest Pricing"],
+      "badge": ["Completely Free"],
       "title": ["Every Feature Is Free."],
-      "pro": {
-        "price": [["Pro Just Lifts the Limit.", "Unlimited"], ["nodes"]],
-        "title": ["FoxTerm Pro"],
-        "tag": ["Recommended"],
-        "lede": ["Everything in Free, with the node cap removed"],
-        "items": [
-          ["Every feature in the Free build"],
-          ["Unlimited nodes (servers) for growing fleets"],
-          ["Unlocks unlimited nodes on macOS — iOS is already free"],
-          ["All future Pro enhancements"],
-          ["Priority support, straight from the developer"]
-        ],
-        "button": ["See How to Get Pro"]
-      },
       "lede": [
-        "Free includes every capability — SSH, SFTP, VNC, live telemetry, and containers — with only a cap on the number of nodes on macOS. Pro removes that cap for larger fleets; the iPhone and iPad app is free with unlimited nodes."
+        "SSH, SFTP, VNC, live telemetry, and container management — all free on macOS, iPhone and iPad, with unlimited nodes. No subscriptions, no in-app purchases, no activation codes."
       ],
       "free": {
-        "title": ["Free"],
-        "tag": ["No card required"],
-        "lede": ["Every feature; a node cap on macOS"],
+        "title": ["Free Forever"],
+        "tag": ["No subscription"],
+        "lede": ["Every feature, unlimited nodes, on macOS, iOS and iPadOS."],
         "items": [
           ["Full SSH terminal with split panes, tabs, and snippets"],
           ["SFTP transfers, Metal VNC, and real-time telemetry"],
           ["Visual Docker & Podman management"],
           ["Secure Enclave keys, zero telemetry, iCloud sync"],
-          ["A capped number of nodes (servers) on macOS"]
+          ["Unlimited nodes (servers) on macOS, iPhone and iPad"]
         ],
         "button": ["Download Free"]
-      },
-      "options": {
-        "0": {
-          "label": ["Option 1 · Subscription"],
-          "title": ["Mac App Store Edition"],
-          "items": [
-            ["Monthly or yearly subscription, billed by Apple"],
-            ["Unlocks Pro on macOS only — iOS needs no subscription"],
-            ["Cancel anytime; renewals and refunds handled by Apple"]
-          ],
-          "button": ["View on the App Store"]
-        },
-        "1": {
-          "label": ["Option 2 · Activation code"],
-          "title": ["Notarized Edition for macOS"],
-          "items": [
-            [
-              "Direct, signed and notarized macOS build — no App Store required"
-            ],
-            [
-              "Unlock with an activation code purchased directly at pay.foxterm.app"
-            ],
-            ["macOS only — independent from the App Store edition"]
-          ],
-          "button": ["Get an Activation Code"]
-        },
-        "title": ["Two ways to unlock Pro on macOS"],
-        "subtitle": [
-          "Both options unlock the macOS edition of Pro only; the iPhone and iPad app is completely free on the App Store, with every feature and no node cap."
-        ],
-        "footnote": [
-          "The iPhone and iPad app needs no unlock to be used in full. Connection profiles and settings sync between your Mac and iOS devices through your private iCloud container."
-        ]
       }
     },
     "faq": {
       "badge": ["Frequently Asked Questions"],
       "title": ["Everything You Need to Know About", "FoxTerm"],
       "lede": [
-        "Security, Pro licensing, and native performance — explained plainly."
+        "Free features, security, and native performance — explained plainly."
       ],
       "items": [
         {
@@ -561,20 +510,10 @@
         },
         {
           "q": [
-            " What is the difference between the free version and Pro? How does the App Store edition work across devices?"
+            " Is FoxTerm really completely free, with no paid plans or node limits?"
           ],
           "answer": [
-            "The free version is not a crippled demo — every capability, from the",
-            " and",
-            " to",
-            ", real-time telemetry, and",
-            " management, is fully unlocked. The only limit is the number of",
-            " you can manage. Subscribing to FoxTerm Pro removes that cap for unlimited nodes; the iPhone and iPad app is completely free with no node cap, and configuration syncs with encryption through your personal iCloud container. The notarized edition is a standalone macOS version — activation codes apply to macOS only.",
-            "SSH terminal",
-            "SFTP",
-            "Metal-accelerated VNC",
-            "Docker & Podman",
-            "nodes (servers)"
+            "FoxTerm is completely free on macOS, iPhone and iPad. Every feature is included — SSH terminal, SFTP, Metal-accelerated VNC, real-time telemetry, and Docker & Podman management — with unlimited nodes. There are no subscriptions, activation codes, in-app purchases, or node limits. Configuration syncs securely through your private iCloud container."
           ]
         },
         {
@@ -602,7 +541,7 @@
         {
           "q": [" Which platforms and operating systems are supported?"],
           "answer": [
-            "FoxTerm is built natively for Apple platforms: it runs on macOS 14.0 or later and iOS/iPadOS 17.0 or later, including iPhone and iPad, where the app is completely free and uncapped, while Pro lifts the node cap on macOS. There is no Windows, Android, or Linux desktop build — FoxTerm is engineered exclusively for the native Apple stack."
+            "FoxTerm is built natively for Apple platforms: it runs on macOS 14.0 or later and iOS/iPadOS 17.0 or later, including iPhone and iPad, with every feature completely free and no node limits. There is no Windows, Android, or Linux desktop build — FoxTerm is engineered exclusively for the native Apple stack."
           ]
         },
         {
@@ -620,13 +559,9 @@
           ]
         },
         {
-          "q": [" How do I get Pro on macOS, and is iOS free?"],
+          "q": [" How do I install FoxTerm on macOS, and is iOS free?"],
           "answer": [
-            "There are two ways to get Pro on macOS. The",
-            " is a monthly or yearly subscription billed by Apple, governed by Apple's policies, and unlocks Pro on macOS only — manage or cancel it in your Apple ID subscription settings, and renewals and refunds are handled by Apple. The",
-            " is a direct, signed macOS build that you unlock with an activation code purchased at pay.foxterm.app; it applies to macOS only. The iPhone and iPad app is completely free on the App Store, with every feature and no node cap.",
-            "Mac App Store edition",
-            "notarized edition"
+            "Install FoxTerm on macOS from the Mac App Store. The iPhone and iPad app is also free on the App Store. Every feature and unlimited nodes are included, with no subscription, activation code, or node limit."
           ]
         }
       ],
@@ -635,21 +570,13 @@
     "download": {
       "title": ["Download FoxTerm and Connect in Seconds"],
       "subtitle": [
-        "Mac · iPhone · iPad — every feature is free; the iOS app has no node cap, and Pro lifts the cap on Mac."
+        "Mac · iPhone · iPad — every feature is free, with unlimited nodes. No subscriptions, no in-app purchases."
       ],
       "buttons": [
         {
           "alt": "Download on App Store",
           "label": ["Get it on the App Store"]
-        },
-        {
-          "label": ["Notarized Edition for macOS"]
         }
-      ],
-      "note": [
-        "The notarized build is signed, notarized, and installs directly outside the App Store — unlock Pro with an activation code from",
-        ". Activation codes apply to the macOS notarized edition only; the iPhone and iPad app is completely free, with no subscription or activation code.",
-        "pay.foxterm.app"
       ],
       "reqs": [
         {
@@ -662,11 +589,11 @@
         },
         {
           "label": ["Licensing"],
-          "value": ["Pro on macOS; free on iOS"]
+          "value": ["Free on macOS, iOS & iPadOS"]
         },
         {
           "label": ["Trust"],
-          "value": ["Notarized, signed & sandboxed"]
+          "value": ["Signed & sandboxed"]
         }
       ]
     },
@@ -677,8 +604,8 @@
         ["Contact Us"],
         ["Privacy Policy"],
         ["Terms of Service"],
-        ["Purchase Verifier"],
-        ["Purchase Verifier"],
+        [""],
+        [""],
         ["GitHub"],
         ["Blog"],
         ["Security Intel"]
@@ -687,7 +614,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -753,7 +680,7 @@
             "Swift and C — not Electron, not a web wrapper. FoxTerm talks directly to AppKit and UIKit, so it feels like it was born on your Mac and iPhone, not ported from a browser tab.",
             "Zero telemetry. Connection data, keys, and session history never leave the device. Keys live in the Secure Enclave when available — not on a cloud server somewhere.",
             "Cold launch under 400 ms. Terminal rendering at native frame rates. No JavaScript engine overhead, no startup splash screens, no artificial delays.",
-            "Free to download with all features included. Pro removes the node limit — via App Store subscription or a one-time activation code. No locked-out essentials, no artificial tiers."
+            "Free to download with every feature included and no node limit. No subscriptions, activation codes, or artificial tiers."
           ]
         },
         {
@@ -778,11 +705,11 @@
             },
             {
               "label": ["Distribution"],
-              "value": ["Mac App Store · Apple Notarized"]
+              "value": ["Mac App Store"]
             },
             {
               "label": ["Pricing"],
-              "value": ["Free · Pro Subscription or Activation Code"]
+              "value": ["Free — no subscriptions or purchases"]
             }
           ]
         },
@@ -809,7 +736,7 @@
         {
           "title": ["Try both apps"],
           "body": [
-            "FoxTerm is free with all features; Pro unlocks unlimited nodes. UChat AI is free for now with every feature unlocked."
+            "FoxTerm is completely free with every feature and unlimited nodes; UChat AI is also free with every feature unlocked."
           ],
           "links": [
             ["Download on the App Store"],
@@ -858,7 +785,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -961,9 +888,9 @@
           ]
         },
         {
-          "title": ["03 / BILLING & PRO"],
+          "title": ["03 / SUPPORT & FEEDBACK"],
           "body": [
-            "Need help with your App Store subscription or Pro node limit verification? Reaching out with your receipt ID helps."
+            "FoxTerm is completely free — there is no billing, subscription, or activation code. For setup help, bug reports, or feature requests, just send a message."
           ]
         }
       ]
@@ -983,7 +910,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -1078,7 +1005,7 @@
               "We do not operate proxy servers, relays, or intermediary services for your traffic"
             ],
             [
-              "App Store transactions are processed entirely by Apple; we do not receive or store payment information"
+              "FoxTerm has no in-app purchases or subscriptions; App Store distribution is handled entirely by Apple."
             ],
             ["No third-party analytics SDKs are embedded in the application"]
           ]
@@ -1104,20 +1031,11 @@
           ]
         },
         {
-          "title": ["5. App Store Receipt Validation"],
+          "title": ["5. No Purchases or Subscriptions"],
           "body": [
-            "For Pro subscription status verification, FoxTerm may communicate with Apple's App Store servers to validate your subscription entitlement. This communication:"
+            "FoxTerm is completely free and does not offer subscriptions, in-app purchases, or activation codes. We do not request, validate, or store App Store receipts, and we do not process any purchase or billing information."
           ],
-          "items": [
-            ["Is handled through standard Apple StoreKit APIs"],
-            ["Contains only your Apple transaction receipt identifiers"],
-            [
-              "Does not include any of your server data, credentials, or usage information"
-            ],
-            [
-              "Is processed directly between your device and Apple; FoxTerm backend servers do not log or store these requests"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["6. Third-Party Services"],
@@ -1190,7 +1108,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -1242,45 +1160,25 @@
               "Download, install, and use the App on your personal Apple devices (macOS and iOS) owned or controlled by you, in accordance with Apple's App Store Terms of Service"
             ],
             [
-              "Use the free tier of the App for personal or commercial server administration purposes (the free tier includes every feature; only the number of nodes is capped)"
+              "Use the App for personal or commercial server administration purposes — every feature is included with no node limits"
             ],
             [
-              "Access and use Pro subscription features for as long as your subscription remains active and in good standing"
+              "Access and use every feature of the App on macOS, iPhone and iPad"
             ]
           ]
         },
         {
-          "title": ["2. Subscription & Purchase (macOS)"],
+          "title": ["2. Free License — No Purchases"],
           "body": [
-            "Pro subscriptions for FoxTerm apply to the Mac App Store edition (macOS) only. A single subscription unlocks the full Pro capabilities on the Mac associated with your Apple ID, and renews automatically through your Apple ID account unless canceled at least 24 hours before the end of the current period. The iPhone and iPad app is completely free, with every feature and no cap on nodes — no subscription or activation code required."
+            "FoxTerm is completely free on macOS, iPhone and iPad. There are no subscriptions, in-app purchases, activation codes, or paid tiers, and no payment is required to use any feature. The App is distributed exclusively through the App Store."
           ]
         },
         {
-          "title": ["3. Pro Subscriptions and Licenses"],
+          "title": ["3. No Subscriptions or In-App Purchases"],
           "body": [
-            "FoxTerm Pro and the free tier deliver an identical feature set. The only difference is the number of nodes (servers) you can manage: the free tier caps node count, while FoxTerm Pro removes that cap for unlimited nodes. You can upgrade or cancel at any time without affecting your saved connection profiles.",
-            "Pro is also available for the notarized macOS edition, which is distributed directly rather than through the App Store. This edition is unlocked by an activation code (license key) sold at pay.foxterm.app. An activation code grants the same Pro capabilities as the subscription and applies to the macOS notarized edition only. The iPhone and iPad app is free and requires no activation code. Activation-code licenses are provided directly by FoxTerm; any purchase-specific terms shown at the time of sale (such as license duration and device scope) apply in addition to these Terms."
+            "All features of FoxTerm are available at no cost. We do not sell subscriptions, licenses, or activation codes, and we do not process any payments or billing information."
           ],
-          "items": [
-            [
-              "Subscriptions are billed on a recurring basis (monthly or annually) as selected at the time of purchase"
-            ],
-            [
-              "Payment will be charged to your Apple ID account at confirmation of purchase"
-            ],
-            [
-              "Subscription automatically renews unless canceled at least 24 hours before the end of the current period"
-            ],
-            [
-              "Your account will be charged for renewal within 24 hours prior to the end of the current period"
-            ],
-            [
-              "You can manage and cancel your subscriptions in your Apple ID account settings after purchase"
-            ],
-            [
-              "No refunds are provided by us for partial subscription periods; all billing and refund matters are handled exclusively by Apple per App Store policies"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["4. Acceptable Use"],
@@ -1408,7 +1306,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -1631,9 +1529,6 @@
         {
           "alt": "Download UChat AI on the App Store",
           "label": ["Download on the App Store"]
-        },
-        {
-          "label": ["Notarized Edition for macOS"]
         }
       ],
       "reqs": [
@@ -1667,7 +1562,7 @@
       "mirror": ["CN Mirror:", " | Global:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple Signed"
         },
         {
           "alt": "Secure Enclave"
@@ -1741,7 +1636,7 @@
           "tag": ["App Sandbox"],
           "title": ["Sandboxed in every build"],
           "body": [
-            "The App Store edition and the notarized edition are both built with the App Sandbox entitlement. UChat AI works inside its own container, so it cannot read other apps' data or touch a single file outside the boundaries you set. There is no analytics SDK in the app and no reporting in the background."
+            "UChat AI is built with the App Sandbox entitlement. It works inside its own container, so it cannot read other apps' data or touch a single file outside the boundaries you set. There is no analytics SDK in the app and no reporting in the background."
           ]
         },
         {

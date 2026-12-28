@@ -15,7 +15,7 @@
     "index": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - macOS / iOS 向け SSH・VNC・SFTP・Docker・Podman クライアント | ターミナルアプリ",
-      "description": "FoxTerm は、プライバシーを最重視した高性能な macOS / iOS 向けターミナルアプリです。超高速 SSH、SFTP、Metal 加速 VNC、リアルタイムな Linux テレメトリ、Docker / Podman の視覚的な管理を備えています。テレメトリはゼロ。iOS 版は完全無料。",
+      "description": "FoxTerm は macOS と iOS 向けのプライバシー重視・高性能ターミナルアプリです。高速 SSH、SFTP、Metal アクセラレーションの VNC、Linux リアルタイムモニタリング、Docker/Podman のビジュアル管理を備えています。ゼロテレメトリ。macOS、iPhone、iPad で完全無料です。",
       "keywords": "SSH クライアント macOS, SFTP クライアント Mac, VNC クライアント iOS, Docker 管理, Podman 管理, macOS ターミナルアプリ, iOS SSH クライアント, リモートデスクトップ Mac, サーバー管理ツール, ターミナルエミュレータ Mac, ネイティブ SSH クライアント, Metal 加速ターミナル",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -26,7 +26,7 @@
       "og:locale": "ja_JP",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "FoxTerm | macOS / iOS 向けユニバーサル SSH・VNC・SFTP・Docker",
-      "og:description": "インフラの制御を再定義する。FoxTerm は SSH、SFTP、VNC、コンテナ管理をテレメトリゼロでひとつに統合。ネイティブ Swift & Metal の性能。",
+      "og:description": "インフラ管理の常識を再定義。FoxTerm は SSH、SFTP、VNC、コンテナ管理をゼロテレメトリで統合します。ネイティブ Swift & Metal の性能。macOS、iPhone、iPad で完全無料。",
       "og:url": "https://foxterm.app/ja/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -35,10 +35,10 @@
       "og:image:alt": "FoxTerm - macOS / iOS 向けネイティブターミナルアプリ",
       "twitter:card": "summary_large_image",
       "twitter:title": "FoxTerm - macOS / iOS 向けの次世代ターミナル",
-      "twitter:description": "FoxTerm でクラウドインフラを自在に。Mac 版は Pro 選択可、iPhone / iPad 版は完全無料。テレメトリゼロ。ネイティブ性能。",
+      "twitter:description": "FoxTerm でクラウドインフラを自在に管理 — macOS、iPhone、iPad で完全無料。ゼロテレメトリ。ネイティブ性能。",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm ターミナルアプリ",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"macOS 14.0 以降、iOS 17.0 以降が必要です。\",\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"FoxTerm 無料\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"すべての機能が無料で利用可能。ノード（サーバー）数のみに上限があります\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — Mac App Store サブスクリプション\",\"category\":\"Subscription\",\"description\":\"Apple 経由の月額または年額サブスクリプション。ノード数無制限は macOS 版のみ。iOS 版は完全無料\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — 公認版（アクティベーションコード）\",\"category\":\"DirectLicense\",\"description\":\"pay.foxterm.app で購入したアクティベーションコードでアンロックする、署名・公認済みの macOS ビルド。ノード数無制限。アクティベーションコードは macOS 公認版にのみ適用されます\"}]},\"description\":\"macOS と iOS 向けのユニバーサル SSH、VNC、SFTP、Docker、Podman 管理アプリ。テレメトリゼロ、ネイティブ Swift / Metal 性能。\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"高速 SSH ターミナル, SFTP ファイルマネージャー, Metal 加速 VNC リモートデスクトップ, リアルタイムシステムテレメトリ監視, Docker & Podman コンテナ管理, iOS 版は完全無料・ノード数無制限, テレメトリゼロのプライバシー保護, Apple Secure Enclave による鍵保護\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\",\"inLanguage\":\"ja-JP\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"機能\",\"item\":\"https://foxterm.app/ja/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用事例\",\"item\":\"https://foxterm.app/ja/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"アーキテクチャ\",\"item\":\"https://foxterm.app/ja/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"セキュリティ\",\"item\":\"https://foxterm.app/ja/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"料金\",\"item\":\"https://foxterm.app/ja/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/ja/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ダウンロード\",\"item\":\"https://foxterm.app/ja/#download\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"FoxTerm とは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm は、macOS と iOS のためにネイティブに構築された、オールインワンでプライバシー重視のサーバー管理アプリです。高性能な SSH ターミナルアクセス、SFTP ファイル管理、Metal 加速 VNC リモートデスクトップ、Linux システムテレメトリ、視覚的な Docker / Podman コンテナ制御をひとつに統合します。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm Pro のサブスクリプションは、Mac と iPhone / iPad 間でどのように機能しますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"無料版はすべての機能を含み、ノード（サーバー）の数のみ上限があります。FoxTerm Pro に加入すると macOS 版の上限が外れてノード数は無制限になります。iPhone / iPad 版は完全無料でノード数の上限はなく、ひとつの Apple ID のもとそのままご利用いただけます。設定は、専用の iCloud コンテナ経由でシームレスに同期されます。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm はサーバーの認証情報と鍵をどのように保護しますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm は、100% ローカルでのデータ暗号化による厳格なテレメトリゼロのポリシーで動作しています。サーバーの認証情報、パスワード、SSH の秘密鍵は、Apple のハードウェア Keychain と Secure Enclave 内に隔離されています。接続ログや機密ユーザーデータが収集、プロキシ、サードパーティのサーバーへ送られることは一切ありません。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm はコマンドラインなしで Docker と Podman のコンテナを管理できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい。FoxTerm Pro には、Docker と Podman のコンテナ、イメージ、ボリュームを管理するための視覚的ダッシュボードが組み込まれています。Rootless コンテナ、リアルタイムのログストリーミング、GUI 内でのワンクリック Exec Shell 連携をサポートしています。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm は Electron ベースのターミナルクライアントと何が違いますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm は Electron のラッパーではありません。ネイティブ Swift、Metal のハードウェア加速、C ネイティブのライブラリ（OpenSSL、libssh、libvncclient）を使ってゼロから設計されており、瞬時に近い起動、極めて低いリソース使用、iOS 向けのネイティブ最適化を実現しています。\"}},{\"@type\":\"Question\",\"name\":\"どのプラットフォームに対応していますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm は Apple プラットフォームのためにネイティブに構築されています。macOS 14.0 以降、iOS/iPadOS 17.0 以降で動作し、iPhone と iPad に対応、iOS 版は全機能・ノード数無制限の完全無料で、macOS 版は Pro で上限が外れます。Windows、Android、Linux デスクトップ版はありません。\"}},{\"@type\":\"Question\",\"name\":\"どのプロトコルと認証方式に対応していますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm は SSH、SFTP、VNC 接続に対応し、SSH 経由で Docker と Podman エンジンを管理します。Ed25519 などの最新の暗号と鍵タイプ、分割ペーターミナルセッション、コマンドスニペット、ドラッグ＆ドロップ SFTP 転送、コンテナ・イメージ・ボリュームの視覚的管理を搭載しています。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm はデータを収集したり、接続をサーバー経由でルーティングしたりしますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"いいえ。FoxTerm はデバイスから直接サーバーに接続し、トラフィックをプロキシすることはありません。厳格なテレメトリゼロのポリシーを適用し、分析、アクティビティ追跡、接続ログは一切ありません。認証情報と秘密鍵はデバイス上で暗号化され、Apple Keychain と Secure Enclave 内に隔離されています。\"}},{\"@type\":\"Question\",\"name\":\"macOS で Pro を入手するにはどうすればよいですか？iOS は無料ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"macOS で Pro を入手するには2つの方法があります。Mac App Store エディションは、Apple 経由の月額または年額のサブスクリプションで、Apple のポリシーに準拠します。Apple ID のサブスクリプション設定で管理・キャンセルでき、更新と返金は Apple が処理します。Pro をアンロックするのは macOS 版のみで、iOS アプリは引き続き無料です。公認版は、pay.foxterm.app で購入したアクティベーションコードでアンロックする、直接配布の署名済み macOS ビルドです。公認版も macOS のみ対象で、アクティベーションコードは macOS 版の Pro をアンロックします。iOS アプリは App Store で完全無料で、ノード数の上限もありません。\"}}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"macOS 14.0 以降、iOS 17.0 以降が必要です。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全無料。すべての機能と無制限のノードを含みます\"},\"description\":\"macOS と iOS 向けのユニバーサル SSH、VNC、SFTP、Docker、Podman 管理アプリ。テレメトリゼロ、ネイティブ Swift / Metal 性能。\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS、iPadOS で完全無料、ノード数無制限、ゼロテレメトリ、Secure Enclave によるキー保護\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\",\"inLanguage\":\"ja-JP\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"機能\",\"item\":\"https://foxterm.app/ja/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用事例\",\"item\":\"https://foxterm.app/ja/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"アーキテクチャ\",\"item\":\"https://foxterm.app/ja/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"セキュリティ\",\"item\":\"https://foxterm.app/ja/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"無料\",\"item\":\"https://foxterm.app/ja/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/ja/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ダウンロード\",\"item\":\"https://foxterm.app/ja/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -103,8 +103,8 @@
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "利用規約 - FoxTerm と UChat AI",
-      "description": "FoxTerm と UChat AI の利用規約。ライセンス、適切な使用、サブスクリプション、AI プロバイダーの責任、免責事項を説明します。",
-      "keywords": "FoxTerm 利用規約, EULA, ライセンス契約, App Store 規約, サブスクリプション規約, UChat AI",
+      "description": "FoxTerm と UChat AI の利用規約。ライセンス、許容される利用、AI プロバイダーの責任、免責事項。",
+      "keywords": "FoxTerm 利用規約, EULA, ライセンス契約, App Store 規約, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -114,11 +114,11 @@
       "og:locale": "ja_JP",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "利用規約 - FoxTerm と UChat AI",
-      "og:description": "FoxTerm と UChat AI の利用規約。ライセンス、適切な使用、サブスクリプション、AI プロバイダーの責任、免責事項を説明します。",
+      "og:description": "FoxTerm と UChat AI の利用規約。ライセンス、許容される利用、AI プロバイダーの責任、免責事項。",
       "og:url": "https://foxterm.app/ja/terms",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"利用規約 - FoxTerm\",\"url\":\"https://foxterm.app/ja/terms\",\"inLanguage\":\"ja-JP\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\"},\"description\":\"FoxTerm の利用規約。ライセンス条項、適切な使用、サブスクリプション、法的免責事項を概説します。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"利用規約\",\"item\":\"https://foxterm.app/ja/terms\"}]}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"利用規約 - FoxTerm\",\"url\":\"https://foxterm.app/ja/terms\",\"inLanguage\":\"ja-JP\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\"},\"description\":\"FoxTerm 利用規約：無料ライセンス、許容される利用、法的免責事項。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"利用規約\",\"item\":\"https://foxterm.app/ja/terms\"}]}}"
     },
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
@@ -157,7 +157,7 @@
         ["使用事例"],
         ["アーキテクチャ"],
         ["セキュリティ"],
-        ["料金"],
+        ["無料"],
         ["FAQ"],
         ["UChat AI"]
       ],
@@ -195,7 +195,7 @@
           "body": ["テレメトリ、分析、サードパーティトラッカー"]
         },
         {
-          "body": ["iPhone / iPad 版——全機能・ノード数無制限"]
+          "body": ["macOS、iPhone、iPad で — 全機能、ノード数制限なし"]
         }
       ]
     },
@@ -288,12 +288,12 @@
       "sandbox": {
         "title": ["どのビルドも App Sandbox の内側で動きます"],
         "body": [
-          "App Store 版も公証版も、App Sandbox の権限を有効にして配布しています。FoxTerm は自分のコンテナの中でだけ動作し、Mac の中を歩き回ることはありません。設定やセッションのデータはシステムが隔離する場所に保持されます。サーバーのパスワードや SSH 秘密鍵はプレーンのファイルとして存在せず、キーチェーンに、対応ハードウェアでは Secure Enclave に封じ込められます。"
+          "FoxTerm は App Sandbox の権限を有効にして配布されています。自分のコンテナの中でだけ動作し、Mac の中を歩き回ることはありません。設定やセッションのデータはシステムが隔離する場所に保持されます。サーバーのパスワードや SSH 秘密鍵はプレーンのファイルとして存在せず、キーチェーンに、対応ハードウェアでは Secure Enclave に封じ込められます。"
         ],
         "tags": [
           ["アプリサンドボックス"],
           ["キーチェーンと Secure Enclave"],
-          ["公証済み・署名済み"]
+          ["App Store"]
         ]
       }
     },
@@ -339,10 +339,10 @@
           ]
         },
         {
-          "badge": ["iOS"],
-          "title": ["iOS は完全無料"],
+          "badge": ["無料"],
+          "title": ["macOS、iPhone、iPad すべて無料"],
           "body": [
-            "iPhone / iPad 版は完全無料。すべての機能にノード数の上限はなく、サブスクリプションもアクティベーションコードも不要です。macOS 版も無料で利用でき、Pro に加入するとノード数の上限が外れます。"
+            "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理などすべての機能を macOS、iPhone、iPad で無料提供。ノード数は無制限です。サブスクリプション、アクティベーションコード、アプリ内課金はありません。"
           ]
         }
       ]
@@ -423,7 +423,7 @@
           ],
           [
             ["プラットフォーム展開"],
-            ["✓ macOS + iOS（iOS は無料）"],
+            ["✓ macOS + iOS — 完全無料"],
             ["✗ デスクトップ / モバイルで分離"],
             ["~ 購入が別々"]
           ]
@@ -431,75 +431,30 @@
       }
     },
     "pricing": {
-      "badge": ["シンプルで正直な価格設定"],
+      "badge": ["完全無料"],
       "title": ["すべての機能は無料。"],
-      "pro": {
-        "price": [["Pro は制限を取り除くだけ。", "無制限"], ["ノード"]],
-        "title": ["FoxTerm Pro"],
-        "tag": ["おすすめ"],
-        "lede": ["無料版の全機能に加え、ノード数上限を撤廃"],
-        "items": [
-          ["無料版の全機能"],
-          ["成長するフリートに対応する無制限ノード（サーバー）"],
-          ["macOS のノード数を無制限に。iOS はもともと無料です"],
-          ["将来の Pro 機能強化をすべて含む"],
-          ["開発者からの優先サポート"]
-        ],
-        "button": ["Pro の入手方法を見る"]
-      },
       "lede": [
-        "無料版には SSH、SFTP、VNC、ライブテレメトリ、コンテナ管理などすべての機能が含まれ、ノード数の上限は macOS 版にのみ適用されます。Pro はその上限を取り払い、iPhone / iPad 版はノード数無制限で完全無料です。"
+        "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理 — macOS、iPhone、iPad ですべて無料、ノード数無制限。サブスクリプション、アプリ内課金、アクティベーションコードはありません。"
       ],
       "free": {
-        "title": ["無料"],
-        "tag": ["カード不要"],
-        "lede": ["全機能・macOS 版のみノード数に上限"],
+        "title": ["ずっと無料"],
+        "tag": ["サブスクリプション不要"],
+        "lede": ["macOS、iOS、iPadOS で全機能、ノード数無制限。"],
         "items": [
           ["分割ペイン、タブ、スニペット付き フル SSH ターミナル"],
           ["SFTP 転送、Metal VNC、リアルタイムテレメトリ"],
           ["視覚的な Docker & Podman 管理"],
           ["Secure Enclave 鍵、テレメトリゼロ、iCloud 同期"],
-          ["macOS 版のみノード（サーバー）数に上限"]
+          ["macOS、iPhone、iPad でノード（サーバー）数無制限"]
         ],
         "button": ["無料版をダウンロード"]
-      },
-      "options": {
-        "0": {
-          "label": ["OPTION 1 · サブスクリプション"],
-          "title": ["Mac App Store エディション"],
-          "items": [
-            ["Apple 経由の月額または年額サブスクリプション"],
-            [
-              "Pro をアンロックするのは macOS 版のみ。iOS はサブスクリプション不要"
-            ],
-            ["いつでもキャンセル可能、更新と返金は Apple が処理"]
-          ],
-          "button": ["App Store で見る"]
-        },
-        "1": {
-          "label": ["OPTION 2 · アクティベーションコード"],
-          "title": ["macOS 公認版"],
-          "items": [
-            ["直接配布の署名・公認済み macOS ビルド——App Store 不要"],
-            ["pay.foxterm.app で購入したアクティベーションコードでアンロック"],
-            ["macOS のみ — App Store 版とは独立"]
-          ],
-          "button": ["アクティベーションコードを取得"]
-        },
-        "title": ["macOS で Pro をアンロックする2つの方法"],
-        "subtitle": [
-          "どちらの渠道も Pro をアンロックするのは macOS 版のみです。iPhone / iPad 版は App Store で完全無料で、全機能・ノード数無制限。サブスクリプションもアクティベーションコードも不要です。"
-        ],
-        "footnote": [
-          "iPhone / iPad 版はアンロック不要で全機能を利用できます。接続プロファイルと設定は、プライベート iCloud コンテナ経由で Mac と iOS デバイスの間同期されます。"
-        ]
       }
     },
     "faq": {
       "badge": ["よくある質問"],
       "title": [" について知っておくべきすべてのこと", "FoxTerm"],
       "lede": [
-        "セキュリティ、Pro ライセンス、ネイティブ性能——平易に説明します。"
+        "無料機能、セキュリティ、ネイティブ性能 — わかりやすく説明します。"
       ],
       "items": [
         {
@@ -520,20 +475,10 @@
         },
         {
           "q": [
-            " 無料版と Pro の違いは何ですか？App Store 版のサブスクリプションはデバイス間でどのように機能しますか？"
+            " FoxTerm は本当に完全無料ですか？有料プランやノード数制限はありませんか？"
           ],
           "answer": [
-            "無料版は機能制限デモではありません。",
-            "や",
-            "、",
-            "、リアルタイム テレメトリ、",
-            " 管理に至るまで、すべての機能を完全に ご利用いただけます。唯一の制限は、管理できる",
-            "の数です。FoxTerm Pro に加入するとその上限が外れ、ノード数は無制限になります。iPhone / iPad 版はサブスクリプション不要で、全機能・ノード数無制限の完全無料です。公認版は macOS のみのスタンドアロンで、iOS は含まれません。いずれの場合も、個人の iCloud コンテナ経由で設定を暗号化して同期します。",
-            "SSH ターミナル",
-            "SFTP",
-            "Metal 加速 VNC",
-            "Docker & Podman",
-            "ノード （サーバー）"
+            "FoxTerm は macOS、iPhone、iPad で完全無料です。SSH ターミナル、SFTP、Metal アクセラレーションの VNC、リアルタイムモニタリング、Docker と Podman の管理など、すべての機能が含まれ、ノード数も無制限です。サブスクリプション、アクティベーションコード、アプリ内課金、ノード数制限はありません。設定はプライベートな iCloud コンテナで安全に同期されます。"
           ]
         },
         {
@@ -561,7 +506,7 @@
         {
           "q": [" どのプラットフォームに対応していますか？"],
           "answer": [
-            "FoxTerm は Apple プラットフォームのためにネイティブに構築されています。macOS 14.0 以降、iOS / iPadOS 17.0 以降で動作し、iPhone と iPad に対応。iOS 版は全機能・ノード数無制限で完全無料、macOS 版は Pro で上限が外れます。Windows、Android、Linux デスクトップ版はありません——FoxTerm はネイティブ Apple スタック専用に設計されています。"
+            "FoxTerm は Apple プラットフォーム向けにネイティブ開発されています。macOS 14.0 以降と iOS/iPadOS 17.0 以降、iPhone と iPad に対応し、すべての機能が完全無料でノード数制限もありません。Windows、Android、Linux デスクトップ版はありません — FoxTerm はネイティブ Apple スタック専用です。"
           ]
         },
         {
@@ -580,14 +525,10 @@
         },
         {
           "q": [
-            " macOS で Pro を入手するにはどうすればよいですか？iOS は無料ですか？"
+            " macOS への FoxTerm のインストール方法と、iOS 版は無料ですか？"
           ],
           "answer": [
-            "macOS で Pro を入手するには2つの方法があります。",
-            "は、Apple 経由の月額または年額のサブスクリプションで、Apple のポリシーに準拠します。Apple ID のサブスクリプション設定で管理・キャンセルでき、更新と返金は Apple が処理します。Pro をアンロックするのは macOS 版のみで、iPhone / iPad 版は完全無料です。",
-            "は、pay.foxterm.app で購入したアクティベーションコードでアンロックする、直接配布の署名済み macOS ビルドです。公認版は macOS のみ対象で、アクティベーションコードは macOS 版の Pro をアンロックします。iPhone / iPad 版は App Store で完全無料です。",
-            "Mac App Store エディション",
-            "公認版"
+            "macOS では Mac App Store から FoxTerm をインストールします。iPhone と iPad 版も App Store で無料です。すべての機能と無制限のノードが含まれ、サブスクリプション、アクティベーションコード、ノード数制限はありません。"
           ]
         }
       ],
@@ -596,21 +537,13 @@
     "download": {
       "title": ["FoxTerm をダウンロードして、数秒で接続"],
       "subtitle": [
-        "Mac · iPhone · iPad — すべての機能は無料。iOS 版にノード数の上限はなく、Mac 版は Pro で上限が外れます。"
+        "Mac · iPhone · iPad — すべての機能が無料、ノード数無制限。サブスクリプション、アプリ内課金はありません。"
       ],
       "buttons": [
         {
           "alt": "App Store でダウンロード",
           "label": ["App Store で入手"]
-        },
-        {
-          "label": ["macOS 公認版"]
         }
-      ],
-      "note": [
-        "公認ビルドは署名・公認済みで、App Store 外でも直接インストールできます。Pro は",
-        " のアクティベーションコードでアンロックします。アクティベーションコードは macOS 公認版にのみ適用され、iPhone / iPad 版はコードもサブスクリプションも不要な完全無料です。",
-        "pay.foxterm.app"
       ],
       "reqs": [
         {
@@ -623,11 +556,11 @@
         },
         {
           "label": ["ライセンス"],
-          "value": ["Pro は macOS のみ・iOS は無料"]
+          "value": ["macOS、iOS、iPadOS で無料"]
         },
         {
           "label": ["信頼"],
-          "value": ["公認・署名・サンドボックス済み"]
+          "value": ["署名済み・サンドボックス"]
         }
       ]
     },
@@ -638,8 +571,8 @@
         ["お問い合わせ"],
         ["プライバシーポリシー"],
         ["利用規約"],
-        ["領収書の検証"],
-        ["領収書の検証"],
+        [""],
+        [""],
         ["GitHub"],
         ["Blog"],
         ["Security Intel"]
@@ -648,7 +581,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -712,7 +645,7 @@
             "Swift と C —— Electron でも Web ラッパーでもありません。FoxTerm は AppKit と UIKit と直接対話するため、ブラウザタブから移植されたのではなく、Mac と iPhone に生まれついたような感触です。",
             "テレメトリゼロ。接続データ、鍵、セッション履歴がデバイスから出ることはありません。鍵は利用可能な場合 Secure Enclave に保存されます —— どこかのクラウドサーバーではなく。",
             "コールドlaunch 400 ms 未満。ネイティブフレームレートでのターミナルレンダリング。JavaScript エンジンのオーバーヘッドも、起動スプラッシュスクリーンも、人為的な遅延もありません。",
-            "ダウンロードだけで全機能を利用可能。Pro はノード制限を解除 — App Store サブスクリプションまたはワンタイム activation code で。必須機能をロックせず、不自然な tier もなし。 Mac、iPhone、iPad をカバー。アップデートは製品が良くなり続けるから提供されるのであって、更新日が近づいているからではありません。"
+            "すべての機能を含めて無料ダウンロード、ノード数制限なし。サブスクリプション、アクティベーションコード、人為的な階層はありません。"
           ]
         },
         {
@@ -737,13 +670,11 @@
             },
             {
               "label": ["配信"],
-              "value": ["Mac App Store · Apple Notarized"]
+              "value": ["Mac App Store"]
             },
             {
               "label": ["価格"],
-              "value": [
-                "無料 · Pro サブスクリプションまたはアクティベーションコード"
-              ]
+              "value": ["無料 — サブスクリプションや購入はありません"]
             }
           ]
         },
@@ -770,7 +701,7 @@
         {
           "title": ["2 つのアプリを試す"],
           "body": [
-            "FoxTerm は全機能が無料、Pro でノード数が無制限に。UChat AI は現在無料で、すべての機能が使えます。"
+            "FoxTerm はすべての機能と無制限のノードを含めて完全無料。UChat AI もすべての機能が無料で解放されています。"
           ],
           "links": [
             ["App Store でダウンロード"],
@@ -817,7 +748,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -920,9 +851,9 @@
           ]
         },
         {
-          "title": ["03 / 課金 & Pro"],
+          "title": ["03 / サポートとフィードバック"],
           "body": [
-            "App Store サブスクリプションや Pro のノード上限の確認でお困りですか？領収書 ID を添えてご連絡ください。"
+            "FoxTerm は完全無料です — 請求、サブスクリプション、アクティベーションコードはありません。セットアップのサポート、不具合報告、機能リクエストはメッセージをお送りください。"
           ]
         }
       ]
@@ -942,7 +873,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -1039,7 +970,7 @@
               "あなたのトラフィックのためのプロキシサーバー、リレー、中継サービスは運用していません"
             ],
             [
-              "App Store の取引は Apple によって完全に処理され、私たちは支払い情報を受け取ったり保存したりしません"
+              "FoxTerm にはアプリ内課金やサブスクリプションはありません。App Store での配信はすべて Apple が処理します。"
             ],
             ["アプリにサードパーティの分析 SDK は組み込まれていません"]
           ]
@@ -1065,18 +996,11 @@
           ]
         },
         {
-          "title": ["5. App Store 領収書検証"],
+          "title": ["5. 購入やサブスクリプションはありません"],
           "body": [
-            "Pro サブスクリプションの有効性を確認するため、FoxTerm は Apple の App Store サーバーと通信することがあります。この通信は："
+            "FoxTerm は完全無料で、サブスクリプション、アプリ内課金、アクティベーションコードを提供していません。App Store のレシートを要求・検証・保存することはなく、購入や請求情報を処理することもありません。"
           ],
-          "items": [
-            ["標準的な Apple の StoreKit API 経由で処理されます"],
-            ["あなたの Apple の取引領収書の識別子のみを含みます"],
-            ["あなたのサーバーデータ、認証情報、使用情報は一切含みません"],
-            [
-              "デバイスと Apple の間で直接処理されます。FoxTerm のバックエンドサーバーはこれらのリクエストをログに記録したり保存したりしません"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["6. サードパーティのサービス"],
@@ -1147,7 +1071,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -1199,43 +1123,23 @@
               "あなたが所有または管理する個人の Apple デバイス（macOS および iOS）に、Apple の App Store 利用規約に従って本アプリをダウンロード、インストール、使用すること"
             ],
             [
-              "個人または業務のサーバー管理目的で本アプリの無料版を使用すること（無料版はすべての機能を含み、ノード数のみ上限があります）"
+              "個人または商用のサーバー管理にアプリを使用 — すべての機能を含み、ノード数制限なし"
             ],
-            [
-              "サブスクリプションが有効かつ良好な状態である限り、Pro のサブスクリプション機能にアクセスし使用すること"
-            ]
+            ["macOS、iPhone、iPad でアプリのすべての機能にアクセスして利用"]
           ]
         },
         {
-          "title": ["2. サブスクリプションと購入（macOS）"],
+          "title": ["2. 無料ライセンス — 購入不要"],
           "body": [
-            "FoxTerm の Pro サブスクリプションは Mac App Store 版（macOS）のみに適用されます。ひとつのサブスクリプションで、あなたの Apple ID に紐付く Mac の Pro 機能すべてをご利用になれ、現在の期間の終了 24 時間以上前にキャンセルしない限り Apple ID アカウント経由で自動更新されます。iPhone / iPad 版は全機能・ノード数無制限の完全無料で、サブスクリプションもアクティベーションコードも不要です。"
+            "FoxTerm は macOS、iPhone、iPad で完全無料です。サブスクリプション、アプリ内課金、アクティベーションコード、有料プランはなく、機能の利用に料金はかかりません。アプリは App Store でのみ配信されます。"
           ]
         },
         {
-          "title": ["3. Pro サブスクリプションとライセンス"],
+          "title": ["3. サブスクリプションおよびアプリ内課金はありません"],
           "body": [
-            "FoxTerm Pro と無料版は、同一の機能セットを提供します。唯一の違いは、管理できるノード（サーバー）の数です。無料版はノード数を制限し、FoxTerm Pro はその制限を外し、ノード数が無制限になります。保存済みの接続プロファイルに影響を与えることなく、いつでもアップグレードやキャンセルが可能です。",
-            "Pro は、App Store を介さず直接配布される macOS 公認版でもご利用いただけます。このエディションは、pay.foxterm.app で購入したアクティベーションコード（ライセンスキー）でアンロックされます。アクティベーションコードはサブスクリプションと同じ Pro 機能を提供しますが、macOS 公認版にのみ適用されます。iPhone / iPad 版は無料で、アクティベーションコードは不要です。アクティベーションコードのライセンスは FoxTerm が直接提供し、購入時に表示されるライセンス期間やデバイス範囲などの購入固有の条件が、本規約に追加して適用されます。"
+            "FoxTerm のすべての機能は無料で利用できます。サブスクリプション、ライセンス、アクティベーションコードを販売しておらず、支払いや請求情報も処理しません。"
           ],
-          "items": [
-            [
-              "サブスクリプションは、購入時に選択された頻度（月額または年額）で定期的に課金されます"
-            ],
-            ["お支払いは、購入確定時に Apple ID アカウントに請求されます"],
-            [
-              "サブスクリプションは、現在の期間の終了の 24 時間以上前にキャンセルしない限り自動的に更新されます"
-            ],
-            [
-              "アカウントには、現在の期間が終了する 24 時間以内に更新料金が請求されます"
-            ],
-            [
-              "購入後は Apple ID アカウントの設定でサブスクリプションの管理とキャンセルが可能です"
-            ],
-            [
-              "当社は、サブスクリプションの一部期間に対する返金を行いません。すべての課金および返金に関する事項は、App Store のポリシーに従い、Apple のみが対応します"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["4. 適切な使用"],
@@ -1359,7 +1263,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -1584,9 +1488,6 @@
         {
           "alt": "App Store で UChat AI をダウンロード",
           "label": ["App Store でダウンロード"]
-        },
-        {
-          "label": ["macOS 公証版"]
         }
       ],
       "reqs": [
@@ -1620,7 +1521,7 @@
       "mirror": ["中国ミラー:", " | グローバル:", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 署名済み"
         },
         {
           "alt": "Secure Enclave"
@@ -1694,7 +1595,7 @@
           "tag": ["アプリサンドボックス"],
           "title": ["どのビルドもサンドボックス内"],
           "body": [
-            "App Store 版も公証版も、App Sandbox の権限を有効にしてビルドされています。UChat AI は自分のコンテナの中でだけ動作し、ほかのアプリのデータを読んだり、あなたが定めた境界外のファイルを触ったりできません。アプリに解析 SDK はなく、背景への送信もありません。"
+            "UChat AI は App Sandbox の権限を有効にしてビルドされています。自分のコンテナの中でだけ動作し、ほかのアプリのデータを読んだり、あなたが定めた境界外のファイルを触ったりできません。アプリに解析 SDK はなく、背景への送信もありません。"
           ]
         },
         {

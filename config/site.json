@@ -276,20 +276,6 @@
           "sep": true
         },
         {
-          "href": "https://receipt.foxterm.app",
-          "key": "footer.links.4.0",
-          "cls": "is-intl",
-          "sep": true,
-          "target": true
-        },
-        {
-          "href": "https://receipt.foxterm.cn",
-          "key": "footer.links.5.0",
-          "cls": "is-cn",
-          "sep": false,
-          "target": true
-        },
-        {
           "href": "https://github.com/foxterm",
           "key": "footer.links.6.0",
           "sep": true,

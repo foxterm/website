@@ -15,7 +15,7 @@
     "index": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm (橙狐终端) - macOS 与 iOS 上的 SSH、VNC、SFTP、Docker 与 Podman 终端客户端 | 终端应用",
-      "description": "FoxTerm (橙狐终端) 是一款隐私优先、高性能的 macOS 与 iOS 原生终端应用。内置极速 SSH、SFTP、Metal 加速 VNC、实时 Linux 系统监控，以及可视化 Docker/Podman 管理。零遥测，iOS 版完全免费。",
+      "description": "FoxTerm 是一款注重隐私的高性能终端应用，适用于 macOS 和 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 实时监控，以及可视化的 Docker/Podman 管理。零遥测。macOS、iPhone 和 iPad 上完全免费。",
       "keywords": "macOS SSH 客户端, Mac SFTP 客户端, iOS VNC 客户端, Docker 管理, Podman 管理, macOS 终端应用, iOS SSH 客户端, Mac 远程桌面, 服务器管理工具, Mac 终端模拟器, 原生 SSH 客户端, Metal 加速终端",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -26,7 +26,7 @@
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "FoxTerm (橙狐终端) | macOS 与 iOS 上的通用 SSH、VNC、SFTP、Docker 终端",
-      "og:description": "重新定义你的基础设施操控方式。FoxTerm (橙狐终端) 把 SSH、SFTP、VNC 与容器管理整合到一起，零遥测，原生 Swift 与 Metal 性能。",
+      "og:description": "重新定义基础设施控制。FoxTerm 将 SSH、SFTP、VNC 和容器管理与零遥测融为一体。原生 Swift 与 Metal 性能。macOS、iPhone 和 iPad 完全免费。",
       "og:url": "https://foxterm.app/zh-hans/",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
@@ -35,10 +35,10 @@
       "og:image:alt": "FoxTerm (橙狐终端) - macOS 与 iOS 原生终端应用",
       "twitter:card": "summary_large_image",
       "twitter:title": "FoxTerm (橙狐终端) - macOS 与 iOS 新一代终端",
-      "twitter:description": "用 FoxTerm (橙狐终端) 掌控你的云基础设施。Mac 版可选 Pro，iOS 版完全免费，零遥测，原生性能。",
+      "twitter:description": "使用 FoxTerm 掌控你的云基础设施 — macOS、iPhone 和 iPad 完全免费。零遥测。原生性能。",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm (橙狐终端) 终端应用",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm (橙狐终端)\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"需要 macOS 14.0 或更高版本、iOS 17.0 或更高版本。\",\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"offerCount\":\"3\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"FoxTerm 免费版\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"全部功能免费开放，仅对节点（服务器）数量设上限\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — Mac App Store 订阅\",\"category\":\"Subscription\",\"description\":\"由 Apple 按月或按年扣费的订阅；仅解锁 macOS 版 Pro，节点数量不限；iOS 版完全免费\"},{\"@type\":\"Offer\",\"name\":\"FoxTerm Pro — 公证版（激活码）\",\"category\":\"DirectLicense\",\"description\":\"直接分发的已签名、已公证 macOS 构建，通过在 pay.foxterm.app 购买的激活码解锁；节点数量不限；激活码仅适用于 macOS 公证版\"}]},\"description\":\"面向 macOS 与 iOS 的通用 SSH、VNC、SFTP、Docker 与 Podman 管理应用，零遥测，原生 Swift/Metal 性能。\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"高性能 SSH 终端, SFTP 文件管理器, Metal 加速 VNC 远程桌面, 实时系统监控, Docker 与 Podman 容器管理, iOS 版完全免费、不限节点, 零遥测隐私保护, Apple 安全隔区密钥保护\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\",\"inLanguage\":\"zh-CN\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"功能\",\"item\":\"https://foxterm.app/zh-hans/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用场景\",\"item\":\"https://foxterm.app/zh-hans/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"架构\",\"item\":\"https://foxterm.app/zh-hans/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"安全\",\"item\":\"https://foxterm.app/zh-hans/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"定价\",\"item\":\"https://foxterm.app/zh-hans/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"常见问题\",\"item\":\"https://foxterm.app/zh-hans/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"下载\",\"item\":\"https://foxterm.app/zh-hans/#download\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"FoxTerm (橙狐终端) 是什么？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm (橙狐终端) 是一款为 macOS 与 iOS 原生打造的一体化、隐私优先的服务器管理应用。它将高性能 SSH 终端、SFTP 文件管理、Metal 加速 VNC 远程桌面、Linux 系统监控以及可视化 Docker/Podman 容器控制整合在一起。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm Pro 订阅在 Mac 与 iPhone/iPad 上如何生效？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"免费版包含全部功能，仅对节点（服务器）数量设上限。订阅 FoxTerm Pro 即可在 Mac 上解除该限制、管理无限节点；iPhone 与 iPad 版完全免费、不限节点，无需订阅。配置通过你的私有 iCloud 容器在设备之间无缝同步。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm (橙狐终端) 如何保护服务器凭据与密钥？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm (橙狐终端) 严格执行零遥测策略，数据 100% 本地加密。服务器凭据、密码与 SSH 私钥被隔离在 Apple 硬件钥匙串与安全隔区内部，绝不收集、代理或向第三方服务器发送任何连接日志或敏感用户数据。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm (橙狐终端) 可以不用命令行管理 Docker 与 Podman 容器吗？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"可以。FoxTerm Pro 内置可视化面板，用于管理 Docker 与 Podman 的容器、镜像和数据卷。它支持无根模式容器、实时日志流式输出，并可在图形界面内一键打开终端 Shell。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm (橙狐终端) 与基于 Electron 的终端客户端有什么不同？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm (橙狐终端) 不是 Electron 套壳。它从零开始使用原生 Swift、Metal 硬件加速以及 C 语言原生库（OpenSSL、libssh、libvncclient）构建，启动近乎瞬时、资源占用极低，并针对 iOS 做了原生优化。\"}},{\"@type\":\"Question\",\"name\":\"支持哪些平台与操作系统？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm (橙狐终端) 为 Apple 平台原生打造：运行于 macOS 14.0 及以上、iOS/iPadOS 17.0 及以上，覆盖 iPhone 与 iPad。iOS 版完全免费、不限节点，Mac 版可选升级 Pro。没有 Windows、Android 或 Linux 桌面版本。\"}},{\"@type\":\"Question\",\"name\":\"支持哪些协议与认证方式？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"FoxTerm (橙狐终端) 支持 SSH、SFTP 与 VNC 连接，并通过 SSH 管理 Docker 与 Podman 引擎。它支持现代加密算法与 Ed25519 等密钥类型、分屏终端会话、命令片段、拖拽式 SFTP 传输，以及容器、镜像与数据卷的可视化管理。\"}},{\"@type\":\"Question\",\"name\":\"FoxTerm (橙狐终端) 会收集数据或通过它的服务器中转我的连接吗？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"不会。FoxTerm (橙狐终端) 从你的设备直连你自己的服务器，绝不代理流量。它严格执行零遥测策略，没有分析、活动追踪或连接日志。凭据与密钥在设备端加密，并隔离在 Apple Keychain 与 Secure Enclave 内部。\"}},{\"@type\":\"Question\",\"name\":\"如何在 macOS 上获取 Pro？iOS 需要付费吗？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"在 macOS 上获取 Pro 有两种方式。Mac App Store 版是由 Apple 按月或按年扣费的订阅，受苹果规则约束，仅解锁 macOS 版 Pro，可在 Apple ID 订阅设置中管理或取消，续订与退款由 Apple 处理。公证版是直接分发的已签名 macOS 构建，通过在 pay.foxterm.app 购买的激活码解锁，仅适用于 macOS。iPhone 与 iPad 版可在 App Store 免费下载，全部功能且不限节点，无需订阅或激活码。\"}}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm (橙狐终端)\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"需要 macOS 14.0 或更高版本、iOS 17.0 或更高版本。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全免费；包含全部功能且节点数量无限制\"},\"description\":\"面向 macOS 与 iOS 的通用 SSH、VNC、SFTP、Docker 与 Podman 管理应用，零遥测，原生 Swift/Metal 性能。\",\"downloadUrl\":\"https://apps.apple.com/us/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS 和 iPadOS 完全免费；无限节点；零遥测；Secure Enclave 密钥保护\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\",\"inLanguage\":\"zh-CN\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"功能\",\"item\":\"https://foxterm.app/zh-hans/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用场景\",\"item\":\"https://foxterm.app/zh-hans/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"架构\",\"item\":\"https://foxterm.app/zh-hans/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"安全\",\"item\":\"https://foxterm.app/zh-hans/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"免费\",\"item\":\"https://foxterm.app/zh-hans/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"常见问题\",\"item\":\"https://foxterm.app/zh-hans/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"下载\",\"item\":\"https://foxterm.app/zh-hans/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -103,8 +103,8 @@
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "服务条款 - FoxTerm (橙狐终端) 与 UChat AI",
-      "description": "FoxTerm 与 UChat AI 服务条款。涵盖授权许可、可接受使用、订阅、AI 供应商责任与免责声明。",
-      "keywords": "FoxTerm (橙狐终端) 服务条款, EULA, 许可协议, App Store 条款, 订阅条款, UChat AI",
+      "description": "FoxTerm 与 UChat AI 服务条款。许可、可接受使用、AI 服务商责任与免责声明。",
+      "keywords": "FoxTerm 服务条款, EULA, 许可协议, App Store 条款, UChat AI",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -114,11 +114,11 @@
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "服务条款 - FoxTerm (橙狐终端) 与 UChat AI",
-      "og:description": "FoxTerm 与 UChat AI 服务条款。涵盖授权许可、可接受使用、订阅、AI 供应商责任与免责声明。",
+      "og:description": "FoxTerm 与 UChat AI 服务条款。许可、可接受使用、AI 服务商责任与免责声明。",
       "og:url": "https://foxterm.app/zh-hans/terms",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服务条款 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/terms\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 服务条款，说明许可条款、可接受使用范围、订阅与法律免责声明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服务条款\",\"item\":\"https://foxterm.app/zh-hans/terms\"}]}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服务条款 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/terms\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm 服务条款：免费许可、可接受使用与法律免责声明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服务条款\",\"item\":\"https://foxterm.app/zh-hans/terms\"}]}}"
     },
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
@@ -157,7 +157,7 @@
         ["使用场景"],
         ["架构"],
         ["安全"],
-        ["定价"],
+        ["免费"],
         ["常见问题"],
         ["UChat AI"]
       ],
@@ -193,7 +193,7 @@
           "body": ["遥测、分析与第三方追踪程序"]
         },
         {
-          "body": ["iPhone 与 iPad 版——全部功能、不限节点"]
+          "body": ["macOS、iPhone 和 iPad 上 — 全部功能，无节点限制"]
         }
       ]
     },
@@ -271,9 +271,9 @@
       "sandbox": {
         "title": ["每个版本都运行在 App Sandbox 之内"],
         "body": [
-          "App Store 版与公证版都以 App Sandbox 能力构建：FoxTerm 只在自己的容器内工作，不会在你的 Mac 上游走读取文件，配置与会话数据都留在系统隔离起来的位置。服务器密码与 SSH 私钥从不以明文文件存在——它们保存在钥匙串中，并在硬件支持时由安全隔区封装保护。"
+          "FoxTerm 以 App Sandbox 能力构建：它只在自己的容器内工作，不会在你的 Mac 上游走读取文件，配置与会话数据都留在系统隔离起来的位置。服务器密码与 SSH 私钥从不以明文文件存在——它们保存在钥匙串中，并在硬件支持时由安全隔区封装保护。"
         ],
-        "tags": [["应用沙盒"], ["钥匙串与安全隔区"], ["公证与签名"]]
+        "tags": [["应用沙盒"], ["钥匙串与安全隔区"], ["App Store"]]
       }
     },
     "features": {
@@ -312,10 +312,10 @@
           ]
         },
         {
-          "badge": ["iOS"],
-          "title": ["iOS 完全免费"],
+          "badge": ["免费"],
+          "title": ["macOS、iPhone 和 iPad 全部免费"],
           "body": [
-            "iPhone 与 iPad 版完全免费：全部功能、不限节点数，无需订阅或激活码。Mac 版同样免费下载，升级 Pro 解除节点上限。"
+            "SSH、SFTP、VNC、实时监控和容器管理等全部功能在 macOS、iPhone 和 iPad 上免费提供，节点数量无限制。无订阅、无激活码、无应用内购买。"
           ]
         }
       ]
@@ -394,7 +394,7 @@
           ],
           [
             ["平台覆盖"],
-            ["✓ macOS + iOS · iOS 免费"],
+            ["✓ macOS + iOS — 完全免费"],
             ["✗ 桌面/移动分离"],
             ["~ 分别购买"]
           ]
@@ -402,72 +402,29 @@
       }
     },
     "pricing": {
-      "badge": ["简单、坦诚的定价"],
+      "badge": ["完全免费"],
       "title": ["所有功能免费。"],
-      "pro": {
-        "price": [["Pro 只解除节点上限。", "无限"], ["节点"]],
-        "title": ["FoxTerm Pro"],
-        "tag": ["推荐"],
-        "lede": ["包含免费版全部能力，并解除节点上限"],
-        "items": [
-          ["免费版构建中的全部功能"],
-          ["为不断扩大的机群提供无限节点 （服务器）"],
-          ["仅解锁 macOS 无限节点——iOS 版本就免费"],
-          ["未来所有 Pro 增强功能"],
-          ["由开发者直接提供的 优先支持"]
-        ],
-        "button": ["查看如何获取 Pro"]
-      },
       "lede": [
-        "免费版包含全部能力——SSH、SFTP、VNC、实时遥测与容器——Mac 版仅对节点数量设上限。Pro 为更大的机群解除该限制；iPhone 与 iPad 版完全免费、不限节点。"
+        "SSH、SFTP、VNC、实时监控和容器管理 — 在 macOS、iPhone 和 iPad 上全部免费，节点数量无限制。无订阅、无应用内购买、无激活码。"
       ],
       "free": {
-        "title": ["免费版"],
-        "tag": ["无需绑定卡片"],
-        "lede": ["全部功能，Mac 版节点数量设上限"],
+        "title": ["永久免费"],
+        "tag": ["无需订阅"],
+        "lede": ["macOS、iOS 和 iPadOS 上全部功能、无限节点。"],
         "items": [
           ["完整 SSH 终端， 支持分屏、标签页与命令片段"],
           ["SFTP 传输、 Metal VNC 与实时遥测"],
           ["可视化 Docker 与 Podman 管理"],
           ["Secure Enclave 密钥、零遥测、iCloud 同步"],
-          ["Mac 版节点（服务器）数量设上限"]
+          ["macOS、iPhone 和 iPad 上节点（服务器）数量无限制"]
         ],
         "button": ["免费下载"]
-      },
-      "options": {
-        "0": {
-          "label": ["OPTION 1 · SUBSCRIPTION"],
-          "title": ["Mac App Store 版"],
-          "items": [
-            ["由 Apple 按月或按年扣费的订阅"],
-            ["仅解锁 macOS 版 Pro；iOS 无需订阅"],
-            ["随时取消； 续订与退款由 Apple 处理"]
-          ],
-          "button": ["在 App Store 查看"]
-        },
-        "1": {
-          "label": ["OPTION 2 · ACTIVATION CODE"],
-          "title": ["macOS 公证版"],
-          "items": [
-            ["直接分发的已签名、 已公证 macOS 构建——无需 App Store"],
-            ["使用在 pay.foxterm.app 直接购买的激活码解锁"],
-            ["仅适用于 macOS，独立于 App Store 版"]
-          ],
-          "button": ["获取激活码"]
-        },
-        "title": ["在 macOS 上解锁 Pro 的两种方式"],
-        "subtitle": [
-          "两种渠道都只解锁 macOS 版 Pro；iPhone 与 iPad 版在 App Store 完全免费，全部功能且不限节点，无需订阅或激活码。"
-        ],
-        "footnote": [
-          "iPhone 与 iPad 版无需解锁即可完整使用。连接配置与设置通过你的私有 iCloud 容器在 Mac 与 iOS 设备之间同步。"
-        ]
       }
     },
     "faq": {
       "badge": ["常见问题"],
       "title": ["关于", "FoxTerm (橙狐终端)", "，你想知道的一切"],
-      "lede": ["安全、Pro 授权与原生性能——一次讲清楚。"],
+      "lede": ["免费功能、安全与原生性能 — 用简单的话说清楚。"],
       "items": [
         {
           "q": [" FoxTerm (橙狐终端) 是什么？它提供哪些核心功能？"],
@@ -486,19 +443,9 @@
           ]
         },
         {
-          "q": [" 免费版与 Pro 有什么区别？App Store 版如何跨设备使用？"],
+          "q": [" FoxTerm 真的完全免费吗？没有付费方案或节点限制吗？"],
           "answer": [
-            "免费版并非功能阉割的演示版——从",
-            "、",
-            " 到",
-            "、实时监控以及",
-            " 管理，全部功能完整开放。唯一的限制是可管理的",
-            "数量。订阅 FoxTerm Pro 即可解除该限制、管理无限节点；iPhone 与 iPad 版完全免费、不限节点，无需订阅；配置通过你的私有 iCloud 容器加密同步。公证版为独立的 macOS 版本，激活码仅适用于 macOS。",
-            "SSH 终端",
-            "SFTP",
-            "Metal 加速 VNC",
-            "Docker 与 Podman",
-            "节点（服务器）"
+            "FoxTerm 在 macOS、iPhone 和 iPad 上完全免费。SSH 终端、SFTP、Metal 加速的 VNC、实时监控以及 Docker 与 Podman 管理等功能全部包含，节点数量无限制。没有订阅、激活码、应用内购买或节点限制。配置通过你的私人 iCloud 容器安全同步。"
           ]
         },
         {
@@ -522,7 +469,7 @@
         {
           "q": [" 支持哪些平台与操作系统？"],
           "answer": [
-            "FoxTerm (橙狐终端) 为 Apple 平台原生打造：运行于 macOS 14.0 及以上、iOS/iPadOS 17.0 及以上，覆盖 iPhone 与 iPad，其中 iOS 版完全免费、不限节点，Mac 版可选升级 Pro。没有 Windows、Android 或 Linux 桌面版本——FoxTerm (橙狐终端) 仅为 Apple 原生技术栈而设计。"
+            "FoxTerm 专为 Apple 平台原生打造：支持 macOS 14.0 或更高版本以及 iOS/iPadOS 17.0 或更高版本，包括 iPhone 和 iPad，全部功能完全免费且无节点限制。没有 Windows、Android 或 Linux 桌面版 — FoxTerm 只面向原生 Apple 技术栈开发。"
           ]
         },
         {
@@ -540,13 +487,9 @@
           ]
         },
         {
-          "q": [" 如何在 macOS 上获取 Pro？iOS 需要付费吗？"],
+          "q": [" 如何在 macOS 上安装 FoxTerm？iOS 版免费吗？"],
           "answer": [
-            "在 macOS 上获取 Pro 有两种方式。",
-            "是由 Apple 按月或按年扣费的订阅，受苹果规则约束，仅解锁 macOS 版 Pro——可在 Apple ID 订阅设置中管理或取消，续订与退款由 Apple 处理。",
-            " 是直接分发的已签名 macOS 构建，通过在 pay.foxterm.app 购买的激活码解锁，仅适用于 macOS。iPhone 与 iPad 版完全免费，无需激活码。",
-            "Mac App Store 版",
-            "公证版"
+            "在 macOS 上可从 Mac App Store 安装 FoxTerm。iPhone 和 iPad 版同样在 App Store 免费提供，包含全部功能且节点数量无限制，无订阅、无激活码、无节点限制。"
           ]
         }
       ],
@@ -555,21 +498,13 @@
     "download": {
       "title": ["下载 FoxTerm (橙狐终端)，秒速连接"],
       "subtitle": [
-        "Mac · iPhone · iPad——全部功能免费；iPhone 与 iPad 版不限节点，Mac 版可选升级 Pro 解除上限。"
+        "Mac · iPhone · iPad — 全部功能免费，节点数量无限制。无订阅、无应用内购买。"
       ],
       "buttons": [
         {
           "alt": "在 App Store 获取",
           "label": ["前往 App Store 下载"]
-        },
-        {
-          "label": ["公证版下载（macOS）"]
         }
-      ],
-      "note": [
-        "公证版构建已签名、已公证，可在 App Store 之外直接安装——前往",
-        " 获取激活码解锁 Mac 版 Pro。激活码仅适用于 macOS 公证版；iPhone 与 iPad 版完全免费，无需订阅或激活码。",
-        "pay.foxterm.app"
       ],
       "reqs": [
         {
@@ -582,11 +517,11 @@
         },
         {
           "label": ["Licensing"],
-          "value": ["Pro 仅适用于 macOS；iOS 免费"]
+          "value": ["macOS、iOS 和 iPadOS 完全免费"]
         },
         {
           "label": ["Trust"],
-          "value": ["已公证、已签名、沙盒运行"]
+          "value": ["已签名、沙盒运行"]
         }
       ]
     },
@@ -597,8 +532,8 @@
         ["联系我们"],
         ["隐私政策"],
         ["服务条款"],
-        ["购买凭证核验"],
-        ["购买凭证核验"],
+        [""],
+        [""],
         ["GitHub"],
         ["Blog"],
         ["Security Intel"]
@@ -607,7 +542,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -671,7 +606,7 @@
             "Swift 和 C —— 不是 Electron，不是 Web 包装。FoxTerm 直接对话 AppKit 和 UIKit，感觉像是天生就在你的 Mac 和 iPhone 上，而不是从浏览器标签页移植过来的。",
             "零遥测。连接数据、密钥和会话历史永远不会离开设备。密钥在可用时存放在 Secure Enclave 中 —— 而不是某个云服务器上。",
             "冷启动低于 400 毫秒。终端渲染以原生帧率运行。没有 JavaScript 引擎开销，没有启动闪屏，没有人为延迟。",
-            "免费下载即可使用全部功能。Pro 版解锁无限节点——支持 App Store 订阅或一次性激活码。没有功能阉割，没有人为分级。 iPad。更新是因为产品在不断变好 —— 不是因为续费日期临近。"
+            "免费下载并包含全部功能，无节点限制。无订阅、无激活码、无人为分级。"
           ]
         },
         {
@@ -696,11 +631,11 @@
             },
             {
               "label": ["分发渠道"],
-              "value": ["Mac App Store · Apple 公证签名"]
+              "value": ["Mac App Store"]
             },
             {
               "label": ["定价模式"],
-              "value": ["免费 · Pro 订阅或激活码"]
+              "value": ["免费 — 无订阅或购买"]
             }
           ]
         },
@@ -727,7 +662,7 @@
         {
           "title": ["两款应用，都试试"],
           "body": [
-            "FoxTerm 免费即可使用全部功能，Pro 解锁无限节点；UChat AI 目前免费，所有功能全部开放。"
+            "FoxTerm 完全免费，包含全部功能且节点数量无限制；UChat AI 同样免费并解锁全部功能。"
           ],
           "links": [["在 App Store 下载"], ["联系我们"], ["了解 UChat AI"]]
         }
@@ -764,7 +699,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -867,9 +802,9 @@
           ]
         },
         {
-          "title": ["03 / 账单与 Pro"],
+          "title": ["03 / 支持与反馈"],
           "body": [
-            "需要 App Store 订阅或 Pro 节点限额核验方面的帮助？来信附上收据 ID 会更高效。"
+            "FoxTerm 完全免费 — 没有账单、订阅或激活码。需要安装帮助、报告问题或提出功能建议，直接发消息即可。"
           ]
         }
       ]
@@ -889,7 +824,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -975,7 +910,7 @@
               "所有连接（SSH、VNC、SFTP、Docker/Podman）均由你的设备直连你的服务器"
             ],
             ["我们不为你的流量架设任何代理服务器、中继或中转服务"],
-            ["App Store 交易完全由 Apple 处理；我们不接收或存储支付信息"],
+            ["FoxTerm 没有应用内购买或订阅；App Store 分发完全由 Apple 处理。"],
             ["应用内不嵌入任何第三方分析 SDK"]
           ]
         },
@@ -994,18 +929,11 @@
           ]
         },
         {
-          "title": ["5. App Store 收据校验"],
+          "title": ["5. 无购买或订阅"],
           "body": [
-            "为校验 Pro 订阅状态，FoxTerm (橙狐终端) 可能会与 Apple 的 App Store 服务器通信以验证你的订阅权益。该通信："
+            "FoxTerm 完全免费，不提供订阅、应用内购买或激活码。我们不会请求、验证或存储 App Store 收据，也不处理任何购买或账单信息。"
           ],
-          "items": [
-            ["通过标准的 Apple StoreKit API 完成"],
-            ["仅包含你的 Apple 交易收据标识"],
-            ["不包含任何你的服务器数据、凭据或使用信息"],
-            [
-              "在你的设备与 Apple 之间直接进行；FoxTerm (橙狐终端) 后端服务器不记录、不存储这些请求"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["6. 第三方服务"],
@@ -1072,7 +1000,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -1123,34 +1051,22 @@
             [
               "按照 Apple App Store 服务条款，在你拥有或控制的个人 Apple 设备（macOS 与 iOS）上下载、安装并使用本应用"
             ],
-            [
-              "出于个人或商业服务器管理目的使用本应用的免费版（免费版包含全部功能，仅节点数量受限）"
-            ],
-            ["在订阅保持有效且正常状态期间，访问并使用 FoxTerm Pro 订阅功能"]
+            ["将应用用于个人或商业服务器管理 — 包含全部功能且无节点限制"],
+            ["在 macOS、iPhone 和 iPad 上访问并使用应用的全部功能"]
           ]
         },
         {
-          "title": ["2. 订阅与购买（macOS）"],
+          "title": ["2. 免费许可 — 无购买"],
           "body": [
-            "FoxTerm (橙狐终端) 的 Pro 订阅仅适用于 Mac App Store 版（macOS）。一次订阅即可在你 Apple ID 关联的 Mac 上解锁全部 Pro 能力。你的订阅将通过 Apple ID 账户自动续订，除非你在当前周期结束前至少 24 小时取消。iPhone 与 iPad 版完全免费，包含全部功能且不限制节点数量，无需订阅或激活码。"
+            "FoxTerm 在 macOS、iPhone 和 iPad 上完全免费。没有订阅、应用内购买、激活码或付费等级，使用任何功能都无需付费。应用仅通过 App Store 分发。"
           ]
         },
         {
-          "title": ["3. Pro 订阅与许可"],
+          "title": ["3. 无订阅或应用内购买"],
           "body": [
-            "FoxTerm Pro 与免费版提供完全相同的功能。唯一区别在于可管理的节点（服务器）数量：免费版限制节点数，FoxTerm Pro 解除该限制、节点数量不限。你可随时升级或取消，已保存的连接配置不受影响。",
-            "公证版 macOS 同样提供 Pro：该版本直接分发，不经过 App Store。它通过在 pay.foxterm.app 销售的激活码（许可证密钥）解锁。激活码授予与订阅相同的 Pro 能力，仅适用于 macOS 公证版；iPhone 与 iPad 版完全免费，无需激活码。激活码许可由 FoxTerm 直接提供；销售时展示的任何购买专属条款（如许可期限与设备范围）在本条款之外一并适用。"
+            "FoxTerm 的全部功能均可免费使用。我们不出售订阅、许可或激活码，也不处理任何支付或账单信息。"
           ],
-          "items": [
-            ["订阅按购买时选择的周期（按月或按年）循环计费"],
-            ["款项将在购买确认时从你的 Apple ID 账户扣除"],
-            ["订阅自动续订，除非在当前周期结束前至少 24 小时取消"],
-            ["我们将在当前周期结束前 24 小时内从你的账户扣除续订费用"],
-            ["购买后你可在 Apple ID 账户设置中管理或取消订阅"],
-            [
-              "对于未用完的订阅周期，我们不提供退款；所有账单与退款事宜均由 Apple 按 App Store 政策处理"
-            ]
-          ]
+          "items": []
         },
         {
           "title": ["4. 可接受使用"],
@@ -1259,7 +1175,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -1474,9 +1390,6 @@
         {
           "alt": "在 App Store 下载 UChat AI",
           "label": ["在 App Store 下载"]
-        },
-        {
-          "label": ["公证版下载（macOS）"]
         }
       ],
       "reqs": [
@@ -1510,7 +1423,7 @@
       "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
       "badges": [
         {
-          "alt": "Apple Notarized"
+          "alt": "Apple 签名"
         },
         {
           "alt": "Secure Enclave"
@@ -1584,7 +1497,7 @@
           "tag": ["应用沙盒"],
           "title": ["每个版本都在沙盒内"],
           "body": [
-            "App Store 版与公证版都以 App Sandbox 能力构建。UChat AI 只在自己的容器内工作，既无法读取其他 App 的数据，也无法触碰你设定边界之外的任何一个文件。App 内没有统计 SDK，也不会后台上报任何内容。"
+            "UChat AI 以 App Sandbox 能力构建。它只在自己的容器内工作，既无法读取其他 App 的数据，也无法触碰你设定边界之外的任何一个文件。App 内没有统计 SDK，也不会后台上报任何内容。"
           ]
         },
         {

@@ -1152,7 +1152,7 @@
         </div>
       </section>
 
-      <!-- Pricing / Free vs Pro -->
+      <!-- Completely Free -->
       <section
         id="pricing"
         class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20 border-t border-zinc-900"
@@ -1164,15 +1164,14 @@
             <%= t["pricing.badge.0"] %>
           </div>
           <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
-            <%= t["pricing.title.0"] %>
-            <span class="orange-gradient-text"><%= t["pricing.pro.price.0.0"] %></span>
+            <span class="orange-gradient-text"><%= t["pricing.title.0"] %></span>
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base">
             <%= t["pricing.lede.0"] %>
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div class="max-w-xl mx-auto">
           <!-- Free -->
           <div
             class="p-8 rounded-3xl bg-zinc-900/40 border border-zinc-800/80 flex flex-col"
@@ -1204,7 +1203,7 @@
                 <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.free.items.3.0"] %>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-amber-400 mt-0.5">~</span><%= t["pricing.free.items.4.0"] %>
+                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.free.items.4.0"] %>
               </li>
             </ul>
             <a
@@ -1217,149 +1216,6 @@
             </a>
           </div>
 
-          <!-- Pro (highlighted) -->
-          <div
-            class="relative p-8 rounded-3xl bg-zinc-900/70 border border-fox-500/40 shadow-[0_0_50px_-18px_rgba(255,104,0,0.45)] flex flex-col overflow-hidden"
-          >
-            <div
-              class="absolute -right-12 -top-12 w-44 h-44 bg-fox-500/15 blur-3xl rounded-full pointer-events-none"
-            ></div>
-            <div class="flex items-center justify-between mb-6 relative">
-              <h3 class="text-lg font-bold text-white"><%= t["pricing.pro.title.0"] %></h3>
-              <span
-                class="text-[10px] font-mono px-2.5 py-1 rounded-full bg-fox-500/15 text-fox-400 border border-fox-500/30"
-                ><%= t["pricing.pro.tag.0"] %></span
-              >
-            </div>
-            <div class="flex items-baseline gap-2 mb-1 relative">
-              <span class="text-4xl font-extrabold orange-gradient-text"
-                ><%= t["pricing.pro.price.0.1"] %></span
-              >
-              <span class="text-sm text-zinc-400 font-medium"><%= t["pricing.pro.price.1.0"] %></span>
-            </div>
-            <p class="text-xs text-zinc-400 mb-6">
-              <%= t["pricing.pro.lede.0"] %>
-            </p>
-            <ul
-              class="space-y-3 text-xs sm:text-sm text-zinc-300 mb-8 flex-1 relative"
-            >
-              <li class="flex items-start gap-2.5">
-                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.pro.items.0.0"] %>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.pro.items.1.0"] %>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.pro.items.2.0"] %>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.pro.items.3.0"] %>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.pro.items.4.0"] %>
-              </li>
-            </ul>
-            <a
-              href="#pricing-options"
-              class="relative block text-center px-6 py-3.5 rounded-xl bg-fox-500 hover:bg-fox-600 text-white font-semibold text-sm transition-all shadow-lg shadow-fox-500/25"
-            >
-              <%= t["pricing.pro.button.0"] %>
-            </a>
-          </div>
-        </div>
-
-        <!-- Two Pro Purchase Channels -->
-        <div id="pricing-options" class="max-w-4xl mx-auto mt-10 sm:mt-12">
-          <div class="text-center mb-8">
-            <h3 class="text-lg sm:text-xl font-bold text-white mb-2">
-              <%= t["pricing.options.title.0"] %>
-            </h3>
-            <p class="text-xs sm:text-sm text-zinc-400">
-              <%= t["pricing.options.subtitle.0"] %>
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Channel 1: Mac App Store -->
-            <div
-              class="p-6 sm:p-7 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 flex flex-col"
-            >
-              <div
-                class="text-[10px] font-mono uppercase tracking-widest text-fox-500 mb-2"
-              >
-                <%= t["pricing.options.0.label.0"] %>
-              </div>
-              <h4 class="text-base font-bold text-white mb-4">
-                <%= t["pricing.options.0.title.0"] %>
-              </h4>
-              <ul
-                class="space-y-2.5 text-xs sm:text-sm text-zinc-300 mb-7 flex-1"
-              >
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.0.items.0.0"] %>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.0.items.1.0"] %>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.0.items.2.0"] %>
-                </li>
-              </ul>
-              <a
-                href="https://apps.apple.com/us/app/foxterm/id6760452891"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="block text-center px-6 py-3 rounded-xl bg-zinc-800/60 hover:bg-zinc-700/80 border border-zinc-700 hover:border-fox-500/50 text-zinc-100 hover:text-white font-semibold text-sm transition-all"
-              >
-                <%= t["pricing.options.0.button.0"] %>
-              </a>
-            </div>
-
-            <!-- Channel 2: Notarized Edition -->
-            <div
-              class="relative p-6 sm:p-7 rounded-2xl bg-zinc-900/60 border border-fox-500/30 flex flex-col overflow-hidden"
-            >
-              <div
-                class="absolute -right-10 -top-10 w-36 h-36 bg-fox-500/10 blur-3xl rounded-full pointer-events-none"
-              ></div>
-              <div
-                class="text-[10px] font-mono uppercase tracking-widest text-fox-500 mb-2 relative"
-              >
-                <%= t["pricing.options.1.label.0"] %>
-              </div>
-              <h4 class="text-base font-bold text-white mb-4 relative">
-                <%= t["pricing.options.1.title.0"] %>
-              </h4>
-              <ul
-                class="space-y-2.5 text-xs sm:text-sm text-zinc-300 mb-7 flex-1 relative"
-              >
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.1.items.0.0"] %>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.1.items.1.0"] %>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="text-emerald-400 mt-0.5">✓</span><%= t["pricing.options.1.items.2.0"] %>
-                </li>
-              </ul>
-              <a
-                href="https://pay.foxterm.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="relative block text-center px-6 py-3 rounded-xl bg-fox-500 hover:bg-fox-600 text-white font-semibold text-sm transition-all shadow-lg shadow-fox-500/25"
-              >
-                <%= t["pricing.options.1.button.0"] %>
-              </a>
-            </div>
-          </div>
-
-          <p
-            class="text-center text-[11px] sm:text-xs text-zinc-500 mt-6 max-w-2xl mx-auto"
-          >
-            <%= t["pricing.options.footnote.0"] %>
-          </p>
-        </div>
       </section>
 
       <!-- FAQ Section -->
@@ -1423,12 +1279,6 @@
             <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
               <p>
                 <%= t["faq.items.1.answer.0"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.1.answer.6"] %></strong> <%= t["faq.items.1.answer.1"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.1.answer.7"] %></strong> <%= t["faq.items.1.answer.2"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.1.answer.8"] %></strong><%= t["faq.items.1.answer.3"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.1.answer.9"] %></strong>
-                <%= t["faq.items.1.answer.4"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.1.answer.10"] %></strong> <%= t["faq.items.1.answer.5"] %>
               </p>
             </div>
           </div>
@@ -1539,8 +1389,6 @@
             <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
               <p>
                 <%= t["faq.items.7.answer.0"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.7.answer.3"] %></strong> <%= t["faq.items.7.answer.1"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.7.answer.4"] %></strong> <%= t["faq.items.7.answer.2"] %>
               </p>
             </div>
           </div>
@@ -1582,34 +1430,7 @@
               />
               <span><%= t["download.buttons.0.label.0"] %></span>
             </a>
-
-            <a
-              href="https://github.com/foxterm/FoxTerm/releases/latest/download/FoxTerm.dmg"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="bg-zinc-800/60 hover:bg-zinc-700/80 border border-zinc-700 hover:border-fox-500/50 text-zinc-200 hover:text-white font-semibold px-7 py-4 rounded-xl transition-all duration-300 flex items-center space-x-3 text-sm sm:text-base shadow-lg shadow-black/20"
-            >
-            <img
-                src="/assets/github.svg"
-                alt="<%= t["download.buttons.1.label.0"] %>"
-                class="w-6 h-6 flex-shrink-0 brightness-0 invert object-contain"
-              />
-              <span><%= t["download.buttons.1.label.0"] %></span>
-            </a>
           </div>
-
-          <p
-            class="text-center text-[11px] text-zinc-500 mt-4 max-w-xl mx-auto"
-          >
-            <%= t["download.note.0"] %>
-            <a
-              href="https://pay.foxterm.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-fox-500 hover:underline"
-              ><%= t["download.note.2"] %></a
-            ><%= t["download.note.1"] %>
-          </p>
 
           <!-- System Requirements -->
           <div
