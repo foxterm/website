@@ -43,7 +43,7 @@
     "about": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "关于我们 | FoxTerm 与 UChat AI —— 两款原生应用，同一个标准",
-      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 聊天应用）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
+      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
       "keywords": "FoxTerm 关于, SSH 客户端, 终端模拟器, macOS SSH, iOS 终端, Swift SSH 客户端, 原生终端, 安全终端, FoxTerm 故事, 橙狐终端, UChat AI",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -54,7 +54,7 @@
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
       "og:title": "关于我们 | FoxTerm 与 UChat AI —— 两款原生应用，同一个标准",
-      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 聊天应用）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
+      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
       "og:url": "https://foxterm.app/zh-hans/about",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
@@ -122,9 +122,9 @@
     },
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "UChat AI - 100% 原生 AI 聊天应用（macOS 与 iOS）| 免费",
-      "description": "UChat AI 是一款限时免费的 100% 原生 AI 聊天应用，支持 Mac、iPhone 和 iPad。自带 API Key 连接 OpenAI、Anthropic、Gemini、Grok、Kimi、MiniMax 等，或在本地离线运行模型。",
-      "keywords": "UChat AI, 原生 AI 应用, macOS AI 聊天, iOS AI 聊天, OpenAI 客户端, Anthropic 客户端, Gemini 客户端, Ollama 客户端, LM Studio, 本地大模型, GGUF, 自带 API Key, AI 聊天应用",
+      "title": "UChat AI — 原生 AI 智能体，支持 macOS、iPhone 与 iPad | 免费",
+      "description": "UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。",
+      "keywords": "UChat AI, 原生 AI 智能体, macOS AI 应用, iOS AI 智能体, OpenAI 客户端, Anthropic 客户端, Gemini, DeepSeek, OpenRouter, Ollama, 本地大模型, 自带 API Key, AI 智能体, 工作区智能体, 本地视觉识别, 语音转写, AI 聊天应用",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -133,8 +133,8 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "UChat AI | 100% 原生 AI 聊天应用（macOS 与 iOS）",
-      "og:description": "所有模型，一个原生应用。自带 Key 连接云端供应商，或离线运行本地模型。App Store 限时免费。",
+      "og:title": "UChat AI — 原生 AI 智能体，支持 macOS、iPhone 与 iPad",
+      "og:description": "任意模型，真实工具，一个原生智能体。App Store 免费下载。",
       "og:url": "https://foxterm.app/zh-hans/uchat",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/uchat-ai.png",
@@ -142,11 +142,11 @@
       "og:image:height": "512",
       "og:image:alt": "UChat AI 应用图标",
       "twitter:card": "summary_large_image",
-      "twitter:title": "UChat AI - 原生 AI 聊天应用（macOS 与 iOS）",
-      "twitter:description": "所有模型，一个原生应用。App Store 限时免费。",
+      "twitter:title": "UChat AI — 原生 AI 智能体，支持 macOS 与 iOS",
+      "twitter:description": "任意模型，真实工具，一个原生智能体。App Store 免费下载。",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "UChat AI 应用图标",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI 是一款限时免费的 100% 原生 AI 聊天应用，支持 Mac、iPhone 和 iPad。自带 API Key 连接 OpenAI、Anthropic、Gemini、Grok、Kimi、MiniMax 等，或在本地离线运行模型。\",\"downloadUrl\":\"https://apps.apple.com/cn/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。\",\"downloadUrl\":\"https://apps.apple.com/cn/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -573,7 +573,7 @@
       "badge": ["SWIFT · C · 绝不妥协"],
       "title": ["软件应该", "快速、私密、经久耐用。"],
       "lede": [
-        "两款应用，同一个标准。FoxTerm 是 macOS 与 iOS 上的原生终端客户端，UChat AI 是 Mac、iPhone 与 iPad 上的原生 AI 聊天应用。两者都由 Swift 写成，不用 Electron、不套 Web 外壳、不做遥测。"
+        "两个应用，同一种标准。FoxTerm 是面向 macOS 与 iOS 的原生终端客户端；UChat AI 是面向 Mac、iPhone 与 iPad 的原生 AI 智能体。两者都用 Swift 编写，没有 Electron，没有网页套壳，也没有遥测。"
       ],
       "sections": [
         {
@@ -672,12 +672,14 @@
         "title": ["认识 UChat AI"],
         "tagline": ["你的模型、你的密钥、你的对话，都在你的设备上。"],
         "body": [
-          "同样的原生执念，催生了第二款应用。UChat AI 用你自己的 API Key 连接已经在用的模型供应商 —— OpenAI、Anthropic、Gemini、Grok、OpenRouter 等等，对话始终属于你。",
-          "也可以彻底不走云端：在设备上运行 Ollama、LM Studio、内置 GGUF 引擎或 Core ML 模型。没有账号，没有我们的中间服务器，也没有分析统计。只有 Swift 按你的方式直接与模型对话。"
+          "同样对原生工艺的执念，也注入了第二款应用。UChat AI 是面向 Mac、iPhone 与 iPad 的 100% 原生 AI 智能体：用你自己的 Key 接入 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 或 Ollama，再交给它一个工作区——文件、Git、网页、PDF、图像、音频与记忆。",
+          "它运行在一个「先审批、再执行」的沙盒里，没有 Shell，没有账号，也没有遥测。中间没有 FoxTerm 服务器——只有 Swift、你的机器和由你选择的模型。"
         ],
         "items": [
           ["自带 API Key —— 无需账号、无需订阅、没有中间商"],
-          ["云端与本地模型同在一个应用，从 OpenAI 到 Mac 上的一个 GGUF 文件"],
+          [
+            "云端与本地模型合在一个应用里，从 OpenAI、Gemini 到 Mac 上的 Ollama"
+          ],
           ["零遥测：提示词、对话与密钥都不经过我们的服务器"],
           ["100% 原生 SwiftUI，支持 macOS 15+ 与 iOS 18+"]
         ],
@@ -854,11 +856,11 @@
     "content": {
       "badge": ["法律文件"],
       "title": ["隐私政策"],
-      "lede": ["最后更新：2026 年 11 月 · 适用于 FoxTerm 与 UChat AI"],
+      "lede": ["最后更新：2026 年 12 月 · 适用于 FoxTerm 与 UChat AI"],
       "scope": {
         "title": ["适用范围：FoxTerm 与 UChat AI"],
         "body": [
-          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 聊天），以下合称「本应用」。",
+          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 智能体），以下合称「本应用」。",
           "涉及具体功能的条款仅适用于提供该功能的应用；下文附录列出 UChat AI 的附加约定。零遥测承诺对两款应用同样适用。"
         ]
       },
@@ -977,10 +979,10 @@
             "你自带的 API Key 仅保存在设备上（可用时存放于系统钥匙串），并直接发送给你配置的供应商。我们不会接收、代理或存储这些密钥。"
           ],
           [
-            "使用 OpenAI、Anthropic、Google Gemini、Grok、OpenRouter、Together AI、Replicate 等云供应商或任意兼容端点时，你发送的内容由该第三方按其隐私政策处理，我们无法控制其处理方式。"
+            "当你使用 OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 等云服务商，或任意 OpenAI 兼容端点时，你发送的内容由该第三方按照其隐私政策处理，我们无法控制这一处理过程。"
           ],
           [
-            "本地供应商（Ollama、LM Studio、内置 GGUF 引擎与 Core ML）在设备进程内运行，不向外部发送任何数据。UChat AI 未嵌入任何分析或追踪 SDK。"
+            "Ollama 运行在你自己的机器或局域网上，只接收你发给该模型的内容。Vision、Speech、NaturalLanguage 与 PDF 提取都在设备本地完成。UChat AI 不包含任何统计或跟踪 SDK。"
           ]
         ]
       }
@@ -1031,13 +1033,13 @@
       "badge": ["法律文件"],
       "title": ["服务条款"],
       "lede": [
-        "最后更新：2026 年 11 月 · 适用于 FoxTerm 与 UChat AI",
+        "最后更新：2026 年 12 月 · 适用于 FoxTerm 与 UChat AI",
         "在使用 FoxTerm (橙狐终端) 应用（以下简称\"本应用\"，由 FoxTerm (橙狐终端) 运营，下称\"我们\"）之前，请仔细阅读本服务条款（以下简称\"本条款\"）。你对本应用的访问与使用，即表示你接受并遵守本条款。本条款适用于所有访问或使用本应用的用户。"
       ],
       "scope": {
         "title": ["适用范围：FoxTerm 与 UChat AI"],
         "body": [
-          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 聊天），以下合称「本应用」。",
+          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 智能体），以下合称「本应用」。",
           "涉及具体功能的条款仅适用于提供该功能的应用；下文附录列出 UChat AI 的附加约定。零遥测承诺对两款应用同样适用。"
         ]
       },
@@ -1149,13 +1151,13 @@
             "UChat AI 是第三方 AI 服务的客户端。你需要自带 API Key 或端点，并自行负责账号、密钥、用量以及所选供应商收取的费用。"
           ],
           [
-            "第三方供应商（包括 OpenAI、Anthropic、Google Gemini、Grok、OpenRouter、Together AI、Replicate 及任意兼容端点）均为独立服务，受其自身条款与隐私政策约束。我们不控制其可用性、定价、模型行为或数据处理。"
+            "第三方供应商（包括 OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 以及任意 OpenAI 兼容端点）是独立服务，受其自身条款与隐私政策约束。我们无法控制其可用性、定价、模型行为或数据处理。"
           ],
           [
             "AI 生成内容可能不准确、不完整或不恰当，仅供参考。你有责任自行审核，并对基于此作出的任何决定或行为负责。"
           ],
           [
-            "UChat AI 目前免费，未来定价与功能可能调整。本地模型与自托管端点由你自行配置和运行，我们对此不承担责任。"
+            "UChat AI 目前免费；定价与功能未来可能调整。Ollama 与自托管端点由你配置和运营，我们不对其负责。"
           ]
         ]
       }
@@ -1211,19 +1213,19 @@
       "getApp": ["下载应用"]
     },
     "hero": {
-      "badge": ["100% 原生 AI 应用 · 自带 API Key · 免费"],
+      "badge": ["100% 原生 AI 智能体 · 自带 API Key · 免费"],
       "logoAlt": ["UChat AI 应用图标"],
-      "title": ["与每一个模型对话，", "100% 原生"],
+      "title": ["任意模型，真实工具。", "一个原生智能体。"],
       "tags": [
         ["原生"],
-        ["20+ 供应商"],
+        ["7 种接入方式"],
         ["本地模型"],
         ["深度思考"],
-        ["图像生成"],
-        ["MCP 与 12+ 个工具"]
+        ["图像与 PDF"],
+        ["智能体 + 工作区"]
       ],
       "subtitle": [
-        "UChat AI 是一款 100% 原生的 AI 聊天应用，支持 Mac、iPhone 和 iPad。使用自己的 API Key 连接 OpenAI、Anthropic、Gemini、Grok 等云服务商，或在本地离线运行模型。"
+        "UChat AI 是一款面向 Mac、iPhone 与 iPad 的 100% 原生 AI 智能体。用你自己的 Key 接入 OpenAI、Anthropic、Gemini、DeepSeek 或 OpenRouter，在本机运行 Ollama，或指向任意 OpenAI 兼容端点——然后让它动手处理你的文件、Git、网络、PDF、图像与音频。没有 Shell，没有账号，没有遥测。"
       ],
       "cta": [
         {
@@ -1236,8 +1238,8 @@
     "trust": {
       "items": [
         {
-          "value": ["20+"],
-          "body": ["内置云厂商、聚合平台与本地模型接入"]
+          "value": ["7"],
+          "body": ["云端、本地、自定义端点。"]
         },
         {
           "value": ["$0"],
@@ -1265,33 +1267,33 @@
           ]
         },
         {
-          "title": ["主流云厂商全覆盖"],
+          "title": ["你的模型，你的 Key"],
           "body": [
-            "OpenAI、Azure OpenAI、Anthropic、Google Gemini、xAI Grok、Mistral AI、Groq、Kimi（月之暗面）、MiniMax 一应俱全。"
+            "OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 与 Ollama，外加任意 OpenAI 兼容端点。API Key 保存在钥匙串中，直接发往供应商。"
           ]
         },
         {
-          "title": ["聚合平台内置"],
+          "title": ["长着真本事的智能体"],
           "body": [
-            "通过 OpenRouter、Together AI 或 Replicate，一把 Key 即可使用数百个模型。"
+            "Hermes 在带类型的权限沙盒里运行模型编写的 JavaScript：文件、Git、网络、PDF、Vision、Speech、Text 与记忆。没有 Shell，不启动进程。"
           ]
         },
         {
-          "title": ["任意兼容端点"],
+          "title": ["设备本地的感官"],
           "body": [
-            "可将 UChat AI 指向任何 OpenAI 或 Anthropic 兼容协议的服务器，包括局域网或远程地址。"
+            "Apple Vision 读图，Speech 转写音频，NaturalLanguage 提取实体与情感，PDFKit 提取文档文本。文件始终留在你的设备上。"
           ]
         },
         {
-          "title": ["本地与离线"],
+          "title": ["记忆，归你所有"],
           "body": [
-            "在进程内直接运行 Ollama、LM Studio 或内置 GGUF 引擎，无需任何 API Key。"
+            "跨会话的长期记忆，保存在你的设备本地。每一条都能查看、编辑、固定或停用；自动提取默认关闭，隐私对话从不读写记忆。"
           ]
         },
         {
-          "title": ["思考与图像"],
+          "title": ["工作区与多标签页"],
           "body": [
-            "按模型调节思考（推理）强度，并在对话中直接生成图像（视供应商支持情况）。"
+            "把任意文件夹添加为工作区，同时打开多个工作区，用标签页并行对话，搜索历史、归档会话。默认只读，写入必须经过你的许可。"
           ]
         }
       ]
@@ -1303,28 +1305,30 @@
       "groups": [
         {
           "name": ["云厂商"],
-          "items": [
-            "OpenAI · Azure OpenAI · Anthropic · Google Gemini · Grok（xAI）· Mistral AI · Groq · Kimi · MiniMax"
-          ]
+          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
         },
         {
           "name": ["聚合平台"],
-          "items": ["OpenRouter · Together AI · Replicate"]
+          "items": ["OpenRouter"]
         },
         {
           "name": ["兼容协议"],
-          "items": ["任意 OpenAI 兼容 · 任意 Anthropic 兼容端点"]
+          "items": [
+            "任意 OpenAI 兼容端点 · 每个模型可覆盖 Base URL 与上下文窗口"
+          ]
         },
         {
           "name": ["本地与自托管"],
-          "items": ["Ollama · LM Studio · 内置 GGUF 引擎 · Core ML"]
+          "items": [
+            "Ollama（本机、局域网或远程）· 通过 OpenAI 兼容端点接入 LM Studio、vLLM、llama.cpp server"
+          ]
         }
       ],
       "native": {
         "badge": ["逐家原生适配 · 不是一个通用兼容端点"],
         "title": ["每家供应商都有自己的接入方式"],
         "body": [
-          "Anthropic 走 Messages API，Gemini 走 generateContent，Ollama 走 /api/chat，本地 GGUF 则由 llama.cpp 在进程内直接推理，完全不发 HTTP 请求。OpenRouter、Together AI、Replicate 等聚合平台各有独立的凭据作用域与模型 ID；Azure 部署名、MiniMax 国际与中国双端点也分别处理。模型清单、思考与图片生成能力、默认参数都按供应商逐一探测。OpenAI / Anthropic 兼容端点只是接自建服务时的额外选项，并不是把所有模型硬塞进同一条通道。"
+          "Anthropic 走 Messages API，Google 走 Gemini API，Ollama 有独立客户端，OpenAI、DeepSeek 与 OpenRouter 各自维护鉴权与模型 ID。每个模型都能覆盖 Base URL 与上下文窗口；API Key 保存在钥匙串里，直接发往供应商。中间没有 FoxTerm 代理。"
         ]
       }
     },
@@ -1354,7 +1358,7 @@
         {
           "q": ["什么是 UChat AI？"],
           "a": [
-            "UChat AI 是一款面向 macOS、iPhone 与 iPad 的 100% 原生 AI 聊天应用。它使用你自己的 API Key 连接云端模型供应商，也可以完全在你的设备上运行本地模型。"
+            "UChat AI 是一款面向 macOS、iPhone 与 iPad 的 100% 原生 AI 智能体。接入你自己的模型供应商或在本机运行 Ollama，然后让它处理你的文件、Git、网页、PDF、图像、音频与记忆——全部在一个需要明确审批的沙盒里完成。"
           ]
         },
         {
@@ -1366,19 +1370,19 @@
         {
           "q": ["支持哪些供应商？"],
           "a": [
-            "OpenAI、Azure OpenAI、Anthropic、Google Gemini、xAI Grok、Mistral AI、Groq、Kimi、MiniMax，以及 OpenRouter、Together AI、Replicate 等聚合平台；任何 OpenAI 或 Anthropic 兼容端点同样可用。"
+            "内置 OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 与 Ollama，也支持任意 OpenAI 兼容端点，例如 LM Studio、vLLM 或 llama.cpp server。用你自己的 API Key；Ollama 不需要 Key。"
           ]
         },
         {
-          "q": ["没有 API Key 能用吗？"],
+          "q": ["智能体会读取或修改我的文件吗？"],
           "a": [
-            "可以。本地供应商——Ollama、LM Studio 与内置 GGUF 引擎——完全在进程内运行，无需任何 API Key。Ollama 与 LM Studio 还可以指向局域网或远程服务器。"
+            "只会在你授权的工作区内。通过系统选择器添加文件夹，默认只读。写入要经过权限检查与确认，符号链接和路径穿越会被拒绝，隐私对话使用隔离的空工作区。没有 Shell，也不能执行任意命令。"
           ]
         },
         {
-          "q": ["我的 API Key 存在哪里？"],
+          "q": ["API Key 和对话保存在哪里？"],
           "a": [
-            "你的 API Key 只保存在你的设备上，并直接用于连接你所选择的供应商。UChat AI 无需注册账号。"
+            "都在你的设备上。API Key 存在钥匙串中，直接发往你配置的供应商。对话、附件与记忆保存在本地；隐私对话完全跳过记忆。没有账号，没有遥测，中间没有 FoxTerm 服务器。"
           ]
         }
       ]
@@ -1446,51 +1450,51 @@
       "badge": ["AGENT 与工具"],
       "title": ["不只是聊天，是能干活的 Agent"],
       "lede": [
-        "UChat AI 让模型真正能调用工具：连接远程 MCP 服务器、按需开启 12+ 个内置工具，或让模型直接在你的服务器上执行 SSH 运维 —— 全部在一个原生聊天窗口里完成。"
+        "UChat AI 给模型一双真正的手：工作区、Git、网络、PDF、图像、音频、记忆与后台任务——全部收在一个「先审批、再执行」的沙盒里。没有 Shell，没有任意进程；每一步动作，都在落地前让你看见。"
       ],
       "pillars": [
         {
-          "title": ["MCP 服务器，一键接入"],
+          "title": ["一个沙盒，十一项能力"],
           "body": [
-            "添加一个支持 streamable HTTP 的 MCP 服务器，UChat AI 会自动发现它的工具，并与内置工具一起交给模型调用。自定义鉴权请求头、按工具开关、JSON 批量导入、网络恢复后自动重连，全部内置。"
+            "文件、Git、TLS、PDF、Vision、Speech、Text、记忆、会话搜索、后台任务与结果回读，全部收在同一个 Hermes 入口之后。模型通过 help(topic) 按需查看细节，上下文保持精简，每一次调用都要过权限检查。"
           ]
         },
         {
-          "title": ["12+ 个内置工具，按需开启"],
+          "title": ["你的工作区，配真正的 Git"],
           "body": [
-            "抓取网页、查询 RDAP 与汇率、查天气、读取系统信息与时间、用离线 GeoLite2 库解析 IP、生成密钥、通过局域网唤醒设备，或让模型直接出图。每个工具都需手动开启，并且只在 App 沙盒内运行。"
+            "添加任意文件夹，让智能体读取、编辑、搜索、复制、移动与归档文件。Git 通过 libgit2 直接操作——status、diff、log、blame、branch、commit、merge、fetch、pull、push——全程不启动 git 进程。"
           ]
         },
         {
-          "title": ["真正的远程终端工具箱"],
+          "title": ["Apple 框架，就在本地跑"],
           "body": [
-            "SSH 工具内置约 30 个动作：远程执行命令并捕获输出、通过 SFTP 管理文件、查看服务器状态、操控 Docker 容器。凭据保存在本机数据库中，模型永远不需要向你索要密码。"
+            "Vision 负责 OCR 与图像理解，Speech 负责转写，NaturalLanguage 负责实体与情感，PDFKit 负责文档文本。文件不会离开你的 Mac、iPhone 或 iPad。"
           ]
         }
       ],
       "grid": {
         "title": ["内置工具清单"],
-        "meta": ["12+ 个工具 · 只开你需要的"]
+        "meta": ["11 项能力命名空间 · 一个沙盒入口"]
       },
-      "legend": [["本地"], ["局域网"], ["联网"], ["远程运维"]],
-      "loop": ["单次回复最多 8 轮工具循环"],
+      "legend": [["设备本地"], ["工作区"], ["网络"]],
+      "loop": ["单次回复最多 15 个模型步骤"],
       "stats": [
         {
-          "body": ["单次回复的「模型 → 工具 → 模型」轮次"]
+          "body": ["智能体可用的 Shell、终端或任意进程启动入口。"]
         },
         {
-          "body": ["SSH 动作，从命令执行到 Docker"]
+          "body": ["收在同一个 Hermes 入口之后的能力命名空间。"]
         },
         {
-          "body": ["内置工具，全部按需开启"]
+          "body": ["单次回复的模型步骤数，预算用尽时会收尾，而不是静默停下。"]
         }
       ]
     },
     "security": {
-      "badge": ["沙盒与工作模式"],
+      "badge": ["沙盒与隐私"],
       "title": ["始终运行在沙盒之中，", "只开放你授权的位置。"],
       "lede": [
-        "UChat AI 的每一个版本、每一个平台都运行在 Apple 沙盒（App Sandbox）之内。它没有浏览你 Mac 的默认权限——唯一的文件访问入口，是你在工作模式里亲自授权的目录，而工作模式仅存在于 macOS。"
+        "UChat AI 在 macOS、iPhone 与 iPad 上都运行在沙盒之中。没有可以逃逸的 Shell，也没有对你磁盘的默认访问权——只有你授权的工作区、你批准的工具，以及你确认过的网络主机。"
       ],
       "pillars": [
         {
@@ -1501,21 +1505,34 @@
           ]
         },
         {
-          "tag": ["工作模式 · macOS"],
-          "title": ["工作模式只开一扇门"],
+          "tag": ["工作区 · 只读 / 读写"],
+          "title": ["工作区就是边界"],
           "body": [
-            "在「设置 → 工作模式」中开启并添加你选定的目录，模型才能获得三个工作区工具：目录读取、文件读取、文件写入。不开启时这些工具根本不会注册，模型也就无从调用。iPhone 与 iPad 上没有工作模式。"
+            "通过系统选择器添加文件夹。路径会先规范化，符号链接与上级目录逃逸会被拒绝。默认只读；切换到读写后，该工作区才允许编辑，写入还可以要求逐次确认。权限按会话生效，移除文件夹立即生效。"
           ]
         },
         {
           "tag": ["越界拦截"],
           "title": ["路径无法越出授权目录"],
           "body": [
-            "每次读写之前，UChat AI 都会先规范化路径、解析符号链接，再与你授权的目录逐一比对。上级目录跳转和借符号链接逃逸都会被直接拒绝。每个会话都有独立的工作区，默认是「无工作区」；移除某个目录，访问立即中断。"
+            "每次读写之前，路径都会先规范化，再与你授权的根目录比对，上级目录跳转与符号链接逃逸会被直接拒绝。每个会话都有自己的工作区与权限；移除文件夹，访问立即终止。"
           ]
         }
       ],
-      "tools": [["目录读取"], ["文件读取"], ["文件写入"]],
+      "tools": [
+        ["文件与文件夹"],
+        ["Git"],
+        ["PDF"],
+        {
+          "0": "Vision"
+        },
+        {
+          "0": "Speech"
+        },
+        {
+          "0": "记忆"
+        }
+      ],
       "guarantees": [
         ["仅限授权的目录"],
         ["符号链接与路径穿越检测"],
@@ -1523,7 +1540,7 @@
         ["撤销授权立即生效"]
       ],
       "note": [
-        "工作模式仅支持 macOS：iPhone 与 iPad 上，工作区工具完全没有内置。"
+        "智能体没有终端、没有 Shell，也不启动进程。它唯一的执行路径是 Hermes——而 Hermes 永远不出沙盒。"
       ]
     }
   }

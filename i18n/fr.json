@@ -43,7 +43,7 @@
     "about": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "À propos | FoxTerm & UChat AI — deux apps natives, une même exigence",
-      "description": "L'histoire et les principes d'ingénierie de FoxTerm (client SSH/SFTP/VNC natif) et d'UChat AI (app de chat IA native). Swift, zéro télémétrie, sans wrapper web.",
+      "description": "L'histoire et les principes d'ingénierie de FoxTerm (client SSH/SFTP/VNC natif) et d'UChat AI (agent IA natif). Swift, zéro télémétrie, sans wrapper web.",
       "keywords": "FoxTerm à propos, client SSH, émulateur de terminal, macOS SSH, terminal iOS, client SSH Swift, terminal natif, terminal sécurisé, histoire FoxTerm, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -54,7 +54,7 @@
       "og:locale": "fr_FR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, ko_KR, pt_BR",
       "og:title": "À propos | FoxTerm & UChat AI — deux apps natives, une même exigence",
-      "og:description": "L'histoire et les principes d'ingénierie de FoxTerm (client SSH/SFTP/VNC natif) et d'UChat AI (app de chat IA native). Swift, zéro télémétrie, sans wrapper web.",
+      "og:description": "L'histoire et les principes d'ingénierie de FoxTerm (client SSH/SFTP/VNC natif) et d'UChat AI (agent IA natif). Swift, zéro télémétrie, sans wrapper web.",
       "og:url": "https://foxterm.app/fr/about",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -122,9 +122,9 @@
     },
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "UChat AI - Chat IA 100% native pour macOS & iOS | Gratuit",
-      "description": "UChat AI est une app de chat IA 100% native et gratuite pour Mac, iPhone et iPad. Votre propre clé API pour OpenAI, Anthropic, Gemini, Grok, Kimi, MiniMax et plus — ou des modèles locaux hors ligne.",
-      "keywords": "UChat AI, app IA native, chat IA macOS, chat IA iOS, client OpenAI, client Anthropic, client Gemini, client Ollama, LM Studio, LLM local, GGUF, apportez votre clé API, app de chat IA",
+      "title": "UChat AI — Agent IA natif pour macOS, iPhone et iPad | Gratuit",
+      "description": "UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie.",
+      "keywords": "UChat AI, agent IA natif, app IA macOS, agent IA iOS, client OpenAI, client Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, LLM local, clé API personnelle, agent IA, agent espace de travail, vision sur appareil, transcription vocale, app de chat IA",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -133,8 +133,8 @@
       "og:type": "website",
       "og:locale": "fr_FR",
       "og:locale:alternate": "zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "UChat AI | Chat IA 100% native pour macOS & iOS",
-      "og:description": "Tous les modèles, une app native. Fournisseurs cloud avec votre clé ou modèles locaux hors ligne. Gratuit sur l'App Store.",
+      "og:title": "UChat AI — Agent IA natif pour macOS, iPhone et iPad",
+      "og:description": "Tous les modèles. De vrais outils. Un agent natif. Gratuit sur l'App Store.",
       "og:url": "https://foxterm.app/fr/uchat",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/uchat-ai.png",
@@ -142,11 +142,11 @@
       "og:image:height": "512",
       "og:image:alt": "Icône de l'app UChat AI",
       "twitter:card": "summary_large_image",
-      "twitter:title": "UChat AI - Chat IA native pour macOS & iOS",
-      "twitter:description": "Tous les modèles, une app native. Gratuit sur l'App Store.",
+      "twitter:title": "UChat AI — Agent IA natif pour macOS et iOS",
+      "twitter:description": "Tous les modèles. De vrais outils. Un agent natif. Gratuit sur l'App Store.",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "Icône de l'app UChat AI",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI est une app de chat IA 100% native et gratuite pour Mac, iPhone et iPad. Votre propre clé API pour OpenAI, Anthropic, Gemini, Grok, Kimi, MiniMax et plus — ou des modèles locaux hors ligne.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -630,7 +630,7 @@
         "rapide, privé et conçu pour durer."
       ],
       "lede": [
-        "Deux apps, une même exigence. FoxTerm est un client terminal natif pour macOS et iOS ; UChat AI est une app de chat IA native pour Mac, iPhone et iPad. Les deux sont écrites en Swift, sans Electron, ni wrapper web, ni télémétrie."
+        "Deux apps, un standard. FoxTerm est un client terminal natif pour macOS et iOS ; UChat AI est un agent IA natif pour Mac, iPhone et iPad. Les deux sont écrits en Swift, sans Electron, sans habillage web et sans télémétrie."
       ],
       "sections": [
         {
@@ -739,13 +739,13 @@
           "Vos modèles, vos clés, vos conversations — sur votre appareil."
         ],
         "body": [
-          "La même exigence de natif a donné naissance à une seconde app. UChat AI se connecte aux fournisseurs de modèles que vous utilisez déjà — OpenAI, Anthropic, Gemini, Grok, OpenRouter et d'autres — avec votre propre clé API : la conversation reste la vôtre.",
-          "Ou supprimez totalement le cloud : Ollama, LM Studio, le moteur GGUF intégré et les modèles Core ML tournent sur l'appareil. Aucun compte, aucun serveur intermédiaire chez nous, aucune analyse. Juste Swift qui parle aux modèles, à vos conditions."
+          "La même obsession du travail natif a nourri une seconde app. UChat AI est un agent IA 100 % natif pour Mac, iPhone et iPad : apportez votre clé pour OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou Ollama, puis confiez-lui un espace de travail — fichiers, Git, web, PDF, images, audio et mémoire.",
+          "Il fonctionne dans une sandbox où l'approbation vient d'abord, sans shell, sans compte et sans télémétrie. Pas de serveur FoxTerm au milieu — juste Swift, votre machine et les modèles que vous choisissez."
         ],
         "items": [
           ["Votre propre clé API — ni compte, ni abonnement, ni intermédiaire"],
           [
-            "Modèles cloud et locaux dans une seule app, d'OpenAI à un fichier GGUF sur votre Mac"
+            "Modèles cloud et locaux dans une seule app, d'OpenAI et Gemini jusqu'à Ollama sur votre Mac"
           ],
           [
             "Zéro télémétrie : prompts, conversations et clés ne passent jamais par nos serveurs"
@@ -926,12 +926,12 @@
       "badge": ["Document juridique"],
       "title": ["Politique de confidentialité"],
       "lede": [
-        "Dernière mise à jour : novembre 2026 · S'applique à FoxTerm et UChat AI"
+        "Dernière mise à jour : décembre 2026 · S'applique à FoxTerm et UChat AI"
       ],
       "scope": {
         "title": ["Champ d'application : FoxTerm & UChat AI"],
         "body": [
-          "Le présent document s'applique aux deux apps publiées par FoxTerm : FoxTerm (terminal et gestion de serveurs) et UChat AI (chat IA natif). Elles sont désignées ci-après par « les Apps ».",
+          "Le présent document s'applique aux deux apps publiées par FoxTerm : FoxTerm (terminal et gestion de serveurs) et UChat AI (agent IA natif). Elles sont désignées ci-après par « les Apps ».",
           "Les clauses relatives à une fonctionnalité précise ne s'appliquent qu'à l'app qui la propose. L'annexe ci-dessous détaille les dispositions supplémentaires pour UChat AI. L'engagement zéro télémétrie vaut pour les deux apps."
         ]
       },
@@ -1078,10 +1078,10 @@
             "Vos propres clés API sont stockées uniquement sur votre appareil (dans le trousseau système lorsque disponible) et envoyées directement au fournisseur que vous configurez. Nous ne les recevons, ne les relayons ni ne les stockons."
           ],
           [
-            "Lorsque vous utilisez un fournisseur cloud tel que OpenAI, Anthropic, Google Gemini, Grok, OpenRouter, Together AI, Replicate ou tout endpoint compatible, le contenu envoyé est traité par ce tiers selon sa propre politique de confidentialité. Nous ne contrôlons pas ce traitement."
+            "Lorsque vous utilisez un fournisseur cloud comme OpenAI, Anthropic, Google Gemini, DeepSeek ou OpenRouter, ou tout point de terminaison compatible OpenAI, le contenu envoyé est traité par ce tiers selon sa propre politique de confidentialité. Nous ne contrôlons pas ce traitement."
           ],
           [
-            "Les fournisseurs locaux (Ollama, LM Studio, le moteur GGUF intégré et Core ML) s'exécutent dans le processus sur votre appareil sans rien transmettre à l'extérieur. UChat AI n'intègre aucun SDK d'analyse ou de suivi."
+            "Ollama tourne sur votre machine ou votre LAN et ne reçoit que ce que vous envoyez à ce modèle. Vision, Speech, NaturalLanguage et l'extraction PDF s'exécutent sur l'appareil. UChat AI ne contient aucun SDK d'analyse ou de suivi."
           ]
         ]
       }
@@ -1132,13 +1132,13 @@
       "badge": ["Document juridique"],
       "title": ["Conditions d'utilisation"],
       "lede": [
-        "Dernière mise à jour : novembre 2026 · S'applique à FoxTerm et UChat AI",
+        "Dernière mise à jour : décembre 2026 · S'applique à FoxTerm et UChat AI",
         "Veuillez lire attentivement les présentes conditions d'utilisation (« Conditions », « Conditions d'utilisation ») avant d'utiliser l'application FoxTerm (l'« Application ») exploitée par FoxTerm (« nous », « notre »). Votre accès et votre utilisation de l'Application sont conditionnés par votre acceptation et votre respect des présentes Conditions. Elles s'appliquent à tous les utilisateurs et à toute personne qui accède à l'Application ou l'utilise."
       ],
       "scope": {
         "title": ["Champ d'application : FoxTerm & UChat AI"],
         "body": [
-          "Le présent document s'applique aux deux apps publiées par FoxTerm : FoxTerm (terminal et gestion de serveurs) et UChat AI (chat IA natif). Elles sont désignées ci-après par « les Apps ».",
+          "Le présent document s'applique aux deux apps publiées par FoxTerm : FoxTerm (terminal et gestion de serveurs) et UChat AI (agent IA natif). Elles sont désignées ci-après par « les Apps ».",
           "Les clauses relatives à une fonctionnalité précise ne s'appliquent qu'à l'app qui la propose. L'annexe ci-dessous détaille les dispositions supplémentaires pour UChat AI. L'engagement zéro télémétrie vaut pour les deux apps."
         ]
       },
@@ -1281,13 +1281,13 @@
             "UChat AI est un client de services d'IA tiers. Vous fournissez votre propre clé API ou endpoint et êtes responsable de votre compte, de vos clés, de votre usage et des frais facturés par le fournisseur choisi."
           ],
           [
-            "Les fournisseurs tiers (OpenAI, Anthropic, Google Gemini, Grok, OpenRouter, Together AI, Replicate et tout endpoint compatible) sont des services indépendants régis par leurs propres conditions et politiques de confidentialité. Nous ne contrôlons ni leur disponibilité, ni leurs tarifs, ni le comportement des modèles, ni le traitement des données."
+            "Les fournisseurs tiers (y compris OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter et tout point de terminaison compatible OpenAI) sont des services indépendants régis par leurs propres conditions et politiques de confidentialité. Nous ne contrôlons ni leur disponibilité, ni leurs tarifs, ni le comportement des modèles, ni le traitement des données."
           ],
           [
             "Les sorties générées par l'IA peuvent être inexactes, incomplètes ou inappropriées et sont fournies à titre indicatif uniquement. Il vous appartient de les vérifier et vous êtes responsable des décisions ou actions fondées sur elles."
           ],
           [
-            "UChat AI est gratuit pour l'instant ; les tarifs et fonctionnalités peuvent évoluer. Les modèles locaux et les endpoints auto-hébergés sont configurés et exploités par vous, sans responsabilité de notre part."
+            "UChat AI est gratuit pour le moment ; les tarifs et fonctionnalités pourront évoluer. Ollama et les points de terminaison auto-hébergés sont configurés et exploités par vous, et nous n'en sommes pas responsables."
           ]
         ]
       }
@@ -1343,19 +1343,19 @@
       "getApp": ["Télécharger"]
     },
     "hero": {
-      "badge": ["App IA 100% native · Clé API personnelle · Gratuit"],
+      "badge": ["Agent IA 100 % natif · Votre clé API · Gratuit"],
       "logoAlt": ["Icône de l'app UChat AI"],
-      "title": ["Discutez avec tous les modèles,", "en natif"],
+      "title": ["Tous les modèles. De vrais outils.", "Un agent natif."],
       "tags": [
         ["Native"],
-        ["20+ fournisseurs"],
+        ["7 options de fournisseur"],
         ["Modèles locaux"],
         ["Raisonnement"],
-        ["Images"],
-        ["MCP & 12+ outils"]
+        ["Images et PDF"],
+        ["Agent + espace de travail"]
       ],
       "subtitle": [
-        "UChat AI est une app de chat IA 100% native pour Mac, iPhone et iPad. Connectez-vous à OpenAI, Anthropic, Gemini, Grok et plus avec votre propre clé API — ou exécutez des modèles locaux entièrement hors ligne."
+        "UChat AI est un agent IA 100 % natif pour Mac, iPhone et iPad. Apportez votre clé pour OpenAI, Anthropic, Gemini, DeepSeek ou OpenRouter, lancez Ollama sur votre machine ou pointez vers n'importe quel point de terminaison compatible OpenAI — puis laissez-le travailler vos fichiers, Git, le web, les PDF, les images et l'audio. Pas de shell, pas de compte, pas de télémétrie."
       ],
       "cta": [
         {
@@ -1368,8 +1368,8 @@
     "trust": {
       "items": [
         {
-          "value": ["20+"],
-          "body": ["Fournisseurs cloud, agrégateurs et locaux intégrés"]
+          "value": ["7"],
+          "body": ["Endpoints cloud, locaux et personnalisés."]
         },
         {
           "value": ["0 €"],
@@ -1399,33 +1399,33 @@
           ]
         },
         {
-          "title": ["Tous les grands fournisseurs cloud"],
+          "title": ["Vos modèles, vos clés"],
           "body": [
-            "OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI Grok, Mistral AI, Groq, Kimi (Moonshot) et MiniMax."
+            "OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter et Ollama, plus n'importe quel point de terminaison compatible OpenAI. Les clés API vivent dans le trousseau et partent directement au fournisseur."
           ]
         },
         {
-          "title": ["Agrégateurs intégrés"],
+          "title": ["Un agent avec de vraies mains"],
           "body": [
-            "Une seule clé pour des centaines de modèles via OpenRouter, Together AI ou Replicate."
+            "Hermes exécute le JavaScript écrit par le modèle dans une sandbox de capacités typée : fichiers, Git, réseau, PDF, Vision, Speech, Text et mémoire. Pas de shell. Pas de lancement de processus."
           ]
         },
         {
-          "title": ["Tout endpoint compatible"],
+          "title": ["Des sens directement sur l'appareil"],
           "body": [
-            "Pointez UChat AI vers n'importe quel serveur compatible OpenAI ou Anthropic — y compris en LAN ou à distance."
+            "Apple Vision lit les images, Speech transcrit l'audio, NaturalLanguage extrait entités et sentiments, PDFKit tire le texte des documents. Les fichiers restent sur votre appareil."
           ]
         },
         {
-          "title": ["Local et hors ligne"],
+          "title": ["Une mémoire qui reste à vous"],
           "body": [
-            "Ollama, LM Studio ou le moteur GGUF intégré s'exécutent entièrement dans le processus. Aucune clé API requise."
+            "Mémoire longue durée entre les discussions, stockée localement sur votre appareil. Inspectez, modifiez, épinglez ou désactivez chaque entrée ; l'extraction automatique est facultative et les discussions privées ne touchent jamais la mémoire."
           ]
         },
         {
-          "title": ["Raisonnement et images"],
+          "title": ["Espaces de travail et onglets"],
           "body": [
-            "Ajustez l'effort de réflexion par modèle et générez des images directement dans la conversation lorsque le fournisseur le permet."
+            "Ajoutez n'importe quel dossier comme espace de travail, gardez-en plusieurs ouverts, menez des discussions parallèles dans des onglets, cherchez l'historique et archivez les fils. Lecture seule par défaut ; les écritures demandent votre autorisation."
           ]
         }
       ]
@@ -1439,30 +1439,30 @@
       "groups": [
         {
           "name": ["Cloud"],
-          "items": [
-            "OpenAI · Azure OpenAI · Anthropic · Google Gemini · Grok (xAI) · Mistral AI · Groq · Kimi · MiniMax"
-          ]
+          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
         },
         {
           "name": ["Agrégateurs"],
-          "items": ["OpenRouter · Together AI · Replicate"]
+          "items": ["OpenRouter"]
         },
         {
           "name": ["Protocoles compatibles"],
           "items": [
-            "Tout endpoint compatible OpenAI · Tout endpoint compatible Anthropic"
+            "Tout point de terminaison compatible OpenAI · URL de base et fenêtre de contexte par modèle"
           ]
         },
         {
           "name": ["Local et auto-hébergé"],
-          "items": ["Ollama · LM Studio · Moteur GGUF intégré · Core ML"]
+          "items": [
+            "Ollama (local, LAN ou distant) · LM Studio, vLLM, serveur llama.cpp via un point de terminaison compatible OpenAI"
+          ]
         }
       ],
       "native": {
         "badge": ["INTÉGRATIONS NATIVES, PAS UN ENDPOINT GÉNÉRIQUE"],
         "title": ["Chaque fournisseur a son propre adaptateur"],
         "body": [
-          "Anthropic utilise l'API Messages, Gemini generateContent, Ollama /api/chat, et le GGUF local tourne dans le processus via llama.cpp, sans aucune requête HTTP. Les agrégateurs comme OpenRouter, Together AI et Replicate disposent de leurs propres portées d'identifiants et d'ID de modèles ; les déploiements Azure et les endpoints international et chinois de MiniMax sont également traités séparément. Listes de modèles, prise en charge du raisonnement et de la génération d'images, paramètres par défaut sont détectés fournisseur par fournisseur. Les endpoints compatibles OpenAI et Anthropic sont une option supplémentaire pour les services auto-hébergés — pas un conduit unique imposé à tous les modèles."
+          "Anthropic utilise l'API Messages, Google l'API Gemini, Ollama son propre client, et OpenAI, DeepSeek et OpenRouter gardent chacun leurs identifiants et ID de modèle. Chaque modèle peut redéfinir son URL de base et sa fenêtre de contexte ; les clés API restent dans le trousseau et partent directement au fournisseur. Il n'y a pas de proxy FoxTerm entre les deux."
         ]
       }
     },
@@ -1498,7 +1498,7 @@
         {
           "q": ["Qu'est-ce que UChat AI ?"],
           "a": [
-            "UChat AI est une app de chat IA 100% native pour macOS, iPhone et iPad. Elle se connecte aux fournisseurs de modèles cloud avec votre propre clé API et exécute des modèles locaux entièrement sur votre appareil."
+            "UChat AI est un agent IA 100 % natif pour macOS, iPhone et iPad. Connectez votre fournisseur de modèles ou lancez Ollama en local, puis laissez-le travailler vos fichiers, Git, pages web, PDF, images, audio et mémoire — dans une sandbox avec approbations explicites."
           ]
         },
         {
@@ -1510,19 +1510,19 @@
         {
           "q": ["Quels fournisseurs sont pris en charge ?"],
           "a": [
-            "OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI Grok, Mistral AI, Groq, Kimi, MiniMax, ainsi que les agrégateurs OpenRouter, Together AI et Replicate. Tout endpoint compatible OpenAI ou Anthropic fonctionne aussi."
+            "OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter et Ollama sont intégrés, plus tout point de terminaison compatible OpenAI comme LM Studio, vLLM ou un serveur llama.cpp. Apportez votre clé API ; Ollama n'en a pas besoin."
           ]
         },
         {
-          "q": ["Est-ce possible sans clé API ?"],
+          "q": ["L'agent peut-il lire ou modifier mes fichiers ?"],
           "a": [
-            "Oui. Les fournisseurs locaux — Ollama, LM Studio et le moteur GGUF intégré — s'exécutent entièrement dans le processus, sans clé API. Ollama et LM Studio peuvent aussi pointer vers un serveur LAN ou distant."
+            "Seulement dans l'espace de travail que vous accordez. Ajoutez des dossiers avec le sélecteur système ; la lecture seule est le défaut. Les écritures passent par des contrôles de permission et des confirmations, les évasions par lien symbolique ou chemin parent sont rejetées, et les discussions privées reçoivent un espace de travail vide isolé. Il n'y a ni shell ni exécution de commandes arbitraires."
           ]
         },
         {
-          "q": ["Où sont stockées mes clés API ?"],
+          "q": ["Où vivent mes clés API et mes conversations ?"],
           "a": [
-            "Vos clés sont stockées sur votre appareil et servent uniquement à dialoguer directement avec le fournisseur choisi. UChat AI ne demande aucun compte."
+            "Sur votre appareil. Les clés API sont stockées dans le trousseau et envoyées directement au fournisseur que vous configurez. Conversations, pièces jointes et mémoire restent locales ; les discussions privées ignorent complètement la mémoire. Pas de compte, pas de télémétrie, pas de serveur FoxTerm au milieu."
           ]
         }
       ]
@@ -1590,51 +1590,57 @@
       "badge": ["AGENT & OUTILS"],
       "title": ["Pas qu'un chat. Un agent qui agit vraiment."],
       "lede": [
-        "UChat AI donne de vrais outils aux modèles : connectez des serveurs MCP distants, activez les outils intégrés dont vous avez besoin ou laissez le modèle piloter vos serveurs en SSH — le tout dans une seule fenêtre de chat native."
+        "UChat AI donne au modèle de vraies mains : espace de travail, Git, web, PDF, images, audio, mémoire et tâches en arrière-plan — derrière une sandbox où l'approbation vient d'abord. Pas de shell. Pas de processus arbitraires. Vous voyez le geste avant qu'il n'atterrisse."
       ],
       "pillars": [
         {
-          "title": ["Serveurs MCP en un clic"],
+          "title": ["Une sandbox, onze capacités"],
           "body": [
-            "Ajoutez un serveur MCP en HTTP streamable : UChat AI découvre automatiquement ses outils et les propose au modèle avec les outils intégrés. En-têtes d'authentification personnalisés, activation outil par outil, import JSON et reconnexion automatique après un changement de réseau sont inclus."
+            "Fichiers, Git, TLS, PDF, Vision, Speech, Text, mémoire, recherche de session, tâches en arrière-plan et relecture de résultats vivent derrière une seule entrée Hermes. Le modèle demande help(topic) pour les détails : le contexte reste léger et chaque appel passe un contrôle de permissions."
           ]
         },
         {
-          "title": ["12+ outils intégrés, à votre main"],
+          "title": ["Votre espace de travail, avec du vrai Git"],
           "body": [
-            "Récupérer une URL, interroger RDAP ou les taux de change, la météo, les infos système et l'heure, résoudre une IP via la base GeoLite2 hors ligne, générer des clés, réveiller une machine sur le LAN ou faire générer une image par le modèle. Chaque outil est activé explicitement et reste dans le bac à sable de l'app."
+            "Ajoutez n'importe quel dossier et laissez l'agent lire, modifier, chercher, copier, déplacer et archiver des fichiers. Git tourne via libgit2 — status, diff, log, blame, branch, commit, merge, fetch, pull et push — sans lancer de processus git."
           ]
         },
         {
-          "title": ["Un vrai toolkit de terminal distant"],
+          "title": ["Les frameworks d'Apple, sur l'appareil"],
           "body": [
-            "L'outil SSH embarque une trentaine d'actions : exécuter des commandes distantes et capturer leur sortie, gérer des fichiers en SFTP, inspecter l'état du serveur et piloter des conteneurs Docker. Les identifiants restent dans la base locale : le modèle ne demande jamais de mot de passe."
+            "Vision pour l'OCR et la compréhension d'image, Speech pour la transcription, NaturalLanguage pour les entités et sentiments, PDFKit pour le texte des documents. Les fichiers ne quittent jamais votre Mac, votre iPhone ou votre iPad."
           ]
         }
       ],
       "grid": {
         "title": ["Catalogue des outils intégrés"],
-        "meta": ["12+ outils · activez seulement le nécessaire"]
+        "meta": ["11 espaces de noms de capacités · une entrée sandbox"]
       },
-      "legend": [["Local"], ["LAN"], ["En ligne"], ["Ops distant"]],
-      "loop": ["jusqu'à 8 cycles d'outils par réponse"],
+      "legend": [["Sur l'appareil"], ["Espace de travail"], ["Réseau"]],
+      "loop": ["jusqu'à 15 étapes de modèle par réponse"],
       "stats": [
         {
-          "body": ["Cycles modèle → outil → modèle par réponse"]
+          "body": [
+            "Shells, terminaux ou lancements de processus arbitraires accessibles à l'agent."
+          ]
         },
         {
-          "body": ["Actions SSH, de exec à Docker"]
+          "body": [
+            "Espaces de noms de capacités derrière une seule entrée Hermes."
+          ]
         },
         {
-          "body": ["Outils intégrés, tous optionnels"]
+          "body": [
+            "Étapes de modèle par réponse, avec une conclusion propre quand le budget s'épuise."
+          ]
         }
       ]
     },
     "security": {
-      "badge": ["SANDBOX ET MODE DE TRAVAIL"],
+      "badge": ["SANDBOX ET VIE PRIVÉE"],
       "title": ["Enfermée dans la sandbox,", "ouverte là où vous décidez."],
       "lede": [
-        "UChat AI s'exécute dans la sandbox d'Apple (App Sandbox) sur toutes les plateformes et dans toutes les versions. Elle n'a aucun droit de parcourir votre Mac : le seul accès aux fichiers qu'elle puisse obtenir est celui des dossiers que vous autorisez dans le mode de travail, et ce mode n'existe que sur macOS."
+        "UChat AI est enfermé dans une sandbox sur macOS, iPhone et iPad. Il n'y a pas de shell pour s'échapper ni d'accès permanent à votre disque — seulement les espaces de travail que vous accordez, les outils que vous approuvez et les hôtes réseau que vous confirmez."
       ],
       "pillars": [
         {
@@ -1645,24 +1651,33 @@
           ]
         },
         {
-          "tag": ["Mode de travail · macOS"],
-          "title": ["Le mode de travail ouvre une seule porte"],
+          "tag": ["ESPACE DE TRAVAIL · LECTURE SEULE / LECTURE-ÉCRITURE"],
+          "title": ["L'espace de travail est la frontière"],
           "body": [
-            "Activez-le dans Réglages, ajoutez les dossiers choisis, et le modèle reçoit trois outils d'espace de travail : listing de répertoire, lecture de fichier, écriture de fichier. Sans lui, ces outils ne sont même pas enregistrés, il n'y a rien à appeler. Sur iPhone et iPad, le mode de travail n'existe pas."
+            "Ajoutez des dossiers avec le sélecteur système. Les chemins sont canonisés, les liens symboliques et les évasions par dossier parent sont rejetés. La lecture seule est le défaut ; la lecture-écriture ouvre les modifications pour cet espace de travail, et les écritures peuvent demander une confirmation. La permission s'applique par discussion ; retirer un dossier agit immédiatement."
           ]
         },
         {
           "tag": ["Contenir les chemins"],
           "title": ["Aucun chemin ne sort du dossier"],
           "body": [
-            "Avant chaque lecture ou écriture, UChat AI normalise le chemin, résout les liens symboliques et le compare aux racines autorisées. Les remontées dans l'arborescence et les échappatoires par lien symbolique sont refusées net. Chaque discussion a son espace de travail, aucun par défaut, et retirer un dossier coupe l'accès immédiatement."
+            "Avant chaque lecture ou écriture, le chemin est canonisé puis comparé aux racines que vous avez autorisées : les astuces de dossier parent et les évasions par lien symbolique sont refusées sur-le-champ. Chaque discussion garde son espace de travail et sa permission ; retirez un dossier et l'accès cesse immédiatement."
           ]
         }
       ],
       "tools": [
-        ["Listing de répertoire"],
-        ["Lecture de fichier"],
-        ["Écriture de fichier"]
+        ["Fichiers et dossiers"],
+        ["Git"],
+        ["PDF"],
+        {
+          "0": "Vision"
+        },
+        {
+          "0": "Speech"
+        },
+        {
+          "0": "Mémoire"
+        }
       ],
       "guarantees": [
         ["Dossiers autorisés seulement"],
@@ -1671,7 +1686,7 @@
         ["Révocation immédiate"]
       ],
       "note": [
-        "Le mode de travail est réservé à macOS : sur iPhone et iPad, ces outils ne font pas partie de l'app."
+        "L'agent n'a ni terminal, ni shell, ni lancement de processus. Son seul chemin d'exécution est Hermes — et Hermes ne quitte jamais la sandbox."
       ]
     }
   }

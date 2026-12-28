@@ -46,6 +46,7 @@
           class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 sm:mb-6 leading-[1.15]"
         >
           <%= t["hero.title.0"] %>
+          <br />
           <span class="ai-gradient-text"><%= t["hero.title.1"] %></span>
         </h1>
 
@@ -225,10 +226,10 @@
         id="tools"
         class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-20 relative z-10"
       >
-        <% const toolChips = [ ["Fetch", 2], ["GeoIP", 2], ["GeoLite2", 0], ["Weather", 2], ["RDAP", 2], ["Exchange Rate", 2], ["System Info", 0], ["Current Time", 0], ["SSH", 3], ["KeyGen", 0], ["Wake-on-LAN", 1], ["Generate Image", 2] ]; %>
-        <% const chipStyles = [ "bg-emerald-500/10 border-emerald-500/25 text-emerald-300", "bg-violet-500/10 border-violet-500/25 text-violet-300", "bg-sky-500/10 border-sky-500/25 text-sky-300", "bg-fox-500/10 border-fox-500/25 text-fox-300" ]; %>
-        <% const pillarTags = ["MCP SERVERS", "12+ TOOLS", "SSH OPS"]; %>
-        <% const toolStats = ["8", "30", "12+"]; %>
+        <% const toolChips = [ ["Files & folders", 1], ["Git read", 1], ["Git write", 1], ["PDF extract", 0], ["Vision OCR", 0], ["Vision analyze", 0], ["Speech", 0], ["Text", 0], ["Memory", 0], ["Session search", 0], ["Background jobs", 0], ["Fetch", 2], ["curl", 2], ["TLS inspect", 2] ]; %>
+        <% const chipStyles = [ "bg-emerald-500/10 border-emerald-500/25 text-emerald-300", "bg-violet-500/10 border-violet-500/25 text-violet-300", "bg-sky-500/10 border-sky-500/25 text-sky-300" ]; %>
+        <% const pillarTags = ["HERMES SANDBOX", "WORKSPACE + GIT", "ON-DEVICE FRAMEWORKS"]; %>
+        <% const toolStats = ["0", "11", "15"]; %>
 
         <div class="text-center mb-10 sm:mb-14">
           <div
@@ -384,7 +385,7 @@
         </div>
       </section>
 
-      <!-- Sandbox & Work Mode Section -->
+      <!-- Sandbox & Privacy Section -->
       <section
         id="security"
         class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-20 relative z-10"
@@ -446,7 +447,7 @@
                 class="px-3 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-[10px] sm:text-xs font-mono font-bold"
                 >WORKSPACE</span
               >
-              <% for (let i = 0; i < 3; i++) { %>
+              <% for (let i = 0; i < 6; i++) { %>
               <span
                 class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 text-[10px] sm:text-xs font-mono"
                 ><%= t["security.tools." + i + ".0"] %></span
@@ -537,7 +538,7 @@
             <%= t["providers.native.body.0"] %>
           </p>
           <div class="flex flex-wrap gap-2">
-            <% for (const label of ["Anthropic Messages", "Gemini generateContent", "Ollama /api/chat", "llama.cpp in-process", "Azure deployment", "MiniMax intl / CN", "Per-provider scopes"]) { %>
+            <% for (const label of ["Anthropic Messages", "Google Gemini", "OpenAI Chat Completions", "DeepSeek", "OpenRouter", "Ollama", "Custom base URL"]) { %>
             <span
               class="px-2.5 py-1 rounded-lg bg-zinc-900/70 border border-zinc-800 text-[10px] font-mono text-zinc-300"
               ><%= label %></span
