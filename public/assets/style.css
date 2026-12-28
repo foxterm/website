@@ -125,9 +125,39 @@ a.lang-dd-item:hover {
   font-weight: 600;
   background: rgba(255, 104, 0, 0.08);
 }
-.bg-code-grid {
-  background-image: url("./bg.svg");
-  background-repeat: repeat;
+/* 背景：暗色底 + 双径向光晕 + 向下渐隐的细网格（参考 0760.cn 的层次与布局） */
+.ambient-bg {
+  --ambient-glow-a: rgba(255, 94, 0, 0.16);
+  --ambient-glow-b: rgba(255, 128, 0, 0.11);
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ambient-bg--ai {
+  --ambient-glow-a: rgba(56, 189, 248, 0.14);
+  --ambient-glow-b: rgba(217, 70, 239, 0.12);
+}
+.ambient-glow {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 10%, var(--ambient-glow-a), transparent 32%),
+    radial-gradient(circle at 88% 5%, var(--ambient-glow-b), transparent 28%);
+}
+.ambient-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent 90%);
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
 }
 .lang-prompt {
   position: fixed;

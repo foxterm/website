@@ -22,6 +22,10 @@ const PARTIALS = {
   head: fs.readFileSync(path.join(TPL, "partials", "head.ejs"), "utf8"),
   nav: fs.readFileSync(path.join(TPL, "partials", "nav.ejs"), "utf8"),
   footer: fs.readFileSync(path.join(TPL, "partials", "footer.ejs"), "utf8"),
+  background: fs.readFileSync(
+    path.join(TPL, "partials", "background.ejs"),
+    "utf8",
+  ),
   langSwitcher: fs.readFileSync(
     path.join(TPL, "partials", "langSwitcher.ejs"),
     "utf8",
@@ -143,6 +147,9 @@ function renderPage(langCode, pageName) {
   locals.langSwitcher = ejs.render(PARTIALS.langSwitcher, locals);
   locals.nav = ejs.render(PARTIALS.nav, locals);
   locals.footer = ejs.render(PARTIALS.footer, locals);
+  locals.background = ejs.render(PARTIALS.background, {
+    ambientTheme: pageName === "uchat" ? "ai" : "fox",
+  });
   if (cfg.localized) locals.head = ejs.render(PARTIALS.head, locals);
 
   const tpl = fs.readFileSync(path.join(TPL, pageName + ".ejs"), "utf8");
