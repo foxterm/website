@@ -123,8 +123,8 @@
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "UChat AI — Agent IA natif pour macOS, iPhone et iPad | Gratuit",
-      "description": "UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie.",
-      "keywords": "UChat AI, agent IA natif, app IA macOS, agent IA iOS, client OpenAI, client Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, LLM local, clé API personnelle, agent IA, agent espace de travail, vision sur appareil, transcription vocale, app de chat IA",
+      "description": "UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie. 28+ fournisseurs de modèles via swift-ai-sdk.",
+      "keywords": "UChat AI, agent IA natif, app IA macOS, agent IA iOS, client OpenAI, client Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, LLM local, clé API personnelle, agent IA, agent espace de travail, vision sur appareil, transcription vocale, app de chat IA, swift-ai-sdk, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -146,7 +146,7 @@
       "twitter:description": "Tous les modèles. De vrais outils. Un agent natif. Gratuit sur l'App Store.",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "Icône de l'app UChat AI",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI est un agent IA gratuit, 100 % natif pour Mac, iPhone et iPad. Apportez votre clé et laissez-le travailler fichiers, Git, web, PDF, images, audio et mémoire — dans une sandbox où l'approbation vient d'abord. Pas de shell, pas de compte, pas de télémétrie. 28+ fournisseurs de modèles via swift-ai-sdk.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -1343,19 +1343,19 @@
       "getApp": ["Télécharger"]
     },
     "hero": {
-      "badge": ["Agent IA 100 % natif · Votre clé API · Gratuit"],
+      "badge": ["Agent IA 100 % natif · 100 % sandbox · Gratuit"],
       "logoAlt": ["Icône de l'app UChat AI"],
       "title": ["Tous les modèles. De vrais outils.", "Un agent natif."],
       "tags": [
         ["Native"],
-        ["7 options de fournisseur"],
+        ["28+ fournisseurs de modèles"],
         ["Modèles locaux"],
-        ["Raisonnement"],
+        ["100 % sandbox"],
         ["Images et PDF"],
         ["Agent + espace de travail"]
       ],
       "subtitle": [
-        "UChat AI est un agent IA 100 % natif pour Mac, iPhone et iPad. Apportez votre clé pour OpenAI, Anthropic, Gemini, DeepSeek ou OpenRouter, lancez Ollama sur votre machine ou pointez vers n'importe quel point de terminaison compatible OpenAI — puis laissez-le travailler vos fichiers, Git, le web, les PDF, les images et l'audio. Pas de shell, pas de compte, pas de télémétrie."
+        "UChat AI est un agent IA 100 % natif pour Mac, iPhone et iPad, construit sur les adaptateurs de swift-ai-sdk pour 28+ fournisseurs de modèles. Apportez votre clé pour OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Ollama et plus, puis laissez-le travailler vos fichiers, Git, le web, PDF, images et audio. Pas de shell, pas de compte, pas de télémétrie."
       ],
       "cta": [
         {
@@ -1368,8 +1368,8 @@
     "trust": {
       "items": [
         {
-          "value": ["7"],
-          "body": ["Endpoints cloud, locaux et personnalisés."]
+          "value": ["28+"],
+          "body": ["Fournisseurs de modèles adaptés par swift-ai-sdk."]
         },
         {
           "value": ["0 €"],
@@ -1377,7 +1377,9 @@
         },
         {
           "value": ["100%"],
-          "body": ["Swift natif, sans Electron ni habillage web"]
+          "body": [
+            "Sandbox sur chaque plateforme. Pas de shell. Aucune évasion."
+          ]
         },
         {
           "value": ["1"],
@@ -1401,7 +1403,7 @@
         {
           "title": ["Vos modèles, vos clés"],
           "body": [
-            "OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter et Ollama, plus n'importe quel point de terminaison compatible OpenAI. Les clés API vivent dans le trousseau et partent directement au fournisseur."
+            "OpenAI, Anthropic, Google Gemini, xAI, Meta, Mistral, DeepSeek, Ollama et 20 autres – 28+ fournisseurs de modèles via swift-ai-sdk, plus tout point de terminaison compatible OpenAI. Les clés API vivent dans le trousseau et partent directement au fournisseur."
           ]
         },
         {
@@ -1438,31 +1440,31 @@
       ],
       "groups": [
         {
-          "name": ["Cloud"],
-          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
-        },
-        {
-          "name": ["Agrégateurs"],
-          "items": ["OpenRouter"]
-        },
-        {
-          "name": ["Protocoles compatibles"],
+          "name": ["Labos de modèles"],
           "items": [
-            "Tout point de terminaison compatible OpenAI · URL de base et fenêtre de contexte par modèle"
+            "OpenAI · Anthropic · Google Gemini · xAI · Meta · Mistral · Cohere · Perplexity · DeepSeek · Moonshot · Alibaba · Sarvam"
           ]
         },
         {
-          "name": ["Local et auto-hébergé"],
+          "name": ["Cloud et inférence"],
           "items": [
-            "Ollama (local, LAN ou distant) · LM Studio, vLLM, serveur llama.cpp via un point de terminaison compatible OpenAI"
+            "Azure OpenAI · Google Vertex · Amazon Bedrock · Groq · Together AI · Fireworks · Cerebras · DeepInfra · Baseten · Hugging Face"
           ]
+        },
+        {
+          "name": ["Routeurs et passerelles"],
+          "items": ["OpenRouter · Vercel · AI Gateway"]
+        },
+        {
+          "name": ["Local et sur l'appareil"],
+          "items": ["Ollama · LM Studio · Apple Foundation Models"]
         }
       ],
       "native": {
         "badge": ["INTÉGRATIONS NATIVES, PAS UN ENDPOINT GÉNÉRIQUE"],
         "title": ["Chaque fournisseur a son propre adaptateur"],
         "body": [
-          "Anthropic utilise l'API Messages, Google l'API Gemini, Ollama son propre client, et OpenAI, DeepSeek et OpenRouter gardent chacun leurs identifiants et ID de modèle. Chaque modèle peut redéfinir son URL de base et sa fenêtre de contexte ; les clés API restent dans le trousseau et partent directement au fournisseur. Il n'y a pas de proxy FoxTerm entre les deux."
+          "swift-ai-sdk fournit un adaptateur natif pour chacun de ses 28+ fournisseurs — Anthropic Messages, Google Gemini, xAI Responses, Bedrock Converse, Ollama, LM Studio, Together, OpenRouter, Alibaba, Hugging Face et plus. Chaque modèle peut redéfinir son URL de base et sa fenêtre de contexte ; les clés restent dans le trousseau et partent directement au fournisseur. Pas de proxy FoxTerm entre les deux."
         ]
       }
     },
@@ -1510,7 +1512,7 @@
         {
           "q": ["Quels fournisseurs sont pris en charge ?"],
           "a": [
-            "OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter et Ollama sont intégrés, plus tout point de terminaison compatible OpenAI comme LM Studio, vLLM ou un serveur llama.cpp. Apportez votre clé API ; Ollama n'en a pas besoin."
+            "28+ fournisseurs via swift-ai-sdk — OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Cohere, Perplexity, Azure, Bedrock, Vertex, Together, Fireworks, Cerebras, OpenRouter, Ollama, LM Studio, Qwen, Kimi et Hugging Face — plus tout point de terminaison compatible OpenAI. Apportez votre clé ; Ollama et LM Studio en local n'en ont pas besoin."
           ]
         },
         {
@@ -1637,17 +1639,17 @@
       ]
     },
     "security": {
-      "badge": ["SANDBOX ET VIE PRIVÉE"],
+      "badge": ["100 % SANDBOX · AUCUNE ÉVASION"],
       "title": ["Enfermée dans la sandbox,", "ouverte là où vous décidez."],
       "lede": [
-        "UChat AI est enfermé dans une sandbox sur macOS, iPhone et iPad. Il n'y a pas de shell pour s'échapper ni d'accès permanent à votre disque — seulement les espaces de travail que vous accordez, les outils que vous approuvez et les hôtes réseau que vous confirmez."
+        "UChat AI est sandboxé à 100 % sur macOS, iPhone et iPad. Aucune shell pour s'échapper, aucun processus à lancer, aucune lecture ou écriture arbitraire de fichiers — seulement l'espace de travail que vous accordez, en lecture seule par défaut, chaque écriture et chaque hôte réseau passant par une approbation."
       ],
       "pillars": [
         {
           "tag": ["App Sandbox"],
           "title": ["Chaque version est sandboxée"],
           "body": [
-            "UChat AI est construit avec l'autorisation App Sandbox. Il fonctionne dans son propre conteneur et ne peut donc ni lire les données d'autres applications ni toucher un seul fichier en dehors des limites que vous définissez. L'application ne contient aucun SDK d'analyse et n'effectue aucun envoi en arrière-plan."
+            "Sandboxé à 100 % dans chaque build. App Sandbox sur macOS, iPhone et iPad ; pas de shell, pas de lancement de processus, pas de SDK d'analyse et aucun rapport en arrière-plan. Les seuls fichiers accessibles sont ceux de l'espace de travail que vous autorisez explicitement."
           ]
         },
         {
@@ -1686,7 +1688,14 @@
         ["Révocation immédiate"]
       ],
       "note": [
-        "L'agent n'a ni terminal, ni shell, ni lancement de processus. Son seul chemin d'exécution est Hermes — et Hermes ne quitte jamais la sandbox."
+        "L'agent n'a ni terminal, ni shell, ni lancement de processus. Son seul chemin d'exécution est Hermes, et Hermes ne quitte jamais la sandbox — aucune lecture ni écriture en dehors de l'espace de travail que vous accordez."
+      ]
+    },
+    "models": {
+      "title": ["MODÈLES PRIS EN CHARGE"],
+      "meta": ["28 fournisseurs · exemples d'ID swift-ai-sdk"],
+      "note": [
+        "ID représentatifs des adaptateurs actuels de swift-ai-sdk. Tout modèle servi par votre fournisseur fonctionne ; les catalogues locaux viennent d'Ollama, de LM Studio et de vos propres points de terminaison."
       ]
     }
   }

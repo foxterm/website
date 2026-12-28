@@ -123,8 +123,8 @@
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "UChat AI — 原生 AI 智能体，支持 macOS、iPhone 与 iPad | 免费",
-      "description": "UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。",
-      "keywords": "UChat AI, 原生 AI 智能体, macOS AI 应用, iOS AI 智能体, OpenAI 客户端, Anthropic 客户端, Gemini, DeepSeek, OpenRouter, Ollama, 本地大模型, 自带 API Key, AI 智能体, 工作区智能体, 本地视觉识别, 语音转写, AI 聊天应用",
+      "description": "UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。 通过 swift-ai-sdk 支持 28+ 模型供应商。",
+      "keywords": "UChat AI, 原生 AI 智能体, macOS AI 应用, iOS AI 智能体, OpenAI 客户端, Anthropic 客户端, Gemini, DeepSeek, OpenRouter, Ollama, 本地大模型, 自带 API Key, AI 智能体, 工作区智能体, 本地视觉识别, 语音转写, AI 聊天应用, swift-ai-sdk, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -146,7 +146,7 @@
       "twitter:description": "任意模型，真实工具，一个原生智能体。App Store 免费下载。",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "UChat AI 应用图标",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。\",\"downloadUrl\":\"https://apps.apple.com/cn/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI 是一款免费、100% 原生的 AI 智能体，支持 Mac、iPhone 与 iPad。自带 Key，让它处理文件、Git、网页、PDF、图像、音频与记忆——运行在「先审批、再执行」的沙盒里。没有 Shell，没有账号，没有遥测。 通过 swift-ai-sdk 支持 28+ 模型供应商。\",\"downloadUrl\":\"https://apps.apple.com/cn/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -1213,19 +1213,19 @@
       "getApp": ["下载应用"]
     },
     "hero": {
-      "badge": ["100% 原生 AI 智能体 · 自带 API Key · 免费"],
+      "badge": ["100% 原生 AI 智能体 · 100% 沙盒 · 免费"],
       "logoAlt": ["UChat AI 应用图标"],
       "title": ["任意模型，真实工具。", "一个原生智能体。"],
       "tags": [
         ["原生"],
-        ["7 种接入方式"],
+        ["28+ 模型供应商"],
         ["本地模型"],
-        ["深度思考"],
+        ["100% 沙盒"],
         ["图像与 PDF"],
         ["智能体 + 工作区"]
       ],
       "subtitle": [
-        "UChat AI 是一款面向 Mac、iPhone 与 iPad 的 100% 原生 AI 智能体。用你自己的 Key 接入 OpenAI、Anthropic、Gemini、DeepSeek 或 OpenRouter，在本机运行 Ollama，或指向任意 OpenAI 兼容端点——然后让它动手处理你的文件、Git、网络、PDF、图像与音频。没有 Shell，没有账号，没有遥测。"
+        "UChat AI 是一款面向 Mac、iPhone 与 iPad 的 100% 原生 AI 智能体，底层使用 swift-ai-sdk 适配的 28+ 模型供应商。用你自己的 Key 接入 OpenAI、Anthropic、Google、xAI、Meta、Mistral、DeepSeek、Ollama 等，再让它动手处理你的文件、Git、网络、PDF、图像与音频。没有 Shell，没有账号，没有遥测。"
       ],
       "cta": [
         {
@@ -1238,8 +1238,8 @@
     "trust": {
       "items": [
         {
-          "value": ["7"],
-          "body": ["云端、本地、自定义端点。"]
+          "value": ["28+"],
+          "body": ["由 swift-ai-sdk 适配的模型供应商。"]
         },
         {
           "value": ["$0"],
@@ -1247,7 +1247,7 @@
         },
         {
           "value": ["100%"],
-          "body": ["Swift 原生打造，无 Electron、无网页套壳"]
+          "body": ["所有平台全程沙盒。没有 Shell，无法逃逸。"]
         },
         {
           "value": ["1"],
@@ -1269,7 +1269,7 @@
         {
           "title": ["你的模型，你的 Key"],
           "body": [
-            "OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 与 Ollama，外加任意 OpenAI 兼容端点。API Key 保存在钥匙串中，直接发往供应商。"
+            "OpenAI、Anthropic、Google Gemini、xAI、Meta、Mistral、DeepSeek、Ollama 等 28+ 模型供应商，全部由 swift-ai-sdk 适配，另加任意 OpenAI 兼容端点。API Key 保存在钥匙串中，直接发往供应商。"
           ]
         },
         {
@@ -1304,31 +1304,31 @@
       "lede": ["从一线云厂商到自托管端点，几秒钟即可切换。"],
       "groups": [
         {
-          "name": ["云厂商"],
-          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
-        },
-        {
-          "name": ["聚合平台"],
-          "items": ["OpenRouter"]
-        },
-        {
-          "name": ["兼容协议"],
+          "name": ["模型实验室"],
           "items": [
-            "任意 OpenAI 兼容端点 · 每个模型可覆盖 Base URL 与上下文窗口"
+            "OpenAI · Anthropic · Google Gemini · xAI · Meta · Mistral · Cohere · Perplexity · DeepSeek · Moonshot · Alibaba · Sarvam"
           ]
         },
         {
-          "name": ["本地与自托管"],
+          "name": ["云平台与推理服务"],
           "items": [
-            "Ollama（本机、局域网或远程）· 通过 OpenAI 兼容端点接入 LM Studio、vLLM、llama.cpp server"
+            "Azure OpenAI · Google Vertex · Amazon Bedrock · Groq · Together AI · Fireworks · Cerebras · DeepInfra · Baseten · Hugging Face"
           ]
+        },
+        {
+          "name": ["路由与网关"],
+          "items": ["OpenRouter · Vercel · AI Gateway"]
+        },
+        {
+          "name": ["本地与设备端"],
+          "items": ["Ollama · LM Studio · Apple Foundation Models"]
         }
       ],
       "native": {
         "badge": ["逐家原生适配 · 不是一个通用兼容端点"],
         "title": ["每家供应商都有自己的接入方式"],
         "body": [
-          "Anthropic 走 Messages API，Google 走 Gemini API，Ollama 有独立客户端，OpenAI、DeepSeek 与 OpenRouter 各自维护鉴权与模型 ID。每个模型都能覆盖 Base URL 与上下文窗口；API Key 保存在钥匙串里，直接发往供应商。中间没有 FoxTerm 代理。"
+          "swift-ai-sdk 为其 28+ 供应商逐一提供原生适配器——Anthropic Messages、Google Gemini、xAI Responses、Bedrock Converse、Ollama、LM Studio、Together、OpenRouter、Alibaba、Hugging Face 等。每个模型都能覆盖 Base URL 与上下文窗口；Key 保存在钥匙串中，直接发往供应商。中间没有 FoxTerm 代理。"
         ]
       }
     },
@@ -1370,7 +1370,7 @@
         {
           "q": ["支持哪些供应商？"],
           "a": [
-            "内置 OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 与 Ollama，也支持任意 OpenAI 兼容端点，例如 LM Studio、vLLM 或 llama.cpp server。用你自己的 API Key；Ollama 不需要 Key。"
+            "通过 swift-ai-sdk 接入 28+ 供应商——OpenAI、Anthropic、Google、xAI、Meta、Mistral、DeepSeek、Cohere、Perplexity、Azure、Bedrock、Vertex、Together、Fireworks、Cerebras、OpenRouter、Ollama、LM Studio、Qwen、Kimi、Hugging Face 等，外加任意 OpenAI 兼容端点。用你自己的 Key；本地的 Ollama 与 LM Studio 不需要 Key。"
           ]
         },
         {
@@ -1491,17 +1491,17 @@
       ]
     },
     "security": {
-      "badge": ["沙盒与隐私"],
+      "badge": ["100% 沙盒 · 无法逃逸"],
       "title": ["始终运行在沙盒之中，", "只开放你授权的位置。"],
       "lede": [
-        "UChat AI 在 macOS、iPhone 与 iPad 上都运行在沙盒之中。没有可以逃逸的 Shell，也没有对你磁盘的默认访问权——只有你授权的工作区、你批准的工具，以及你确认过的网络主机。"
+        "UChat AI 在 macOS、iPhone 与 iPad 上都是 100% 沙盒运行。没有可以逃逸的 Shell，没有可启动的进程，也没有任意文件读写——只有你授权的工作区，默认只读，每一次写入与网络主机都要经过审批。"
       ],
       "pillars": [
         {
           "tag": ["应用沙盒"],
           "title": ["每个版本都在沙盒内"],
           "body": [
-            "UChat AI 以 App Sandbox 能力构建。它只在自己的容器内工作，既无法读取其他 App 的数据，也无法触碰你设定边界之外的任何一个文件。App 内没有统计 SDK，也不会后台上报任何内容。"
+            "每个版本都 100% 沙盒运行。macOS、iPhone 与 iPad 全面启用 App Sandbox；没有 Shell、不启动进程、没有统计 SDK，也不后台上报。它能触达的文件，只有你明确授权的工作区。"
           ]
         },
         {
@@ -1540,7 +1540,14 @@
         ["撤销授权立即生效"]
       ],
       "note": [
-        "智能体没有终端、没有 Shell，也不启动进程。它唯一的执行路径是 Hermes——而 Hermes 永远不出沙盒。"
+        "智能体没有终端、没有 Shell，也不启动进程。它唯一的执行路径是 Hermes，而 Hermes 永远不出沙盒——不会在你授权的工作区之外读写任何文件。"
+      ]
+    },
+    "models": {
+      "title": ["支持的模型"],
+      "meta": ["28 家供应商 · swift-ai-sdk 示例模型 ID"],
+      "note": [
+        "以上为 swift-ai-sdk 当前适配器的代表模型 ID。供应商提供的任何模型都可用；本地模型来自 Ollama、LM Studio 与你自己的端点。"
       ]
     }
   }

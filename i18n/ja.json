@@ -123,8 +123,8 @@
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "UChat AI — macOS・iPhone・iPad のネイティブ AI Agent | 無料",
-      "description": "UChat AI は Mac、iPhone、iPad 向けの無料・100% ネイティブな AI Agent。自分のキーで接続し、ファイル、Git、Web、PDF、画像、音声、メモリを「承認が先」のサンドボックスで扱います。シェルなし、アカウントなし、テレメトリなし。",
-      "keywords": "UChat AI, ネイティブ AI Agent, macOS AI アプリ, iOS AI Agent, OpenAI クライアント, Anthropic クライアント, Gemini, DeepSeek, OpenRouter, Ollama, ローカル LLM, 自分の API キー, AI エージェント, ワークスペース, オフライン OCR, 音声文字起こし, AI チャットアプリ",
+      "description": "UChat AI は Mac、iPhone、iPad 向けの無料・100% ネイティブな AI Agent。自分のキーで接続し、ファイル、Git、Web、PDF、画像、音声、メモリを「承認が先」のサンドボックスで扱います。シェルなし、アカウントなし、テレメトリなし。 swift-ai-sdk 経由で 28+ モデルプロバイダーに対応。",
+      "keywords": "UChat AI, ネイティブ AI Agent, macOS AI アプリ, iOS AI Agent, OpenAI クライアント, Anthropic クライアント, Gemini, DeepSeek, OpenRouter, Ollama, ローカル LLM, 自分の API キー, AI エージェント, ワークスペース, オフライン OCR, 音声文字起こし, AI チャットアプリ, swift-ai-sdk, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -146,7 +146,7 @@
       "twitter:description": "どんなモデルも。本物のツールも。ひとつのネイティブ Agent。App Store で無料。",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "UChat AI アプリアイコン",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI は Mac、iPhone、iPad 向けの無料・100% ネイティブな AI Agent。自分のキーで接続し、ファイル、Git、Web、PDF、画像、音声、メモリを「承認が先」のサンドボックスで扱います。シェルなし、アカウントなし、テレメトリなし。\",\"downloadUrl\":\"https://apps.apple.com/jp/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI は Mac、iPhone、iPad 向けの無料・100% ネイティブな AI Agent。自分のキーで接続し、ファイル、Git、Web、PDF、画像、音声、メモリを「承認が先」のサンドボックスで扱います。シェルなし、アカウントなし、テレメトリなし。 swift-ai-sdk 経由で 28+ モデルプロバイダーに対応。\",\"downloadUrl\":\"https://apps.apple.com/jp/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -1299,7 +1299,7 @@
       "getApp": ["ダウンロード"]
     },
     "hero": {
-      "badge": ["100% ネイティブ AI Agent · 自分の API キー · 無料"],
+      "badge": ["100% ネイティブ AI Agent · 100% サンドボックス · 無料"],
       "logoAlt": ["UChat AI アプリアイコン"],
       "title": [
         "どんなモデルも。本物のツールも。",
@@ -1307,14 +1307,14 @@
       ],
       "tags": [
         ["ネイティブ"],
-        ["7 つのプロバイダー"],
+        ["28+ モデルプロバイダー"],
         ["ローカルモデル"],
-        ["推論制御"],
+        ["100% サンドボックス"],
         ["画像と PDF"],
         ["Agent + ワークスペース"]
       ],
       "subtitle": [
-        "UChat AI は Mac、iPhone、iPad のための 100% ネイティブな AI Agent です。OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter を自分のキーで接続し、手元のマシンで Ollama を動かし、あるいは任意の OpenAI 互換エンドポイントを指定。ファイル、Git、Web、PDF、画像、音声まで、実際に手を動かして処理します。シェルなし、アカウントなし、テレメトリなし。"
+        "UChat AI は Mac、iPhone、iPad 向けの 100% ネイティブな AI Agent です。swift-ai-sdk が 28+ のモデルプロバイダーをネイティブにアダプトしています。OpenAI、Anthropic、Google、xAI、Meta、Mistral、DeepSeek、Ollama などを自分のキーで接続し、ファイル、Git、Web、PDF、画像、音声を実際に処理させましょう。シェルなし、アカウントなし、テレメトリなし。"
       ],
       "cta": [
         {
@@ -1327,8 +1327,8 @@
     "trust": {
       "items": [
         {
-          "value": ["7"],
-          "body": ["クラウド、ローカル、カスタム端点。"]
+          "value": ["28+"],
+          "body": ["swift-ai-sdk が対応するモデルプロバイダー。"]
         },
         {
           "value": ["$0"],
@@ -1336,7 +1336,9 @@
         },
         {
           "value": ["100%"],
-          "body": ["Swift ネイティブ。Electron も WebView も不使用"]
+          "body": [
+            "すべてのプラットフォームでサンドボックス。シェルなし、脱出不可。"
+          ]
         },
         {
           "value": ["1"],
@@ -1360,7 +1362,7 @@
         {
           "title": ["モデルも、キーも、あなたのもの"],
           "body": [
-            "OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter、Ollama、さらに任意の OpenAI 互換エンドポイント。API キーはキーチェーンに保存され、プロバイダーへ直接送信されます。"
+            "OpenAI、Anthropic、Google Gemini、xAI、Meta、Mistral、DeepSeek、Ollama など 28+ のモデルプロバイダーを swift-ai-sdk がアダプト。任意の OpenAI 互換エンドポイントも。API キーはキーチェーンに保存され、プロバイダーへ直接送信されます。"
           ]
         },
         {
@@ -1397,24 +1399,24 @@
       ],
       "groups": [
         {
-          "name": ["クラウド"],
-          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
-        },
-        {
-          "name": ["アグリゲータ"],
-          "items": ["OpenRouter"]
-        },
-        {
-          "name": ["互換プロトコル"],
+          "name": ["モデルラボ"],
           "items": [
-            "任意の OpenAI 互換エンドポイント · モデルごとに Base URL とコンテキストウィンドウを上書き可能"
+            "OpenAI · Anthropic · Google Gemini · xAI · Meta · Mistral · Cohere · Perplexity · DeepSeek · Moonshot · Alibaba · Sarvam"
           ]
         },
         {
-          "name": ["ローカル・セルフホスト"],
+          "name": ["クラウドと推論"],
           "items": [
-            "Ollama（ローカル、LAN、リモート）· OpenAI 互換エンドポイント経由で LM Studio、vLLM、llama.cpp server"
+            "Azure OpenAI · Google Vertex · Amazon Bedrock · Groq · Together AI · Fireworks · Cerebras · DeepInfra · Baseten · Hugging Face"
           ]
+        },
+        {
+          "name": ["ルーターとゲートウェイ"],
+          "items": ["OpenRouter · Vercel · AI Gateway"]
+        },
+        {
+          "name": ["ローカルとオンデバイス"],
+          "items": ["Ollama · LM Studio · Apple Foundation Models"]
         }
       ],
       "native": {
@@ -1423,7 +1425,7 @@
         ],
         "title": ["プロバイダーごとに専用のアダプター"],
         "body": [
-          "Anthropic は Messages API、Google は Gemini API、Ollama は独自クライアントを使い、OpenAI、DeepSeek、OpenRouter はそれぞれ認証とモデル ID を分けて扱います。モデルごとに Base URL とコンテキストウィンドウを上書きでき、API キーはキーチェーンに保管されたままプロバイダーへ直接送信されます。間に FoxTerm のプロキシはありません。"
+          "swift-ai-sdk は 28+ のプロバイダーそれぞれにネイティブアダプターを用意します。Anthropic Messages、Google Gemini、xAI Responses、Bedrock Converse、Ollama、LM Studio、Together、OpenRouter、Alibaba、Hugging Face など。モデルごとに Base URL とコンテキストウィンドウを上書きでき、キーはキーチェーンに保管されたままプロバイダーへ直接送信されます。間に FoxTerm のプロキシはありません。"
         ]
       }
     },
@@ -1469,7 +1471,7 @@
         {
           "q": ["対応プロバイダーは？"],
           "a": [
-            "OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter、Ollama が組み込み。さらに LM Studio、vLLM、llama.cpp server などの任意の OpenAI 互換エンドポイントに対応します。API キーは自分のものを使い、Ollama ならキー不要です。"
+            "swift-ai-sdk 経由で 28+ のプロバイダーに対応——OpenAI、Anthropic、Google、xAI、Meta、Mistral、DeepSeek、Cohere、Perplexity、Azure、Bedrock、Vertex、Together、Fireworks、Cerebras、OpenRouter、Ollama、LM Studio、Qwen、Kimi、Hugging Face など、さらに任意の OpenAI 互換エンドポイント。API キーは自分のものを使い、ローカルの Ollama と LM Studio はキー不要です。"
           ]
         },
         {
@@ -1592,17 +1594,17 @@
       ]
     },
     "security": {
-      "badge": ["サンドボックスとプライバシー"],
+      "badge": ["100% サンドボックス · 脱出不可"],
       "title": ["サンドボックスに閉じ込め、", "許可した場所だけ開く。"],
       "lede": [
-        "UChat AI は macOS、iPhone、iPad のすべてでサンドボックス内にあります。逃げ出せるシェルはなく、ディスクへの常時アクセスもありません——あるのは、あなたが許可したワークスペース、承認したツール、確認したネットワークホストだけです。"
+        "UChat AI は macOS、iPhone、iPad のすべてで 100% サンドボックス内にあります。逃げ出せるシェルも、起動できるプロセスも、任意のファイル読み書きもありません——あるのはあなたが許可したワークスペースだけで、既定は読み取り専用。書き込みとネットワークホストはすべて承認を通ります。"
       ],
       "pillars": [
         {
           "tag": ["アプリサンドボックス"],
           "title": ["どのビルドもサンドボックス内"],
           "body": [
-            "UChat AI は App Sandbox の権限を有効にしてビルドされています。自分のコンテナの中でだけ動作し、ほかのアプリのデータを読んだり、あなたが定めた境界外のファイルを触ったりできません。アプリに解析 SDK はなく、背景への送信もありません。"
+            "すべてのビルドが 100% サンドボックス。macOS、iPhone、iPad で App Sandbox を有効化し、シェルなし、プロセス起動なし、アナリティクス SDK なし、バックグラウンド送信なし。触れられるファイルは、あなたが明示的に許可したワークスペースだけです。"
           ]
         },
         {
@@ -1641,7 +1643,14 @@
         ["取り消しは即時反映"]
       ],
       "note": [
-        "Agent には端末もシェルもなく、プロセスも起動しません。実行経路は Hermes だけ——そして Hermes はサンドボックスの外に出ません。"
+        "Agent には端末もシェルもなく、プロセスも起動しません。実行経路は Hermes だけで、Hermes はサンドボックスの外に出ません——許可したワークスペースの外で読み書きすることはありません。"
+      ]
+    },
+    "models": {
+      "title": ["対応モデル"],
+      "meta": ["28 プロバイダー · swift-ai-sdk の例示モデル ID"],
+      "note": [
+        "swift-ai-sdk の現在のアダプターにおける代表的なモデル ID です。プロバイダーが提供するモデルなら何でも利用できます。ローカルカタログは Ollama、LM Studio、独自エンドポイントから取得します。"
       ]
     }
   }

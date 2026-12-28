@@ -123,8 +123,8 @@
     "uchat": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "UChat AI — нативный AI-агент для macOS, iPhone и iPad | Бесплатно",
-      "description": "UChat AI — бесплатный нативный AI-агент для Mac, iPhone и iPad. Подключите свой ключ и заставьте его работать с файлами, Git, сетью, PDF, изображениями, аудио и памятью — в песочнице, где сначала одобрение. Без shell, без аккаунта, без телеметрии.",
-      "keywords": "UChat AI, нативный AI-агент, AI-приложение для macOS, AI-агент для iOS, клиент OpenAI, клиент Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, локальная LLM, свой API-ключ, AI-агент, агент с рабочей областью, компьютерное зрение на устройстве, расшифровка речи, AI-чат",
+      "description": "UChat AI — бесплатный нативный AI-агент для Mac, iPhone и iPad. Подключите свой ключ и заставьте его работать с файлами, Git, сетью, PDF, изображениями, аудио и памятью — в песочнице, где сначала одобрение. Без shell, без аккаунта, без телеметрии. 28+ провайдеров моделей через swift-ai-sdk.",
+      "keywords": "UChat AI, нативный AI-агент, AI-приложение для macOS, AI-агент для iOS, клиент OpenAI, клиент Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, локальная LLM, свой API-ключ, AI-агент, агент с рабочей областью, компьютерное зрение на устройстве, расшифровка речи, AI-чат, swift-ai-sdk, xAI Grok, Meta Muse, Mistral, Groq, Cohere, Perplexity, Qwen, Kimi, Hugging Face, Alibaba, Moonshot",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -146,7 +146,7 @@
       "twitter:description": "Любая модель. Настоящие инструменты. Один нативный агент. Бесплатно в App Store.",
       "twitter:image": "/assets/uchat-ai.png",
       "twitter:image:alt": "Значок приложения UChat AI",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI — бесплатный нативный AI-агент для Mac, iPhone и iPad. Подключите свой ключ и заставьте его работать с файлами, Git, сетью, PDF, изображениями, аудио и памятью — в песочнице, где сначала одобрение. Без shell, без аккаунта, без телеметрии.\",\"downloadUrl\":\"https://apps.apple.com/ru/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"operatingSystem\":\"macOS 15+, iOS 18+\",\"applicationCategory\":\"UtilitiesApplication\",\"softwareRequirements\":\"Requires macOS 15.0 or later, iOS 18.0 or later.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"description\":\"Free for now. All features unlocked.\"},\"description\":\"UChat AI — бесплатный нативный AI-агент для Mac, iPhone и iPad. Подключите свой ключ и заставьте его работать с файлами, Git, сетью, PDF, изображениями, аудио и памятью — в песочнице, где сначала одобрение. Без shell, без аккаунта, без телеметрии. 28+ провайдеров моделей через swift-ai-sdk.\",\"downloadUrl\":\"https://apps.apple.com/ru/app/uchat-ai/id6503210454\",\"screenshot\":\"/assets/uchat-ai.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}}"
     }
   },
   "index": {
@@ -1326,19 +1326,19 @@
       "getApp": ["Скачать"]
     },
     "hero": {
-      "badge": ["100% нативный AI-агент · Свой API-ключ · Бесплатно"],
+      "badge": ["100% нативный AI-агент · 100% в песочнице · Бесплатно"],
       "logoAlt": ["Значок приложения UChat AI"],
       "title": ["Любая модель. Настоящие инструменты.", "Один нативный агент."],
       "tags": [
         ["Нативное"],
-        ["7 вариантов провайдера"],
+        ["28+ провайдеров моделей"],
         ["Локальные модели"],
-        ["Рассуждения"],
+        ["100% в песочнице"],
         ["Изображения и PDF"],
         ["Агент + рабочая область"]
       ],
       "subtitle": [
-        "UChat AI — нативный AI-агент для Mac, iPhone и iPad. Подключите свой ключ OpenAI, Anthropic, Gemini, DeepSeek или OpenRouter, запустите Ollama на своей машине или укажите любой OpenAI-совместимый эндпоинт — и дайте агенту поработать с файлами, Git, сетью, PDF, изображениями и аудио. Без shell, без аккаунта, без телеметрии."
+        "UChat AI — нативный AI-агент для Mac, iPhone и iPad, построенный на адаптерах swift-ai-sdk для 28+ провайдеров моделей. Подключите свой ключ OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Ollama и других — и дайте агенту работать с файлами, Git, сетью, PDF, изображениями и аудио. Без shell, без аккаунта, без телеметрии."
       ],
       "cta": [
         {
@@ -1351,8 +1351,8 @@
     "trust": {
       "items": [
         {
-          "value": ["7"],
-          "body": ["Облачные, локальные и свои эндпоинты."]
+          "value": ["28+"],
+          "body": ["Провайдеры моделей, адаптированные swift-ai-sdk."]
         },
         {
           "value": ["$0"],
@@ -1360,7 +1360,7 @@
         },
         {
           "value": ["100%"],
-          "body": ["Нативный Swift, без Electron и веб-оберток"]
+          "body": ["Песочница на всех платформах. Без shell. Без выхода."]
         },
         {
           "value": ["1"],
@@ -1384,7 +1384,7 @@
         {
           "title": ["Ваши модели, ваши ключи"],
           "body": [
-            "OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter и Ollama, плюс любой OpenAI-совместимый эндпоинт. Ключи API хранятся в связке ключей и отправляются напрямую провайдеру."
+            "OpenAI, Anthropic, Google Gemini, xAI, Meta, Mistral, DeepSeek, Ollama и ещё 20 — 28+ провайдеров моделей через swift-ai-sdk, плюс любой OpenAI-совместимый эндпоинт. Ключи API хранятся в связке ключей и уходят напрямую провайдеру."
           ]
         },
         {
@@ -1421,24 +1421,24 @@
       ],
       "groups": [
         {
-          "name": ["Облако"],
-          "items": ["OpenAI · Anthropic · Google Gemini · DeepSeek"]
-        },
-        {
-          "name": ["Агрегаторы"],
-          "items": ["OpenRouter"]
-        },
-        {
-          "name": ["Совместимые протоколы"],
+          "name": ["Лаборатории моделей"],
           "items": [
-            "Любой OpenAI-совместимый эндпоинт · Base URL и окно контекста для каждой модели"
+            "OpenAI · Anthropic · Google Gemini · xAI · Meta · Mistral · Cohere · Perplexity · DeepSeek · Moonshot · Alibaba · Sarvam"
           ]
         },
         {
-          "name": ["Локальные и self-hosted"],
+          "name": ["Облако и инференс"],
           "items": [
-            "Ollama (локально, в LAN или удалённо) · LM Studio, vLLM, сервер llama.cpp через OpenAI-совместимый эндпоинт"
+            "Azure OpenAI · Google Vertex · Amazon Bedrock · Groq · Together AI · Fireworks · Cerebras · DeepInfra · Baseten · Hugging Face"
           ]
+        },
+        {
+          "name": ["Роутеры и шлюзы"],
+          "items": ["OpenRouter · Vercel · AI Gateway"]
+        },
+        {
+          "name": ["Локально и на устройстве"],
+          "items": ["Ollama · LM Studio · Apple Foundation Models"]
         }
       ],
       "native": {
@@ -1447,7 +1447,7 @@
         ],
         "title": ["У каждого провайдера свой адаптер"],
         "body": [
-          "Anthropic использует Messages API, Google — Gemini API, у Ollama свой клиент, а OpenAI, DeepSeek и OpenRouter хранят отдельные учётные данные и ID моделей. Каждая модель может переопределять Base URL и окно контекста; ключи API остаются в связке ключей и уходят напрямую провайдеру. Прокси FoxTerm между ними нет."
+          "swift-ai-sdk поставляет нативный адаптер для каждого из 28+ провайдеров — Anthropic Messages, Google Gemini, xAI Responses, Bedrock Converse, Ollama, LM Studio, Together, OpenRouter, Alibaba, Hugging Face и других. Каждая модель может переопределять Base URL и окно контекста; ключи остаются в связке ключей и уходят напрямую провайдеру. Прокси FoxTerm между ними нет."
         ]
       }
     },
@@ -1493,7 +1493,7 @@
         {
           "q": ["Какие провайдеры поддерживаются?"],
           "a": [
-            "Встроены OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter и Ollama, а также любой OpenAI-совместимый эндпоинт, например LM Studio, vLLM или сервер llama.cpp. Используйте свой ключ API; Ollama ключ не нужен."
+            "28+ провайдеров через swift-ai-sdk — OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Cohere, Perplexity, Azure, Bedrock, Vertex, Together, Fireworks, Cerebras, OpenRouter, Ollama, LM Studio, Qwen, Kimi и Hugging Face — плюс любой OpenAI-совместимый эндпоинт. Используйте свой ключ; локальным Ollama и LM Studio ключ не нужен."
           ]
         },
         {
@@ -1622,17 +1622,17 @@
       ]
     },
     "security": {
-      "badge": ["ПЕСОЧНИЦА И ПРИВАТНОСТЬ"],
+      "badge": ["100% ПЕСОЧНИЦА · БЕЗ ВЫХОДА"],
       "title": ["Заперто в песочнице,", "открыто лишь там, где вы разрешили."],
       "lede": [
-        "UChat AI работает в песочнице на macOS, iPhone и iPad. Нет shell, от которого можно сбежать, и нет постоянного доступа к диску — только рабочие области, которые вы дадите, инструменты, которые одобрите, и сетевые хосты, которые подтвердите."
+        "UChat AI на 100% работает в песочнице на macOS, iPhone и iPad. Нет shell, из которого можно сбежать, нет запуска процессов и нет произвольного чтения или записи файлов — только рабочая область, которую вы разрешили, по умолчанию только чтение, а каждая запись и сетевой хост требуют одобрения."
       ],
       "pillars": [
         {
           "tag": ["App Sandbox"],
           "title": ["Каждая сборка — в песочнице"],
           "body": [
-            "UChat AI создан с правом App Sandbox. Он работает в собственном контейнере и не может читать данные других приложений или касаться файлов за пределами заданных вами границ. В приложении нет аналитического SDK и отправки данных в фоне."
+            "На 100% в песочнице в каждой сборке. App Sandbox на macOS, iPhone и iPad; без shell, без запуска процессов, без SDK аналитики и без фоновых отчётов. Доступны только файлы в той рабочей области, которую вы явно разрешили."
           ]
         },
         {
@@ -1671,7 +1671,14 @@
         ["Отзыв действует сразу"]
       ],
       "note": [
-        "У агента нет терминала, shell и запуска процессов. Его единственный путь исполнения — Hermes, и Hermes никогда не покидает песочницу."
+        "У агента нет терминала, shell и запуска процессов. Его единственный путь исполнения — Hermes, и Hermes никогда не покидает песочницу — никакого чтения или записи вне разрешённой рабочей области."
+      ]
+    },
+    "models": {
+      "title": ["ПОДДЕРЖИВАЕМЫЕ МОДЕЛИ"],
+      "meta": ["28 провайдеров · примеры ID из swift-ai-sdk"],
+      "note": [
+        "Примеры ID из текущих адаптеров swift-ai-sdk. Работает любая модель, которую предоставляет ваш провайдер; локальные каталоги берутся из Ollama, LM Studio и ваших собственных эндпоинтов."
       ]
     }
   }
