@@ -9,7 +9,7 @@
       "productsLabel": ["Produits"],
       "foxterm": ["FoxTerm"],
       "uchatAI": ["UChat AI"],
-      "advisory": ["Advisory"]
+      "advisory": ["Conseil"]
     }
   },
   "_seo": {
@@ -431,6 +431,34 @@
         ],
         "button": ["Télécharger gratuitement"]
       }
+    },
+    "whyFree": {
+      "badge": ["Pourquoi gratuit"],
+      "title": ["Gratuit, pour une raison.", "Pas un essai."],
+      "lede": [
+        "FoxTerm est financé par notre activité de conseil en ingénierie, pas par des abonnements, de la publicité ou vos données. C'est ce qui nous permet de livrer une application complète et sans restriction."
+      ],
+      "reasons": [
+        {
+          "title": ["Le conseil finance le développement"],
+          "body": [
+            "Nos revenus viennent du conseil en ingénierie Apple natif, pas de l'application. Aucune pression pour ajouter des paywalls, des limites de nœuds ou des codes d'activation."
+          ]
+        },
+        {
+          "title": ["Sans publicité. Sans suivi."],
+          "body": [
+            "Pas de SDK publicitaire, pas d'analyse, pas de compte. Les clés et les sessions restent sur vos appareils : gratuit ne veut pas dire payer de sa vie privée."
+          ]
+        },
+        {
+          "title": ["Une édition, toutes les fonctionnalités"],
+          "body": [
+            "Pas d'offre Pro, pas de bouton de mise à niveau, pas de fonctions verrouillées. SSH, SFTP, VNC, télémétrie en direct et conteneurs sont inclus pour tous."
+          ]
+        }
+      ],
+      "cta": ["Découvrir le conseil"]
     },
     "faq": {
       "badge": ["Questions fréquentes"],

@@ -1521,6 +1521,76 @@
 
       </section>
 
+      <!-- Why Free -->
+      <section
+        id="why-free"
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-20 border-t border-zinc-900 relative"
+      >
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+          <div
+            class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-fox-500/10 border border-fox-500/20 text-fox-500 text-xs font-mono font-medium mb-4"
+          >
+            <%= t["whyFree.badge.0"] %>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
+            <%= t["whyFree.title.0"] %>
+            <span class="orange-gradient-text"><%= t["whyFree.title.1"] %></span>
+          </h2>
+          <p class="text-zinc-400 text-sm sm:text-base">
+            <%= t["whyFree.lede.0"] %>
+          </p>
+        </div>
+
+        <div class="grid gap-4 sm:gap-6 md:grid-cols-3">
+          <% for (let i = 0; i < 3; i++) { %>
+          <div
+            class="relative rounded-2xl bg-zinc-900/40 border border-zinc-800/80 p-6 sm:p-7 hover:border-fox-500/40 transition-colors"
+          >
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-mono text-[11px] text-zinc-600">0<%= i + 1 %></span>
+              <span
+                class="h-1.5 w-1.5 rounded-full bg-fox-500 shadow-[0_0_10px_rgba(255,104,0,0.7)]"
+              ></span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-white mb-2.5">
+              <%= t["whyFree.reasons." + i + ".title.0"] %>
+            </h3>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+              <%= t["whyFree.reasons." + i + ".body.0"] %>
+            </p>
+          </div>
+          <% } %>
+        </div>
+
+        <div
+          class="mt-8 sm:mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-5"
+        >
+          <a
+            href="https://advisory.foxterm.app/"
+            class="inline-flex items-center gap-2 rounded-xl bg-fox-500/10 hover:bg-fox-500/20 border border-fox-500/30 hover:border-fox-500/60 px-5 py-2.5 text-xs sm:text-sm font-semibold text-fox-400 hover:text-fox-500 transition-all"
+          >
+            <span><%= t["whyFree.cta.0"] %></span>
+            <svg
+              class="w-3.5 h-3.5"
+              viewBox="0 0 12 12"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <span class="font-mono text-[10px] sm:text-[11px] text-zinc-500"
+            >advisory.foxterm.app</span
+          >
+        </div>
+      </section>
+
       <!-- FAQ Section -->
       <section
         id="faq"

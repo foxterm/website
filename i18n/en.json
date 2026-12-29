@@ -458,6 +458,34 @@
         "button": ["Download Free"]
       }
     },
+    "whyFree": {
+      "badge": ["Why Free"],
+      "title": ["Free for a reason.", "Not a trial."],
+      "lede": [
+        "FoxTerm is funded by our engineering advisory work — not by subscriptions, ads, or your data. That is what lets us ship one complete, unrestricted app."
+      ],
+      "reasons": [
+        {
+          "title": ["Advisory funds development"],
+          "body": [
+            "Our revenue comes from native Apple engineering advisory, not from the app. There is no pressure to add paywalls, node limits, or activation codes."
+          ]
+        },
+        {
+          "title": ["No ads. No tracking."],
+          "body": [
+            "No ad SDK, no analytics, and no account. Keys and sessions stay on your devices, so a free app does not cost you your privacy."
+          ]
+        },
+        {
+          "title": ["One edition, every feature"],
+          "body": [
+            "No Pro tier, no upgrade button, no feature gates. SSH, SFTP, VNC, live telemetry, and containers are included for everyone."
+          ]
+        }
+      ],
+      "cta": ["Explore engineering advisory"]
+    },
     "faq": {
       "badge": ["Frequently Asked Questions"],
       "title": ["Everything You Need to Know About", "FoxTerm"],
