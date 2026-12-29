@@ -33,10 +33,10 @@
     <% if (navCfg.links && navCfg.links.length) { %>
     <!-- Clean Navigation Links -->
     <div
-      class="hidden md:flex items-center space-x-8 text-xs font-medium tracking-wide text-zinc-400"
+      class="hidden lg:flex items-center space-x-4 xl:space-x-7 text-xs font-medium tracking-wide text-zinc-400"
     >
       <% for (const [i, l] of navCfg.links.entries()) { %>
-      <a href="<%= l.href %>" class="hover:text-white transition-colors"
+      <a href="<%= l.href %>" class="whitespace-nowrap hover:text-white transition-colors"
         ><%= t["nav.links." + i + ".0"] %></a
       >
       <% } %>
