@@ -196,6 +196,36 @@ if (!zh.includes("橙狐")) issues.push("[品牌] zh-hans 未包含“橙狐终�
 const en = fs.readFileSync(outPath("en", "index"), "utf8");
 if (en.includes("橙狐")) issues.push("[品牌] 英文版意外包含“橙狐终端”");
 
+// 7) SEO：首页 JSON-LD 可解析，且包含非空 FAQPage
+for (const [code] of LANGS) {
+  const raw = fs.readFileSync(outPath(code, "index"), "utf8");
+  const m = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(
+    raw,
+  );
+  if (!m) {
+    issues.push(`[SEO] ${code}/index 缺少 JSON-LD`);
+    continue;
+  }
+  try {
+    const ld = JSON.parse(m[1]);
+    const nodes = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
+    const faq = nodes.find((n) => n && n["@type"] === "FAQPage");
+    if (!faq || !Array.isArray(faq.mainEntity) || !faq.mainEntity.length)
+      issues.push(`[SEO] ${code}/index FAQPage 无问答条目`);
+    else {
+      const expected = Object.keys(flatten(packs[code].index.faq.items)).filter(
+        (k) => k.endsWith(".q.0"),
+      ).length;
+      if (faq.mainEntity.length !== expected)
+        issues.push(
+          `[SEO] ${code}/index FAQPage ${faq.mainEntity.length} 条，语言包有 ${expected} 条`,
+        );
+    }
+  } catch (e) {
+    issues.push(`[SEO] ${code}/index JSON-LD 无法解析：${e.message}`);
+  }
+}
+
 if (issues.length) {
   console.log(`check 未通过：${issues.length} 处差异`);
   issues.forEach((i) => console.log("  " + i));

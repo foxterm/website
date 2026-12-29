@@ -510,9 +510,15 @@
           "answer": [
             "macOS에서는 Mac App Store에서 FoxTerm을 설치하세요. iPhone 및 iPad 앱도 App Store에서 무료입니다. 모든 기능과 무제한 노드가 포함되며 구독, 활성화 코드, 노드 제한이 없습니다."
           ]
+        },
+        {
+          "q": [" FoxTerm은 왜 무료인가요?"],
+          "answer": [
+            "FoxTerm은 구독, 광고, 사용자 데이터가 아닌 엔지니어링 자문 사업으로 개발됩니다. 수익은 네이티브 Apple 엔지니어링 자문에서 나오므로 유료 장벽, 노드 제한, 활성화 코드를 추가할 이유가 없습니다. 모든 기능이 macOS, iPhone, iPad에서 무료입니다."
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
     },
     "download": {
       "title": ["FoxTerm을 다운로드하고 몇 초 만에 연결하세요"],

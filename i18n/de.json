@@ -532,9 +532,15 @@
           "answer": [
             "Installieren Sie FoxTerm auf macOS aus dem Mac App Store. Die iPhone- und iPad-App ist ebenfalls kostenlos im App Store. Alle Funktionen und unbegrenzte Knoten sind enthalten, ohne Abo, Aktivierungscode oder Knotenlimit."
           ]
+        },
+        {
+          "q": [" Warum ist FoxTerm kostenlos?"],
+          "answer": [
+            "FoxTerm wird durch unsere Engineering-Beratung finanziert – nicht durch Abos, Werbung oder deine Daten. Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, daher gibt es keinen Druck, Paywalls, Knotenlimits oder Aktivierungscodes einzubauen. Alle Funktionen sind auf macOS, iPhone und iPad kostenlos."
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
     },
     "download": {
       "title": ["FoxTerm laden und in Sekunden verbinden"],

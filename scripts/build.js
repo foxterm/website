@@ -59,6 +59,59 @@ function flatten(obj, prefix = "", out = {}) {
   return out;
 }
 
+// templates/index.ejs 中多段 FAQ 答案的片段拼接顺序（FAQ 序号 → 片段顺序）。
+// 模板用加粗等内联标签穿插片段；这里按同样顺序还原纯文本。
+const FAQ_ANSWER_ORDER = {
+  0: [0, 6, 1, 7, 2, 8, 3, 9, 4, 10, 5],
+  2: [0, 3, 1, 4, 2],
+  3: [0, 2, 1],
+};
+
+function faqAnswerText(t, i) {
+  const order = FAQ_ANSWER_ORDER[i];
+  // 未登记顺序的多段答案无法可靠还原，跳过而不是输出错乱文本
+  if (!order && t[`faq.items.${i}.answer.1`] !== undefined) return "";
+  const parts = [];
+  if (order) {
+    for (const n of order) {
+      const v = t[`faq.items.${i}.answer.${n}`];
+      if (v === undefined) return "";
+      parts.push(String(v));
+    }
+  } else {
+    for (let n = 0; ; n++) {
+      const v = t[`faq.items.${i}.answer.${n}`];
+      if (v === undefined) break;
+      parts.push(String(v));
+    }
+  }
+  let text = "";
+  for (const part of parts) {
+    if (!text) text = part;
+    else if (/\s$/.test(text) || /^[\s.,;:!?，。、；：！？)\]】}"']/.test(part))
+      text += part;
+    else text += " " + part;
+  }
+  return text.trim();
+}
+
+// 首页 FAQ → FAQPage 结构化数据
+function faqSchemaItems(t) {
+  const out = [];
+  for (let i = 0; ; i++) {
+    if (t[`faq.items.${i}.q.0`] === undefined) break;
+    const question = String(t[`faq.items.${i}.q.0`]).trim();
+    const text = faqAnswerText(t, i);
+    if (!question || !text) continue;
+    out.push({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text },
+    });
+  }
+  return out;
+}
+
 // URL 路径：语言目录 + 页面路径，杜绝 "//" 双斜杠
 function urlPath(langDir, pageRel) {
   const base = langDir === "/" ? "" : langDir.replace(/\/+$/, "");
@@ -126,6 +179,35 @@ function renderPage(langCode, pageName) {
     href: localizeHref(p.href),
   }));
 
+  // 首页 JSON-LD 补充 FAQPage（语言包里的 jsonld 保持静态，构建时注入 FAQ）
+  const seo = { ...(pack._seo[pageName] || {}) };
+  if (pageName === "index" && seo.jsonld) {
+    try {
+      const ld = JSON.parse(seo.jsonld);
+      const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
+      if (!graph.some((n) => n && n["@type"] === "FAQPage")) {
+        const faq = faqSchemaItems(t);
+        if (faq.length) {
+          graph.push({
+            "@type": "FAQPage",
+            "@id": `${canonicalUrl}#faq`,
+            url: canonicalUrl,
+            inLanguage: lang.htmlLang,
+            mainEntity: faq,
+          });
+          seo.jsonld = JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": graph,
+          });
+        }
+      }
+    } catch (e) {
+      console.warn(
+        `  [seo] ${langCode}/${pageName} JSON-LD 解析失败: ${e.message}`,
+      );
+    }
+  }
+
   const locals = {
     t,
     lang: { ...lang, code: langCode },
@@ -135,7 +217,7 @@ function renderPage(langCode, pageName) {
     urlPath,
     canonicalUrl,
     ogLocales,
-    seo: pack._seo[pageName] || {},
+    seo,
     meta: CFG.meta,
     navCfg,
     footerLinks,

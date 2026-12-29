@@ -9,7 +9,7 @@
 > - Privacy: strict zero-telemetry policy — no analytics, no activity tracking, no connection logs, no traffic proxying
 > - Security: credentials and SSH private keys hardware-isolated in Apple Secure Enclave & Keychain; config sync only via the user's encrypted private iCloud container
 > - Protocols: SSH, SFTP, VNC, Docker API, Podman API (over SSH)
-> - Licensing: Completely free — every feature and unlimited nodes on macOS, iPhone and iPad; no subscription, activation code, or in-app purchase
+> - Licensing: Completely free — every feature and unlimited nodes on macOS, iPhone and iPad; no subscription, activation code, or in-app purchase; funded by the team's engineering advisory work, not by ads, subscriptions, or user data
 > - Localization: 10 languages served from localized URL paths (e.g. /zh-hans/, /de/, /ja/)
 > - Related hubs: blog.foxterm.app (development blog), security.foxterm.app (advisories), advisory.foxterm.app (engineering advisory), github.com/foxterm (open source)
 
@@ -47,11 +47,13 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 ## Pricing & Licensing
 
 - **Completely free:** every feature and unlimited nodes on macOS, iPhone and iPad. No subscriptions, in-app purchases, activation codes, or paid tiers.
+- **Why free:** Development is funded by the team's engineering advisory work (https://advisory.foxterm.app/), not by subscriptions, ads, or user data.
 - **Distribution:** Available exclusively on the App Store for macOS, iPhone and iPad.
 
 ## Frequently Asked Questions
 
 - **Is FoxTerm really completely free?** Yes — every feature and unlimited nodes are free on macOS, iPhone and iPad. There are no subscriptions, in-app purchases, activation codes, or node limits.
+- **Why is FoxTerm free?** It is funded by the team's engineering advisory work, not by subscriptions, ads, or user data, so there is no paywall, node limit, or activation code.
 - **Does FoxTerm collect data or route traffic?** No — strict zero-telemetry, direct device-to-server connections, no proxying, no analytics, no logs.
 - **How are server keys secured?** Credentials and SSH private keys are encrypted on-device and isolated in Apple Keychain and Secure Enclave.
 - **Why is it faster than Electron-based terminals?** Built from scratch with native Swift, Metal hardware acceleration, and C-native libraries — near-instant startup and ultra-low resource usage.

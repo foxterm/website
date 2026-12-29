@@ -492,9 +492,15 @@
           "answer": [
             "在 macOS 上可從 Mac App Store 安裝 FoxTerm。iPhone 與 iPad 版同樣在 App Store 免費提供，包含全部功能且節點數量無限制，無訂閱、無啟用碼、無節點限制。"
           ]
+        },
+        {
+          "q": [" FoxTerm 為什麼免費？"],
+          "answer": [
+            "FoxTerm 由我們的工程顧問業務資助，不靠訂閱、廣告或你的資料。我們的收入來自原生 Apple 工程顧問，因此沒有動力增加付費牆、節點限制或啟用碼。所有功能在 macOS、iPhone 和 iPad 上都免費提供。"
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
     },
     "download": {
       "title": ["下載 FoxTerm"],

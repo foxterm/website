@@ -531,9 +531,15 @@
           "answer": [
             "Instala FoxTerm en macOS desde la Mac App Store. La app para iPhone y iPad también es gratis en la App Store. Se incluyen todas las funciones y nodos ilimitados, sin suscripción, código de activación ni límite de nodos."
           ]
+        },
+        {
+          "q": [" ¿Por qué FoxTerm es gratis?"],
+          "answer": [
+            "FoxTerm se financia con nuestro trabajo de asesoría de ingeniería, no con suscripciones, anuncios ni tus datos. Ingresamos con asesoría de ingeniería para Apple nativo, así que no hay presión para añadir muros de pago, límites de nodos ni códigos de activación. Todas las funciones son gratis en macOS, iPhone y iPad."
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
     },
     "download": {
       "title": ["Descarga FoxTerm y Conéctate en Segundos"],
