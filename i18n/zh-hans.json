@@ -8,7 +8,8 @@
     "brand": {
       "productsLabel": ["产品"],
       "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"]
+      "uchatAI": ["UChat AI"],
+      "advisory": ["Advisory"]
     }
   },
   "_seo": {
@@ -532,6 +533,13 @@
           "alt": "SAST Passed"
         }
       ]
+    },
+    "advisory": {
+      "title": ["FoxTerm 背后的工程能力。", "现在为你所用。"],
+      "body": [
+        "从 App 沙盒架构、端侧 AI 到 Swift/C++ 性能优化，FoxTerm 与 UChat AI 背后的团队帮助你的团队更有把握地交付原生 Apple 系统。"
+      ],
+      "cta": ["了解工程顾问服务"]
     }
   },
   "about": {

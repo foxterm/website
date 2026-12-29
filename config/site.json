@@ -221,6 +221,11 @@
       "href": "https://uchat.cn/",
       "logo": "/assets/uchat-ai.png",
       "key": "brand.uchatAI.0"
+    },
+    {
+      "href": "https://advisory.foxterm.app/",
+      "logo": "/assets/advisory.svg",
+      "key": "brand.advisory.0"
     }
   ],
   "footer": {

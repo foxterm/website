@@ -8,7 +8,8 @@
     "brand": {
       "productsLabel": ["Продукты"],
       "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"]
+      "uchatAI": ["UChat AI"],
+      "advisory": ["Advisory"]
     }
   },
   "_seo": {
@@ -584,6 +585,13 @@
           "alt": "SAST Passed"
         }
       ]
+    },
+    "advisory": {
+      "title": ["Инженерия, стоящая за FoxTerm.", "Теперь для вашей команды."],
+      "body": [
+        "От архитектуры App Sandbox до локального ИИ и производительности Swift/C++: команда, создавшая FoxTerm и UChat AI, помогает вашей команде уверенно выпускать нативные системы для Apple."
+      ],
+      "cta": ["Открыть консалтинг"]
     }
   },
   "about": {

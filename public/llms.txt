@@ -11,7 +11,7 @@
 > - Protocols: SSH, SFTP, VNC, Docker API, Podman API (over SSH)
 > - Licensing: Completely free — every feature and unlimited nodes on macOS, iPhone and iPad; no subscription, activation code, or in-app purchase
 > - Localization: 10 languages served from localized URL paths (e.g. /zh-hans/, /de/, /ja/)
-> - Related hubs: blog.foxterm.app (development blog), security.foxterm.app (advisories), github.com/foxterm (open source)
+> - Related hubs: blog.foxterm.app (development blog), security.foxterm.app (advisories), advisory.foxterm.app (engineering advisory), github.com/foxterm (open source)
 
 ## Products
 
@@ -75,4 +75,5 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 - [UChat AI](https://uchat.cn/) — 100% native AI agent for macOS 15+ and iOS 18+ with native adapters for 28+ model providers, a 100% sandboxed workspace and Git agent, on-device Vision and Speech, long-term memory, and a read-only-by-default workspace; free for now.
 - [Tech Blog](https://blog.foxterm.app/) — development updates and system administration articles.
 - [Security Portal](https://security.foxterm.app/) — advisory releases and vulnerability disclosures.
+- [Engineering Advisory](https://advisory.foxterm.app/) — architecture, security and native Apple engineering advisory from the team behind FoxTerm and UChat AI.
 - [GitHub](https://github.com/foxterm) — open-source hub and issue tracking.

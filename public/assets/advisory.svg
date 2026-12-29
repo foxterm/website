@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <radialGradient id="advisory-bg" cx="30%" cy="18%" r="95%">
+      <stop offset="0" stop-color="#16242B"/>
+      <stop offset="0.55" stop-color="#0B1014"/>
+      <stop offset="1" stop-color="#07090B"/>
+    </radialGradient>
+    <linearGradient id="advisory-mark" x1="26" y1="24" x2="72" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D6FFFA"/>
+      <stop offset="0.48" stop-color="#9BEDE4"/>
+      <stop offset="1" stop-color="#4FC7BE"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#advisory-bg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <path d="M25 68 48 24l23 44H25Z" stroke="url(#advisory-mark)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M48 24v44h23L48 24Z" fill="#9BEDE4" fill-opacity=".2"/>
+  <path d="M37.5 55h21" stroke="url(#advisory-mark)" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="48" cy="24" r="3.2" fill="#C5FAF4"/>
+</svg>

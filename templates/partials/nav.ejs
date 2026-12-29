@@ -33,13 +33,41 @@
     <% if (navCfg.links && navCfg.links.length) { %>
     <!-- Clean Navigation Links -->
     <div
-      class="hidden lg:flex items-center space-x-4 xl:space-x-7 text-xs font-medium tracking-wide text-zinc-400"
+      class="hidden lg:flex items-center space-x-4 xl:space-x-5 text-xs font-medium tracking-wide text-zinc-400"
     >
       <% for (const [i, l] of navCfg.links.entries()) { %>
       <a href="<%= l.href %>" class="whitespace-nowrap hover:text-white transition-colors"
         ><%= t["nav.links." + i + ".0"] %></a
       >
       <% } %>
+      <a
+        href="https://advisory.foxterm.app/"
+        class="advisory-nav-chip"
+      >
+        <img
+          src="/assets/advisory.svg"
+          alt=""
+          width="16"
+          height="16"
+          class="advisory-nav-chip-icon"
+        />
+        <span><%= t["brand.advisory.0"] %></span>
+        <svg
+          class="advisory-nav-chip-arrow"
+          viewBox="0 0 12 12"
+          fill="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5"
+            stroke="currentColor"
+            stroke-width="1.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </a>
     </div>
     <% } %>
 

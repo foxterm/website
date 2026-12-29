@@ -8,7 +8,8 @@
     "brand": {
       "productsLabel": ["製品"],
       "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"]
+      "uchatAI": ["UChat AI"],
+      "advisory": ["Advisory"]
     }
   },
   "_seo": {
@@ -571,6 +572,13 @@
           "alt": "SAST Passed"
         }
       ]
+    },
+    "advisory": {
+      "title": ["FoxTerm を支えるエンジニアリング。", "あなたのチームに。"],
+      "body": [
+        "App Sandbox の設計からオンデバイス AI、Swift/C++ のパフォーマンスまで。FoxTerm と UChat AI を手がけるチームが、ネイティブ Apple システムの開発を確実に前進させます。"
+      ],
+      "cta": ["アドバイザリーを見る"]
     }
   },
   "about": {

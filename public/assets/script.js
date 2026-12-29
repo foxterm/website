@@ -405,3 +405,38 @@
     img.src = imgRoot + src;
   });
 })();
+
+/* ===== Engineering Advisory card: pointer-tracked spotlight ===== */
+(function () {
+  var cards = document.querySelectorAll("[data-advisory-card]");
+  if (!cards.length) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  cards.forEach(function (card) {
+    var frame = 0;
+    var nextX = "72%";
+    var nextY = "18%";
+
+    card.addEventListener("pointermove", function (event) {
+      var rect = card.getBoundingClientRect();
+      nextX = (((event.clientX - rect.left) / rect.width) * 100).toFixed(1) + "%";
+      nextY = (((event.clientY - rect.top) / rect.height) * 100).toFixed(1) + "%";
+      if (frame) return;
+      frame = window.requestAnimationFrame(function () {
+        frame = 0;
+        card.style.setProperty("--advisory-x", nextX);
+        card.style.setProperty("--advisory-y", nextY);
+      });
+    });
+
+    card.addEventListener("pointerleave", function () {
+      if (frame) {
+        window.cancelAnimationFrame(frame);
+        frame = 0;
+      }
+      card.style.removeProperty("--advisory-x");
+      card.style.removeProperty("--advisory-y");
+    });
+  });
+})();

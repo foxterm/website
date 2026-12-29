@@ -8,7 +8,8 @@
     "brand": {
       "productsLabel": ["Produtos"],
       "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"]
+      "uchatAI": ["UChat AI"],
+      "advisory": ["Advisory"]
     }
   },
   "_seo": {
@@ -569,6 +570,13 @@
           "alt": "SAST Passed"
         }
       ]
+    },
+    "advisory": {
+      "title": ["A engenharia por trás do FoxTerm.", "Agora do seu lado."],
+      "body": [
+        "Da arquitetura App Sandbox à IA no dispositivo e ao desempenho com Swift/C++, a equipe por trás do FoxTerm e do UChat AI ajuda sua equipe a entregar sistemas Apple nativos com confiança."
+      ],
+      "cta": ["Conhecer a consultoria"]
     }
   },
   "about": {
