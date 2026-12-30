@@ -434,7 +434,7 @@
     },
     "whyFree": {
       "badge": ["Pourquoi gratuit"],
-      "title": ["Gratuit, pour une raison.", "Pas un essai."],
+      "title": ["Gratuit par choix.", "Sans contrepartie."],
       "lede": [
         "FoxTerm est financé par notre activité de conseil en ingénierie, pas par des abonnements, de la publicité ou vos données. C'est ce qui nous permet de livrer une application complète et sans restriction."
       ],
