@@ -360,7 +360,8 @@
           "title": ["Local GGUF Models"],
           "body": [
             "Import local GGUF models from your Mac or an external drive and keep one active. Inspect architecture, maximum context length, and quantization before you use it. Model files stay in place, access is rechecked before every load, and idle models unload automatically."
-          ]
+          ],
+          "link": ["Recommended models"]
         },
         {
           "badge": ["AI"],
@@ -377,6 +378,48 @@
           ]
         }
       ]
+    },
+    "ggufGuide": {
+      "badge": ["MODEL GUIDE"],
+      "title": ["Recommended Models", "for SSH Completion"],
+      "lede": [
+        "Optimized for millisecond inline command suggestions via llama.cpp & Metal. Pick a Q4_K_M build matched to your device memory:"
+      ],
+      "labels": {
+        "size": ["Size"],
+        "quant": ["Quant"],
+        "devices": ["Best for"]
+      },
+      "models": [
+        {
+          "tier": ["Tier 01 · Lightweight"],
+          "devices": ["iPhone / iPad (6GB–8GB RAM) & Mac (8GB RAM)"],
+          "feature": [
+            "Ultra-fast inline completion with zero iOS memory pressure."
+          ]
+        },
+        {
+          "tier": ["Tier 02 · Balanced"],
+          "devices": ["Mac (16GB RAM) & iPad (12GB–16GB RAM)"],
+          "feature": [
+            "Best balance of speed and accuracy for Docker, regex, and complex flags."
+          ]
+        },
+        {
+          "tier": ["Tier 03 · Power"],
+          "devices": ["Mac (24GB+ RAM)"],
+          "feature": [
+            "Maximum accuracy for intricate shell scripts and edge-case CLI tools."
+          ]
+        }
+      ],
+      "download": ["Download on Hugging Face"],
+      "warning": {
+        "title": ["Avoid oversized and thinking models"],
+        "body": [
+          "Download only the single -q4_k_m.gguf file. Skip 8B+ general-purpose models, Q8/FP16 files, and thinking or reasoning models — they load slower and leave less memory for your terminal."
+        ]
+      }
     },
     "useCases": {
       "badge": ["Built for the Way You Work"],
@@ -625,6 +668,14 @@
           "q": ["How large a GGUF model can my Mac, iPhone or iPad run?"],
           "answer": [
             "It depends on device memory. The model file, its KV cache, and Metal and system reservations all need to fit at once, so a longer context leaves less room for the weights. As a rough guide at 4K–8K context: a Mac with 8 GB runs about a 3 GB GGUF, 16 GB about 10 GB, 24 GB about 15 GB, 32 GB about 21 GB, 48 GB about 32 GB, 64 GB about 44 GB, 96 GB about 68 GB, 128 GB about 90 GB and 192 GB about 135 GB. iPhone and iPad need more headroom for the system: roughly 2 GB on 6 GB, 3 GB on 8 GB, 6 GB on 12 GB and 8 GB on 16 GB. FoxTerm loads one model at a time and automatically clamps the context to 512–2048 tokens based on the model's training context, so its KV-cache overhead is lower than in the 4K–8K estimates above — those numbers are conservative. These are estimates, not hard limits: an oversized model may load slowly, fail to load, or be terminated by the system. Quantization matters too — a Q4 build is roughly half the size of a Q8 build of the same model."
+          ]
+        },
+        {
+          "q": [
+            "Which GGUF model should I download for SSH command suggestions?"
+          ],
+          "answer": [
+            "For inline shell completion, small code-instruct models outperform large general models in both latency and accuracy. We recommend the Qwen2.5-Coder-Instruct series in Q4_K_M quantization: use 1.5B (~1.12 GB) for iPhone, iPad, and 8GB Macs; 3B (~2.0 GB) for 16GB Macs; and 7B (~4.7 GB) for Macs with 24GB+ RAM. Avoid heavy reasoning (\"Thinking\") models, as they add unnecessary latency to short command completions."
           ]
         }
       ]

@@ -323,7 +323,8 @@
           "title": ["Modelos GGUF locales"],
           "body": [
             "Importa modelos GGUF locales desde tu Mac o un disco externo y mantén solo uno activo. Consulta la arquitectura, la longitud máxima de contexto y la cuantización antes de usarlo. Los archivos del modelo permanecen en su ubicación, el acceso se vuelve a comprobar antes de cada carga y los modelos inactivos se descargan automáticamente."
-          ]
+          ],
+          "link": ["Modelos recomendados"]
         },
         {
           "badge": ["AI"],
@@ -340,6 +341,48 @@
           ]
         }
       ]
+    },
+    "ggufGuide": {
+      "badge": ["GUÍA DE MODELOS"],
+      "title": ["Modelos recomendados", "para completar comandos SSH"],
+      "lede": [
+        "Optimizado para sugerencias de comandos en línea en milisegundos mediante llama.cpp y Metal. Elige una versión Q4_K_M según la memoria de tu dispositivo:"
+      ],
+      "labels": {
+        "size": ["Tamaño"],
+        "quant": ["Cuantización"],
+        "devices": ["Ideal para"]
+      },
+      "models": [
+        {
+          "tier": ["Nivel 01 · Ligero"],
+          "devices": ["iPhone / iPad (6–8 GB de RAM) y Mac (8 GB de RAM)"],
+          "feature": [
+            "Autocompletado ultrarrápido sin presión de memoria en iOS."
+          ]
+        },
+        {
+          "tier": ["Nivel 02 · Equilibrado"],
+          "devices": ["Mac (16 GB de RAM) e iPad (12–16 GB de RAM)"],
+          "feature": [
+            "El equilibrio perfecto entre velocidad y precisión para Docker, expresiones regulares y flags complejos."
+          ]
+        },
+        {
+          "tier": ["Nivel 03 · Máximo rendimiento"],
+          "devices": ["Mac (24 GB de RAM o más)"],
+          "feature": [
+            "Máxima precisión para scripts de shell complejos y herramientas CLI poco comunes."
+          ]
+        }
+      ],
+      "download": ["Descargar en Hugging Face"],
+      "warning": {
+        "title": ["Evita los modelos demasiado grandes o con razonamiento"],
+        "body": [
+          "Descarga solo el archivo que termina en -q4_k_m.gguf. Evita los modelos generales de 8B o más, los archivos Q8/FP16 y los modelos con razonamiento (Thinking): tardan más en cargar y dejan menos memoria para tu terminal."
+        ]
+      }
     },
     "useCases": {
       "badge": ["Diseñado para tu Forma de Trabajar"],
@@ -596,6 +639,14 @@
           ],
           "answer": [
             "Depende de la memoria del dispositivo. El archivo del modelo, su caché KV y las reservas de Metal y del sistema deben caber a la vez, así que un contexto más largo deja menos espacio para los pesos. Como referencia aproximada con 4K–8K de contexto: un Mac de 8 GB ejecuta unos 3 GB de GGUF, 16 GB unos 10 GB, 24 GB unos 15 GB, 32 GB unos 21 GB, 48 GB unos 32 GB, 64 GB unos 44 GB, 96 GB unos 68 GB, 128 GB unos 90 GB y 192 GB unos 135 GB. iPhone e iPad necesitan más margen para el sistema: unos 2 GB con 6 GB, 3 GB con 8 GB, 6 GB con 12 GB y 8 GB con 16 GB. FoxTerm mantiene un solo modelo activo y limita automáticamente el contexto entre 512 y 2048 tokens según el contexto de entrenamiento del modelo, así que su caché KV es menor que en las estimaciones con 4K–8K anteriores; esos números son conservadores. Son estimaciones, no límites estrictos: un modelo demasiado grande puede cargar lento, fallar al cargar o ser cerrado por el sistema. La cuantización también importa: un build Q4 mide aproximadamente la mitad que uno Q8 del mismo modelo."
+          ]
+        },
+        {
+          "q": [
+            "¿Qué modelo GGUF debo descargar para obtener las mejores sugerencias de comandos SSH?"
+          ],
+          "answer": [
+            "Para el autocompletado en línea en la terminal, los modelos instruct pequeños especializados en código superan a los grandes modelos generales tanto en latencia como en precisión. Recomendamos la serie Qwen2.5-Coder-Instruct en Q4_K_M: 1.5B (unos 1,12 GB) para iPhone, iPad y Mac de 8 GB; 3B (unos 2,0 GB) para Mac de 16 GB; y 7B (unos 4,7 GB) para Mac de 24 GB o más. Evita los modelos de razonamiento con cadenas Thinking largas, ya que ralentizan las sugerencias cortas."
           ]
         }
       ]

@@ -322,7 +322,8 @@
           "title": ["Lokale GGUF-Modelle"],
           "body": [
             "Importiere lokale GGUF-Modelle von deinem Mac oder einem externen Laufwerk und halte genau eines aktiv. Prüfe Architektur, maximale Kontextlänge und Quantisierung vor der Nutzung. Modelldateien bleiben an ihrem Ort, der Zugriff wird vor jedem Laden erneut geprüft, und inaktive Modelle werden automatisch entladen."
-          ]
+          ],
+          "link": ["Empfohlene Modelle"]
         },
         {
           "badge": ["AI"],
@@ -339,6 +340,48 @@
           ]
         }
       ]
+    },
+    "ggufGuide": {
+      "badge": ["MODELL-GUIDE"],
+      "title": ["Empfohlene Modelle", "für die SSH-Vervollständigung"],
+      "lede": [
+        "Optimiert für Inline-Befehlsvorschläge in Millisekunden über llama.cpp und Metal. Wähle einen Q4_K_M-Build passend zum Arbeitsspeicher deines Geräts:"
+      ],
+      "labels": {
+        "size": ["Größe"],
+        "quant": ["Quantisierung"],
+        "devices": ["Geeignet für"]
+      },
+      "models": [
+        {
+          "tier": ["Stufe 01 · Leichtgewicht"],
+          "devices": ["iPhone / iPad (6–8 GB RAM) & Mac (8 GB RAM)"],
+          "feature": [
+            "Blitzschnelle Inline-Vervollständigung ohne Speicherdruck auf iOS."
+          ]
+        },
+        {
+          "tier": ["Stufe 02 · Ausgewogen"],
+          "devices": ["Mac (16 GB RAM) & iPad (12–16 GB RAM)"],
+          "feature": [
+            "Beste Balance aus Tempo und Genauigkeit für Docker, Regex und komplexe Flags."
+          ]
+        },
+        {
+          "tier": ["Stufe 03 · High-End"],
+          "devices": ["Mac (24 GB+ RAM)"],
+          "feature": [
+            "Höchste Genauigkeit für verschachtelte Shell-Skripte und exotische CLI-Tools."
+          ]
+        }
+      ],
+      "download": ["Auf Hugging Face herunterladen"],
+      "warning": {
+        "title": ["Übergroße Modelle und Thinking-Modelle meiden"],
+        "body": [
+          "Lade nur die einzelne Datei mit der Endung -q4_k_m.gguf herunter. Meide allgemeine Modelle mit 8B+, Q8-/FP16-Dateien sowie Thinking- oder Reasoning-Modelle — sie laden langsamer und lassen deinem Terminal weniger Speicher."
+        ]
+      }
     },
     "useCases": {
       "badge": ["Gemacht für deine Arbeitsweise"],
@@ -597,6 +640,14 @@
           ],
           "answer": [
             "Das hängt vom Arbeitsspeicher des Geräts ab. Modelldatei, KV-Cache sowie Metal- und Systemreserven müssen gleichzeitig hineinpassen; ein längerer Kontext lässt also weniger Platz für die Gewichte. Grobe Orientierung bei 4K–8K Kontext: Ein Mac mit 8 GB schafft etwa 3 GB GGUF, 16 GB etwa 10 GB, 24 GB etwa 15 GB, 32 GB etwa 21 GB, 48 GB etwa 32 GB, 64 GB etwa 44 GB, 96 GB etwa 68 GB, 128 GB etwa 90 GB und 192 GB etwa 135 GB. iPhone und iPad brauchen mehr Reserve fürs System: rund 2 GB bei 6 GB, 3 GB bei 8 GB, 6 GB bei 12 GB und 8 GB bei 16 GB. FoxTerm hält jeweils nur ein Modell aktiv und begrenzt den Kontext abhängig vom Trainingskontext des Modells automatisch auf 512–2048 Tokens; der KV-Cache-Bedarf ist daher geringer als bei den 4K–8K-Schätzungen oben – die Werte sind konservativ. Das sind Schätzwerte, keine harten Grenzen: Ein zu großes Modell lädt langsam, schlägt beim Laden fehl oder wird vom System beendet. Auch die Quantisierung zählt – ein Q4-Build ist ungefähr halb so groß wie ein Q8-Build desselben Modells."
+          ]
+        },
+        {
+          "q": [
+            "Welches GGUF-Modell sollte ich für die besten SSH-Befehlsvorschläge herunterladen?"
+          ],
+          "answer": [
+            "Für die Inline-Vervollständigung im Terminal sind kleine Code-Instruct-Modelle großen Allroundern bei Latenz und Genauigkeit überlegen. Wir empfehlen die Qwen2.5-Coder-Instruct-Serie in Q4_K_M: 1.5B (ca. 1,12 GB) für iPhone, iPad und Macs mit 8 GB; 3B (ca. 2,0 GB) für Macs mit 16 GB; 7B (ca. 4,7 GB) für Macs mit 24 GB oder mehr. Vermeide Reasoning-Modelle mit langen Thinking-Ketten, da sie kurze Befehlsvorschläge unnötig verlangsamen."
           ]
         }
       ]

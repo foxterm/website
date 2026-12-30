@@ -323,7 +323,8 @@
           "title": ["Modelos GGUF locais"],
           "body": [
             "Importe modelos GGUF locais do seu Mac ou de um disco externo e mantenha apenas um ativo. Veja a arquitetura, o comprimento máximo de contexto e a quantização antes de usar. Os arquivos do modelo permanecem no lugar, o acesso é verificado novamente antes de cada carregamento e modelos ociosos são descarregados automaticamente."
-          ]
+          ],
+          "link": ["Modelos recomendados"]
         },
         {
           "badge": ["AI"],
@@ -340,6 +341,48 @@
           ]
         }
       ]
+    },
+    "ggufGuide": {
+      "badge": ["GUIA DE MODELOS"],
+      "title": ["Modelos recomendados", "para autocompletar comandos SSH"],
+      "lede": [
+        "Otimizado para sugestões de comandos em linha em milissegundos via llama.cpp e Metal. Escolha uma versão Q4_K_M conforme a memória do seu aparelho:"
+      ],
+      "labels": {
+        "size": ["Tamanho"],
+        "quant": ["Quantização"],
+        "devices": ["Indicado para"]
+      },
+      "models": [
+        {
+          "tier": ["Nível 01 · Leve"],
+          "devices": ["iPhone / iPad (6–8 GB de RAM) e Mac (8 GB de RAM)"],
+          "feature": [
+            "Autocompletar ultrarrápido sem pressão de memória no iOS."
+          ]
+        },
+        {
+          "tier": ["Nível 02 · Equilibrado"],
+          "devices": ["Mac (16 GB de RAM) e iPad (12–16 GB de RAM)"],
+          "feature": [
+            "O equilíbrio ideal entre velocidade e precisão para Docker, regex e flags complexas."
+          ]
+        },
+        {
+          "tier": ["Nível 03 · Alto desempenho"],
+          "devices": ["Mac (24 GB de RAM ou mais)"],
+          "feature": [
+            "Precisão máxima para scripts shell complexos e ferramentas CLI pouco comuns."
+          ]
+        }
+      ],
+      "download": ["Baixar no Hugging Face"],
+      "warning": {
+        "title": ["Evite modelos grandes demais ou com raciocínio"],
+        "body": [
+          "Baixe apenas o arquivo que termina em -q4_k_m.gguf. Evite modelos generalistas de 8B ou mais, arquivos Q8/FP16 e modelos com raciocínio (Thinking): eles carregam mais devagar e deixam menos memória para o seu terminal."
+        ]
+      }
     },
     "useCases": {
       "badge": ["Feito para a Forma como Você Trabalha"],
@@ -594,6 +637,14 @@
           ],
           "answer": [
             "Depende da memória do aparelho. O arquivo do modelo, o cache KV e as reservas do Metal e do sistema precisam caber ao mesmo tempo; um contexto mais longo deixa menos espaço para os pesos. Como referência aproximada com 4K–8K de contexto: um Mac de 8 GB roda cerca de 3 GB de GGUF, 16 GB cerca de 10 GB, 24 GB cerca de 15 GB, 32 GB cerca de 21 GB, 48 GB cerca de 32 GB, 64 GB cerca de 44 GB, 96 GB cerca de 68 GB, 128 GB cerca de 90 GB e 192 GB cerca de 135 GB. iPhone e iPad precisam de mais folga para o sistema: cerca de 2 GB em 6 GB, 3 GB em 8 GB, 6 GB em 12 GB e 8 GB em 16 GB. O FoxTerm mantém apenas um modelo ativo e limita automaticamente o contexto entre 512 e 2048 tokens conforme o contexto de treinamento do modelo, então o cache KV é menor do que nas estimativas com 4K–8K acima; esses números são conservadores. São estimativas, não limites rígidos: um modelo grande demais pode carregar devagar, falhar ao carregar ou ser encerrado pelo sistema. A quantização também importa: um build Q4 tem cerca da metade do tamanho de um Q8 do mesmo modelo."
+          ]
+        },
+        {
+          "q": [
+            "Qual modelo GGUF devo baixar para ter as melhores sugestões de comandos SSH?"
+          ],
+          "answer": [
+            "Para autocompletar em linha no terminal, modelos instruct pequenos especializados em código superam os grandes modelos generalistas tanto em latência quanto em precisão. Recomendamos a série Qwen2.5-Coder-Instruct em Q4_K_M: 1.5B (cerca de 1,12 GB) para iPhone, iPad e Macs de 8 GB; 3B (cerca de 2,0 GB) para Macs de 16 GB; e 7B (cerca de 4,7 GB) para Macs de 24 GB ou mais. Evite modelos de raciocínio com cadeias Thinking longas, pois elas deixam as sugestões curtas mais lentas."
           ]
         }
       ]
