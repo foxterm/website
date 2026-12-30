@@ -889,7 +889,7 @@
         {
           "title": ["03 / SUPPORT ET RETOURS"],
           "body": [
-            "FoxTerm est entièrement gratuit — il n'y a ni facturation, ni abonnement, ni code d'activation. Pour l'aide à la configuration, signaler un bug ou proposer une fonctionnalité, envoyez simplement un message."
+            "FoxTerm est entièrement gratuit — il n'y a ni version Pro, ni facturation, ni abonnement, ni code d'activation. Pour l'aide à la configuration, signaler un bug ou proposer une fonctionnalité, envoyez simplement un message."
           ]
         }
       ]
@@ -1012,7 +1012,7 @@
               "Nous n'exploitons aucun serveur proxy, relais ou service intermédiaire pour votre trafic"
             ],
             [
-              "FoxTerm ne comporte aucun achat intégré ni abonnement ; la distribution via l'App Store est entièrement gérée par Apple."
+              "FoxTerm ne comporte aucun achat intégré, abonnement ou version Pro ; la distribution via l'App Store est entièrement gérée par Apple."
             ],
             ["Aucun SDK d'analyse tiers n'est intégré à l'application"]
           ]
@@ -1042,7 +1042,7 @@
         {
           "title": ["5. Aucun achat ni abonnement"],
           "body": [
-            "FoxTerm est entièrement gratuit et ne propose ni abonnement, ni achat intégré, ni code d'activation. Nous ne demandons, ne validons et ne stockons aucun reçu App Store, et ne traitons aucune information d'achat ou de facturation."
+            "FoxTerm est entièrement gratuit et ne propose ni abonnement, ni achat intégré, ni code d'activation, ni version Pro. Nous ne demandons, ne validons et ne stockons aucun reçu App Store, et ne traitons aucune information d'achat ou de facturation."
           ],
           "items": []
         },
@@ -1177,13 +1177,13 @@
         {
           "title": ["2. Licence gratuite — aucun achat"],
           "body": [
-            "FoxTerm est entièrement gratuit sur macOS, iPhone et iPad. Il n'y a ni abonnement, ni achat intégré, ni code d'activation, ni niveau payant, et aucun paiement n'est requis pour utiliser une fonctionnalité. L'application est distribuée exclusivement via l'App Store."
+            "FoxTerm est entièrement gratuit sur macOS, iPhone et iPad. Il n'existe pas de version Pro, et il n'y a ni abonnement, ni achat intégré, ni code d'activation, ni niveau payant. Aucun achat n'est requis pour utiliser une fonctionnalité. L'application est distribuée exclusivement via l'App Store."
           ]
         },
         {
           "title": ["3. Aucun abonnement ni achat intégré"],
           "body": [
-            "Toutes les fonctionnalités de FoxTerm sont disponibles gratuitement. Nous ne vendons ni abonnement, ni licence, ni code d'activation, et ne traitons aucun paiement ni aucune information de facturation."
+            "Toutes les fonctionnalités de FoxTerm sont disponibles gratuitement. Nous ne vendons ni version Pro, ni abonnement, ni licence, ni code d'activation, et ne traitons aucun paiement ni aucune information de facturation."
           ],
           "items": []
         },
@@ -1301,7 +1301,7 @@
             "Les sorties générées par l'IA peuvent être inexactes, incomplètes ou inappropriées et sont fournies à titre indicatif uniquement. Il vous appartient de les vérifier et vous êtes responsable des décisions ou actions fondées sur elles."
           ],
           [
-            "UChat AI est entièrement gratuit : toutes les fonctionnalités sont débloquées, sans abonnement, publicité ni achat intégré. Ollama et les points de terminaison auto-hébergés sont configurés et exploités par vous, et nous n'en sommes pas responsables."
+            "UChat AI est entièrement gratuit : toutes les fonctionnalités sont débloquées. Il n'existe pas de version Pro, et il n'y a ni abonnement, ni publicité, ni achat intégré ; aucun achat n'est requis. Ollama et les points de terminaison auto-hébergés sont configurés et exploités par vous, et nous n'en sommes pas responsables."
           ]
         ]
       }

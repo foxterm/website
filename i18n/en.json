@@ -904,7 +904,7 @@
         {
           "title": ["03 / SUPPORT & FEEDBACK"],
           "body": [
-            "FoxTerm is completely free — there is no billing, subscription, or activation code. For setup help, bug reports, or feature requests, just send a message."
+            "FoxTerm is completely free — there is no Pro version, billing, subscription, or activation code. For setup help, bug reports, or feature requests, just send a message."
           ]
         }
       ]
@@ -1019,7 +1019,7 @@
               "We do not operate proxy servers, relays, or intermediary services for your traffic"
             ],
             [
-              "FoxTerm has no in-app purchases or subscriptions; App Store distribution is handled entirely by Apple."
+              "FoxTerm has no in-app purchases, subscriptions, or Pro version; App Store distribution is handled entirely by Apple."
             ],
             ["No third-party analytics SDKs are embedded in the application"]
           ]
@@ -1047,7 +1047,7 @@
         {
           "title": ["5. No Purchases or Subscriptions"],
           "body": [
-            "FoxTerm is completely free and does not offer subscriptions, in-app purchases, or activation codes. We do not request, validate, or store App Store receipts, and we do not process any purchase or billing information."
+            "FoxTerm is completely free and does not offer subscriptions, in-app purchases, activation codes, or a Pro version. We do not request, validate, or store App Store receipts, and we do not process any purchase or billing information."
           ],
           "items": []
         },
@@ -1184,13 +1184,13 @@
         {
           "title": ["2. Free License — No Purchases"],
           "body": [
-            "FoxTerm is completely free on macOS, iPhone and iPad. There are no subscriptions, in-app purchases, activation codes, or paid tiers, and no payment is required to use any feature. The App is distributed exclusively through the App Store."
+            "FoxTerm is completely free on macOS, iPhone and iPad. There is no Pro version, and there are no subscriptions, in-app purchases, activation codes, or paid tiers. No purchase is required to use any feature. The App is distributed exclusively through the App Store."
           ]
         },
         {
           "title": ["3. No Subscriptions or In-App Purchases"],
           "body": [
-            "All features of FoxTerm are available at no cost. We do not sell subscriptions, licenses, or activation codes, and we do not process any payments or billing information."
+            "All features of FoxTerm are available at no cost. We do not sell any Pro version, subscription, license, or activation code, and we do not process any payments or billing information."
           ],
           "items": []
         },
@@ -1300,7 +1300,7 @@
             "AI-generated output may be inaccurate, incomplete or inappropriate and is provided for reference only. You are responsible for reviewing it and for any decisions or actions based on it."
           ],
           [
-            "UChat AI is completely free: every feature is unlocked, with no subscription, ads or in-app purchases. Ollama and self-hosted endpoints are configured and operated by you, and we are not responsible for them."
+            "UChat AI is completely free: every feature is unlocked. There is no Pro version, no subscription, no ads, no in-app purchases, and no purchase is required. Ollama and self-hosted endpoints are configured and operated by you, and we are not responsible for them."
           ]
         ]
       }

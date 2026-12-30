@@ -876,7 +876,7 @@
         {
           "title": ["03 / SOPORTE Y SUGERENCIAS"],
           "body": [
-            "FoxTerm es completamente gratis — no hay facturación, suscripciones ni códigos de activación. Para ayuda con la configuración, informar de errores o pedir funciones, simplemente envía un mensaje."
+            "FoxTerm es completamente gratis — no hay versión Pro, facturación, suscripciones ni códigos de activación. Para ayuda con la configuración, informar de errores o pedir funciones, simplemente envía un mensaje."
           ]
         }
       ]
@@ -1001,7 +1001,7 @@
               "No operamos servidores proxy, retransmisiones ni servicios intermediarios para tu tráfico"
             ],
             [
-              "FoxTerm no tiene compras dentro de la app ni suscripciones; la distribución en la App Store la gestiona íntegramente Apple."
+              "FoxTerm no tiene compras dentro de la app, suscripciones ni versión Pro; la distribución en la App Store la gestiona íntegramente Apple."
             ],
             ["La aplicación no integra ningún SDK de analítica de terceros"]
           ]
@@ -1031,7 +1031,7 @@
         {
           "title": ["5. Sin compras ni suscripciones"],
           "body": [
-            "FoxTerm es completamente gratis y no ofrece suscripciones, compras dentro de la app ni códigos de activación. No solicitamos, validamos ni almacenamos recibos de la App Store, y no procesamos información de compras o facturación."
+            "FoxTerm es completamente gratis y no ofrece suscripciones, compras dentro de la app, códigos de activación ni una versión Pro. No solicitamos, validamos ni almacenamos recibos de la App Store, y no procesamos información de compras o facturación."
           ],
           "items": []
         },
@@ -1166,13 +1166,13 @@
         {
           "title": ["2. Licencia gratuita — sin compras"],
           "body": [
-            "FoxTerm es completamente gratis en macOS, iPhone y iPad. No hay suscripciones, compras dentro de la app, códigos de activación ni niveles de pago, y no se requiere pago para usar ninguna función. La app se distribuye exclusivamente a través de la App Store."
+            "FoxTerm es completamente gratis en macOS, iPhone y iPad. No existe una versión Pro, y no hay suscripciones, compras dentro de la app, códigos de activación ni niveles de pago. No es necesario comprar nada para usar ninguna función. La app se distribuye exclusivamente a través de la App Store."
           ]
         },
         {
           "title": ["3. Sin suscripciones ni compras dentro de la app"],
           "body": [
-            "Todas las funciones de FoxTerm están disponibles sin coste. No vendemos suscripciones, licencias ni códigos de activación, y no procesamos pagos ni información de facturación."
+            "Todas las funciones de FoxTerm están disponibles sin coste. No vendemos ninguna versión Pro, suscripción, licencia ni código de activación, y no procesamos pagos ni información de facturación."
           ],
           "items": []
         },
@@ -1286,7 +1286,7 @@
             "Las respuestas generadas por IA pueden ser inexactas, incompletas o inapropiadas y se ofrecen solo como referencia. Debes revisarlas y eres responsable de cualquier decisión o acción basada en ellas."
           ],
           [
-            "UChat AI es completamente gratis: todas las funciones están desbloqueadas, sin suscripciones, anuncios ni compras dentro de la app. Ollama y los endpoints autoalojados los configuras y operas tú, y no somos responsables de ellos."
+            "UChat AI es completamente gratis: todas las funciones están desbloqueadas. No existe una versión Pro, no hay suscripciones, anuncios ni compras dentro de la app, y no es necesario comprar nada. Ollama y los endpoints autoalojados los configuras y operas tú, y no somos responsables de ellos."
           ]
         ]
       }
