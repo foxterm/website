@@ -575,6 +575,12 @@
           ]
         },
         {
+          "q": ["Por que apenas modelos locais são suportados?"],
+          "answer": [
+            "Para garantir a privacidade, os prompts e o contexto dos comandos precisam ficar no seu aparelho. A IA na nuvem exigiria enviá-los a um provedor de modelos, além de conta, chave de API e conexão de rede. O FoxTerm deliberadamente não segue esse caminho: a IA usa apenas os modelos GGUF locais que você importa e roda inteiramente no aparelho via llama.cpp. Sem conta, sem chave de API, sem serviço de IA na nuvem e sem envio de prompts. Em todo o app, isso significa zero telemetria, zero análise e zero rastreadores de terceiros — privacidade máxima por arquitetura, não por configuração. Seu modelo, seu aparelho, seus dados."
+          ]
+        },
+        {
           "q": [
             "Como o FoxTerm acessa e protege os arquivos de modelos locais?"
           ],

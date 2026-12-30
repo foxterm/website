@@ -592,6 +592,12 @@
           ]
         },
         {
+          "q": ["Pourquoi seuls les modèles locaux sont-ils pris en charge ?"],
+          "answer": [
+            "Pour garantir la confidentialité, les prompts et le contexte des commandes doivent rester sur votre appareil. Une IA cloud exigerait de les envoyer à un fournisseur de modèles, avec un compte, une clé API et une connexion réseau. FoxTerm refuse délibérément cette voie : l'IA utilise uniquement les modèles GGUF locaux que vous importez et fonctionne entièrement sur l'appareil via llama.cpp. Pas de compte, pas de clé API, pas de service d'IA cloud, aucun envoi de prompts. Dans toute l'application, cela signifie zéro télémétrie, zéro analyse et zéro traceur tiers — une confidentialité maximale par conception, pas par réglage. Votre modèle, votre appareil, vos données."
+          ]
+        },
+        {
           "q": [
             "Comment FoxTerm accède-t-il aux fichiers de modèles locaux et les protège-t-il ?"
           ],

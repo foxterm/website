@@ -610,6 +610,12 @@
           ]
         },
         {
+          "q": ["Why does FoxTerm only support local models?"],
+          "answer": [
+            "Because privacy requires that prompts and command context stay on your device. Cloud AI would require sending them to a model provider, along with an account, API key, and network connection. FoxTerm deliberately does none of that: AI runs entirely on-device through llama.cpp using only the local GGUF models you import. No account, no API key, no cloud AI service, no prompt uploads. Across the app, that means zero telemetry, zero analytics, and zero third-party trackers — maximum privacy by architecture, not a setting. Your model, your device, your data."
+          ]
+        },
+        {
           "q": ["How does FoxTerm access and protect local model files?"],
           "answer": [
             "Model files stay in place. FoxTerm stores a security-scoped bookmark, rechecks access before every load, and lets you reauthorize a moved or unavailable file without importing it again. Idle models unload after five minutes, and model files are never copied, uploaded, or run automatically."

@@ -578,6 +578,12 @@
           ]
         },
         {
+          "q": ["Warum werden nur lokale Modelle unterstützt?"],
+          "answer": [
+            "Aus Gründen der Privatsphäre müssen Prompts und Befehls-Kontext auf deinem Gerät bleiben. Cloud-KI würde bedeuten, sie an einen Modellanbieter zu senden — zusammen mit Konto, API-Schlüssel und Netzwerkverbindung. FoxTerm geht diesen Weg bewusst nicht: Die KI nutzt ausschließlich die von dir importierten lokalen GGUF-Modelle und läuft vollständig auf dem Gerät über llama.cpp. Kein Konto, kein API-Schlüssel, kein Cloud-KI-Dienst, keine Prompt-Uploads. In der gesamten App bedeutet das null Telemetrie, null Analytics und null Drittanbieter-Tracker — maximale Privatsphäre durch Architektur, nicht durch eine Einstellung. Dein Modell, dein Gerät, deine Daten."
+          ]
+        },
+        {
           "q": [
             "Wie greift FoxTerm auf lokale Modelldateien zu und wie schützt es sie?"
           ],
