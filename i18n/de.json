@@ -584,20 +584,15 @@
           "answer": [
             "Modelldateien bleiben an ihrem Ort. FoxTerm speichert nur ein sicherheitsbezogenes Lesezeichen (security-scoped bookmark), prüft den Zugriff vor jedem Laden erneut und erlaubt es, eine verschobene oder nicht verfügbare Datei ohne erneuten Import wieder zu autorisieren. Inaktive Modelle werden nach fünf Minuten entladen, und Modelldateien werden nie kopiert, hochgeladen oder automatisch ausgeführt."
           ]
+        },
+        {
+          "q": [
+            "Welche GGUF-Modellgröße kann mein Mac, iPhone oder iPad ausführen?"
+          ],
+          "answer": [
+            "Das hängt vom Arbeitsspeicher des Geräts ab. Modelldatei, KV-Cache sowie Metal- und Systemreserven müssen gleichzeitig hineinpassen; ein längerer Kontext lässt also weniger Platz für die Gewichte. Grobe Orientierung bei 4K–8K Kontext: Ein Mac mit 8 GB schafft etwa 3 GB GGUF, 16 GB etwa 10 GB, 24 GB etwa 15 GB, 32 GB etwa 21 GB, 48 GB etwa 32 GB, 64 GB etwa 44 GB, 96 GB etwa 68 GB, 128 GB etwa 90 GB und 192 GB etwa 135 GB. iPhone und iPad brauchen mehr Reserve fürs System: rund 2 GB bei 6 GB, 3 GB bei 8 GB, 6 GB bei 12 GB und 8 GB bei 16 GB. FoxTerm hält jeweils nur ein Modell aktiv und begrenzt den Kontext abhängig vom Trainingskontext des Modells automatisch auf 512–2048 Tokens; der KV-Cache-Bedarf ist daher geringer als bei den 4K–8K-Schätzungen oben – die Werte sind konservativ. Das sind Schätzwerte, keine harten Grenzen: Ein zu großes Modell lädt langsam, schlägt beim Laden fehl oder wird vom System beendet. Auch die Quantisierung zählt – ein Q4-Build ist ungefähr halb so groß wie ein Q8-Build desselben Modells."
+          ]
         }
-      ],
-      "qPrefix": [
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:"
       ]
     },
     "download": {

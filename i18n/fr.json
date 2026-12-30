@@ -598,20 +598,15 @@
           "answer": [
             "Les fichiers de modèles restent à leur emplacement. FoxTerm ne stocke qu'un signet à portée de sécurité (security-scoped bookmark), revérifie l'accès avant chaque chargement et permet de réautoriser un fichier déplacé ou indisponible sans le réimporter. Les modèles inactifs sont déchargés après cinq minutes, et les fichiers de modèles ne sont jamais copiés, téléversés ni exécutés automatiquement."
           ]
+        },
+        {
+          "q": [
+            "Quelle taille de modèle GGUF mon Mac, mon iPhone ou mon iPad peut-il exécuter ?"
+          ],
+          "answer": [
+            "Cela dépend de la mémoire de l'appareil. Le fichier du modèle, son cache KV, ainsi que les réserves de Metal et du système doivent tenir en même temps ; un contexte plus long laisse donc moins de place aux poids. Ordre de grandeur avec 4K–8K de contexte : un Mac de 8 Go fait tourner environ 3 Go de GGUF, 16 Go environ 10 Go, 24 Go environ 15 Go, 32 Go environ 21 Go, 48 Go environ 32 Go, 64 Go environ 44 Go, 96 Go environ 68 Go, 128 Go environ 90 Go et 192 Go environ 135 Go. L'iPhone et l'iPad doivent garder plus de marge pour le système : environ 2 Go sur 6 Go, 3 Go sur 8 Go, 6 Go sur 12 Go et 8 Go sur 16 Go. FoxTerm ne garde qu'un seul modèle actif et limite automatiquement le contexte entre 512 et 2048 tokens selon le contexte d'entraînement du modèle ; son cache KV est donc plus petit que dans les estimations à 4K–8K ci-dessus, qui sont prudentes. Ce sont des estimations, pas des limites strictes : un modèle trop gros peut charger lentement, échouer au chargement ou être arrêté par le système. La quantification compte aussi : un build Q4 fait environ la moitié de la taille d'un build Q8 du même modèle."
+          ]
         }
-      ],
-      "qPrefix": [
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:",
-        "Q:"
       ]
     },
     "download": {

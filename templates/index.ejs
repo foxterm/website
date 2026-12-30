@@ -1490,7 +1490,7 @@
       <!-- FAQ Section -->
       <section
         id="faq"
-        class="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-20 border-t border-zinc-900 relative"
+        class="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-20 border-t border-zinc-900 relative"
       >
         <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
           <div
@@ -1507,18 +1507,30 @@
           </p>
         </div>
 
-        <div class="space-y-4">
+        <div class="space-y-3">
           <!-- FAQ Item 1 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
+          <details
+            class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
+            <summary
+              class="flex items-center justify-between cursor-pointer list-none p-5 text-sm sm:text-base font-semibold text-zinc-100"
             >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.0"] %></span>
-              <%= t["faq.items.0.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
+              <span><%= t["faq.items.0.q.0"].trim() %></span>
+              <svg
+                class="w-4 h-4 text-zinc-500 flex-shrink-0 ml-4 transition-transform duration-200 group-open:rotate-45"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 4v16m8-8H4"
+                ></path>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               <p>
                 <%= t["faq.items.0.answer.0"] %>
                 <strong class="text-zinc-200"><%= t["faq.items.0.answer.6"] %></strong><%= t["faq.items.0.answer.1"] %>
@@ -1533,36 +1545,60 @@
                 ><%= t["faq.items.0.answer.5"] %>
               </p>
             </div>
-          </div>
+          </details>
 
           <!-- FAQ Item 2 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
+          <details
+            class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
+            <summary
+              class="flex items-center justify-between cursor-pointer list-none p-5 text-sm sm:text-base font-semibold text-zinc-100"
             >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.1"] %></span>
-              <%= t["faq.items.1.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
+              <span><%= t["faq.items.1.q.0"].trim() %></span>
+              <svg
+                class="w-4 h-4 text-zinc-500 flex-shrink-0 ml-4 transition-transform duration-200 group-open:rotate-45"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 4v16m8-8H4"
+                ></path>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               <p>
                 <%= t["faq.items.1.answer.0"] %>
               </p>
             </div>
-          </div>
+          </details>
 
           <!-- FAQ Item 3 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
+          <details
+            class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
+            <summary
+              class="flex items-center justify-between cursor-pointer list-none p-5 text-sm sm:text-base font-semibold text-zinc-100"
             >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.2"] %></span>
-              <%= t["faq.items.2.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
+              <span><%= t["faq.items.2.q.0"].trim() %></span>
+              <svg
+                class="w-4 h-4 text-zinc-500 flex-shrink-0 ml-4 transition-transform duration-200 group-open:rotate-45"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 4v16m8-8H4"
+                ></path>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               <p>
                 <%= t["faq.items.2.answer.0"] %>
                 <strong class="text-zinc-200"><%= t["faq.items.2.answer.3"] %></strong>
@@ -1572,19 +1608,31 @@
                 ><%= t["faq.items.2.answer.2"] %>
               </p>
             </div>
-          </div>
+          </details>
 
           <!-- FAQ Item 4 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
+          <details
+            class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
+            <summary
+              class="flex items-center justify-between cursor-pointer list-none p-5 text-sm sm:text-base font-semibold text-zinc-100"
             >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.3"] %></span>
-              <%= t["faq.items.3.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
+              <span><%= t["faq.items.3.q.0"].trim() %></span>
+              <svg
+                class="w-4 h-4 text-zinc-500 flex-shrink-0 ml-4 transition-transform duration-200 group-open:rotate-45"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 4v16m8-8H4"
+                ></path>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               <p>
                 <%= t["faq.items.3.answer.0"] %>
                 <strong class="text-zinc-200"
@@ -1592,109 +1640,37 @@
                 ><%= t["faq.items.3.answer.1"] %>
               </p>
             </div>
-          </div>
+          </details>
 
-          <!-- FAQ Item 5 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
-          >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
-            >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.4"] %></span>
-              <%= t["faq.items.4.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
-              <p>
-                <%= t["faq.items.4.answer.0"] %>
-              </p>
-            </div>
-          </div>
-
-          <!-- FAQ Item 6 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
-          >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
-            >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.5"] %></span>
-              <%= t["faq.items.5.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
-              <p>
-                <%= t["faq.items.5.answer.0"] %>
-              </p>
-            </div>
-          </div>
-
-          <!-- FAQ Item 7 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
-          >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
-            >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.6"] %></span>
-              <%= t["faq.items.6.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
-              <p>
-                <%= t["faq.items.6.answer.0"] %>
-              </p>
-            </div>
-          </div>
-
-          <!-- FAQ Item 8 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
-          >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
-            >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.7"] %></span>
-              <%= t["faq.items.7.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
-              <p>
-                <%= t["faq.items.7.answer.0"] %>
-              </p>
-            </div>
-          </div>
-
-          <!-- FAQ Item 9 -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
-          >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
-            >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix.8"] %></span>
-              <%= t["faq.items.8.q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
-              <p>
-                <%= t["faq.items.8.answer.0"] %>
-              </p>
-            </div>
-          </div>
-          <% for (let i = 9; i < 11; i++) { %>
+          <% for (let i = 4; i < 12; i++) { %>
           <!-- FAQ Item <%= i + 1 %> -->
-          <div
-            class="p-5 sm:p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 transition-all hover:border-zinc-700"
+          <details
+            class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
-            <h3
-              class="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-2.5"
+            <summary
+              class="flex items-center justify-between cursor-pointer list-none p-5 text-sm sm:text-base font-semibold text-zinc-100"
             >
-              <span class="text-fox-500 font-mono flex-shrink-0"><%= t["faq.qPrefix." + i] %></span>
-              <%= t["faq.items." + i + ".q.0"] %>
-            </h3>
-            <div class="text-xs sm:text-sm text-zinc-400 leading-relaxed pl-6">
+              <span><%= t["faq.items." + i + ".q.0"].trim() %></span>
+              <svg
+                class="w-4 h-4 text-zinc-500 flex-shrink-0 ml-4 transition-transform duration-200 group-open:rotate-45"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 4v16m8-8H4"
+                ></path>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               <p>
                 <%= t["faq.items." + i + ".answer.0"] %>
               </p>
             </div>
-          </div>
+          </details>
           <% } %>
         </div>
       </section>
