@@ -15,9 +15,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm - macOS / iOS 向け SSH・VNC・SFTP・Docker・Podman クライアント | ターミナルアプリ",
-      "description": "FoxTerm は macOS と iOS 向けのプライバシー重視・高性能ターミナルアプリです。高速 SSH、SFTP、Metal アクセラレーションの VNC、Linux リアルタイムモニタリング、Docker/Podman のビジュアル管理を備えています。ゼロテレメトリ。macOS、iPhone、iPad で完全無料です。",
-      "keywords": "SSH クライアント macOS, SFTP クライアント Mac, VNC クライアント iOS, Docker 管理, Podman 管理, macOS ターミナルアプリ, iOS SSH クライアント, リモートデスクトップ Mac, サーバー管理ツール, ターミナルエミュレータ Mac, ネイティブ SSH クライアント, Metal 加速ターミナル",
+      "title": "FoxTerm - macOS / iOS 向け SSH・VNC・SFTP・Docker・ローカル AI ターミナルクライアント | ターミナルアプリ",
+      "description": "FoxTerm は macOS と iOS 向けのプライバシー重視・高性能ターミナルアプリです。高速 SSH、SFTP、Metal アクセラレーションの VNC、Linux リアルタイムモニタリング、Docker/Podman のビジュアル管理、そして自分の GGUF モデルによるプライベートなオンデバイス AI コマンド提案を備えています。ゼロテレメトリ。永久無料です。",
+      "keywords": "SSH クライアント macOS, SFTP クライアント Mac, VNC クライアント iOS, Docker 管理, Podman 管理, macOS ターミナルアプリ, iOS SSH クライアント, リモートデスクトップ Mac, サーバー管理ツール, ターミナルエミュレータ Mac, ネイティブ SSH クライアント, Metal 加速ターミナル, macOS ローカル AI ターミナル, ローカル GGUF モデル管理, オンデバイス AI コマンド提案, llama.cpp ターミナル",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -26,8 +26,8 @@
       "og:type": "website",
       "og:locale": "ja_JP",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxTerm | macOS / iOS 向けユニバーサル SSH・VNC・SFTP・Docker",
-      "og:description": "インフラ管理の常識を再定義。FoxTerm は SSH、SFTP、VNC、コンテナ管理をゼロテレメトリで統合します。ネイティブ Swift & Metal の性能。macOS、iPhone、iPad で完全無料。",
+      "og:title": "FoxTerm | macOS / iOS 向け SSH・VNC・SFTP・Docker・ローカル AI",
+      "og:description": "インフラ管理の常識を再定義。FoxTerm は SSH、SFTP、VNC、コンテナ管理、そしてプライベートなオンデバイス AI コマンド提案をゼロテレメトリで統合します。ネイティブ Swift & Metal の性能。macOS、iPhone、iPad で完全無料。",
       "og:url": "https://foxterm.app/ja/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -35,11 +35,11 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm - macOS / iOS 向けネイティブターミナルアプリ",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm - macOS / iOS 向けの次世代ターミナル",
-      "twitter:description": "FoxTerm でクラウドインフラを自在に管理 — macOS、iPhone、iPad で完全無料。ゼロテレメトリ。ネイティブ性能。",
+      "twitter:title": "FoxTerm - macOS / iOS 向け ローカル AI 搭載の次世代ターミナル",
+      "twitter:description": "SSH、SFTP、VNC、コンテナ、そして自分のデバイス上で動くプライベートな AI コマンド提案。macOS、iPhone、iPad で完全無料。ゼロテレメトリ。",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm ターミナルアプリ",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"macOS 14.0 以降、iOS 17.0 以降が必要です。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全無料。すべての機能と無制限のノードを含みます\"},\"description\":\"macOS と iOS 向けのユニバーサル SSH、VNC、SFTP、Docker、Podman 管理アプリ。テレメトリゼロ、ネイティブ Swift / Metal 性能。\",\"downloadUrl\":\"https://apps.apple.com/jp/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS、iPadOS で完全無料、ノード数無制限、ゼロテレメトリ、Secure Enclave によるキー保護\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\",\"inLanguage\":\"ja-JP\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"機能\",\"item\":\"https://foxterm.app/ja/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用事例\",\"item\":\"https://foxterm.app/ja/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"アーキテクチャ\",\"item\":\"https://foxterm.app/ja/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"セキュリティ\",\"item\":\"https://foxterm.app/ja/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"無料\",\"item\":\"https://foxterm.app/ja/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/ja/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ダウンロード\",\"item\":\"https://foxterm.app/ja/#download\"}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"macOS 14.0 以降、iOS 17.0 以降が必要です。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全無料。すべての機能と無制限のノードを含みます\"},\"description\":\"macOS と iOS 向けのプライバシー重視のネイティブターミナル。SSH、SFTP、Metal 加速 VNC、リアルタイム監視、Docker / Podman 管理、ローカル GGUF モデルによるオンデバイス AI コマンド提案を備えます。\",\"downloadUrl\":\"https://apps.apple.com/jp/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS、iPadOS で完全無料、ノード数無制限、ゼロテレメトリ、Secure Enclave によるキー保護、ローカル GGUF モデル、オンデバイス AI コマンド提案\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ja/\",\"inLanguage\":\"ja-JP\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://foxterm.app/ja/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"機能\",\"item\":\"https://foxterm.app/ja/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用事例\",\"item\":\"https://foxterm.app/ja/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"アーキテクチャ\",\"item\":\"https://foxterm.app/ja/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"セキュリティ\",\"item\":\"https://foxterm.app/ja/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"無料\",\"item\":\"https://foxterm.app/ja/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/ja/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ダウンロード\",\"item\":\"https://foxterm.app/ja/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -140,12 +140,19 @@
     },
     "hero": {
       "badge": [
-        "100% Apple プラットフォームネイティブ · ゼロテレメトリ · 永久無料"
+        "100% Apple プラットフォームネイティブ · オンデバイス AI · ゼロテレメトリ · 永久無料"
       ],
       "title": ["インフラを完全に掌控する", "FoxTerm"],
-      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"]],
+      "tags": [
+        ["SSH"],
+        ["VNC"],
+        ["SFTP"],
+        ["Docker"],
+        ["Podman"],
+        ["ローカル AI"]
+      ],
       "subtitle": [
-        "macOS と iOS のためのオールインワンネイティブターミナル。SSH、SFTP、Metal 加速 VNC、リアルタイム Linux モニタリング、そして視覚的な Docker / Podman 管理——安全で非常に高速、起動した瞬間から使えます。"
+        "macOS と iOS のためのオールインワンネイティブターミナル。SSH、SFTP、Metal 加速 VNC、リアルタイム Linux モニタリング、そして視覚的な Docker / Podman 管理——安全で非常に高速、起動した瞬間から使えます。さらに、自分で用意したローカル GGUF モデルによるプライベートなオンデバイス AI コマンド提案も利用できます。"
       ],
       "cta": [
         {
@@ -158,8 +165,10 @@
     "trust": {
       "items": [
         {
-          "value": ["5-in-1"],
-          "body": ["SSH · SFTP · VNC & コンテナを1つのウィンドウで"]
+          "value": ["6-in-1"],
+          "body": [
+            "SSH · SFTP · VNC・コンテナ・モニタリング・ローカル AI を1つのウィンドウで"
+          ]
         },
         {
           "body": ["認証情報と鍵はデバイス内に保持"]
@@ -236,7 +245,7 @@
         {
           "badge": ["01 / テレメトリゼロ"],
           "body": [
-            "テレメトリや活動追跡は一切なし。接続ログがローカル環境から外に出ることはありません。"
+            "テレメトリや活動追跡は一切なし。接続ログがローカル環境から外に出ることはなく、ローカル AI のプロンプトもデバイス内に留まります。"
           ]
         },
         {
@@ -273,7 +282,7 @@
     "features": {
       "title": ["充実の機能群"],
       "lede": [
-        "現代のサーバー管理に必要なすべてを、ひとつのワークフローに統合。"
+        "現代のサーバー管理に必要なすべてを、ひとつのワークフローに統合 — プライベートなローカル AI コマンド提案にも対応。"
       ],
       "cards": [
         {
@@ -312,10 +321,24 @@
           ]
         },
         {
+          "badge": ["GGUF"],
+          "title": ["ローカル GGUF モデル"],
+          "body": [
+            "Mac や外付けドライブからローカル GGUF モデルをインポートし、1 つだけを有効にします。読み込む前にアーキテクチャ、最大コンテキスト長、量子化を確認できます。モデルファイルは元の場所に置いたまま、読み込みのたびにアクセス権を再確認し、アイドル状態のモデルは自動的にアンロードされます。"
+          ]
+        },
+        {
+          "badge": ["AI"],
+          "title": ["プライベートなコマンド提案"],
+          "body": [
+            "SSH セッションで入力していると、ローカルモデルがコマンドの補完結果を提案します。⌘↩︎ または「採用」ボタンで確定でき、無視することもできます。プロンプトはデバイス内に留まり、送信するまでコマンドは実行されません。"
+          ]
+        },
+        {
           "badge": ["無料"],
           "title": ["macOS、iPhone、iPad すべて無料"],
           "body": [
-            "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理などすべての機能を macOS、iPhone、iPad で無料提供。ノード数は無制限です。サブスクリプション、アクティベーションコード、アプリ内課金はありません。"
+            "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理、ローカル AI などすべての機能を macOS、iPhone、iPad で無料提供。ノード数は無制限です。サブスクリプション、アクティベーションコード、アプリ内課金はありません。"
           ]
         }
       ]
@@ -399,6 +422,12 @@
             ["✓ macOS + iOS — 完全無料"],
             ["✗ デスクトップ / モバイルで分離"],
             ["~ 購入が別々"]
+          ],
+          [
+            ["オンデバイス AI"],
+            ["✓ ローカル GGUF とコマンド提案"],
+            ["✗ 組み込み AI なし"],
+            ["✗ プロンプトがデバイス外へ"]
           ]
         ]
       }
@@ -407,7 +436,7 @@
       "badge": ["完全無料"],
       "title": ["すべての機能は無料。"],
       "lede": [
-        "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理 — macOS、iPhone、iPad ですべて無料、ノード数無制限。サブスクリプション、アプリ内課金、アクティベーションコードはありません。"
+        "SSH、SFTP、VNC、リアルタイムモニタリング、コンテナ管理、ローカル AI コマンド提案 — macOS、iPhone、iPad ですべて無料、ノード数無制限。サブスクリプション、アプリ内課金、アクティベーションコードはありません。"
       ],
       "free": {
         "title": ["ずっと無料"],
@@ -417,6 +446,7 @@
           ["分割ペイン、タブ、スニペット付き フル SSH ターミナル"],
           ["SFTP 転送、Metal VNC、リアルタイムテレメトリ"],
           ["視覚的な Docker & Podman 管理"],
+          ["ローカル GGUF モデルとプライベートな SSH コマンド提案"],
           ["Secure Enclave 鍵、テレメトリゼロ、iCloud 同期"],
           ["macOS、iPhone、iPad でノード（サーバー）数無制限"]
         ],
@@ -466,7 +496,7 @@
             "、",
             "、",
             "、視覚的な",
-            "をひとつに統合します。",
+            "をひとつに統合します。また、ローカル GGUF モデルによるプライベートなオンデバイス AI コマンド提案も備えています。",
             "SSH ターミナル アクセス",
             "SFTP ファイル管理",
             "Metal 加速の VNC リモートデスクトップ",
@@ -479,7 +509,7 @@
             " FoxTerm は本当に完全無料ですか？有料プランやノード数制限はありませんか？"
           ],
           "answer": [
-            "FoxTerm は macOS、iPhone、iPad で完全無料です。SSH ターミナル、SFTP、Metal アクセラレーションの VNC、リアルタイムモニタリング、Docker と Podman の管理など、すべての機能が含まれ、ノード数も無制限です。サブスクリプション、アクティベーションコード、アプリ内課金、ノード数制限はありません。設定はプライベートな iCloud コンテナで安全に同期されます。"
+            "FoxTerm は macOS、iPhone、iPad で完全無料です。SSH ターミナル、SFTP、Metal アクセラレーションの VNC、リアルタイムモニタリング、Docker と Podman の管理、ローカル AI コマンド提案など、すべての機能が含まれ、ノード数も無制限です。サブスクリプション、アクティベーションコード、アプリ内課金、ノード数制限はありません。設定はプライベートな iCloud コンテナで安全に同期されます。"
           ]
         },
         {
@@ -537,9 +567,37 @@
           "answer": [
             "FoxTerm はエンジニアリング・アドバイザリーの仕事で開発されており、サブスクリプション、広告、あなたのデータには頼っていません。収益はネイティブ Apple のエンジニアリング・アドバイザリーから得ているため、ペイウォールやノード制限、アクティベーションコードを追加する必要がありません。すべての機能が macOS、iPhone、iPad で無料です。"
           ]
+        },
+        {
+          "q": [
+            "FoxTerm はローカル AI モデルと SSH コマンド提案に対応していますか？"
+          ],
+          "answer": [
+            "はい。「設定 → ローカルモデル」でローカル GGUF モデルをインポートして 1 つを有効にすると、SSH ターミナルで入力中に補完されたコマンドを提案します。推論は llama.cpp を通じてすべてデバイス上で実行され、Metal で高速化されます — プロンプトは非公開のままで、アップロードされません。提案は ⌘↩︎ または「採用」ボタンで確定できます。コマンドは送信するまで実行されません。"
+          ]
+        },
+        {
+          "q": [
+            "FoxTerm はローカルモデルファイルにどのようにアクセスし、保護しますか？"
+          ],
+          "answer": [
+            "モデルファイルは元の場所に残ります。FoxTerm はセキュリティスコープ付きブックマークのみを保存し、読み込むたびにアクセス権を再確認します。移動されたファイルや利用できないファイルも、再インポートせずに再認可できます。アイドル状態のモデルは 5 分後に自動的にアンロードされ、モデルファイルがコピー、アップロード、自動実行されることはありません。"
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": [
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:"
+      ]
     },
     "download": {
       "title": ["FoxTerm をダウンロードして、数秒で接続"],

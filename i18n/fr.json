@@ -15,9 +15,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm - Client SSH, VNC, SFTP, Docker & Podman pour macOS & iOS | Application Terminal",
-      "description": "FoxTerm est une application de terminal haute performance respectueuse de la vie privée pour macOS et iOS. Elle réunit SSH ultra-rapide, SFTP, VNC accéléré par Metal, télémétrie Linux en temps réel et gestion visuelle de Docker/Podman. Zéro télémétrie. Entièrement gratuit sur macOS, iPhone et iPad.",
-      "keywords": "client SSH macOS, client SFTP Mac, client VNC iOS, gestion Docker, gestion Podman, application terminal macOS, client SSH iOS, bureau distant Mac, outil d'administration serveur, émulateur terminal Mac, client SSH natif, terminal accéléré Metal",
+      "title": "FoxTerm - Client SSH, VNC, SFTP, Docker & IA locale pour macOS & iOS | Application Terminal",
+      "description": "FoxTerm est une application de terminal native respectueuse de la vie privée pour macOS et iOS. Elle réunit SSH ultra-rapide, SFTP, VNC accéléré par Metal, télémétrie Linux en temps réel, gestion visuelle de Docker/Podman et suggestions de commandes par IA embarquée, alimentées par vos propres modèles GGUF. Zéro télémétrie. Gratuit pour toujours.",
+      "keywords": "client SSH macOS, client SFTP Mac, client VNC iOS, gestion Docker, gestion Podman, application terminal macOS, client SSH iOS, bureau distant Mac, outil d'administration serveur, émulateur terminal Mac, client SSH natif, terminal accéléré Metal, terminal IA locale macOS, gestionnaire de modèles GGUF locaux, suggestions de commandes IA embarquée, terminal llama.cpp",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -26,8 +26,8 @@
       "og:type": "website",
       "og:locale": "fr_FR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, ko_KR, pt_BR",
-      "og:title": "FoxTerm | SSH, VNC, SFTP, Docker universels pour macOS & iOS",
-      "og:description": "Redéfinissez le contrôle de votre infrastructure. FoxTerm réunit SSH, SFTP, VNC et gestion des conteneurs avec zéro télémétrie. Performances natives Swift & Metal. Entièrement gratuit sur macOS, iPhone et iPad.",
+      "og:title": "FoxTerm | SSH, VNC, SFTP, Docker & IA locale pour macOS & iOS",
+      "og:description": "Redéfinissez le contrôle de votre infrastructure. FoxTerm réunit SSH, SFTP, VNC, gestion des conteneurs et suggestions de commandes par IA embarquée avec zéro télémétrie. Performances natives Swift & Metal. Entièrement gratuit sur macOS, iPhone et iPad.",
       "og:url": "https://foxterm.app/fr/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -35,11 +35,11 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm - Application Terminal native pour macOS & iOS",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm - Terminal nouvelle génération pour macOS & iOS",
-      "twitter:description": "Maîtrisez votre infrastructure cloud avec FoxTerm — entièrement gratuit sur macOS, iPhone et iPad. Zéro télémétrie. Performances natives.",
+      "twitter:title": "FoxTerm - Terminal nouvelle génération avec IA locale pour macOS & iOS",
+      "twitter:description": "SSH, SFTP, VNC, conteneurs et suggestions de commandes par IA privées qui s'exécutent sur votre appareil. Entièrement gratuit sur macOS, iPhone et iPad. Zéro télémétrie.",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "Application Terminal FoxTerm",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"Nécessite macOS 14.0 ou version ultérieure, iOS 17.0 ou version ultérieure.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"Entièrement gratuit ; toutes les fonctionnalités et un nombre illimité de nœuds inclus\"},\"description\":\"Application universelle de gestion SSH, VNC, SFTP, Docker et Podman pour macOS et iOS, zéro télémétrie et performance native Swift/Metal.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/foxterm/id6760452891\",\"featureList\":\"Entièrement gratuit sur macOS, iOS et iPadOS ; nœuds illimités ; zéro télémétrie ; protection des clés par Secure Enclave\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/fr/\",\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://foxterm.app/fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Fonctionnalités\",\"item\":\"https://foxterm.app/fr/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cas d'usage\",\"item\":\"https://foxterm.app/fr/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architecture\",\"item\":\"https://foxterm.app/fr/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Sécurité\",\"item\":\"https://foxterm.app/fr/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Gratuit\",\"item\":\"https://foxterm.app/fr/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/fr/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"Téléchargement\",\"item\":\"https://foxterm.app/fr/#download\"}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"Nécessite macOS 14.0 ou version ultérieure, iOS 17.0 ou version ultérieure.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"Entièrement gratuit ; toutes les fonctionnalités et un nombre illimité de nœuds inclus\"},\"description\":\"Application de terminal native respectueuse de la vie privée pour macOS et iOS : SSH, SFTP, VNC accéléré par Metal, télémétrie en temps réel, gestion Docker et Podman, et suggestions de commandes par IA embarquée alimentées par des modèles GGUF locaux.\",\"downloadUrl\":\"https://apps.apple.com/fr/app/foxterm/id6760452891\",\"featureList\":\"Entièrement gratuit sur macOS, iOS et iPadOS ; nœuds illimités ; zéro télémétrie ; protection des clés par Secure Enclave ; modèles GGUF locaux ; suggestions de commandes IA embarquée\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/fr/\",\"inLanguage\":\"fr-FR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://foxterm.app/fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Fonctionnalités\",\"item\":\"https://foxterm.app/fr/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cas d'usage\",\"item\":\"https://foxterm.app/fr/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architecture\",\"item\":\"https://foxterm.app/fr/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Sécurité\",\"item\":\"https://foxterm.app/fr/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Gratuit\",\"item\":\"https://foxterm.app/fr/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/fr/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"Téléchargement\",\"item\":\"https://foxterm.app/fr/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -140,12 +140,19 @@
     },
     "hero": {
       "badge": [
-        "100 % natif pour les plates-formes Apple · Zéro télémétrie · Gratuit pour toujours"
+        "100 % natif pour les plates-formes Apple · IA embarquée · Zéro télémétrie · Gratuit pour toujours"
       ],
       "title": ["Maîtrisez votre infrastructure avec", "FoxTerm"],
-      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"]],
+      "tags": [
+        ["SSH"],
+        ["VNC"],
+        ["SFTP"],
+        ["Docker"],
+        ["Podman"],
+        ["IA locale"]
+      ],
       "subtitle": [
-        "Le terminal natif tout-en-un pour macOS et iOS. SSH, SFTP, VNC accéléré par Metal, supervision Linux en temps réel et gestion visuelle Docker/Podman — sécurisé, ultra-rapide, et prêt dès que vous le lancez."
+        "Le terminal natif tout-en-un pour macOS et iOS. SSH, SFTP, VNC accéléré par Metal, supervision Linux en temps réel et gestion visuelle Docker/Podman — sécurisé, ultra-rapide, et prêt dès que vous le lancez. Désormais avec des suggestions de commandes par IA embarquée, alimentées par vos propres modèles GGUF locaux."
       ],
       "cta": [
         {
@@ -158,8 +165,10 @@
     "trust": {
       "items": [
         {
-          "value": ["5-in-1"],
-          "body": ["SSH · SFTP · VNC & conteneurs dans une seule fenêtre"]
+          "value": ["6-in-1"],
+          "body": [
+            "SSH · SFTP · VNC · conteneurs · télémétrie · IA locale dans une seule fenêtre"
+          ]
         },
         {
           "body": ["Identifiants et clés restent sur votre appareil"]
@@ -241,7 +250,7 @@
         {
           "badge": ["01 / ZÉRO TÉLÉMÉTRIE"],
           "body": [
-            "Aucune télémétrie ni suivi d'activité. Les journaux de connexion ne quittent jamais votre environnement local."
+            "Aucune télémétrie ni suivi d'activité. Les journaux de connexion ne quittent jamais votre environnement local, et les prompts d'IA locale restent sur votre appareil."
           ]
         },
         {
@@ -278,7 +287,7 @@
     "features": {
       "title": ["Capacités complètes"],
       "lede": [
-        "Tout ce dont la gestion de serveur moderne a besoin, réuni dans un seul flux de travail."
+        "Tout ce dont la gestion de serveur moderne a besoin, réuni dans un seul flux de travail — désormais avec des suggestions de commandes par IA locale privée."
       ],
       "cards": [
         {
@@ -317,10 +326,24 @@
           ]
         },
         {
+          "badge": ["GGUF"],
+          "title": ["Modèles GGUF locaux"],
+          "body": [
+            "Importez des modèles GGUF locaux depuis votre Mac ou un disque externe et gardez-en un seul actif. Consultez l'architecture, la longueur de contexte maximale et la quantification avant utilisation. Les fichiers modèles restent à leur emplacement, l'accès est revérifié avant chaque chargement et les modèles inactifs sont déchargés automatiquement."
+          ]
+        },
+        {
+          "badge": ["AI"],
+          "title": ["Suggestions de commandes privées"],
+          "body": [
+            "Pendant que vous tapez dans une session SSH, un modèle local propose la commande complétée. Acceptez-la avec ⌘↩︎ ou le bouton « Accepter », ou ignorez-la. Les prompts ne quittent jamais votre appareil et les commandes ne s'exécutent qu'après votre validation."
+          ]
+        },
+        {
           "badge": ["GRATUIT"],
           "title": ["Gratuit sur macOS, iPhone et iPad"],
           "body": [
-            "Toutes les fonctionnalités — SSH, SFTP, VNC, télémétrie et conteneurs — sont gratuites sur macOS, iPhone et iPad, avec un nombre illimité de nœuds. Aucun abonnement, code d'activation ni achat intégré."
+            "Toutes les fonctionnalités — SSH, SFTP, VNC, télémétrie, conteneurs et IA locale — sont gratuites sur macOS, iPhone et iPad, avec un nombre illimité de nœuds. Aucun abonnement, code d'activation ni achat intégré."
           ]
         }
       ]
@@ -404,6 +427,12 @@
             ["✓ macOS + iOS — entièrement gratuit"],
             ["✗ Bureau/mobile séparés"],
             ["~ Achats séparés"]
+          ],
+          [
+            ["IA embarquée"],
+            ["✓ GGUF locaux et suggestions de commandes"],
+            ["✗ Aucune IA intégrée"],
+            ["✗ Les prompts quittent l'appareil"]
           ]
         ]
       }
@@ -412,7 +441,7 @@
       "badge": ["Entièrement gratuit"],
       "title": ["Chaque fonctionnalité est gratuite."],
       "lede": [
-        "SSH, SFTP, VNC, télémétrie en temps réel et gestion des conteneurs — tout est gratuit sur macOS, iPhone et iPad, avec un nombre illimité de nœuds. Aucun abonnement, aucun achat intégré, aucun code d'activation."
+        "SSH, SFTP, VNC, télémétrie en temps réel, gestion des conteneurs et suggestions de commandes par IA locale — tout est gratuit sur macOS, iPhone et iPad, avec un nombre illimité de nœuds. Aucun abonnement, aucun achat intégré, aucun code d'activation."
       ],
       "free": {
         "title": ["Gratuit pour toujours"],
@@ -426,6 +455,7 @@
           ],
           ["Transferts SFTP, VNC Metal et télémétrie en temps réel"],
           ["Gestion visuelle Docker & Podman"],
+          ["Modèles GGUF locaux et suggestions de commandes SSH privées"],
           ["Clés Secure Enclave, zéro télémétrie, synchronisation iCloud"],
           ["Nœuds (serveurs) illimités sur macOS, iPhone et iPad"]
         ],
@@ -477,7 +507,7 @@
             ", le",
             ", la",
             " et le contrôle visuel des conteneurs",
-            ".",
+            ". FoxTerm ajoute également des suggestions de commandes par IA embarquée, alimentées par des modèles GGUF locaux.",
             "accès terminal SSH haute performance",
             "gestion de fichiers SFTP",
             "bureau distant VNC accéléré par Metal",
@@ -490,7 +520,7 @@
             " FoxTerm est-il vraiment entièrement gratuit, sans offre payante ni limite de nœuds ?"
           ],
           "answer": [
-            "FoxTerm est entièrement gratuit sur macOS, iPhone et iPad. Toutes les fonctionnalités sont incluses — terminal SSH, SFTP, VNC accéléré par Metal, télémétrie en temps réel et gestion de Docker et Podman — avec un nombre illimité de nœuds. Aucun abonnement, code d'activation, achat intégré ni limite de nœuds. La configuration se synchronise en toute sécurité via votre conteneur iCloud privé."
+            "FoxTerm est entièrement gratuit sur macOS, iPhone et iPad. Toutes les fonctionnalités sont incluses — terminal SSH, SFTP, VNC accéléré par Metal, télémétrie en temps réel, gestion de Docker et Podman, et suggestions de commandes par IA locale — avec un nombre illimité de nœuds. Aucun abonnement, code d'activation, achat intégré ni limite de nœuds. La configuration se synchronise en toute sécurité via votre conteneur iCloud privé."
           ]
         },
         {
@@ -552,9 +582,37 @@
           "answer": [
             "FoxTerm est financé par notre activité de conseil en ingénierie, pas par des abonnements, de la publicité ou vos données. Nos revenus viennent du conseil en ingénierie Apple natif, donc aucune pression pour ajouter des paywalls, des limites de nœuds ou des codes d'activation. Toutes les fonctionnalités sont gratuites sur macOS, iPhone et iPad."
           ]
+        },
+        {
+          "q": [
+            "FoxTerm prend-il en charge les modèles d'IA locaux et les suggestions de commandes SSH ?"
+          ],
+          "answer": [
+            "Oui. Importez un modèle GGUF local dans Réglages → Modèles locaux, gardez-en un seul actif, et FoxTerm pourra proposer des commandes complétées pendant que vous tapez dans un terminal SSH. L'inférence s'exécute entièrement sur l'appareil via llama.cpp avec l'accélération Metal — les prompts restent privés et rien n'est téléversé. Acceptez une suggestion avec ⌘↩︎ ou le bouton « Accepter » ; les commandes ne s'exécutent qu'après votre envoi."
+          ]
+        },
+        {
+          "q": [
+            "Comment FoxTerm accède-t-il aux fichiers de modèles locaux et les protège-t-il ?"
+          ],
+          "answer": [
+            "Les fichiers de modèles restent à leur emplacement. FoxTerm ne stocke qu'un signet à portée de sécurité (security-scoped bookmark), revérifie l'accès avant chaque chargement et permet de réautoriser un fichier déplacé ou indisponible sans le réimporter. Les modèles inactifs sont déchargés après cinq minutes, et les fichiers de modèles ne sont jamais copiés, téléversés ni exécutés automatiquement."
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": [
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:"
+      ]
     },
     "download": {
       "title": ["Téléchargez FoxTerm et connectez-vous en quelques secondes"],

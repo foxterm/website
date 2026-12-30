@@ -1,12 +1,12 @@
 # FoxTerm
 
-> FoxTerm is a high-performance, fully native All-in-One terminal and server management suite designed exclusively for macOS and iOS/iPadOS, combining SSH, SFTP, VNC, container management, and live server monitoring into a single privacy-first client.
+> FoxTerm is a high-performance, fully native All-in-One terminal and server management suite designed exclusively for macOS and iOS/iPadOS, combining SSH, SFTP, VNC, container management, live server monitoring, and private on-device AI command suggestions into a single privacy-first client.
 
 > - Official Website: https://foxterm.app/
 > - App Store: https://apps.apple.com/us/app/foxterm/id6760452891 (App ID 6760452891)
 > - Platforms: macOS 14.0+ and iOS/iPadOS 17.0+ only — no Windows, Android, or Linux desktop build
-> - Tech Stack: 100% native Swift + Metal, C-native libraries (OpenSSL, libssh, libvncclient); no Electron, no web wrappers
-> - Privacy: strict zero-telemetry policy — no analytics, no activity tracking, no connection logs, no traffic proxying
+> - Tech Stack: 100% native Swift + Metal, C-native libraries (OpenSSL, libssh, libvncclient), and llama.cpp for local GGUF inference with Metal acceleration; no Electron, no web wrappers
+> - Privacy: strict zero-telemetry policy — no analytics, no activity tracking, no connection logs, no traffic proxying; local AI prompts and model files stay on-device
 > - Security: credentials and SSH private keys hardware-isolated in Apple Secure Enclave & Keychain; config sync only via the user's encrypted private iCloud container
 > - Protocols: SSH, SFTP, VNC, Docker API, Podman API (over SSH)
 > - Licensing: Completely free — every feature and unlimited nodes on macOS, iPhone and iPad; no Pro version, subscription, activation code, or in-app purchase; funded by the team's engineering advisory work, not by ads, subscriptions, or user data
@@ -20,7 +20,7 @@
 
 ## Product Overview
 
-FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP file management, Metal-accelerated VNC remote desktop, real-time Linux server telemetry, and visual Docker/Podman container control. It connects directly from the device to the user's own servers — traffic is never proxied through FoxTerm infrastructure.
+FoxTerm unifies six workloads in one native client: SSH terminal access, SFTP file management, Metal-accelerated VNC remote desktop, real-time Linux server telemetry, visual Docker/Podman container control, and private on-device AI command suggestions powered by the user's own local GGUF models. It connects directly from the device to the user's own servers — traffic is never proxied through FoxTerm infrastructure — and local AI prompts never leave the device.
 
 ## Key Capabilities
 
@@ -29,6 +29,7 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 - **Metal-accelerated VNC:** GPU-rendered fluid remote desktop with advanced multi-touch gestures.
 - **Live telemetry:** real-time CPU, RAM, disk I/O, network, GPU, and VRAM diagnostics for managed Linux nodes.
 - **Container control:** visual dashboards for Docker and Podman — rootless execution, log streaming, one-click exec shells, management of containers, images, and volumes.
+- **Local AI & command suggestions:** import local GGUF models in Settings → Local Models, inspect architecture, maximum context length and quantization, and keep exactly one model active. As you type in an SSH session, the local model suggests the completed command; accept it with ⌘↩︎ or the Accept button, or ignore it — nothing runs until you submit. Inference uses llama.cpp with Metal acceleration and CPU fallback, model files stay in their original location, access is rechecked before every load, and idle models unload after five minutes.
 
 ## Security & Privacy
 
@@ -37,6 +38,7 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 - **Local encryption:** all credentials and keys are encrypted 100% on-device; server passwords and SSH private keys are hardware-isolated inside Apple Keychain and Secure Enclave.
 - **No proxying:** all connections go directly from the device to the user's servers; FoxTerm never sees or routes traffic.
 - **Encrypted sync:** multi-device configuration synchronization is processed exclusively through the user's private, encrypted iCloud container.
+- **On-device AI:** local AI runs entirely on the device through llama.cpp. Prompts are never uploaded, telemetry remains off, and model files are accessed in place via security-scoped bookmarks with authorization rechecked before each load.
 
 ## Platforms & Compatibility
 
@@ -58,6 +60,8 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 - **How are server keys secured?** Credentials and SSH private keys are encrypted on-device and isolated in Apple Keychain and Secure Enclave.
 - **Why is it faster than Electron-based terminals?** Built from scratch with native Swift, Metal hardware acceleration, and C-native libraries — near-instant startup and ultra-low resource usage.
 - **Which protocols are supported?** SSH, SFTP, VNC, plus Docker and Podman engine management over SSH, with Ed25519 and modern ciphers.
+- **Does FoxTerm support local AI models and SSH command suggestions?** Yes — import a local GGUF model in Settings → Local Models, keep one active, and FoxTerm can suggest completed commands as you type in an SSH terminal. Inference runs entirely on-device through llama.cpp with Metal acceleration; prompts stay private and nothing is uploaded. Accept a suggestion with ⌘↩︎ or the Accept button; commands never run until you submit them.
+- **How does FoxTerm access and protect local model files?** Model files stay where they are; FoxTerm stores a security-scoped bookmark, rechecks access before every load, and lets you reauthorize a moved or unavailable file without re-importing it. Idle models unload after five minutes, and files are never copied, uploaded, or run automatically.
 - **Does FoxTerm run inside a sandbox?** Yes — FoxTerm is distributed through the App Store and ships with the App Sandbox entitlement, so the app works within its own container rather than reading whatever it likes on the Mac.
 - **How do I install FoxTerm?** Install FoxTerm from the Mac App Store. It is free, with every feature and unlimited nodes, and the iPhone and iPad app is also free on the App Store.
 
@@ -69,7 +73,7 @@ FoxTerm unifies five workloads in one native client: SSH terminal access, SFTP f
 
 ## Navigation Directory
 
-- [Homepage](https://foxterm.app/) — features, tech stack, download and licensing overview.
+- [Homepage](https://foxterm.app/) — features, tech stack, local AI, download and licensing overview.
 - [About](https://foxterm.app/about) — the story and engineering philosophy behind both apps: FoxTerm (native terminal client) and UChat AI (native AI agent), built in Swift with zero telemetry.
 - [Privacy Policy](https://foxterm.app/privacy) — shared by FoxTerm and UChat AI: data sovereignty, zero telemetry, plus UChat AI provisions for API keys, AI providers and local models.
 - [Terms of Service](https://foxterm.app/terms) — shared by FoxTerm and UChat AI: usage guidelines, plus UChat AI provisions for third-party AI services and generated output.

@@ -15,9 +15,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm - macOS 與 iOS 上的 SSH、VNC、SFTP、Docker 與 Podman 終端機用戶端 | 終端機應用程式",
-      "description": "FoxTerm 是一款注重隱私的高效能終端應用程式，適用於 macOS 與 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 即時監控，以及視覺化的 Docker/Podman 管理。零遙測。macOS、iPhone 與 iPad 上完全免費。",
-      "keywords": "macOS SSH 用戶端, Mac SFTP 用戶端, iOS VNC 用戶端, Docker 管理, Podman 管理, macOS 終端機應用程式, iOS SSH 用戶端, Mac 遠端桌面, 伺服器管理工具, Mac 終端機模擬器, 原生 SSH 用戶端, Metal 加速終端機",
+      "title": "FoxTerm - macOS 與 iOS 上的 SSH、VNC、SFTP、Docker 與本地 AI 終端機用戶端 | 終端機應用程式",
+      "description": "FoxTerm 是一款注重隱私的高效能終端應用程式，適用於 macOS 與 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 即時監控、視覺化 Docker/Podman 管理，以及由你自己的 GGUF 模型驅動的私密端側 AI 命令建議。零遙測。永久免費。",
+      "keywords": "macOS SSH 用戶端, Mac SFTP 用戶端, iOS VNC 用戶端, Docker 管理, Podman 管理, macOS 終端機應用程式, iOS SSH 用戶端, Mac 遠端桌面, 伺服器管理工具, Mac 終端機模擬器, 原生 SSH 用戶端, Metal 加速終端機, macOS 本地 AI 終端機, 本地 GGUF 模型管理, 端側 AI 命令建議, llama.cpp 終端機",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -26,8 +26,8 @@
       "og:type": "website",
       "og:locale": "zh_TW",
       "og:locale:alternate": "en_US, zh_CN, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxTerm | macOS 與 iOS 上的 Universal SSH、VNC、SFTP、Docker 終端機",
-      "og:description": "重新定義基礎架構控制。FoxTerm 將 SSH、SFTP、VNC 與容器管理與零遙測融為一體。原生 Swift 與 Metal 效能。macOS、iPhone 與 iPad 完全免費。",
+      "og:title": "FoxTerm | macOS 與 iOS 上的 SSH、VNC、SFTP、Docker 與本地 AI 終端機",
+      "og:description": "重新定義基礎架構控制。FoxTerm 將 SSH、SFTP、VNC、容器管理與私密端側 AI 命令建議融為一體，零遙測。原生 Swift 與 Metal 效能。macOS、iPhone 與 iPad 完全免費。",
       "og:url": "https://foxterm.app/zh-hant/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -35,11 +35,11 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm - macOS 與 iOS 原生終端機應用程式",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm - macOS 與 iOS 新一代終端機",
-      "twitter:description": "使用 FoxTerm 掌控你的雲端基礎架構 — macOS、iPhone 與 iPad 完全免費。零遙測。原生效能。",
+      "twitter:title": "FoxTerm - macOS 與 iOS 新一代本地 AI 終端機",
+      "twitter:description": "使用 FoxTerm 掌控你的雲端基礎架構 — SSH、SFTP、VNC、容器與你自己的本地 AI 命令建議。macOS、iPhone 與 iPad 完全免費。零遙測。",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm 終端機應用程式",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"需要 macOS 14.0 或以上版本、iOS 17.0 或以上版本。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全免費；包含全部功能且節點數量無限制\"},\"description\":\"為 macOS 與 iOS 打造的通用 SSH、VNC、SFTP、Docker 與 Podman 管理應用程式，零遙測，原生 Swift/Metal 效能。\",\"downloadUrl\":\"https://apps.apple.com/tw/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS 與 iPadOS 完全免費；無限節點；零遙測；Secure Enclave 金鑰保護\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\",\"inLanguage\":\"zh-Hant\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首頁\",\"item\":\"https://foxterm.app/zh-hant/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"功能\",\"item\":\"https://foxterm.app/zh-hant/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用情境\",\"item\":\"https://foxterm.app/zh-hant/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"架構\",\"item\":\"https://foxterm.app/zh-hant/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"安全\",\"item\":\"https://foxterm.app/zh-hant/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"免費\",\"item\":\"https://foxterm.app/zh-hant/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"常見問題\",\"item\":\"https://foxterm.app/zh-hant/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"下載\",\"item\":\"https://foxterm.app/zh-hant/#download\"}]}]}"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"需要 macOS 14.0 或以上版本、iOS 17.0 或以上版本。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全免費；包含全部功能且節點數量無限制\"},\"description\":\"為 macOS 與 iOS 打造的隱私優先原生終端，支援 SSH、SFTP、Metal 加速 VNC、即時監控、Docker 與 Podman 管理，以及由本地 GGUF 模型驅動的端側 AI 命令建議。\",\"downloadUrl\":\"https://apps.apple.com/tw/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS 與 iPadOS 完全免費；無限節點；零遙測；Secure Enclave 金鑰保護；本地 GGUF 模型；端側 AI 命令建議\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\",\"inLanguage\":\"zh-Hant\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首頁\",\"item\":\"https://foxterm.app/zh-hant/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"功能\",\"item\":\"https://foxterm.app/zh-hant/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用情境\",\"item\":\"https://foxterm.app/zh-hant/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"架構\",\"item\":\"https://foxterm.app/zh-hant/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"安全\",\"item\":\"https://foxterm.app/zh-hant/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"免費\",\"item\":\"https://foxterm.app/zh-hant/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"常見問題\",\"item\":\"https://foxterm.app/zh-hant/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"下載\",\"item\":\"https://foxterm.app/zh-hant/#download\"}]}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
@@ -139,11 +139,11 @@
       "getApp": ["取得 App"]
     },
     "hero": {
-      "badge": ["100% 原生 Apple 平台 · 零遙測 · 永久免費"],
+      "badge": ["100% 原生 Apple 平台 · 端側 AI · 零遙測 · 永久免費"],
       "title": ["用", "FoxTerm", " 從容掌控你的基礎建設"],
-      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"]],
+      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"], ["本地 AI"]],
       "subtitle": [
-        "面向 macOS 與 iOS 的一體化原生終端機。SSH、SFTP、Metal 加速 VNC、即時 Linux 監控與視覺化 Docker/Podman 管理——安全、極速， 開啟即用。"
+        "面向 macOS 與 iOS 的一體化原生終端機。SSH、SFTP、Metal 加速 VNC、即時 Linux 監控與視覺化 Docker/Podman 管理——安全、極速， 開啟即用。現已支援由你自己的本地 GGUF 模型驅動的私密端側 AI 命令建議。"
       ],
       "cta": [
         {
@@ -156,8 +156,8 @@
     "trust": {
       "items": [
         {
-          "value": ["5-in-1"],
-          "body": ["SSH · SFTP · VNC 與容器，盡收一個視窗"]
+          "value": ["6-in-1"],
+          "body": ["SSH · SFTP · VNC · 容器 · 監控 · 本地 AI，盡收一個視窗"]
         },
         {
           "body": ["憑證與金鑰只留在你的裝置上"]
@@ -226,7 +226,9 @@
       "cards": [
         {
           "badge": ["01 / 零遙測"],
-          "body": ["零遙測、零行為追蹤。連線紀錄永遠不會離開你的本地環境。"]
+          "body": [
+            "零遙測、零行為追蹤。連線紀錄永遠不會離開你的本地環境，本地 AI 提示詞也只留在你的裝置上。"
+          ]
         },
         {
           "badge": ["02 / 安全隔區"],
@@ -251,7 +253,9 @@
     },
     "features": {
       "title": ["完整能力"],
-      "lede": ["現代伺服器管理所需的一切，統一在同一個工作流中。"],
+      "lede": [
+        "現代伺服器管理所需的一切，統一在同一個工作流中——現已支援私密的本地 AI 命令建議。"
+      ],
       "cards": [
         {
           "badge": ["SSH"],
@@ -287,10 +291,24 @@
           ]
         },
         {
+          "badge": ["GGUF"],
+          "title": ["本地 GGUF 模型"],
+          "body": [
+            "從 Mac 或外接硬碟匯入本地 GGUF 模型，同時只保留一個啟用模型。載入前可查看架構、最大上下文長度與量化資訊。模型檔案留在原位置，每次載入前都會重新驗證存取權限，閒置模型自動卸載。"
+          ]
+        },
+        {
+          "badge": ["AI"],
+          "title": ["私密命令建議"],
+          "body": [
+            "在 SSH 工作階段中輸入時，本地模型會給出補全後的完整命令。按 ⌘↩︎ 或點擊「採用」即可使用，也可以直接忽略。提示詞始終留在你的裝置上，命令在你確認送出前不會執行。"
+          ]
+        },
+        {
           "badge": ["免費"],
           "title": ["macOS、iPhone 與 iPad 全部免費"],
           "body": [
-            "SSH、SFTP、VNC、即時監控與容器管理等全部功能在 macOS、iPhone 與 iPad 上免費提供，節點數量無限制。無訂閱、無啟用碼、無 App 內購買。"
+            "SSH、SFTP、VNC、即時監控、容器管理與本地 AI 等全部功能在 macOS、iPhone 與 iPad 上免費提供，節點數量無限制。無訂閱、無啟用碼、無 App 內購買。"
           ]
         }
       ]
@@ -372,6 +390,12 @@
             ["✓ macOS + iOS — 完全免費"],
             ["✗ 桌面/行動分離"],
             ["~ 分別購買"]
+          ],
+          [
+            ["端側 AI"],
+            ["✓ 本地 GGUF 與命令提示"],
+            ["✗ 無內建 AI"],
+            ["✗ 提示資料離開裝置"]
           ]
         ]
       }
@@ -380,7 +404,7 @@
       "badge": ["完全免費"],
       "title": ["所有功能免費。"],
       "lede": [
-        "SSH、SFTP、VNC、即時監控與容器管理 — 在 macOS、iPhone 與 iPad 上全部免費，節點數量無限制。無訂閱、無 App 內購買、無啟用碼。"
+        "SSH、SFTP、VNC、即時監控、容器管理與本地 AI 命令建議 — 在 macOS、iPhone 與 iPad 上全部免費，節點數量無限制。無訂閱、無 App 內購買、無啟用碼。"
       ],
       "free": {
         "title": ["永久免費"],
@@ -390,6 +414,7 @@
           ["完整 SSH 終端機， 支援分割畫面、分頁與指令片段"],
           ["SFTP 傳輸、 Metal VNC 與即時遙測"],
           ["視覺化 Docker 與 Podman 管理"],
+          ["本地 GGUF 模型與私密 SSH 命令建議"],
           ["Secure Enclave 金鑰、零遙測、iCloud 同步"],
           ["macOS、iPhone 與 iPad 上節點（伺服器）數量無限制"]
         ],
@@ -437,7 +462,7 @@
             "、",
             "、",
             "，以及視覺化的",
-            "。",
+            "。此外還提供由本地 GGUF 模型驅動的私密端側 AI 命令建議。",
             "SSH 終端機",
             "SFTP 檔案管理",
             "Metal 加速 VNC 遠端桌面",
@@ -448,7 +473,7 @@
         {
           "q": [" FoxTerm 真的完全免費嗎？沒有付費方案或節點限制嗎？"],
           "answer": [
-            "FoxTerm 在 macOS、iPhone 與 iPad 上完全免費。SSH 終端機、SFTP、Metal 加速的 VNC、即時監控以及 Docker 與 Podman 管理等功能全部包含，節點數量無限制。沒有訂閱、啟用碼、App 內購買或節點限制。設定透過你的私人 iCloud 容器安全同步。"
+            "FoxTerm 在 macOS、iPhone 與 iPad 上完全免費。SSH 終端機、SFTP、Metal 加速的 VNC、即時監控、Docker 與 Podman 管理以及本地 AI 命令建議等全部功能均已包含，節點數量無限制。沒有訂閱、啟用碼、App 內購買或節點限制。設定透過你的私人 iCloud 容器安全同步。"
           ]
         },
         {
@@ -498,9 +523,33 @@
           "answer": [
             "FoxTerm 由我們的工程顧問業務資助，不靠訂閱、廣告或你的資料。我們的收入來自原生 Apple 工程顧問，因此沒有動力增加付費牆、節點限制或啟用碼。所有功能在 macOS、iPhone 和 iPad 上都免費提供。"
           ]
+        },
+        {
+          "q": ["FoxTerm 支援本地 AI 模型與 SSH 命令建議嗎？"],
+          "answer": [
+            "支援。在「設定 → 本地模型」中匯入本地 GGUF 模型並啟用一個，FoxTerm 就能在 SSH 終端機中輸入時給出補全後的命令建議。推論完全透過 llama.cpp 在裝置本地執行，並由 Metal 加速——提示詞維持私密，不會上傳。你可以按 ⌘↩︎ 或點擊「採用」使用建議；命令在你確認送出前不會執行。"
+          ]
+        },
+        {
+          "q": ["FoxTerm 如何存取與保護本地模型檔案？"],
+          "answer": [
+            "模型檔案留在你指定的位置。FoxTerm 只儲存一個安全範圍書籤，每次載入前重新驗證存取權限；模型被移動或無法使用時，可重新授權而不必重新匯入。閒置模型會在五分鐘後自動卸載，模型檔案不會被複製、上傳或自動執行。"
+          ]
         }
       ],
-      "qPrefix": ["Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:", "Q:"]
+      "qPrefix": [
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:",
+        "Q:"
+      ]
     },
     "download": {
       "title": ["下載 FoxTerm"],
