@@ -312,7 +312,7 @@
           "Feito para contar"
         ],
         "subtitle": [
-          "FoxTerm, FoxGit, FoxEditor e UChat AI vêm de um único estúdio independente e de uma mesma convicção: o software deve parecer leve, manter seus dados privados e deixar seu trabalho em suas mãos. Sem contas, sem anúncios, sem rastreio — apenas artesanato silencioso e preciso para Mac, iPhone e iPad."
+          "Um estúdio independente, uma convicção: software deve ser leve e seus dados devem ficar com você. Sem contas. Sem anúncios. Sem rastreamento."
         ],
         "cta": [
           [
@@ -331,7 +331,7 @@
           "Escolha sua próxima ferramenta."
         ],
         "subtitle": [
-          "Um terminal nativo, um cliente Git nativo, um agente de IA nativo e o FoxEditor, um editor nativo com UChat AI e FoxGit integrados. Cada um é completo sozinho; juntos, cobrem o trabalho entre o terminal e o modelo."
+          "Um terminal, um cliente Git, um agente de IA — e o editor que reúne Git e IA em uma só janela."
         ],
         "pricing": {
           "foxterm": "Grátis",
@@ -425,7 +425,7 @@
           "Estúdio pequeno. Padrão alto."
         ],
         "body": [
-          "FoxTerm, FoxGit, FoxEditor e UChat AI são criados por um desenvolvedor independente que prefere lançar algumas ferramentas pensadas a dez apressadas. Por isso cada tela é nativa, cada padrão protege a privacidade e cada afirmação pode ser conferida no código."
+          "Feito por um desenvolvedor independente que prefere polir poucas ferramentas pensadas a lançar dez com pressa. Cada tela é nativa; cada padrão é privado."
         ],
         "cta": [
           "Ler a história"
@@ -440,7 +440,7 @@
           "Quatro marcas"
         ],
         "lede": [
-          "Cada marca da família é talhada na mesma grade low-poly: facetas vetoriais nítidas, ângulos pensados, nenhuma curva ornamental. Uma linguagem visual, quatro silhuetas — assim a família se lê como um só estúdio, do ícone de aba de 16 px ao visual de tela inteira."
+          "Quatro marcas talhadas na mesma grade low-poly: facetas vetoriais nítidas, ângulos pensados, nenhuma curva ornamental."
         ],
         "points": [
           {
@@ -579,7 +579,7 @@
         "rápido, privado e feito para durar."
       ],
       "lede": [
-        "Um padrão para cada app. O FoxTerm já está disponível: um cliente de terminal nativo para macOS e iOS. Em breve: FoxGit, um cliente Git nativo para Mac e iPhone; FoxEditor, um editor de código para macOS com o assistente UChat AI completo e o fluxo de trabalho FoxGit integrados; e UChat AI, um agente de IA para Mac, iPhone e iPad. Todos são escritos em Swift, sem Electron, sem empacotamento web e sem telemetria."
+        "Um padrão, todos os apps. O FoxTerm já está disponível; FoxGit, FoxEditor e UChat AI chegam em breve. Todos escritos em Swift — sem Electron, sem wrappers web, sem telemetria."
       ],
       "sections": [
         {
@@ -690,7 +690,7 @@
             "Explorar os apps"
           ],
           "body": [
-            "O FoxTerm é totalmente grátis, com todos os recursos e nós ilimitados. FoxGit, FoxEditor e UChat AI chegam em breve — e também serão gratuitos: um cliente Git nativo, um editor para macOS com o assistente UChat AI completo e o fluxo de trabalho FoxGit, e um agente de IA nativo."
+            "Os quatro apps são gratuitos, com todos os recursos. O FoxTerm já está disponível; FoxGit, FoxEditor e UChat AI chegam em breve."
           ],
           "links": [
             [
@@ -1587,7 +1587,7 @@
         ]
       ],
       "subtitle": [
-        "Um terminal nativo tudo-em-um para macOS e iOS. SSH, SFTP, VNC acelerado por Metal, monitoramento Linux em tempo real e gerenciamento visual de Docker/Podman — seguro, rápido e pronto no instante em que você abre. Agora com sugestões de comandos por IA no dispositivo, alimentadas pelos seus próprios modelos GGUF locais."
+        "SSH, SFTP, VNC, contêineres e IA no dispositivo — tudo em um terminal nativo."
       ],
       "cta": [
         {
@@ -2464,7 +2464,7 @@
         "dispositivos Apple."
       ],
       "subtitle": [
-        "Um espaço de trabalho Git completo, feito com libgit2 e SwiftUI. Prepare mudanças linha a linha, leia o histórico, resolva conflitos, envie para remotos ou peça a um modelo local que explique um diff — sem shell, sem subprocesso e sem conta."
+        "Prepare linha a linha, leia o histórico, resolva conflitos — e um modelo local explica cada mudança."
       ],
       "tags": [
         [
@@ -2746,7 +2746,7 @@
         "Um agente nativo."
       ],
       "subtitle": [
-        "Traga sua própria chave de API ou carregue um modelo GGUF local e deixe o UChat AI ler arquivos, editar um workspace, usar Git, navegar na web, extrair PDFs e entender imagens — dentro de uma sandbox que pede aprovação. Sem conta, sem shell e sem navegador embutido."
+        "Sua própria chave ou um modelo local. Lê, edita, age — e sempre pergunta antes."
       ],
       "tags": [
         [
@@ -2959,7 +2959,7 @@
         "um só editor nativo."
       ],
       "subtitle": [
-        "FoxEditor é um editor de código e arquivos grandes nativo para macOS, com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie alterações sem sair da janela."
+        "Um editor nativo para arquivos enormes, com todo o UChat AI e todo o FoxGit dentro."
       ],
       "tags": [
         [
