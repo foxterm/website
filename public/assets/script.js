@@ -602,7 +602,6 @@
 
   var activeId = "";
   function update() {
-    nav.classList.toggle("is-visible", window.scrollY > 260);
     if (!items.length) return;
     var probe = window.scrollY + Math.min(window.innerHeight * 0.3, 260);
     var current = items[0];

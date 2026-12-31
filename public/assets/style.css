@@ -2922,18 +2922,6 @@ input[type="submit"] {
   display: flex;
   align-items: flex-end;
   justify-content: flex-end;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(10px);
-  transition:
-    opacity 0.35s ease,
-    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0.35s ease;
-}
-.page-nav.is-visible {
-  opacity: 1;
-  visibility: visible;
-  transform: none;
 }
 .page-nav__trigger {
   display: inline-flex;
@@ -3075,9 +3063,6 @@ input[type="submit"] {
     right: 20px;
     bottom: auto;
     top: 50%;
-    transform: translateY(calc(-50% + 10px));
-  }
-  .page-nav.is-visible {
     transform: translateY(-50%);
   }
   .page-nav__trigger {
