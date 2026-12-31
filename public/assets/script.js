@@ -422,3 +422,138 @@
     });
   });
 })();
+
+/* ===== Product showcase: spotlight + thumbnail rail ===== */
+(function () {
+  var roots = document.querySelectorAll("[data-showcase]");
+  if (!roots.length) return;
+
+  var reduceMotion =
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  roots.forEach(function (root) {
+    var slides = Array.prototype.slice.call(
+      root.querySelectorAll("[data-showcase-slide]"),
+    );
+    var thumbs = Array.prototype.slice.call(
+      root.querySelectorAll("[data-showcase-thumb]"),
+    );
+    var titleEl = root.querySelector("[data-showcase-title]");
+    var bodyEl = root.querySelector("[data-showcase-body]");
+    var countEl = root.querySelector("[data-showcase-count]");
+    var rail = root.querySelector(".showcase__rail");
+    var stage = root.querySelector(".showcase__stage");
+    var prev = root.querySelector("[data-showcase-prev]");
+    var next = root.querySelector("[data-showcase-next]");
+    if (!slides.length || !thumbs.length) return;
+
+    var current = 0;
+
+    function pad(n) {
+      return n < 10 ? "0" + n : String(n);
+    }
+
+    function activate(index, options) {
+      current = ((index % slides.length) + slides.length) % slides.length;
+      slides.forEach(function (slide, i) {
+        if (i === current) slide.removeAttribute("hidden");
+        else slide.setAttribute("hidden", "");
+      });
+      thumbs.forEach(function (thumb, i) {
+        var active = i === current;
+        thumb.classList.toggle("is-active", active);
+        thumb.setAttribute("aria-selected", active ? "true" : "false");
+        thumb.tabIndex = active ? 0 : -1;
+      });
+      if (titleEl)
+        titleEl.textContent = thumbs[current].getAttribute("data-title") || "";
+      if (bodyEl)
+        bodyEl.textContent = thumbs[current].getAttribute("data-body") || "";
+      if (countEl)
+        countEl.textContent =
+          pad(current + 1) + " / " + pad(slides.length);
+      if (rail) {
+        var thumb = thumbs[current];
+        var left =
+          thumb.offsetLeft - (rail.clientWidth - thumb.offsetWidth) / 2;
+        left = Math.max(0, left);
+        if (rail.scrollTo) {
+          rail.scrollTo({
+            left: left,
+            behavior:
+              reduceMotion || (options && options.instant)
+                ? "auto"
+                : "smooth",
+          });
+        } else {
+          rail.scrollLeft = left;
+        }
+      }
+      if (options && options.focus) thumbs[current].focus();
+    }
+
+    thumbs.forEach(function (thumb, i) {
+      thumb.addEventListener("click", function () {
+        activate(i);
+      });
+      thumb.addEventListener("keydown", function (event) {
+        var key = event.key;
+        if (key === "ArrowRight" || key === "ArrowDown") {
+          event.preventDefault();
+          activate(i + 1, { focus: true });
+        } else if (key === "ArrowLeft" || key === "ArrowUp") {
+          event.preventDefault();
+          activate(i - 1, { focus: true });
+        } else if (key === "Home") {
+          event.preventDefault();
+          activate(0, { focus: true });
+        } else if (key === "End") {
+          event.preventDefault();
+          activate(slides.length - 1, { focus: true });
+        }
+      });
+    });
+
+    if (prev)
+      prev.addEventListener("click", function () {
+        activate(current - 1);
+      });
+    if (next)
+      next.addEventListener("click", function () {
+        activate(current + 1);
+      });
+
+    if (stage) {
+      var startX = 0;
+      var startY = 0;
+      var tracking = false;
+      stage.addEventListener(
+        "touchstart",
+        function (event) {
+          if (event.touches.length !== 1) return;
+          tracking = true;
+          startX = event.touches[0].clientX;
+          startY = event.touches[0].clientY;
+        },
+        { passive: true },
+      );
+      stage.addEventListener(
+        "touchend",
+        function (event) {
+          if (!tracking) return;
+          tracking = false;
+          var touch = event.changedTouches[0];
+          var dx = touch.clientX - startX;
+          var dy = touch.clientY - startY;
+          if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+            activate(current + (dx < 0 ? 1 : -1));
+          }
+        },
+        { passive: true },
+      );
+    }
+
+    activate(0, { instant: true });
+  });
+})();

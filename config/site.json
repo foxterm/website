@@ -263,6 +263,26 @@
         "sparkles",
         "devices"
       ],
+      "gallery": {
+        "en": [
+          "/assets/products/foxgit/macos/en/01-ai-audit.webp",
+          "/assets/products/foxgit/macos/en/02-ai-explain.webp",
+          "/assets/products/foxgit/macos/en/03-ai-commit.webp",
+          "/assets/products/foxgit/macos/en/04-line-staging.webp",
+          "/assets/products/foxgit/macos/en/05-history.webp",
+          "/assets/products/foxgit/macos/en/06-on-device-ai.webp",
+          "/assets/products/foxgit/macos/en/07-native-mac.webp"
+        ],
+        "zh": [
+          "/assets/products/foxgit/macos/zh/01-ai-audit.webp",
+          "/assets/products/foxgit/macos/zh/02-ai-explain.webp",
+          "/assets/products/foxgit/macos/zh/03-ai-commit.webp",
+          "/assets/products/foxgit/macos/zh/04-line-staging.webp",
+          "/assets/products/foxgit/macos/zh/05-history.webp",
+          "/assets/products/foxgit/macos/zh/06-on-device-ai.webp",
+          "/assets/products/foxgit/macos/zh/07-native-mac.webp"
+        ]
+      },
       "storeId": "6854274081"
     },
     {
@@ -281,6 +301,24 @@
         "link",
         "devices"
       ],
+      "gallery": {
+        "en": [
+          "/assets/products/uchat/macos/en/01-hero-dark.webp",
+          "/assets/products/uchat/macos/en/02-tasks.webp",
+          "/assets/products/uchat/macos/en/03-approval.webp",
+          "/assets/products/uchat/macos/en/04-choice.webp",
+          "/assets/products/uchat/macos/en/05-trajectory.webp",
+          "/assets/products/uchat/macos/en/06-files.webp"
+        ],
+        "zh": [
+          "/assets/products/uchat/macos/zh/01-hero-dark.webp",
+          "/assets/products/uchat/macos/zh/02-tasks.webp",
+          "/assets/products/uchat/macos/zh/03-approval.webp",
+          "/assets/products/uchat/macos/zh/04-choice.webp",
+          "/assets/products/uchat/macos/zh/05-trajectory.webp",
+          "/assets/products/uchat/macos/zh/06-files.webp"
+        ]
+      },
       "storeId": "6503210454"
     }
   ],

@@ -195,44 +195,120 @@
         </div>
       </section>
 
-      <% if (app.id === "foxgit") { %>
-      <%- modelGuide %>
-      <% } %>
-
-      <% if (app.galleryUrls.length) { %>
+      <% if (app.gallery.length) { %>
       <!-- Showcase -->
       <section id="screenshots" class="relative z-10 scroll-mt-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
-          <div class="max-w-3xl">
-            <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
-              <%= t["showcase.label.0"] %>
+          <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+            <div class="max-w-3xl">
+              <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+                <%= t["showcase.label.0"] %>
+              </div>
+              <h2 class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]">
+                <%= t["showcase.title.0"] %>
+              </h2>
+              <p class="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-zinc-400">
+                <%= t["showcase.lede.0"] %>
+              </p>
             </div>
-            <h2 class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]">
-              <%= t["showcase.title.0"] %>
-            </h2>
+            <div class="showcase-badge self-start sm:self-auto">
+              <span class="showcase-badge__dot" aria-hidden="true"></span>
+              <%= t["showcase.badge.0"] %>
+            </div>
           </div>
-          <div class="mt-9 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-            <% for (let i = 0; i < 3; i++) { %>
-            <figure class="product-shot">
-              <img
-                src="<%= app.galleryUrls[i] %>"
-                alt="<%= t['showcase.items.' + i + '.title.0'] %>"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption class="product-shot__caption">
-                <div class="text-sm font-bold tracking-tight text-white">
-                  <%= t["showcase.items." + i + ".title.0"] %>
-                </div>
-                <p class="mt-1.5 text-xs leading-relaxed text-zinc-500">
-                  <%= t["showcase.items." + i + ".body.0"] %>
+
+          <div class="showcase mt-9" data-showcase>
+            <div class="showcase__stage">
+              <% for (let i = 0; i < app.gallery.length; i++) { %>
+              <% const shot = app.gallery[i]; %>
+              <figure
+                class="showcase__slide"
+                id="showcase-<%= app.id %>-slide-<%= i %>"
+                data-showcase-slide
+                role="tabpanel"
+                aria-label="<%= t['showcase.items.' + i + '.title.0'] %>"
+                <% if (i > 0) { %>hidden<% } %>
+              >
+                <img
+                  src="<%= shot.src %>"
+                  alt="<%= t['showcase.items.' + i + '.title.0'] %> — <%= t[app.key] %> · macOS"
+                  width="2400"
+                  height="1500"
+                  <% if (i === 0) { %>loading="eager" fetchpriority="high"<% } else { %>loading="lazy" decoding="async"<% } %>
+                />
+              </figure>
+              <% } %>
+            </div>
+
+            <div class="showcase__bar">
+              <div class="showcase__copy">
+                <span class="showcase__count" data-showcase-count>01 / <%= String(app.gallery.length).padStart(2, "0") %></span>
+                <h3 class="showcase__title" data-showcase-title>
+                  <%= t["showcase.items.0.title.0"] %>
+                </h3>
+                <p class="showcase__body" data-showcase-body>
+                  <%= t["showcase.items.0.body.0"] %>
                 </p>
-              </figcaption>
-            </figure>
-            <% } %>
+              </div>
+              <div class="showcase__controls">
+                <button
+                  type="button"
+                  class="showcase__arrow"
+                  data-showcase-prev
+                  aria-label="<%= t['showcase.prev.0'] %>"
+                >
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <button
+                  type="button"
+                  class="showcase__arrow"
+                  data-showcase-next
+                  aria-label="<%= t['showcase.next.0'] %>"
+                >
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="showcase__rail"
+              role="tablist"
+              aria-label="<%= t['showcase.label.0'] %>"
+            >
+              <% for (let i = 0; i < app.gallery.length; i++) { %>
+              <% const shot = app.gallery[i]; %>
+              <button
+                type="button"
+                class="showcase__thumb<%= i === 0 ? " is-active" : "" %>"
+                id="showcase-<%= app.id %>-tab-<%= i %>"
+                role="tab"
+                aria-controls="showcase-<%= app.id %>-slide-<%= i %>"
+                aria-selected="<%= i === 0 ? "true" : "false" %>"
+                aria-label="<%= t['showcase.items.' + i + '.title.0'] %>"
+                tabindex="<%= i === 0 ? "0" : "-1" %>"
+                data-showcase-thumb
+                data-title="<%= t['showcase.items.' + i + '.title.0'] %>"
+                data-body="<%= t['showcase.items.' + i + '.body.0'] %>"
+              >
+                <img
+                  src="<%= shot.thumb %>"
+                  alt=""
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="showcase__thumb-index"><%= String(i + 1).padStart(2, "0") %></span>
+              </button>
+              <% } %>
+            </div>
           </div>
         </div>
       </section>
+      <% } %>
+
+      <% if (app.id === "foxgit") { %>
+      <%- modelGuide %>
       <% } %>
 
       <!-- Shared standards -->

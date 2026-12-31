@@ -2476,6 +2476,84 @@
         }
       ]
     },
+    "showcase": {
+      "label": [
+        "02 / PREVIEW"
+      ],
+      "badge": [
+        "macOS · Real captures"
+      ],
+      "title": [
+        "Git, up close."
+      ],
+      "lede": [
+        "Seven real macOS windows from the shipping app — not a mockup, not a render."
+      ],
+      "prev": [
+        "Previous screenshot"
+      ],
+      "next": [
+        "Next screenshot"
+      ],
+      "items": [
+        {
+          "title": [
+            "AI audit"
+          ],
+          "body": [
+            "Severity, location and a fix for every finding, before it reaches a branch."
+          ]
+        },
+        {
+          "title": [
+            "Diff explanation"
+          ],
+          "body": [
+            "Understand why a change exists, in plain language, commit by commit."
+          ]
+        },
+        {
+          "title": [
+            "Commit draft"
+          ],
+          "body": [
+            "A Conventional Commit written from the staged changes, ready to edit and accept."
+          ]
+        },
+        {
+          "title": [
+            "Line staging"
+          ],
+          "body": [
+            "Files, hunks or single lines — with syntax-highlighted diffs and nothing hidden."
+          ]
+        },
+        {
+          "title": [
+            "History graph"
+          ],
+          "body": [
+            "Branches, tags and merge lanes in one continuous view, with per-commit diffs."
+          ]
+        },
+        {
+          "title": [
+            "Local models"
+          ],
+          "body": [
+            "Import your own GGUF model. Inference runs through llama.cpp and Metal; source stays on the Mac."
+          ]
+        },
+        {
+          "title": [
+            "Native workspace"
+          ],
+          "body": [
+            "Multi-tab macOS workspace, native menus and a syntax-highlighted code reader."
+          ]
+        }
+      ]
+    },
     "faq": {
       "title": [
         "FoxGit, plainly."
@@ -2749,6 +2827,76 @@
           ],
           "body": [
             "Conversations, settings, memory and MCP servers sync via private iCloud. API keys travel through iCloud Keychain; workspaces stay authorized per device."
+          ]
+        }
+      ]
+    },
+    "showcase": {
+      "label": [
+        "02 / PREVIEW"
+      ],
+      "badge": [
+        "macOS · Real captures"
+      ],
+      "title": [
+        "The agent, up close."
+      ],
+      "lede": [
+        "Six real macOS windows. Every plan, approval and diff in the app you download."
+      ],
+      "prev": [
+        "Previous screenshot"
+      ],
+      "next": [
+        "Next screenshot"
+      ],
+      "items": [
+        {
+          "title": [
+            "Any model"
+          ],
+          "body": [
+            "Bring a key for 28+ providers, a local GGUF model or your own endpoint."
+          ]
+        },
+        {
+          "title": [
+            "Task plan"
+          ],
+          "body": [
+            "Plan first. Then act. Each step stays visible as it runs."
+          ]
+        },
+        {
+          "title": [
+            "Approval first"
+          ],
+          "body": [
+            "Writes, uploads, network requests and MCP calls wait for your approval."
+          ]
+        },
+        {
+          "title": [
+            "Asking questions"
+          ],
+          "body": [
+            "When a request is ambiguous, the agent asks instead of guessing."
+          ]
+        },
+        {
+          "title": [
+            "Trajectory"
+          ],
+          "body": [
+            "Every tool call, result and decision, recorded in order."
+          ]
+        },
+        {
+          "title": [
+            "File changes"
+          ],
+          "body": [
+            "Real file diffs, reviewed before anything is written to the workspace."
           ]
         }
       ]

@@ -187,31 +187,42 @@ function renderPage(langCode, pageName) {
     href: localizeHref(l.href),
   }));
   // 全站产品清单（导航、首页卡片、页脚、产品页交叉推荐共用）
-  const isZh = /^zh/i.test(langCode);
+  // Only Simplified Chinese uses the localized showcase art; every other
+  // language (including Traditional Chinese) keeps the English captures.
+  const preferZhHans = langCode === "zh-hans";
   const pickMedia = (media) => {
     if (!media) return undefined;
     if (typeof media === "string") return media;
-    return isZh ? media.zh || media.en : media.en || media.zh;
+    return preferZhHans ? media.zh || media.en : media.en || media.zh;
   };
   const productHero = (product, field) => {
     const local = packs[langCode]?.[product.page]?.hero?.[field];
     const fallback = enPack?.[product.page]?.hero?.[field];
     return local !== undefined ? local : fallback;
   };
-  const productLinks = (CFG.products || []).map((p) => ({
-    ...p,
-    href: localizeHref(p.href),
-    previewUrl: pickMedia(p.preview),
-    galleryUrls: pickMedia(p.gallery) || [],
-    phoneUrl: pickMedia(p.phone),
-    summary: productHero(p, "subtitle") || [],
-    badge: productHero(p, "badge") || [],
-    tags: productHero(p, "tags") || [],
-    storeUrl: p.storeId
-      ? `https://apps.apple.com/${lang.storefront}/app/id${p.storeId}`
-      : null,
-    active: p.page === pageName,
-  }));
+  const productLinks = (CFG.products || []).map((p) => {
+    const gallery = (pickMedia(p.gallery) || []).map((src) => {
+      const thumb = src.replace(/(\/[^/]+)$/, "/thumbs$1");
+      return {
+        src,
+        thumb: fs.existsSync(path.join(PUB, thumb)) ? thumb : src,
+      };
+    });
+    return {
+      ...p,
+      href: localizeHref(p.href),
+      previewUrl: pickMedia(p.preview),
+      gallery,
+      phoneUrl: pickMedia(p.phone),
+      summary: productHero(p, "subtitle") || [],
+      badge: productHero(p, "badge") || [],
+      tags: productHero(p, "tags") || [],
+      storeUrl: p.storeId
+        ? `https://apps.apple.com/${lang.storefront}/app/id${p.storeId}`
+        : null,
+      active: p.page === pageName,
+    };
+  });
   const product = productLinks.find((p) => p.page === pageName) || null;
 
   // 首页 JSON-LD 补充 FAQPage（语言包里的 jsonld 保持静态，构建时注入 FAQ）
