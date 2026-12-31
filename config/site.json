@@ -318,6 +318,7 @@
       "comingSoon": true,
       "platform": "macOS",
       "operatingSystem": "macOS 14+",
+      "price": "0",
       "storeId": "6854451518",
       "accent": "#10b981",
       "accentRgb": "16, 185, 129",

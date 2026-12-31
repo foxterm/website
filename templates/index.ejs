@@ -189,6 +189,107 @@
         </div>
       </section>
 
+      <!-- Geometry & iconography -->
+      <section id="geometry" class="relative z-10 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24">
+          <div class="max-w-3xl">
+            <div
+              class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+            >
+              <%= t["home.geometry.label.0"] %>
+            </div>
+            <h2
+              class="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.08]"
+            >
+              <span class="block"><%= t["home.geometry.title.0"] %></span>
+              <span class="orange-gradient-text block mt-1"><%= t["home.geometry.title.1"] %></span>
+            </h2>
+            <p
+              class="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-zinc-400"
+            >
+              <%= t["home.geometry.lede.0"] %>
+            </p>
+          </div>
+
+          <%
+            const geometryMarks = [
+              { key: "brand.foxterm.0", logo: "/assets/FoxTerm.svg", rgb: "255, 106, 0" },
+              { key: "brand.foxgit.0", logo: "/assets/FoxGit.svg", rgb: "56, 189, 248" },
+              { key: "brand.foxeditor.0", logo: "/assets/FoxEditor.svg", rgb: "16, 185, 129" },
+              { key: "brand.uchatAI.0", logo: "/assets/uchat-ai.png", rgb: "139, 92, 246" },
+            ];
+          %>
+          <div
+            class="mt-9 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch"
+          >
+            <div class="lg:col-span-7">
+              <div class="geometry-panel">
+                <div class="geometry-panel__bar">
+                  <span class="geometry-panel__bar-item">
+                    <span class="geometry-panel__dot" aria-hidden="true"></span>
+                    <%= t["home.geometry.specs.0.0"] %>
+                  </span>
+                  <span><%= t["home.geometry.specs.1.0"] %></span>
+                </div>
+                <div class="geometry-marks">
+                  <% for (const m of geometryMarks) { %>
+                  <figure class="geometry-mark" style="--accent-rgb: <%= m.rgb %>">
+                    <img
+                      src="<%= m.logo %>"
+                      alt="<%= t[m.key] %>"
+                      width="96"
+                      height="96"
+                      loading="lazy"
+                      class="geometry-mark__icon"
+                    />
+                    <figcaption class="geometry-mark__label">
+                      <%= t[m.key] %>
+                    </figcaption>
+                  </figure>
+                  <% } %>
+                </div>
+                <div class="geometry-panel__bar geometry-panel__bar--bottom">
+                  <span class="geometry-panel__chip">FoxTerm.ttf · SVG</span>
+                  <a
+                    href="<%= urlPath(lang.dir, '/foxterm') %>#architecture"
+                    class="geometry-panel__cta"
+                  >
+                    <span><%= t["home.geometry.cta.0"] %></span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path
+                        d="M3 8h10M9 4l4 4-4 4"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-1 gap-4">
+              <% for (let i = 0; i < 3; i++) { %>
+              <div class="geometry-point">
+                <span class="geometry-point__number" aria-hidden="true"
+                  >0<%= i + 1 %></span
+                >
+                <div>
+                  <h3 class="geometry-point__title">
+                    <%= t["home.geometry.points." + i + ".title.0"] %>
+                  </h3>
+                  <p class="geometry-point__body">
+                    <%= t["home.geometry.points." + i + ".body.0"] %>
+                  </p>
+                </div>
+              </div>
+              <% } %>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Principles -->
       <section id="principles" class="relative z-10 scroll-mt-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24">

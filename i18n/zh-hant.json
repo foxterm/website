@@ -192,7 +192,7 @@
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - macOS 與 iOS 上的 SSH、VNC、SFTP、Docker 與本地 AI 終端機用戶端 | 終端機應用程式",
-      "description": "FoxTerm 是一款注重隱私的高效能終端應用程式，適用於 macOS 與 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 即時監控、視覺化 Docker/Podman 管理，以及由你自己的 GGUF 模型驅動的私密端側 AI 命令建議。零遙測。永久免費。",
+      "description": "FoxTerm 是一款注重隱私的高效能終端應用程式，適用於 macOS 與 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 即時監控、視覺化 Docker/Podman 管理，以及由你自己的 GGUF 模型驅動的私密端側 AI 命令建議。零遙測。免費。",
       "keywords": "macOS SSH 用戶端, Mac SFTP 用戶端, iOS VNC 用戶端, Docker 管理, Podman 管理, macOS 終端機應用程式, iOS SSH 用戶端, Mac 遠端桌面, 伺服器管理工具, Mac 終端機模擬器, 原生 SSH 用戶端, Metal 加速終端機, macOS 本地 AI 終端機, 本地 GGUF 模型管理, 端側 AI 命令建議, llama.cpp 終端機",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -305,7 +305,7 @@
     "home": {
       "hero": {
         "badge": [
-          "獨立 Apple 原生軟體 · 零遙測"
+          "100% 原生 Apple 軟體 · 零遙測"
         ],
         "title": [
           "原生之作",
@@ -334,9 +334,10 @@
           "一個原生終端機、一個原生 Git 用戶端、一個原生 AI 代理，以及 FoxEditor——一款內建完整 UChat AI 與 FoxGit 的原生程式碼編輯器。每款都能獨當一面，合在一起，涵蓋從終端機到模型之間的工作。"
         ],
         "pricing": {
-          "foxterm": "永久免費",
-          "foxgit": "免費試用 · 一次買斷",
-          "uchat": "免費 · 自帶金鑰 / 本機 GGUF"
+          "foxterm": "免費",
+          "foxgit": "免費",
+          "uchat": "免費",
+          "foxeditor": "免費"
         }
       },
       "workflow": {
@@ -371,7 +372,7 @@
       },
       "principles": {
         "label": [
-          "02 / 共同標準"
+          "03 / 共同標準"
         ]
       },
       "proof": {
@@ -418,7 +419,7 @@
       },
       "closing": {
         "label": [
-          "03 / 來自工作室"
+          "04 / 來自工作室"
         ],
         "title": [
           "小工作室，高要求。"
@@ -428,6 +429,55 @@
         ],
         "cta": [
           "閱讀故事"
+        ]
+      },
+      "geometry": {
+        "label": [
+          "02 / 向量幾何與圖示體系"
+        ],
+        "title": [
+          "一套幾何",
+          "四枚標記"
+        ],
+        "lede": [
+          "這個家族的每一枚標記，都切自同一套低多邊形網格：俐落的向量切面、克制的角度、沒有多餘的曲線。一種視覺語言，四種輪廓——從 16 px 的分頁圖示到整屏主視覺，四款產品始終出自同一隻手。"
+        ],
+        "points": [
+          {
+            "title": [
+              "由切面構成"
+            ],
+            "body": [
+              "每枚標記都由少量平面切面拼合而成。形狀由幾何決定，裝飾沒有發言權。"
+            ]
+          },
+          {
+            "title": [
+              "任意尺寸都鋒利"
+            ],
+            "body": [
+              "純向量繪製、固定網格校準，從工具列按鈕到整屏展示，邊緣始終乾淨。"
+            ]
+          },
+          {
+            "title": [
+              "四種形狀，同一隻手"
+            ],
+            "body": [
+              "鋒利的終端機切面、分岔的 Git 標記、編輯器的括號、AI 的球體——輪廓各異，規則相同。"
+            ]
+          }
+        ],
+        "specs": [
+          [
+            "參考網格：開"
+          ],
+          [
+            "向量 · SVG"
+          ]
+        ],
+        "cta": [
+          "查看完整圖示體系"
         ]
       }
     },
@@ -598,7 +648,7 @@
                 "定價模式"
               ],
               "value": [
-                "依應用程式"
+                "免費"
               ]
             }
           ]
@@ -640,7 +690,7 @@
             "探索應用程式"
           ],
           "body": [
-            "FoxTerm 完全免費，包含全部功能與無限節點。FoxGit、FoxEditor 與 UChat AI 即將上架：原生 Git 用戶端、內建完整 UChat AI 助手與 FoxGit 工作流的 macOS 編輯器，以及免費的 AI 代理。"
+            "FoxTerm 完全免費，包含全部功能與無限節點。FoxGit、FoxEditor 與 UChat AI 即將上架，而且同樣免費：原生 Git 用戶端、內建完整 UChat AI 助手與 FoxGit 工作流的 macOS 編輯器，以及原生 AI 代理。"
           ],
           "links": [
             [
@@ -851,7 +901,7 @@
             "03 / 支援與回饋"
           ],
           "body": [
-            "FoxTerm 完全免費 — 沒有 Pro 版本、帳單、訂閱或啟用碼。需要安裝協助、回報問題或提出功能建議，直接傳訊息即可。"
+            "每一款應用程式都完全免費 — 沒有 Pro 版本、帳單、訂閱或啟用碼。需要安裝協助、回報問題或提出功能建議，直接傳訊息即可。"
           ]
         }
       ]
@@ -935,11 +985,11 @@
         "隱私權政策"
       ],
       "lede": [
-        "最後更新：2026 年 12 月 · 適用於 FoxTerm、FoxGit 與 UChat AI"
+        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxEditor 與 UChat AI"
       ],
       "scope": {
         "title": [
-          "適用範圍：FoxTerm、FoxGit 與 UChat AI"
+          "適用範圍：FoxTerm、FoxGit、FoxEditor 與 UChat AI"
         ],
         "body": [
           "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxEditor（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下統稱「本應用程式」。",
@@ -1019,7 +1069,7 @@
               "我們不為你的流量營運任何代理伺服器、中繼站或仲介服務"
             ],
             [
-              "FoxTerm 沒有 App 內購買、訂閱或 Pro 版本；App Store 分發完全由 Apple 處理。"
+              "我們的應用程式沒有應用程式內購買、訂閱或 Pro 版本；App Store 散布完全由 Apple 處理。"
             ],
             [
               "應用程式內不嵌入任何第三方分析 SDK"
@@ -1055,7 +1105,7 @@
             "5. 無購買或訂閱"
           ],
           "body": [
-            "FoxTerm 完全免費，不提供訂閱、App 內購買、啟用碼或 Pro 版本。我們不會要求、驗證或儲存 App Store 收據，也不處理任何購買或帳單資訊。"
+            "我們的所有應用程式都完全免費，不提供訂閱、應用程式內購買、啟用碼或 Pro 版本。我們不會要求、驗證或儲存 App Store 收據，也不處理任何購買或帳單資訊。"
           ],
           "items": []
         },
@@ -1230,11 +1280,11 @@
         "服務條款"
       ],
       "lede": [
-        "最後更新：2026 年 12 月 · 適用於 FoxTerm、FoxGit 與 UChat AI"
+        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxEditor 與 UChat AI"
       ],
       "scope": {
         "title": [
-          "適用範圍：FoxTerm、FoxGit 與 UChat AI"
+          "適用範圍：FoxTerm、FoxGit、FoxEditor 與 UChat AI"
         ],
         "body": [
           "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxEditor（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下統稱「本應用程式」。"
@@ -1265,7 +1315,7 @@
             "2. 免費授權 — 無購買"
           ],
           "body": [
-            "FoxTerm 在 macOS、iPhone 與 iPad 上完全免費。沒有 Pro 版本，也沒有訂閱、App 內購買、啟用碼或付費等級。使用任何功能都無需購買。應用程式僅透過 App Store 分發。"
+            "FoxTerm、FoxGit、FoxEditor 與 UChat AI 每一款應用程式都完全免費。沒有 Pro 版本，也沒有訂閱、應用程式內購買、啟用碼或付費等級。使用任何功能都無需購買。每款應用程式均透過 App Store 散布。"
           ]
         },
         {
@@ -1273,7 +1323,7 @@
             "3. 無訂閱或 App 內購買"
           ],
           "body": [
-            "FoxTerm 的全部功能均可免費使用。我們不出售 Pro 版本、訂閱、授權或啟用碼，也不處理任何付款或帳單資訊。"
+            "每款應用程式的所有功能均可免費使用。我們不出售 Pro 版本、訂閱、授權或啟用碼，也不處理任何支付或帳單資訊。"
           ],
           "items": []
         },
@@ -1444,7 +1494,7 @@
             "FoxGit 可能列出或連結第三方發布的模型檔案。這些模型適用其各自的授權，FoxGit 不會下載或再散布模型權重。"
           ],
           [
-            "FoxGit 上架後將透過 App Store 散布。可用性、價格與任何購買將適用 Apple 的 App Store 服務條款及商店頁面所示內容。"
+            "FoxGit 免費提供。上架後，它將透過 App Store 散布。可用性適用 Apple 的 App Store 服務條款及商店頁面所示內容。"
           ]
         ]
       }
@@ -1510,7 +1560,7 @@
   "foxterm": {
     "hero": {
       "badge": [
-        "100% 原生 Apple 平台 · 端側 AI · 零遙測 · 永久免費"
+        "100% 原生 Apple 平台 · 端側 AI · 零遙測 · 免費"
       ],
       "title": [
         "用",
@@ -2053,7 +2103,7 @@
     },
     "pricing": {
       "badge": [
-        "完全免費"
+        "免費"
       ],
       "title": [
         "所有功能免費。"
@@ -2063,7 +2113,7 @@
       ],
       "free": {
         "title": [
-          "永久免費"
+          "免費"
         ],
         "tag": [
           "無需訂閱"
@@ -2409,7 +2459,7 @@
   "foxgit": {
     "hero": {
       "badge": [
-        "原生 Git · macOS 14+ 與 iOS 17+"
+        "100% 原生 Git · macOS 14+ 與 iOS 17+"
       ],
       "title": [
         "為 Apple 裝置而生的",
@@ -2547,7 +2597,7 @@
         "FoxGit 即將上架 App Store。"
       ],
       "body": [
-        "FoxGit 正在準備 macOS 與 iOS 的 App Store 發布。本頁與截圖是上線前的預覽；App Store 頁面上線後，這裡會出現下載連結。"
+        "FoxGit 正在準備 macOS 與 iOS 的 App Store 發布。本頁與截圖是上線前的預覽；App Store 頁面上線後，這裡會出現下載連結。 它完全免費，包含全部功能。"
       ]
     },
     "footer": {
@@ -2691,7 +2741,7 @@
   "uchat": {
     "hero": {
       "badge": [
-        "原生 AI 代理 · macOS 15+ 與 iOS/iPadOS 18+"
+        "100% 原生 AI 代理 · macOS 15+ 與 iOS/iPadOS 18+"
       ],
       "title": [
         "任意模型，真實工具。",
@@ -2829,7 +2879,7 @@
         "UChat AI 即將上架 App Store。"
       ],
       "body": [
-        "UChat AI 正在準備 Mac、iPhone、iPad 與 iPhone Duo 的 App Store 發布。本頁與截圖是上線前的預覽；App Store 頁面上線後，這裡會出現下載連結。"
+        "UChat AI 正在準備 Mac、iPhone、iPad 與 iPhone Duo 的 App Store 發布。本頁與截圖是上線前的預覽；App Store 頁面上線後，這裡會出現下載連結。 它完全免費，包含全部功能。"
       ]
     },
     "footer": {
@@ -2904,7 +2954,7 @@
   "foxeditor": {
     "hero": {
       "badge": [
-        "原生 macOS 14+ 編輯器 · 內建 UChat AI + FoxGit"
+        "100% 原生 macOS 14+ 編輯器 · 內建 UChat AI + FoxGit"
       ],
       "title": [
         "UChat AI + FoxGit，",
@@ -3029,10 +3079,10 @@
         },
         {
           "q": [
-            "價格是多少？"
+            "FoxEditor 免費嗎？"
           ],
           "answer": [
-            "價格將隨 App Store 上架一同公布。在此之前，本頁不提供購買選項或下載連結。"
+            "是的。FoxEditor 完全免費，所有功能皆已解鎖：沒有 Pro 版本、沒有訂閱、沒有應用程式內購買。"
           ]
         }
       ]
@@ -3042,7 +3092,7 @@
         "FoxEditor 即將上架 Mac App Store。"
       ],
       "body": [
-        "FoxEditor 正在進行最後準備。App Store 頁面上線後，本頁會改為下載連結。在此之前，歡迎關注工作室或聯絡我們。"
+        "FoxEditor 正在進行最後準備。App Store 頁面上線後，本頁會改為下載連結。在此之前，歡迎關注工作室或聯絡我們。 它完全免費，包含全部功能。"
       ]
     },
     "footer": {

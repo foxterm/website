@@ -192,7 +192,7 @@
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - macOS 및 iOS용 SSH, VNC, SFTP, Docker & 로컬 AI 클라이언트 | 터미널 앱",
-      "description": "FoxTerm은 macOS와 iOS를 위한 개인정보 보호 중심의 네이티브 터미널 앱입니다. 빠른 SSH, SFTP, Metal 가속 VNC, Linux 실시간 텔레메트리, Docker/Podman 시각적 관리, 직접 준비한 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안을 제공합니다. 제로 텔레메트리. 영구 무료.",
+      "description": "FoxTerm은 macOS와 iOS를 위한 개인정보 보호 중심의 네이티브 터미널 앱입니다. 빠른 SSH, SFTP, Metal 가속 VNC, Linux 실시간 텔레메트리, Docker/Podman 시각적 관리, 직접 준비한 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안을 제공합니다. 제로 텔레메트리. 무료.",
       "keywords": "SSH 클라이언트 macOS, SFTP 클라이언트 Mac, VNC 클라이언트 iOS, Docker 관리, Podman 관리, macOS 터미널 앱, iOS SSH 클라이언트, 원격 데스크톱 Mac, 서버 관리 도구, 터미널 에뮬레이터 Mac, 네이티브 SSH 클라이언트, Metal 가속 터미널, macOS 로컬 AI 터미널, 로컬 GGUF 모델 관리자, 온디바이스 AI 명령 제안, llama.cpp 터미널",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -305,7 +305,7 @@
     "home": {
       "hero": {
         "badge": [
-          "독립 Apple 네이티브 소프트웨어 · 텔레메트리 없음"
+          "100% Apple 네이티브 소프트웨어 · 텔레메트리 없음"
         ],
         "title": [
           "네이티브로 태어나",
@@ -334,9 +334,10 @@
           "네이티브 터미널, 네이티브 Git 클라이언트, 네이티브 AI 에이전트, 그리고 UChat AI와 FoxGit을 내장한 네이티브 편집기 FoxEditor. 각각 단독으로도 완성되어 있고, 함께 쓰면 터미널과 모델 사이의 작업을 모두 아우릅니다."
         ],
         "pricing": {
-          "foxterm": "영구 무료",
-          "foxgit": "무료 체험 · 일회성 구매",
-          "uchat": "무료 · BYOK / 로컬 GGUF"
+          "foxterm": "무료",
+          "foxgit": "무료",
+          "uchat": "무료",
+          "foxeditor": "무료"
         }
       },
       "workflow": {
@@ -371,7 +372,7 @@
       },
       "principles": {
         "label": [
-          "02 / 공통 원칙"
+          "03 / 공통 원칙"
         ]
       },
       "proof": {
@@ -418,7 +419,7 @@
       },
       "closing": {
         "label": [
-          "03 / 스튜디오에서"
+          "04 / 스튜디오에서"
         ],
         "title": [
           "작은 스튜디오. 높은 기준."
@@ -428,6 +429,55 @@
         ],
         "cta": [
           "이야기 읽기"
+        ]
+      },
+      "geometry": {
+        "label": [
+          "02 / 벡터 지오메트리 & 아이코노그래피"
+        ],
+        "title": [
+          "하나의 기하학",
+          "네 개의 마크"
+        ],
+        "lede": [
+          "이 패밀리의 모든 마크는 같은 로우폴리 그리드에서 잘라냅니다. 날카로운 벡터 면, 의도된 각도, 장식적인 곡선은 없습니다. 하나의 시각 언어, 네 개의 실루엣 — 16px 탭 아이콘부터 전체 화면 히어로까지, 네 앱이 한 스튜디오의 작업처럼 보이도록."
+        ],
+        "points": [
+          {
+            "title": [
+              "면으로 잘라내다"
+            ],
+            "body": [
+              "마크는 몇 개의 평면 조각을 조합해 만듭니다. 형태를 정하는 것은 기하학이며, 장식에는 발언권이 없습니다."
+            ]
+          },
+          {
+            "title": [
+              "어떤 크기에서도 날카롭게"
+            ],
+            "body": [
+              "고정 그리드 위의 순수 벡터. 툴바 버튼부터 전체 화면까지, 확대율이 달라져도 가장자리는 깔끔합니다."
+            ]
+          },
+          {
+            "title": [
+              "네 가지 형태, 한 손"
+            ],
+            "body": [
+              "날카로운 터미널 면, 갈라지는 Git 마크, 편집기 괄호, AI 구체 — 실루엣은 달라도 규칙은 하나입니다."
+            ]
+          }
+        ],
+        "specs": [
+          [
+            "가이드 메시: ON"
+          ],
+          [
+            "벡터 · SVG"
+          ]
+        ],
+        "cta": [
+          "전체 아이콘 시스템 보기"
         ]
       }
     },
@@ -598,7 +648,7 @@
                 "가격"
               ],
               "value": [
-                "앱별"
+                "무료"
               ]
             }
           ]
@@ -640,7 +690,7 @@
             "앱 살펴보기"
           ],
           "body": [
-            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료입니다. FoxGit, FoxEditor, UChat AI가 곧 출시됩니다. 네이티브 Git 클라이언트, UChat AI 어시스턴트와 FoxGit 워크플로를 모두 내장한 macOS 편집기, 그리고 무료 AI 에이전트."
+            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료입니다. FoxGit, FoxEditor, UChat AI도 곧 출시되며 모두 무료입니다. 네이티브 Git 클라이언트, UChat AI 어시스턴트와 FoxGit 워크플로를 모두 내장한 macOS 편집기, 그리고 네이티브 AI 에이전트."
           ],
           "links": [
             [
@@ -852,7 +902,7 @@
             "03 / 지원 및 피드백"
           ],
           "body": [
-            "FoxTerm은 완전 무료입니다 — Pro 버전, 결제, 구독, 활성화 코드가 없습니다. 설정 도움, 버그 신고, 기능 요청은 메시지를 보내 주세요."
+            "모든 앱은 완전히 무료입니다 — Pro 버전, 청구, 구독 또는 활성화 코드가 없습니다. 설치 도움이나 버그 신고, 기능 제안은 메시지를 보내 주세요."
           ]
         }
       ]
@@ -936,11 +986,11 @@
         "개인정보 처리방침"
       ],
       "lede": [
-        "최종 업데이트: 2026년 12월 · FoxTerm, FoxGit, UChat AI에 적용"
+        "최종 업데이트: 2027년 1월 · FoxTerm, FoxGit, FoxEditor, UChat AI에 적용"
       ],
       "scope": {
         "title": [
-          "적용 범위: FoxTerm, FoxGit, UChat AI"
+          "적용 범위: FoxTerm, FoxGit, FoxEditor, UChat AI"
         ],
         "body": [
           "이 문서는 FoxTerm이 배포하는 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), FoxEditor(UChat AI와 FoxGit을 내장한 곧 출시될 네이티브 macOS 편집기), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
@@ -1020,7 +1070,7 @@
               "당사는 귀하의 트래픽을 위한 프록시 서버, 릴레이, 중간 서비스를 운영하지 않습니다"
             ],
             [
-              "FoxTerm에는 인앱 구매, 구독, Pro 버전이 없으며, App Store 배포는 전적으로 Apple이 처리합니다."
+              "당사의 앱에는 앱 내 구입, 구독 또는 Pro 버전이 없으며, App Store 배포는 전적으로 Apple이 처리합니다."
             ],
             [
               "앱에는 제3자 분석 SDK가 포함되어 있지 않습니다"
@@ -1056,7 +1106,7 @@
             "5. 구매 또는 구독 없음"
           ],
           "body": [
-            "FoxTerm은 완전 무료이며 구독, 인앱 구매, 활성화 코드, Pro 버전을 제공하지 않습니다. App Store 영수증을 요청, 검증, 저장하지 않으며 구매 또는 결제 정보를 처리하지 않습니다."
+            "당사의 모든 앱은 완전히 무료이며 구독, 앱 내 구입, 활성화 코드 또는 Pro 버전을 제공하지 않습니다. App Store 영수증을 요청, 검증 또는 저장하지 않으며, 구매나 청구 정보도 처리하지 않습니다."
           ],
           "items": []
         },
@@ -1231,11 +1281,11 @@
         "서비스 약관"
       ],
       "lede": [
-        "최종 업데이트: 2026년 12월 · FoxTerm, FoxGit, UChat AI에 적용"
+        "최종 업데이트: 2027년 1월 · FoxTerm, FoxGit, FoxEditor, UChat AI에 적용"
       ],
       "scope": {
         "title": [
-          "적용 범위: FoxTerm, FoxGit, UChat AI"
+          "적용 범위: FoxTerm, FoxGit, FoxEditor, UChat AI"
         ],
         "body": [
           "이 문서는 FoxTerm이 배포하는 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), FoxEditor(UChat AI와 FoxGit을 내장한 곧 출시될 네이티브 macOS 편집기), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다."
@@ -1266,7 +1316,7 @@
             "2. 무료 라이선스 — 구매 없음"
           ],
           "body": [
-            "FoxTerm은 macOS, iPhone, iPad에서 완전 무료입니다. Pro 버전은 없으며 구독, 인앱 구매, 활성화 코드, 유료 등급도 없습니다. 어떤 기능을 사용하는 데에도 구매가 필요하지 않습니다. 앱은 App Store를 통해서만 배포됩니다."
+            "FoxTerm, FoxGit, FoxEditor, UChat AI 모든 앱이 완전히 무료입니다. Pro 버전이 없고 구독, 앱 내 구입, 활성화 코드 또는 유료 등급도 없습니다. 어떤 기능을 사용하든 구입이 필요하지 않습니다. 각 앱은 App Store를 통해 배포됩니다."
           ]
         },
         {
@@ -1274,7 +1324,7 @@
             "3. 구독 및 인앱 구매 없음"
           ],
           "body": [
-            "FoxTerm의 모든 기능은 무료로 제공됩니다. Pro 버전, 구독, 라이선스, 활성화 코드를 판매하지 않으며 결제나 청구 정보를 처리하지 않습니다."
+            "모든 앱의 모든 기능을 무료로 사용할 수 있습니다. Pro 버전, 구독, 라이선스 또는 활성화 코드를 판매하지 않으며, 결제나 청구 정보도 처리하지 않습니다."
           ],
           "items": []
         },
@@ -1445,7 +1495,7 @@
             "FoxGit은 제3자가 게시한 모델 파일을 나열하거나 링크할 수 있습니다. 해당 모델에는 각자의 라이선스가 적용되며, FoxGit은 모델 가중치를 다운로드하거나 재배포하지 않습니다."
           ],
           [
-            "FoxGit은 출시 후 App Store를 통해 배포됩니다. 제공 여부, 가격 및 구매는 Apple의 App Store 이용약관과 상점 페이지에 표시된 내용이 적용됩니다."
+            "FoxGit은 무료입니다. 출시 후 App Store를 통해 배포됩니다. 제공 여부는 Apple의 App Store 서비스 약관과 스토어 페이지에 표시된 내용을 따릅니다."
           ]
         ]
       }
@@ -1511,7 +1561,7 @@
   "foxterm": {
     "hero": {
       "badge": [
-        "Apple 플랫폼 100% 네이티브 · 온디바이스 AI · 제로 텔레메트리 · 영구 무료"
+        "Apple 플랫폼 100% 네이티브 · 온디바이스 AI · 제로 텔레메트리 · 무료"
       ],
       "title": [
         "인프라를 완벽하게 다루세요",
@@ -2054,7 +2104,7 @@
     },
     "pricing": {
       "badge": [
-        "완전 무료"
+        "무료"
       ],
       "title": [
         "모든 기능은 무료."
@@ -2064,7 +2114,7 @@
       ],
       "free": {
         "title": [
-          "영구 무료"
+          "무료"
         ],
         "tag": [
           "구독 불필요"
@@ -2409,7 +2459,7 @@
   "foxgit": {
     "hero": {
       "badge": [
-        "네이티브 Git · macOS 14+ 및 iOS 17+"
+        "100% 네이티브 Git · macOS 14+ 및 iOS 17+"
       ],
       "title": [
         "Apple 기기를 위한",
@@ -2547,7 +2597,7 @@
         "FoxGit이 App Store에 곧 출시됩니다."
       ],
       "body": [
-        "FoxGit은 macOS와 iOS용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다."
+        "FoxGit은 macOS와 iOS용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다. 모든 기능이 포함되어 있으며 무료입니다."
       ]
     },
     "footer": {
@@ -2691,7 +2741,7 @@
   "uchat": {
     "hero": {
       "badge": [
-        "네이티브 AI 에이전트 · macOS 15+ 및 iOS/iPadOS 18+"
+        "100% 네이티브 AI 에이전트 · macOS 15+ 및 iOS/iPadOS 18+"
       ],
       "title": [
         "어떤 모델이든. 진짜 도구로.",
@@ -2829,7 +2879,7 @@
         "UChat AI가 App Store에 곧 출시됩니다."
       ],
       "body": [
-        "UChat AI는 Mac, iPhone, iPad, iPhone Duo용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다."
+        "UChat AI는 Mac, iPhone, iPad, iPhone Duo용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다. 모든 기능이 포함되어 있으며 무료입니다."
       ]
     },
     "footer": {
@@ -2904,7 +2954,7 @@
   "foxeditor": {
     "hero": {
       "badge": [
-        "네이티브 macOS 14+ 편집기 · UChat AI + FoxGit 내장"
+        "100% 네이티브 macOS 14+ 편집기 · UChat AI + FoxGit 내장"
       ],
       "title": [
         "UChat AI + FoxGit,",
@@ -3029,10 +3079,10 @@
         },
         {
           "q": [
-            "가격은 얼마인가요?"
+            "FoxEditor는 무료인가요?"
           ],
           "answer": [
-            "가격은 App Store 출시와 함께 발표됩니다. 그 전까지 이 페이지에는 구매 옵션이나 다운로드 링크가 없습니다."
+            "네. FoxEditor는 무료이며 모든 기능이 열려 있습니다. Pro 버전, 구독, 앱 내 구입이 없습니다."
           ]
         }
       ]
@@ -3042,7 +3092,7 @@
         "FoxEditor가 Mac App Store에 곧 출시됩니다."
       ],
       "body": [
-        "FoxEditor는 최종 준비 중입니다. App Store 등록이 시작되면 이 페이지가 다운로드 링크로 바뀝니다. 그때까지는 스튜디오를 팔로우하거나 문의해 주세요."
+        "FoxEditor는 최종 준비 중입니다. App Store 등록이 시작되면 이 페이지가 다운로드 링크로 바뀝니다. 그때까지는 스튜디오를 팔로우하거나 문의해 주세요. 모든 기능이 포함되어 있으며 무료입니다."
       ]
     },
     "footer": {

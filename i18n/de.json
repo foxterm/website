@@ -192,7 +192,7 @@
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - SSH-, VNC-, SFTP-, Docker-Client & lokale KI für macOS & iOS | Terminal-App",
-      "description": "FoxTerm ist eine datenschutzfreundliche native Terminal-App für macOS und iOS. Sie bietet ultraschnelles SSH, SFTP, Metal-beschleunigtes VNC, Echtzeit-Linux-Telemetrie, visuelle Docker/Podman-Verwaltung und private KI-Befehlsvorschläge direkt auf dem Gerät, angetrieben von deinen eigenen GGUF-Modellen. Null Telemetrie. Für immer kostenlos.",
+      "description": "FoxTerm ist eine datenschutzfreundliche native Terminal-App für macOS und iOS. Sie bietet ultraschnelles SSH, SFTP, Metal-beschleunigtes VNC, Echtzeit-Linux-Telemetrie, visuelle Docker/Podman-Verwaltung und private KI-Befehlsvorschläge direkt auf dem Gerät, angetrieben von deinen eigenen GGUF-Modellen. Null Telemetrie. Kostenlos.",
       "keywords": "SSH-Client macOS, SFTP-Client Mac, VNC-Client iOS, Docker-Verwaltung, Podman-Verwaltung, macOS Terminal-App, iOS SSH-Client, Remote-Desktop Mac, Server-Verwaltungstool, Terminal-Emulator Mac, nativer SSH-Client, Metal-beschleunigtes Terminal, lokale KI Terminal macOS, lokaler GGUF-Modellmanager, On-Device-KI-Befehlsvorschläge, llama.cpp Terminal",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -305,7 +305,7 @@
     "home": {
       "hero": {
         "badge": [
-          "Unabhängige Apple-native Software · Keine Telemetrie"
+          "100% native Apple-Software · Keine Telemetrie"
         ],
         "title": [
           "Nativ gebaut",
@@ -334,9 +334,10 @@
           "Ein nativer Terminal-Client, ein nativer Git-Client, ein nativer KI-Agent — und FoxEditor, ein nativer Editor mit integriertem UChat AI und FoxGit. Jeder ist allein vollständig; zusammen decken sie die Arbeit zwischen Terminal und Modell ab."
         ],
         "pricing": {
-          "foxterm": "Für immer kostenlos",
-          "foxgit": "Kostenlos testen · Einmalkauf",
-          "uchat": "Kostenlos · BYOK / lokales GGUF"
+          "foxterm": "Kostenlos",
+          "foxgit": "Kostenlos",
+          "uchat": "Kostenlos",
+          "foxeditor": "Kostenlos"
         }
       },
       "workflow": {
@@ -371,7 +372,7 @@
       },
       "principles": {
         "label": [
-          "02 / GEMEINSAME STANDARDS"
+          "03 / GEMEINSAME STANDARDS"
         ]
       },
       "proof": {
@@ -418,7 +419,7 @@
       },
       "closing": {
         "label": [
-          "03 / AUS DEM STUDIO"
+          "04 / AUS DEM STUDIO"
         ],
         "title": [
           "Kleines Studio. Hoher Anspruch."
@@ -428,6 +429,55 @@
         ],
         "cta": [
           "Die Geschichte lesen"
+        ]
+      },
+      "geometry": {
+        "label": [
+          "02 / VEKTORGEOMETRIE & IKONOGRAFIE"
+        ],
+        "title": [
+          "Eine Geometrie",
+          "Vier Marken"
+        ],
+        "lede": [
+          "Jede Marke der Familie ist aus demselben Low-Poly-Raster geschnitten: klare Vektorflächen, bewusste Winkel, keine ornamentalen Kurven. Eine visuelle Sprache, vier Silhouetten — so wirkt die Familie auch vom 16-Pixel-Tab-Icon bis zum bildschirmfüllenden Hero wie ein Studio."
+        ],
+        "points": [
+          {
+            "title": [
+              "Aus Flächen geschnitten"
+            ],
+            "body": [
+              "Jede Marke setzt sich aus wenigen flachen Ebenen zusammen. Die Geometrie bestimmt die Form; Dekoration hat keine Stimme."
+            ]
+          },
+          {
+            "title": [
+              "Scharf in jeder Größe"
+            ],
+            "body": [
+              "Reine Vektoren auf festem Raster – vom Werkzeugleisten-Button bis zum Vollbild bleiben Kanten sauber."
+            ]
+          },
+          {
+            "title": [
+              "Vier Formen, eine Hand"
+            ],
+            "body": [
+              "Eine scharfe Terminal-Fläche, ein verzweigtes Git-Zeichen, eine Editor-Klammer, eine KI-Kugel: unterschiedliche Silhouetten, ein Regelwerk."
+            ]
+          }
+        ],
+        "specs": [
+          [
+            "GRID-GITTER: EIN"
+          ],
+          [
+            "VEKTOR · SVG"
+          ]
+        ],
+        "cta": [
+          "Das vollständige Icon-System ansehen"
         ]
       }
     },
@@ -598,7 +648,7 @@
                 "Preise"
               ],
               "value": [
-                "Pro App"
+                "Kostenlos"
               ]
             }
           ]
@@ -640,7 +690,7 @@
             "Die Apps entdecken"
           ],
           "body": [
-            "FoxTerm ist komplett kostenlos, mit allen Funktionen und unbegrenzten Nodes. FoxGit, FoxEditor und UChat AI erscheinen bald: ein nativer Git-Client, ein macOS-Editor mit dem vollständigen UChat-AI-Assistenten und FoxGit-Workflow sowie ein kostenloser KI-Agent."
+            "FoxTerm ist komplett kostenlos, mit allen Funktionen und unbegrenzten Nodes. FoxGit, FoxEditor und UChat AI erscheinen bald — und auch sie werden kostenlos sein: ein nativer Git-Client, ein macOS-Editor mit dem vollständigen UChat-AI-Assistenten und FoxGit-Workflow sowie ein nativer KI-Agent."
           ],
           "links": [
             [
@@ -851,7 +901,7 @@
             "03 / SUPPORT & FEEDBACK"
           ],
           "body": [
-            "FoxTerm ist komplett kostenlos — es gibt keine Pro-Version, keine Abrechnung, kein Abo und keinen Aktivierungscode. Bei Einrichtungsfragen, Fehlerberichten oder Funktionswünschen senden Sie einfach eine Nachricht."
+            "Jede App ist vollständig kostenlos — es gibt keine Pro-Version, keine Abrechnung, kein Abonnement und keine Aktivierungscodes. Für Einrichtungshilfe, Fehlerberichte oder Funktionswünsche schreib uns einfach eine Nachricht."
           ]
         }
       ]
@@ -935,11 +985,11 @@
         "Datenschutzerklärung"
       ],
       "lede": [
-        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm, FoxGit und UChat AI"
+        "Zuletzt aktualisiert: Januar 2027 · Gilt für FoxTerm, FoxGit, FoxEditor und UChat AI"
       ],
       "scope": {
         "title": [
-          "Geltungsbereich: FoxTerm, FoxGit & UChat AI"
+          "Geltungsbereich: FoxTerm, FoxGit, FoxEditor & UChat AI"
         ],
         "body": [
           "Dieses Dokument gilt für die von FoxTerm veröffentlichten Apps: FoxTerm (Terminal- und Serververwaltung), FoxGit (nativer Git-Client), FoxEditor (nativer macOS-Editor mit UChat AI und FoxGit, bald verfügbar) und UChat AI (nativer KI-Agent). Zusammen werden sie als die Apps bezeichnet.",
@@ -1019,7 +1069,7 @@
               "Wir betreiben keine Proxy-Server, Relays oder Vermittlungsdienste für deinen Datenverkehr"
             ],
             [
-              "FoxTerm hat keine In-App-Käufe, Abonnements oder Pro-Version; die App-Store-Verteilung wird vollständig von Apple abgewickelt."
+              "Unsere Apps haben keine In-App-Käufe, Abonnements oder Pro-Version; die Verteilung über den App Store erfolgt vollständig durch Apple."
             ],
             [
               "Es sind keine Analyse-SDKs von Drittanbietern in die App eingebettet"
@@ -1055,7 +1105,7 @@
             "5. Keine Käufe oder Abonnements"
           ],
           "body": [
-            "FoxTerm ist komplett kostenlos und bietet weder Abonnements, In-App-Käufe oder Aktivierungscodes noch eine Pro-Version an. Wir fordern keine App-Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
+            "Alle unsere Apps sind vollständig kostenlos und bieten keine Abonnements, In-App-Käufe, Aktivierungscodes oder Pro-Version. Wir fragen keine App Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
           ],
           "items": []
         },
@@ -1230,11 +1280,11 @@
         "Nutzungsbedingungen"
       ],
       "lede": [
-        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm, FoxGit und UChat AI"
+        "Zuletzt aktualisiert: Januar 2027 · Gilt für FoxTerm, FoxGit, FoxEditor und UChat AI"
       ],
       "scope": {
         "title": [
-          "Geltungsbereich: FoxTerm, FoxGit & UChat AI"
+          "Geltungsbereich: FoxTerm, FoxGit, FoxEditor & UChat AI"
         ],
         "body": [
           "Dieses Dokument gilt für die von FoxTerm veröffentlichten Apps: FoxTerm (Terminal- und Serververwaltung), FoxGit (nativer Git-Client), FoxEditor (nativer macOS-Editor mit UChat AI und FoxGit, bald verfügbar) und UChat AI (nativer KI-Agent). Zusammen werden sie als die Apps bezeichnet."
@@ -1265,7 +1315,7 @@
             "2. Kostenlose Lizenz — keine Käufe"
           ],
           "body": [
-            "FoxTerm ist auf macOS, iPhone und iPad komplett kostenlos. Es gibt keine Pro-Version und keine Abonnements, In-App-Käufe, Aktivierungscodes oder kostenpflichtigen Stufen. Für die Nutzung jeder Funktion ist kein Kauf erforderlich. Die App wird ausschließlich über den App Store vertrieben."
+            "Jede App — FoxTerm, FoxGit, FoxEditor und UChat AI — ist vollständig kostenlos. Es gibt keine Pro-Version und keine Abonnements, In-App-Käufe, Aktivierungscodes oder kostenpflichtigen Stufen. Für keine Funktion ist ein Kauf erforderlich. Jede App wird über den App Store vertrieben."
           ]
         },
         {
@@ -1273,7 +1323,7 @@
             "3. Keine Abonnements oder In-App-Käufe"
           ],
           "body": [
-            "Alle Funktionen von FoxTerm sind kostenlos verfügbar. Wir verkaufen weder eine Pro-Version noch Abonnements, Lizenzen oder Aktivierungscodes und verarbeiten keine Zahlungs- oder Abrechnungsdaten."
+            "Alle Funktionen jeder App sind kostenlos verfügbar. Wir verkaufen keine Pro-Version, kein Abonnement, keine Lizenz und keine Aktivierungscodes und verarbeiten keine Zahlungs- oder Abrechnungsdaten."
           ],
           "items": []
         },
@@ -1444,7 +1494,7 @@
             "FoxGit kann Modelldateien Dritter auflisten oder verlinken. Diese Modelle unterliegen ihren eigenen Lizenzen; FoxGit lädt keine Modellgewichte herunter und gibt sie nicht weiter."
           ],
           [
-            "FoxGit wird nach der Veröffentlichung über den App Store vertrieben. Verfügbarkeit, Preis und Kauf unterliegen dann den App Store-Nutzungsbedingungen von Apple und dem dort angezeigten Eintrag."
+            "FoxGit ist kostenlos. Nach der Veröffentlichung wird es über den App Store vertrieben. Die Verfügbarkeit unterliegt den App Store-Nutzungsbedingungen von Apple und dem dort angezeigten Eintrag."
           ]
         ]
       }
@@ -1510,7 +1560,7 @@
   "foxterm": {
     "hero": {
       "badge": [
-        "100 % nativ für Apple-Plattformen · KI auf dem Gerät · Keine Telemetrie · Für immer kostenlos"
+        "100 % nativ für Apple-Plattformen · KI auf dem Gerät · Keine Telemetrie · Kostenlos"
       ],
       "title": [
         "Deine Infrastruktur, fest im Griff — mit",
@@ -2052,7 +2102,7 @@
     },
     "pricing": {
       "badge": [
-        "Komplett kostenlos"
+        "Kostenlos"
       ],
       "title": [
         "Jede Funktion ist kostenlos."
@@ -2062,7 +2112,7 @@
       ],
       "free": {
         "title": [
-          "Für immer kostenlos"
+          "Kostenlos"
         ],
         "tag": [
           "Kein Abo"
@@ -2408,7 +2458,7 @@
   "foxgit": {
     "hero": {
       "badge": [
-        "Natives Git · macOS 14+ & iOS 17+"
+        "100% natives Git · macOS 14+ & iOS 17+"
       ],
       "title": [
         "Git, zu Hause auf",
@@ -2546,7 +2596,7 @@
         "FoxGit kommt in den App Store."
       ],
       "body": [
-        "FoxGit bereitet die App-Store-Veröffentlichung für macOS und iOS vor. Diese Seite und die Screenshots sind eine Vorschau; der Download-Link erscheint, sobald das Listing live ist."
+        "FoxGit bereitet die App-Store-Veröffentlichung für macOS und iOS vor. Diese Seite und die Screenshots sind eine Vorschau; der Download-Link erscheint, sobald das Listing live ist. Alle Funktionen sind enthalten, und die App ist kostenlos."
       ]
     },
     "footer": {
@@ -2690,7 +2740,7 @@
   "uchat": {
     "hero": {
       "badge": [
-        "Nativer KI-Agent · macOS 15+ & iOS/iPadOS 18+"
+        "100% nativer KI-Agent · macOS 15+ & iOS/iPadOS 18+"
       ],
       "title": [
         "Jedes Modell. Echte Werkzeuge.",
@@ -2828,7 +2878,7 @@
         "UChat AI kommt in den App Store."
       ],
       "body": [
-        "UChat AI bereitet die App-Store-Veröffentlichung für Mac, iPhone, iPad und iPhone Duo vor. Diese Seite und die Screenshots sind eine Vorschau; der Download-Link erscheint, sobald das Listing live ist."
+        "UChat AI bereitet die App-Store-Veröffentlichung für Mac, iPhone, iPad und iPhone Duo vor. Diese Seite und die Screenshots sind eine Vorschau; der Download-Link erscheint, sobald das Listing live ist. Alle Funktionen sind enthalten, und die App ist kostenlos."
       ]
     },
     "footer": {
@@ -2903,7 +2953,7 @@
   "foxeditor": {
     "hero": {
       "badge": [
-        "Nativer macOS-14+-Editor · UChat AI + FoxGit integriert"
+        "100% nativer macOS-14+-Editor · UChat AI + FoxGit integriert"
       ],
       "title": [
         "UChat AI + FoxGit,",
@@ -3028,10 +3078,10 @@
         },
         {
           "q": [
-            "Was wird es kosten?"
+            "Ist FoxEditor kostenlos?"
           ],
           "answer": [
-            "Der Preis wird mit der App-Store-Veröffentlichung bekannt gegeben. Bis dahin gibt es hier keine Kaufoption und keinen Download-Link."
+            "Ja. FoxEditor ist kostenlos und jede Funktion ist freigeschaltet: keine Pro-Version, keine Abonnements, keine In-App-Käufe."
           ]
         }
       ]
@@ -3041,7 +3091,7 @@
         "FoxEditor kommt in den Mac App Store."
       ],
       "body": [
-        "FoxEditor ist in der letzten Vorbereitung. Sobald das App-Store-Listing live ist, wird diese Seite zu einem Download-Link. Bis dahin kannst du dem Studio folgen oder Kontakt aufnehmen."
+        "FoxEditor ist in der letzten Vorbereitung. Sobald das App-Store-Listing live ist, wird diese Seite zu einem Download-Link. Bis dahin kannst du dem Studio folgen oder Kontakt aufnehmen. Alle Funktionen sind enthalten, und die App ist kostenlos."
       ]
     },
     "footer": {
