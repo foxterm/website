@@ -1593,7 +1593,7 @@
         {
           "alt": "Baixar na App Store da Apple",
           "caption": [
-            "Grátis no iPhone e iPad"
+            "Tudo grátis"
           ],
           "label": [
             "Baixar para macOS e iOS"
@@ -3154,6 +3154,87 @@
         {
           "alt": "SAST Passed"
         }
+      ]
+    },
+    "aiModels": {
+      "label": [
+        "MODELOS LOCAIS & NA NUVEM"
+      ],
+      "title": [
+        "Modelos locais.",
+        "A nuvem que você escolher."
+      ],
+      "lede": [
+        "A IA do FoxEditor roda no seu Mac via llama.cpp, ou conversa com o provedor que você configurar. Nada sai da máquina até você permitir."
+      ],
+      "download": [
+        "Baixar no Hugging Face"
+      ],
+      "labels": {
+        "size": [
+          "Tamanho"
+        ],
+        "quant": [
+          "Quantização"
+        ]
+      },
+      "assistant": {
+        "badge": [
+          "ASSISTENTE DE IA · LOCAL"
+        ],
+        "title": [
+          "Assistente de IA"
+        ],
+        "body": [
+          "Para chat, explicações e refatorações, quanto maior melhor. Escolha conforme a memória que seu Mac pode ceder."
+        ],
+        "use": [
+          [
+            "Explicações, reescritas e pequenas refatorações do dia a dia."
+          ],
+          [
+            "Conversas mais profundas e compreensão entre arquivos."
+          ]
+        ]
+      },
+      "fim": {
+        "badge": [
+          "COMPLETUDE FIM · LOCAL"
+        ],
+        "title": [
+          "Completude FIM em linha"
+        ],
+        "body": [
+          "O FIM preenche o meio do seu código enquanto você digita. Aqui, modelos pequenos e rápidos vencem: latência importa mais que tamanho."
+        ],
+        "use": [
+          [
+            "A escolha padrão para completude em linha: rápido, leve, sempre ativo."
+          ],
+          [
+            "Mais contexto e completudes mais estáveis se seu Mac permitir."
+          ]
+        ]
+      },
+      "cloud": {
+        "badge": [
+          "MODELOS NA NUVEM"
+        ],
+        "title": [
+          "Os modelos que você já usa"
+        ],
+        "body": [
+          "O FoxEditor oferece suporte nativo a mais de 28 provedores — de OpenAI, Anthropic e Google Gemini a DeepSeek, OpenRouter, Ollama e LM Studio — além de qualquer endpoint compatível com OpenAI. As chaves ficam no Keychain do sistema e vão direto ao provedor escolhido. Pedidos remotos aguardam sua aprovação explícita."
+        ],
+        "compatible": [
+          "Qualquer endpoint compatível com OpenAI"
+        ]
+      },
+      "noteTitle": [
+        "A IA é opcional. O modelo é seu."
+      ],
+      "note": [
+        "O FoxEditor não inclui nem baixa pesos de modelos. Baixe o arquivo .gguf Q4_K_M único, importe-o em Ajustes e confira a licença antes de usar. O catálogo integrado também inclui Qwen2.5-Coder 0.5B, Llama 3.2 3B e DeepSeek-Coder 6.7B."
       ]
     }
   }

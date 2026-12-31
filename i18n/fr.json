@@ -1593,7 +1593,7 @@
         {
           "alt": "Télécharger sur l'App Store Apple",
           "caption": [
-            "Gratuit sur iPhone et iPad"
+            "Tout est gratuit"
           ],
           "label": [
             "Télécharger pour macOS & iOS"
@@ -3154,6 +3154,87 @@
         {
           "alt": "SAST Passed"
         }
+      ]
+    },
+    "aiModels": {
+      "label": [
+        "MODÈLES LOCAUX & CLOUD"
+      ],
+      "title": [
+        "Modèles locaux.",
+        "Le cloud que vous choisissez."
+      ],
+      "lede": [
+        "L'IA de FoxEditor tourne sur votre Mac via llama.cpp, ou parle au fournisseur que vous configurez. Rien ne quitte la machine tant que vous ne l'autorisez pas."
+      ],
+      "download": [
+        "Télécharger sur Hugging Face"
+      ],
+      "labels": {
+        "size": [
+          "Taille"
+        ],
+        "quant": [
+          "Quantification"
+        ]
+      },
+      "assistant": {
+        "badge": [
+          "ASSISTANT IA · LOCAL"
+        ],
+        "title": [
+          "Assistant IA"
+        ],
+        "body": [
+          "Pour le chat, les explications et les refactorings, plus grand vaut mieux. Choisissez selon la mémoire que votre Mac peut céder."
+        ],
+        "use": [
+          [
+            "Explications, réécritures et petits refactorings du quotidien."
+          ],
+          [
+            "Conversations plus profondes et compréhension inter-fichiers."
+          ]
+        ]
+      },
+      "fim": {
+        "badge": [
+          "COMPLÉTION FIM · LOCAL"
+        ],
+        "title": [
+          "Complétion FIM en ligne"
+        ],
+        "body": [
+          "Le FIM remplit le milieu de votre code pendant la frappe. Ici, les petits modèles rapides gagnent : la latence compte plus que la taille."
+        ],
+        "use": [
+          [
+            "Le choix par défaut pour la complétion en ligne : rapide, léger, toujours actif."
+          ],
+          [
+            "Plus de contexte et des complétions plus stables si votre Mac le permet."
+          ]
+        ]
+      },
+      "cloud": {
+        "badge": [
+          "MODÈLES CLOUD"
+        ],
+        "title": [
+          "Les modèles que vous utilisez déjà"
+        ],
+        "body": [
+          "FoxEditor prend en charge nativement plus de 28 fournisseurs — d'OpenAI, Anthropic et Google Gemini à DeepSeek, OpenRouter, Ollama et LM Studio — plus tout point de terminaison compatible OpenAI. Les clés restent dans le Trousseau du système et partent directement vers le fournisseur choisi. Les requêtes distantes attendent votre autorisation explicite."
+        ],
+        "compatible": [
+          "Tout point de terminaison compatible OpenAI"
+        ]
+      },
+      "noteTitle": [
+        "L’IA est optionnelle. Le modèle vous appartient."
+      ],
+      "note": [
+        "FoxEditor n'inclut ni ne télécharge les poids des modèles. Téléchargez le fichier .gguf Q4_K_M unique, importez-le dans Réglages et vérifiez sa licence avant utilisation. Le catalogue intégré contient aussi Qwen2.5-Coder 0.5B, Llama 3.2 3B et DeepSeek-Coder 6.7B."
       ]
     }
   }

@@ -788,11 +788,16 @@ input[type="submit"] {
   flex: none;
   border-radius: 6px;
   object-fit: contain;
-  transition: filter 0.2s ease;
+  transition:
+    filter 0.2s ease,
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .site-nav-link:hover .site-nav-icon,
 .site-nav-link.is-active .site-nav-icon {
   filter: drop-shadow(0 0 8px rgba(var(--accent-rgb), 0.4));
+}
+.site-nav-link:hover .site-nav-icon {
+  transform: scale(1.08);
 }
 .site-nav-link--plain {
   margin-left: 0.2rem;
@@ -1137,6 +1142,13 @@ input[type="submit"] {
   border-radius: 11px;
   object-fit: contain;
   filter: drop-shadow(0 0 14px rgba(var(--accent-rgb), 0.28));
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+}
+.app-card:hover .app-card__icon {
+  transform: scale(1.07);
+  filter: drop-shadow(0 0 18px rgba(var(--accent-rgb), 0.5));
 }
 .app-card__subtitle {
   display: -webkit-box;
@@ -1494,6 +1506,10 @@ input[type="submit"] {
   border-radius: 9px;
   object-fit: contain;
   filter: drop-shadow(0 0 12px rgba(var(--step-rgb), 0.35));
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.workflow-feature:hover .workflow-feature__icon {
+  transform: scale(1.1);
 }
 .workflow-feature__copy {
   display: flex;
@@ -1659,6 +1675,13 @@ input[type="submit"] {
   height: clamp(56px, 11vw, 92px);
   object-fit: contain;
   filter: drop-shadow(0 10px 26px rgba(var(--accent-rgb), 0.35));
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+}
+.geometry-mark:hover .geometry-mark__icon {
+  transform: scale(1.07);
+  filter: drop-shadow(0 12px 30px rgba(var(--accent-rgb), 0.55));
 }
 .geometry-mark__label {
   position: relative;
@@ -1890,12 +1913,31 @@ input[type="submit"] {
     inset 0 1px 0 rgba(255, 255, 255, 0.1),
     0 18px 45px -20px rgba(0, 0, 0, 0.9),
     0 0 48px -22px rgba(var(--accent-rgb), 0.9);
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.45s ease;
+}
+.product-icon-tile:hover {
+  border-color: rgba(var(--accent-rgb), 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 18px 45px -20px rgba(0, 0, 0, 0.9),
+    0 0 62px -20px rgba(var(--accent-rgb), 1);
 }
 .product-icon-tile img {
   width: 58px;
   height: 58px;
   object-fit: contain;
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+}
+.product-icon-tile:hover img {
+  transform: scale(1.08);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45))
+    drop-shadow(0 0 18px rgba(var(--accent-rgb), 0.5));
 }
 .product-gradient-text {
   background: linear-gradient(
@@ -1979,6 +2021,15 @@ input[type="submit"] {
   box-shadow:
     0 32px 90px -34px rgba(0, 0, 0, 0.95),
     0 0 80px -38px rgba(var(--accent-rgb), 0.75);
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.45s ease;
+}
+.product-mark:hover {
+  border-color: rgba(var(--accent-rgb), 0.36);
+  box-shadow:
+    0 32px 90px -34px rgba(0, 0, 0, 0.95),
+    0 0 96px -32px rgba(var(--accent-rgb), 0.95);
 }
 .product-mark__ring {
   position: absolute;
@@ -2007,6 +2058,14 @@ input[type="submit"] {
   object-fit: contain;
   filter: drop-shadow(0 28px 42px rgba(0, 0, 0, 0.65))
     drop-shadow(0 0 38px rgba(var(--accent-rgb), 0.42));
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.45s ease;
+}
+.product-mark:hover .product-mark__icon {
+  transform: scale(1.06);
+  filter: drop-shadow(0 30px 46px rgba(0, 0, 0, 0.65))
+    drop-shadow(0 0 52px rgba(var(--accent-rgb), 0.65));
 }
 .product-mark__label {
   position: absolute;
@@ -2495,6 +2554,14 @@ input[type="submit"] {
   object-fit: contain;
   filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45))
     drop-shadow(0 0 16px rgba(var(--accent-rgb), 0.24));
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+}
+.about-app-card:hover .about-app-card__icon {
+  transform: scale(1.07);
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45))
+    drop-shadow(0 0 22px rgba(var(--accent-rgb), 0.5));
 }
 .about-app-card__name {
   margin-top: 18px;
@@ -2839,6 +2906,20 @@ input[type="submit"] {
   }
 }
 
+/* Shared hover reaction for product logos inside links, lists and footers */
+.logo-pop {
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+  transform-origin: center;
+  will-change: transform;
+}
+a:hover .logo-pop,
+button:hover .logo-pop,
+.logo-pop:hover {
+  transform: scale(1.12);
+}
+
 @media (max-width: 639px) {
   .geometry-panel {
     gap: 12px;
@@ -2875,6 +2956,7 @@ input[type="submit"] {
 @media (prefers-reduced-motion: reduce) {
   .app-card,
   .app-card__brand-icon,
+  .app-card__icon,
   .app-store-button,
   .cross-card,
   .product-feature,
@@ -2882,14 +2964,33 @@ input[type="submit"] {
   .showcase__arrow,
   .showcase__thumb,
   .geometry-panel__cta,
-  .geometry-panel__cta svg {
+  .geometry-panel__cta svg,
+  .geometry-mark__icon,
+  .workflow-feature__icon,
+  .product-icon-tile,
+  .product-icon-tile img,
+  .product-mark,
+  .product-mark__icon,
+  .about-app-card__icon,
+  .site-nav-icon,
+  .logo-pop {
     transition: none !important;
   }
   .app-card:hover,
   .product-feature:hover,
   .standard-card:hover,
   .showcase__thumb:hover,
-  .geometry-panel__cta:hover svg {
+  .geometry-panel__cta:hover svg,
+  .app-card:hover .app-card__icon,
+  .geometry-mark:hover .geometry-mark__icon,
+  .workflow-feature:hover .workflow-feature__icon,
+  .product-icon-tile:hover img,
+  .product-mark:hover .product-mark__icon,
+  .about-app-card:hover .about-app-card__icon,
+  .site-nav-link:hover .site-nav-icon,
+  a:hover .logo-pop,
+  button:hover .logo-pop,
+  .logo-pop:hover {
     transform: none;
   }
   .showcase__slide:not([hidden]) {

@@ -1,0 +1,189 @@
+<!-- AI models & providers -->
+<section id="models" class="relative z-10 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+    <div class="max-w-3xl">
+      <div
+        class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+      >
+        <%= t["aiModels.label.0"] %>
+      </div>
+      <h2
+        class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]"
+      >
+        <%= t["aiModels.title.0"] %>
+        <span class="product-gradient-text"><%= t["aiModels.title.1"] %></span>
+      </h2>
+      <p class="mt-4 text-sm sm:text-base leading-relaxed text-zinc-400">
+        <%= t["aiModels.lede.0"] %>
+      </p>
+    </div>
+
+    <%
+      const aiGroups = [
+        {
+          key: "assistant",
+          models: [
+            {
+              name: "Qwen2.5-Coder 3B Instruct",
+              file: "Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+              size: "~1.93 GB",
+              memory: "Mac 16 GB+",
+              url: "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+            },
+            {
+              name: "Qwen2.5-Coder 7B Instruct",
+              file: "Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+              size: "~4.68 GB",
+              memory: "Mac 24 GB+",
+              url: "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+            },
+          ],
+        },
+        {
+          key: "fim",
+          models: [
+            {
+              name: "Qwen2.5-Coder 1.5B Instruct",
+              file: "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+              size: "~0.99 GB",
+              memory: "Mac 8 GB+",
+              url: "https://huggingface.co/bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+            },
+            {
+              name: "Qwen2.5-Coder 3B Instruct",
+              file: "Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+              size: "~1.93 GB",
+              memory: "Mac 16 GB+",
+              url: "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+            },
+          ],
+        },
+      ];
+    %>
+
+    <% for (const group of aiGroups) { %>
+    <div class="mt-10 sm:mt-12">
+      <div class="max-w-3xl">
+        <span class="product-badge">
+          <span
+            class="w-1.5 h-1.5 rounded-full"
+            style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+          ></span>
+          <%= t["aiModels." + group.key + ".badge.0"] %>
+        </span>
+        <h3 class="mt-4 text-xl sm:text-2xl font-extrabold tracking-tight">
+          <%= t["aiModels." + group.key + ".title.0"] %>
+        </h3>
+        <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+          <%= t["aiModels." + group.key + ".body.0"] %>
+        </p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <% for (let i = 0; i < group.models.length; i++) { const m = group.models[i]; %>
+        <div class="model-card">
+          <div class="flex items-center justify-between gap-3">
+            <span class="product-badge">
+              <span
+                class="w-1.5 h-1.5 rounded-full"
+                style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+              ></span>
+              <%= m.memory %>
+            </span>
+            <span class="model-card__format">GGUF</span>
+          </div>
+
+          <h4 class="model-card__name"><%= m.name %></h4>
+          <code class="model-card__file"><%= m.file %></code>
+
+          <div class="model-card__stats">
+            <div class="model-card__stat">
+              <div class="model-card__stat-label">
+                <%= t["aiModels.labels.size.0"] %>
+              </div>
+              <div class="model-card__stat-value"><%= m.size %></div>
+            </div>
+            <div class="model-card__stat">
+              <div class="model-card__stat-label">
+                <%= t["aiModels.labels.quant.0"] %>
+              </div>
+              <div class="model-card__stat-value model-card__stat-value--accent">
+                Q4_K_M
+              </div>
+            </div>
+          </div>
+
+          <p class="model-card__devices">
+            <%= t["aiModels." + group.key + ".use." + i + ".0"] %>
+          </p>
+
+          <a
+            href="<%= m.url %>"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="model-card__download"
+          >
+            <span><%= t["aiModels.download.0"] %></span>
+            <svg
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+              class="w-3.5 h-3.5"
+            >
+              <path
+                d="M3 8h10M9 4l4 4-4 4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+        <% } %>
+      </div>
+    </div>
+    <% } %>
+
+    <!-- Cloud models -->
+    <div class="mt-10 sm:mt-12 family-panel px-5 py-8 sm:px-10 sm:py-10">
+      <div class="relative z-10 max-w-3xl">
+        <span class="product-badge">
+          <span
+            class="w-1.5 h-1.5 rounded-full"
+            style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+          ></span>
+          <%= t["aiModels.cloud.badge.0"] %>
+        </span>
+        <h3 class="mt-4 text-xl sm:text-2xl font-extrabold tracking-tight">
+          <%= t["aiModels.cloud.title.0"] %>
+        </h3>
+        <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+          <%= t["aiModels.cloud.body.0"] %>
+        </p>
+      </div>
+      <div class="relative z-10 mt-6 flex flex-wrap gap-2">
+        <% const aiProviders = ["OpenAI", "Anthropic", "Google Gemini", "DeepSeek", "OpenRouter", "Ollama", "LM Studio"]; %>
+        <% for (const provider of aiProviders) { %>
+        <span class="product-tag"><%= provider %></span>
+        <% } %>
+        <span class="product-tag"><%= t["aiModels.cloud.compatible.0"] %></span>
+      </div>
+    </div>
+
+    <div
+      class="mt-8 flex items-start gap-3 rounded-2xl bg-amber-500/5 border border-amber-500/20 p-5 sm:p-6"
+    >
+      <span
+        class="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-400 font-mono text-[11px] font-bold"
+        >!</span
+      >
+      <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+        <strong class="block text-zinc-200 mb-1"
+          ><%= t["aiModels.noteTitle.0"] %></strong
+        >
+        <%= t["aiModels.note.0"] %>
+      </p>
+    </div>
+  </div>
+</section>

@@ -1563,9 +1563,8 @@
         "100% 原生 Apple 平台 · 端側 AI · 零遙測 · 免費"
       ],
       "title": [
-        "用",
-        "FoxTerm",
-        " 從容掌控你的基礎建設"
+        "掌控你的基礎設施，",
+        "用 FoxTerm"
       ],
       "tags": [
         [
@@ -1594,7 +1593,7 @@
         {
           "alt": "在 Apple App Store 下載",
           "caption": [
-            "iPhone 與 iPad 免費"
+            "全部免費"
           ],
           "label": [
             "下載 macOS 與 iOS 版本"
@@ -3156,6 +3155,87 @@
         {
           "alt": "SAST Passed"
         }
+      ]
+    },
+    "aiModels": {
+      "label": [
+        "本地與雲端模型"
+      ],
+      "title": [
+        "本地模型。",
+        "雲端隨你選。"
+      ],
+      "lede": [
+        "FoxEditor 的 AI 透過 llama.cpp 在你的 Mac 上執行，也可以連線到你設定的供應商。在你允許之前，任何內容都不會離開這台機器。"
+      ],
+      "download": [
+        "前往 Hugging Face 下載"
+      ],
+      "labels": {
+        "size": [
+          "體積"
+        ],
+        "quant": [
+          "量化"
+        ]
+      },
+      "assistant": {
+        "badge": [
+          "本地 · AI 助理"
+        ],
+        "title": [
+          "AI 助理"
+        ],
+        "body": [
+          "對話、解釋與重構，模型越大越從容。依你的 Mac 能騰出的記憶體來選。"
+        ],
+        "use": [
+          [
+            "日常解釋、改寫與小範圍重構。"
+          ],
+          [
+            "更深入的對話與跨檔案理解。"
+          ]
+        ]
+      },
+      "fim": {
+        "badge": [
+          "本地 · FIM 補全"
+        ],
+        "title": [
+          "行內 FIM 補全"
+        ],
+        "body": [
+          "FIM 在游標處補完程式碼中間的部分。這裡小模型更快——延遲比體積更重要。"
+        ],
+        "use": [
+          [
+            "行內補全的預設選擇：快、輕、常駐。"
+          ],
+          [
+            "需要更大上下文、更穩補全時可選。"
+          ]
+        ]
+      },
+      "cloud": {
+        "badge": [
+          "雲端模型"
+        ],
+        "title": [
+          "你已經在用的模型"
+        ],
+        "body": [
+          "FoxEditor 原生支援 28+ 供應商——從 OpenAI、Anthropic、Google Gemini 到 DeepSeek、OpenRouter、Ollama 與 LM Studio，也支援任意 OpenAI 相容端點。金鑰保存在系統鑰匙圈，並直接傳送給你選擇的供應商；遠端請求需要你的明確同意。"
+        ],
+        "compatible": [
+          "任意 OpenAI 相容端點"
+        ]
+      },
+      "noteTitle": [
+        "AI 是可選項，模型屬於你。"
+      ],
+      "note": [
+        "FoxEditor 不內建模型，也不下載模型權重。請下載單一 Q4_K_M .gguf 檔案，在設定中匯入，並在使用前確認模型授權。內建目錄還收錄了 Qwen2.5-Coder 0.5B、Llama 3.2 3B 與 DeepSeek-Coder 6.7B。"
       ]
     }
   }

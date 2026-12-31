@@ -1593,7 +1593,7 @@
         {
           "alt": "Laden im Apple App Store",
           "caption": [
-            "Gratis auf iPhone & iPad"
+            "Alles kostenlos"
           ],
           "label": [
             "Laden für macOS & iOS"
@@ -3155,6 +3155,87 @@
         {
           "alt": "SAST Passed"
         }
+      ]
+    },
+    "aiModels": {
+      "label": [
+        "LOKALE & CLOUD-MODELLE"
+      ],
+      "title": [
+        "Lokale Modelle.",
+        "Jede Cloud, die du wählst."
+      ],
+      "lede": [
+        "Die KI von FoxEditor läuft über llama.cpp auf deinem Mac oder spricht mit dem Anbieter, den du konfigurierst. Nichts verlässt den Rechner, bis du es erlaubst."
+      ],
+      "download": [
+        "Auf Hugging Face herunterladen"
+      ],
+      "labels": {
+        "size": [
+          "Größe"
+        ],
+        "quant": [
+          "Quantisierung"
+        ]
+      },
+      "assistant": {
+        "badge": [
+          "KI-ASSISTENT · LOKAL"
+        ],
+        "title": [
+          "KI-Assistent"
+        ],
+        "body": [
+          "Für Chat, Erklärungen und Refactorings ist größer besser. Wähle nach dem Speicher, den dein Mac entbehren kann."
+        ],
+        "use": [
+          [
+            "Alltägliche Erklärungen, Umschreibungen und kleine Refactorings."
+          ],
+          [
+            "Tiefere Gespräche und Verständnis über Dateien hinweg."
+          ]
+        ]
+      },
+      "fim": {
+        "badge": [
+          "FIM-VERVOLLSTÄNDIGUNG · LOKAL"
+        ],
+        "title": [
+          "Inline-FIM-Vervollständigung"
+        ],
+        "body": [
+          "FIM füllt beim Tippen die Mitte deines Codes. Hier gewinnen kleine, schnelle Modelle — Latenz zählt mehr als Größe."
+        ],
+        "use": [
+          [
+            "Die Standardwahl für Inline-Vervollständigung: schnell, leicht, immer an."
+          ],
+          [
+            "Mehr Kontext und stabilere Vervollständigungen, wenn dein Mac es hergibt."
+          ]
+        ]
+      },
+      "cloud": {
+        "badge": [
+          "CLOUD-MODELLE"
+        ],
+        "title": [
+          "Die Modelle, die du schon nutzt"
+        ],
+        "body": [
+          "FoxEditor unterstützt nativ über 28 Anbieter — von OpenAI, Anthropic und Google Gemini bis DeepSeek, OpenRouter, Ollama und LM Studio — plus jeden OpenAI-kompatiblen Endpunkt. Schlüssel bleiben im System-Schlüsselbund und gehen direkt an den Anbieter deiner Wahl. Remote-Anfragen warten auf deine ausdrückliche Freigabe."
+        ],
+        "compatible": [
+          "Jeder OpenAI-kompatible Endpunkt"
+        ]
+      },
+      "noteTitle": [
+        "KI ist optional. Das Modell gehört dir."
+      ],
+      "note": [
+        "FoxEditor enthält keine Modellgewichte und lädt sie auch nicht herunter. Lade die einzelne Q4_K_M-.gguf-Datei herunter, importiere sie in den Einstellungen und prüfe die Lizenz vor der Nutzung. Der integrierte Katalog enthält außerdem Qwen2.5-Coder 0.5B, Llama 3.2 3B und DeepSeek-Coder 6.7B."
       ]
     }
   }

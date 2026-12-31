@@ -4,97 +4,133 @@
 
   <body
     class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-fox-500 selection:text-white overflow-x-hidden"
+    style="--accent-rgb: <%= product.accentRgb %>"
   >
     <%- background %>
 
     <!-- Navigation -->
     <%- nav %>
     <main>
-      <!-- Hero Section -->
-      <section
-        class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-12 sm:pb-20 text-center relative z-10"
-      >
-        <!-- Badge -->
-        <div
-          class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-fox-500/10 border border-fox-500/20 text-fox-500 text-xs font-mono font-medium mb-6 sm:mb-8"
+      <!-- Hero -->
+      <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-12 sm:pb-16">
+        <a
+          href="<%= navCfg.logoHref %>"
+          class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.14em] text-zinc-500 hover:text-zinc-200 transition-colors"
         >
-          <%= t["hero.badge.0"] %>
-        </div>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M13 8H3m4-4L3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <%= t["site.nav.allApps"] %>
+        </a>
 
-        <!-- App Logo Icon -->
-        <div
-          class="relative w-24 h-24 sm:w-28 sm:h-28 mx-auto mb-6 flex items-center justify-center group cursor-default"
-        >
-          <div
-            class="absolute inset-0 rounded-[22.5%] bg-fox-500/20 blur-xl opacity-40 transition-opacity duration-300 ease-out group-hover:opacity-100 transform-gpu pointer-events-none"
-          ></div>
-          <div
-            class="relative w-full h-full rounded-[22.5%] bg-gradient-to-b from-zinc-800/90 to-zinc-900/90 border border-white/10 shadow-xl shadow-black/40 backdrop-blur-xl flex items-center justify-center transition-all duration-300 ease-out group-hover:border-fox-500/50 group-hover:shadow-[0_0_24px_rgba(255,104,0,0.4)] transform-gpu overflow-hidden"
-          >
+        <div class="mt-8 grid items-center gap-12 lg:grid-cols-[1.01fr_1fr] lg:gap-14">
+          <div>
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="product-icon-tile">
+                <img src="<%= product.logo %>" alt="" width="58" height="58" />
+              </div>
+              <div class="flex flex-col gap-2.5">
+                <span class="product-badge">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full"
+                    style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+                  ></span>
+                  <%= t["hero.badge.0"] %>
+                </span>
+                <span class="text-[10px] font-mono uppercase tracking-[0.18em] text-zinc-500">
+                  <%= t["site.nav.available"] %>
+                </span>
+              </div>
+            </div>
+
             <div
-              class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none"
-            ></div>
-            <span
-              class="fox-logo-icon text-5xl sm:text-6xl text-fox-500 transition-all duration-300 ease-out drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)] group-hover:drop-shadow-[0_0_16px_rgba(255,104,0,0.6)] transform-gpu"
-            ></span>
+              class="mt-7 font-mono text-[11px] font-semibold tracking-[0.16em]"
+              style="color: rgb(var(--accent-rgb))"
+            >
+              <%= t[product.key] %>
+            </div>
+            <h1
+              class="mt-3 text-4xl sm:text-5xl xl:text-[3.65rem] font-extrabold leading-[1.03] tracking-[-0.035em] text-balance"
+            >
+              <span class="block"><%= t["hero.title.0"] %></span>
+              <span class="product-gradient-text block"><%= t["hero.title.1"] %></span>
+            </h1>
+            <p class="mt-6 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-400">
+              <%= t["hero.subtitle.0"] %>
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-2">
+              <% for (let i = 0; i < 6; i++) { %>
+              <span class="product-tag"><%= t["hero.tags." + i + ".0"] %></span>
+              <% } %>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <a
+                href="<%= product.storeUrl %>"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="accent-cta inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-sm font-semibold"
+              >
+                <img
+                  src="/assets/apple.svg"
+                  alt="<%= t["hero.cta.0.alt"] %>"
+                  class="w-5 h-5 brightness-0 invert object-contain"
+                />
+                <span><%= t["hero.cta.0.label.0"] %></span>
+              </a>
+              <a
+                href="#features"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] hover:bg-white/[0.06] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
+              >
+                <%= t["site.nav.seeFeatures"] %>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+            </div>
+            <p
+              class="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500"
+            >
+              <%= t["hero.cta.0.caption.0"] %>
+            </p>
+          </div>
+
+          <div class="product-preview lg:pl-3">
+            <div class="product-mark">
+              <span class="product-mark__grid" aria-hidden="true"></span>
+              <span class="product-mark__ring" aria-hidden="true"></span>
+              <svg
+                class="product-mark__branch"
+                viewBox="0 0 520 320"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M96 260V118c0-38 24-58 62-58h50"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M148 178c0-34 24-54 60-54h42c34 0 54 20 54 54v26"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <circle cx="96" cy="268" r="8" fill="currentColor" />
+                <circle cx="208" cy="60" r="8" fill="currentColor" />
+                <circle cx="304" cy="204" r="8" fill="currentColor" />
+                <circle cx="424" cy="260" r="8" fill="currentColor" />
+              </svg>
+              <img
+                src="<%= product.logo %>"
+                alt=""
+                class="product-mark__icon"
+              />
+              <span class="product-mark__label"><%= t[product.key] %></span>
+            </div>
           </div>
         </div>
-
-        <h1
-          class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 sm:mb-6 leading-[1.15]"
-        >
-          <%= t["hero.title.0"] %>
-          <span class="orange-gradient-text"><%= t["hero.title.1"] %></span><%= t["hero.title.2"] || "" %>
-        </h1>
-
-        <!-- Feature Tags -->
-        <div
-          class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2.5 mb-6 sm:mb-8 text-xs sm:text-sm font-mono text-zinc-400"
-        >
-          <% for (let i = 0; i < 6; i++) { %>
-          <% if (i > 0) { %>
-          <span class="text-zinc-700">•</span>
-          <% } %>
-          <span
-            class="px-2.5 py-1 rounded-md bg-zinc-900/80 border border-zinc-800 text-fox-400 font-bold"
-            ><%= t["hero.tags." + i + ".0"] %></span
-          >
-          <% } %>
-        </div>
-
-        <p
-          class="text-base sm:text-lg md:text-xl text-zinc-300 mb-8 sm:mb-10 max-w-2xl mx-auto leading-relaxed"
-        >
-          <%= t["hero.subtitle.0"] %>
-        </p>
-
-        <!-- CTA Button -->
-        <div class="flex items-center justify-center">
-          <a
-            href="#download"
-            class="bg-fox-500 hover:bg-fox-600 text-white font-semibold px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-fox-500/25 flex items-center space-x-3 text-sm sm:text-base"
-          >
-            <img
-              src="/assets/apple.svg"
-              alt="<%= t["hero.cta.0.alt"] %>"
-              class="w-8 h-8 flex-shrink-0 brightness-0 invert object-contain"
-            />
-            <div class="text-left leading-tight">
-              <div
-                class="text-[10px] opacity-75 font-mono uppercase tracking-wider"
-              >
-                <%= t["hero.cta.0.caption.0"] %>
-              </div>
-              <div class="font-bold"><%= t["hero.cta.0.label.0"] %></div>
-            </div>
-          </a>
-        </div>
-
       </section>
 
       <!-- Trust / Key Numbers Band -->
       <section
-        class="max-w-6xl mx-auto px-4 sm:px-6 pb-4 sm:pb-6 relative z-10"
+        class="max-w-6xl mx-auto px-4 sm:px-6 pt-2 sm:pt-4 pb-4 sm:pb-6 relative z-10"
       >
         <div
           class="grid grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-800/60"
