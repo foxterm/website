@@ -3644,7 +3644,42 @@
         }
       ],
       "commandsLabel": [
-        "Install on this Mac or a remote host, then paste the printed URI into FoxEditor:"
+        "Install, start, connect"
+      ],
+      "steps": [
+        {
+          "label": [
+            "01 / INSTALL"
+          ],
+          "title": [
+            "Install the binary"
+          ],
+          "body": [
+            "Use Homebrew or the one-line installer. The Homebrew formula installs the binary but does not start a service. On Homebrew 6+, the fully qualified name below is trusted directly; to use the short brew install foxeditor-agent, run brew tap foxterm/tap and brew trust --formula foxterm/tap/foxeditor-agent first."
+          ]
+        },
+        {
+          "label": [
+            "02 / START"
+          ],
+          "title": [
+            "Start it as a service"
+          ],
+          "body": [
+            "Install the background service once: it starts now, starts at login and restarts on failure. On Linux the command requests sudo automatically; if you invoke sudo yourself, pass the absolute binary path. Check it with the status command. For a temporary foreground instance, stop the service and run foxeditor-agent start. After a Homebrew upgrade, run the service install command again."
+          ]
+        },
+        {
+          "label": [
+            "03 / CONNECT"
+          ],
+          "title": [
+            "Print the URI and connect"
+          ],
+          "body": [
+            "With the service running, print the token and connection URI, then paste the URI into FoxEditor. The same Mac uses 127.0.0.1:58920. On a LAN, mDNS discovery lists the current port and TLS fingerprint. The LAN port is random by default; allow UDP 5353 and that port in the firewall, or set a fixed lan.port in agent.json."
+          ]
+        }
       ]
     }
   }

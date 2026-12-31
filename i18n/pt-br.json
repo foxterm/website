@@ -3422,7 +3422,42 @@
         }
       ],
       "commandsLabel": [
-        "Instale neste Mac ou em um host remoto e cole a URI impressa no FoxEditor:"
+        "Instalar, iniciar, conectar"
+      ],
+      "steps": [
+        {
+          "label": [
+            "01 / INSTALAR"
+          ],
+          "title": [
+            "Instalar o binário"
+          ],
+          "body": [
+            "Use Homebrew ou o instalador de uma linha. A fórmula do Homebrew instala o binário, mas não inicia nenhum serviço. No Homebrew 6 ou mais recente, o nome completo abaixo é aceito diretamente; para usar o nome curto brew install foxeditor-agent, execute primeiro brew tap foxterm/tap e brew trust --formula foxterm/tap/foxeditor-agent."
+          ]
+        },
+        {
+          "label": [
+            "02 / INICIAR"
+          ],
+          "title": [
+            "Iniciar como serviço"
+          ],
+          "body": [
+            "Instale o serviço em segundo plano uma vez: ele inicia agora, no login e reinicia em caso de falha. No Linux, o comando pede sudo automaticamente; se você chamar sudo diretamente, passe o caminho absoluto do binário. Verifique com o comando de status. Para uma instância temporária em primeiro plano, pare o serviço e execute foxeditor-agent start. Depois de atualizar pelo Homebrew, execute a instalação do serviço novamente."
+          ]
+        },
+        {
+          "label": [
+            "03 / CONECTAR"
+          ],
+          "title": [
+            "Imprimir a URI e conectar"
+          ],
+          "body": [
+            "Com o serviço em execução, imprima o token e a URI de conexão e cole a URI no FoxEditor. No mesmo Mac, use 127.0.0.1:58920. Em uma LAN, a descoberta mDNS lista a porta atual e a impressão digital TLS. A porta da LAN é aleatória por padrão; permita UDP 5353 e essa porta no firewall, ou defina uma lan.port fixa em agent.json."
+          ]
+        }
       ]
     }
   }

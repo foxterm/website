@@ -3422,7 +3422,42 @@
         }
       ],
       "commandsLabel": [
-        "Installez sur ce Mac ou un hôte distant, puis collez l'URI imprimée dans FoxEditor :"
+        "Installer, démarrer, se connecter"
+      ],
+      "steps": [
+        {
+          "label": [
+            "01 / INSTALLER"
+          ],
+          "title": [
+            "Installer le binaire"
+          ],
+          "body": [
+            "Utilisez Homebrew ou l'installateur en une ligne. La formule Homebrew installe le binaire mais ne démarre aucun service. Avec Homebrew 6 ou plus récent, le nom complet ci-dessous est accepté directement ; pour le nom court brew install foxeditor-agent, exécutez d'abord brew tap foxterm/tap puis brew trust --formula foxterm/tap/foxeditor-agent."
+          ]
+        },
+        {
+          "label": [
+            "02 / DÉMARRER"
+          ],
+          "title": [
+            "Le démarrer comme service"
+          ],
+          "body": [
+            "Installez le service en arrière-plan une fois : il démarre maintenant, au démarrage de session et redémarre en cas d'échec. Sous Linux, la commande demande sudo automatiquement ; si vous appelez sudo vous-même, passez le chemin absolu du binaire. Vérifiez-le avec la commande d'état. Pour une instance temporaire au premier plan, arrêtez le service puis exécutez foxeditor-agent start. Après une mise à jour Homebrew, relancez l'installation du service."
+          ]
+        },
+        {
+          "label": [
+            "03 / CONNECTER"
+          ],
+          "title": [
+            "Afficher l'URI et se connecter"
+          ],
+          "body": [
+            "Une fois le service démarré, affichez le jeton et l'URI de connexion, puis collez l'URI dans FoxEditor. Sur le même Mac, l'adresse est 127.0.0.1:58920. Sur un LAN, la découverte mDNS indique le port actuel et l'empreinte TLS. Le port LAN est aléatoire par défaut ; autorisez UDP 5353 et ce port dans le pare-feu, ou fixez lan.port dans agent.json."
+          ]
+        }
       ]
     }
   }

@@ -3561,7 +3561,42 @@
         }
       ],
       "commandsLabel": [
-        "在本机或远端主机安装，再把打印出的 URI 粘贴进 FoxEditor："
+        "安装、启动、连接"
+      ],
+      "steps": [
+        {
+          "label": [
+            "01 / 安装"
+          ],
+          "title": [
+            "安装二进制"
+          ],
+          "body": [
+            "使用 Homebrew 或一行安装脚本。Homebrew Formula 只安装二进制，不会启动服务。Homebrew 6 及以上可直接信任下方完整的 Formula 名称；若要使用短命令 brew install foxeditor-agent，请先执行 brew tap foxterm/tap 和 brew trust --formula foxterm/tap/foxeditor-agent。"
+          ]
+        },
+        {
+          "label": [
+            "02 / 启动"
+          ],
+          "title": [
+            "注册为服务并启动"
+          ],
+          "body": [
+            "执行一次后台服务安装：立即启动、登录时自启，并在失败后自动重启。Linux 上该命令会自动请求 sudo；如果手动调用 sudo，请传递二进制绝对路径。用状态命令确认运行情况。如果只想临时前台运行，请先停止服务，再执行 foxeditor-agent start。Homebrew 升级后，请重新执行服务安装命令。"
+          ]
+        },
+        {
+          "label": [
+            "03 / 连接"
+          ],
+          "title": [
+            "打印 URI 并连接"
+          ],
+          "body": [
+            "确认服务运行后，打印 Token 和连接 URI，再把 URI 粘贴进 FoxEditor。同一台 Mac 使用 127.0.0.1:58920。局域网中，mDNS 发现会列出当前端口和 TLS 指纹。局域网端口默认随机；请在防火墙中放行 UDP 5353 和该端口，或在 agent.json 中固定 lan.port。"
+          ]
+        }
       ]
     }
   }
