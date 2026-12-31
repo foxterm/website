@@ -145,6 +145,13 @@
       </p>
     </div>
 
+    <div class="mt-5 flex flex-wrap gap-2">
+      <span class="product-tag">macOS</span>
+      <span class="product-tag">Linux</span>
+      <span class="product-tag">arm64</span>
+      <span class="product-tag">amd64</span>
+    </div>
+
     <div class="mt-9 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
       <% for (let i = 0; i < 2; i++) { %>
       <div class="product-feature">
@@ -165,64 +172,65 @@
       <% } %>
     </div>
 
-    <div class="mt-9">
+    <div class="mt-10 sm:mt-12">
       <div
         class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
       >
-        <%= t["agentInstall.commandsLabel.0"] %>
+        <%= t["agentInstall.stepsLabel.0"] %>
       </div>
-      <div class="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
-        <% for (let i = 0; i < 3; i++) { %>
-        <div class="product-feature">
-          <div
-            class="font-mono text-[10px] font-semibold tracking-[0.14em]"
-            style="color: rgb(var(--accent-rgb))"
-          >
-            <%= t["agentInstall.steps." + i + ".label.0"] %>
-          </div>
-          <h3 class="mt-3 text-base font-bold tracking-tight text-white">
-            <%= t["agentInstall.steps." + i + ".title.0"] %>
-          </h3>
-          <p class="mt-2 text-xs sm:text-sm leading-relaxed text-zinc-400">
-            <%= t["agentInstall.steps." + i + ".body.0"] %>
-          </p>
+      <div class="agent-steps">
+        <div class="agent-step">
+          <span class="agent-step__number" aria-hidden="true">01</span>
+          <h3 class="agent-step__title"><%= t["agentInstall.steps.0.title.0"] %></h3>
+          <p class="agent-step__body"><%= t["agentInstall.steps.0.body.0"] %></p>
           <div class="agent-commands">
-            <% if (i === 0) { %>
             <code>brew install foxterm/tap/foxeditor-agent</code>
             <div class="agent-commands__or">
               <span><%= t["remoteDev.or.0"] %></span>
             </div>
             <code>curl -fsSL https://raw.githubusercontent.com/foxterm/foxeditor-agent/main/scripts/install.sh | bash</code>
-            <% } else if (i === 1) { %>
-            <code>foxeditor-agent service install</code>
-            <code>foxeditor-agent service status</code>
-            <% } else { %>
-            <code>foxeditor-agent token</code>
-            <code>foxeditor-agent discover</code>
-            <% } %>
+          </div>
+          <div class="mt-4">
+            <a
+              href="https://github.com/foxterm/foxeditor-agent#install-script"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors"
+            >
+              <span
+                class="w-1.5 h-1.5 rounded-full"
+                style="background: rgb(var(--accent-rgb))"
+              ></span>
+              <span><%= t["remoteDev.moreInstall.0"] %></span>
+              <svg viewBox="0 0 12 12" fill="none" aria-hidden="true" class="w-3 h-3 text-zinc-600"><path d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
           </div>
         </div>
-        <% } %>
+        <div class="agent-step">
+          <span class="agent-step__number" aria-hidden="true">02</span>
+          <h3 class="agent-step__title"><%= t["agentInstall.steps.1.title.0"] %></h3>
+          <p class="agent-step__body"><%= t["agentInstall.steps.1.body.0"] %></p>
+          <div class="agent-commands">
+            <code>foxeditor-agent service install</code>
+            <div class="agent-commands__or">
+              <span><%= t["remoteDev.or.0"] %></span>
+            </div>
+            <code>foxeditor-agent start</code>
+          </div>
+        </div>
+        <div class="agent-step">
+          <span class="agent-step__number" aria-hidden="true">03</span>
+          <h3 class="agent-step__title"><%= t["agentInstall.steps.2.title.0"] %></h3>
+          <p class="agent-step__body"><%= t["agentInstall.steps.2.body.0"] %></p>
+          <div class="agent-commands">
+            <code>foxeditor-agent token</code>
+            <code>foxeditor-agent discover</code>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="mt-5">
-      <a
-        href="https://github.com/foxterm/foxeditor-agent#quick-start"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors"
-      >
-        <span
-          class="w-1.5 h-1.5 rounded-full"
-          style="background: rgb(var(--accent-rgb))"
-        ></span>
-        <span><%= t["remoteDev.moreInstall.0"] %></span>
-        <svg viewBox="0 0 12 12" fill="none" aria-hidden="true" class="w-3 h-3 text-zinc-600"><path d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-      </a>
-    </div>
-
-    <div class="mt-7">
+    <div class="mt-8">
       <a
         href="https://github.com/foxterm/foxeditor-agent"
         target="_blank"

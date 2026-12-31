@@ -3213,6 +3213,96 @@ input[type="submit"] {
   background: rgba(255, 255, 255, 0.08);
 }
 
+.agent-steps {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 22px;
+}
+.agent-step {
+  position: relative;
+  padding-left: 58px;
+}
+.agent-step::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 44px;
+  bottom: -28px;
+  width: 1px;
+  background: linear-gradient(
+    rgba(var(--accent-rgb, 255, 106, 0), 0.28),
+    rgba(255, 255, 255, 0.07)
+  );
+}
+.agent-step:last-child::before {
+  display: none;
+}
+.agent-step__number {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(var(--accent-rgb, 255, 106, 0), 0.32);
+  border-radius: 12px;
+  background: rgba(var(--accent-rgb, 255, 106, 0), 0.1);
+  color: rgb(var(--accent-rgb, 255, 106, 0));
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  box-shadow: 0 0 26px -12px rgba(var(--accent-rgb, 255, 106, 0), 0.9);
+}
+.agent-step__title {
+  padding-top: 5px;
+  color: #fff;
+  font-size: 1.0625rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+.agent-step__body {
+  margin-top: 7px;
+  max-width: 62ch;
+  color: #a1a1aa;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.agent-step .agent-commands {
+  margin-top: 16px;
+  max-width: 780px;
+}
+
+@media (max-width: 639px) {
+  .agent-steps {
+    gap: 24px;
+  }
+  .agent-step {
+    padding-left: 46px;
+  }
+  .agent-step::before {
+    left: 15px;
+    top: 40px;
+    bottom: -24px;
+  }
+  .agent-step__number {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 10px;
+  }
+  .agent-step__title {
+    padding-top: 3px;
+    font-size: 1rem;
+  }
+}
+
 /* Shared hover reaction for product logos inside links, lists and footers */
 .logo-pop {
   transition:

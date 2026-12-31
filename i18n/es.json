@@ -3401,7 +3401,7 @@
         "un solo FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor se ejecuta en el App Sandbox, así que los servicios de lenguaje —y cualquier espacio de trabajo alojado en otro sitio— los proporciona FoxEditorAgent. En este Mac es desarrollo local; en otra máquina, desarrollo remoto; la instalación es la misma."
+        "FoxEditor se ejecuta en el App Sandbox, así que los servicios de lenguaje —y cualquier espacio de trabajo alojado en otro sitio— los proporciona FoxEditorAgent. En este Mac es desarrollo local; en otra máquina macOS o Linux, desarrollo remoto; la instalación es la misma."
       ],
       "cards": [
         {
@@ -3417,47 +3417,38 @@
             "Desarrollo remoto"
           ],
           "body": [
-            "Instala el mismo agente en el host remoto y conéctate por LAN (mDNS), un puerto fijo, VPN o un túnel SSH. Los archivos, servidores de lenguaje, terminales, tareas y puertos se quedan en esa máquina."
+            "Instala el mismo agente en el host remoto (macOS o Linux) y conéctate por LAN (mDNS), un puerto fijo, VPN o un túnel SSH. Los archivos, servidores de lenguaje, terminales, tareas y puertos se quedan en esa máquina."
           ]
         }
-      ],
-      "commandsLabel": [
-        "Instalar, iniciar, conectar"
       ],
       "steps": [
         {
-          "label": [
-            "01 / INSTALAR"
-          ],
           "title": [
-            "Instalar el binario"
+            "Instalar"
           ],
           "body": [
-            "Usa Homebrew o el instalador de una línea. La fórmula de Homebrew instala el binario, pero no inicia ningún servicio. En Homebrew 6 o posterior se confía directamente en el nombre completo de abajo; para el nombre corto brew install foxeditor-agent, ejecuta primero brew tap foxterm/tap y brew trust --formula foxterm/tap/foxeditor-agent."
+            "Se admiten macOS y Linux. Homebrew o una línea en la terminal instalan FoxEditorAgent en este Mac o en un host remoto."
           ]
         },
         {
-          "label": [
-            "02 / INICIAR"
-          ],
           "title": [
-            "Iniciarlo como servicio"
+            "Iniciar"
           ],
           "body": [
-            "Instala el servicio en segundo plano una vez: se inicia ahora, al iniciar sesión y se reinicia si falla. En Linux el comando pide sudo automáticamente; si ejecutas sudo tú mismo, pasa la ruta absoluta del binario. Compruébalo con el comando de estado. Para una instancia temporal en primer plano, detén el servicio y ejecuta foxeditor-agent start. Después de actualizar por Homebrew, vuelve a ejecutar la instalación del servicio."
+            "Homebrew solo instala el binario y no inicia ningún servicio. service install lo ejecuta en segundo plano (LaunchAgent en macOS; en Linux pide sudo automáticamente); start inicia una instancia temporal en primer plano."
           ]
         },
         {
-          "label": [
-            "03 / CONECTAR"
-          ],
           "title": [
-            "Imprimir la URI y conectar"
+            "Conectar"
           ],
           "body": [
-            "Con el servicio en marcha, imprime el token y la URI de conexión y pega la URI en FoxEditor. En el mismo Mac se usa 127.0.0.1:58920. En una LAN, el descubrimiento mDNS muestra el puerto actual y la huella TLS. El puerto de LAN es aleatorio por defecto; permite UDP 5353 y ese puerto en el firewall, o fija lan.port en agent.json."
+            "El comando token imprime una URI con host, puerto y token: pégala en FoxEditor. En local se usa el endpoint loopback; en un host remoto, discover encuentra el endpoint LAN (o usa un puerto fijo, VPN o túnel SSH)."
           ]
         }
+      ],
+      "stepsLabel": [
+        "Inicio rápido"
       ]
     }
   }

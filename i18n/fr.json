@@ -3401,7 +3401,7 @@
         "un seul FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor tourne dans le bac à sable, donc les services de langage — et tout espace de travail hébergé ailleurs — sont fournis par FoxEditorAgent. Sur ce Mac, c'est le développement local ; sur une autre machine, le développement à distance ; l'installation est la même."
+        "FoxEditor tourne dans le bac à sable, donc les services de langage — et tout espace de travail hébergé ailleurs — sont fournis par FoxEditorAgent. Sur ce Mac, c'est le développement local ; sur une autre machine macOS ou Linux, le développement à distance ; l'installation est la même."
       ],
       "cards": [
         {
@@ -3417,47 +3417,38 @@
             "Développement à distance"
           ],
           "body": [
-            "Installez le même agent sur l'hôte distant et connectez-vous via le LAN (mDNS), un port fixe, un VPN ou un tunnel SSH. Fichiers, serveurs de langage, terminaux, tâches et ports restent sur cette machine."
+            "Installez le même agent sur l'hôte distant (macOS ou Linux) et connectez-vous via le LAN (mDNS), un port fixe, un VPN ou un tunnel SSH. Fichiers, serveurs de langage, terminaux, tâches et ports restent sur cette machine."
           ]
         }
-      ],
-      "commandsLabel": [
-        "Installer, démarrer, se connecter"
       ],
       "steps": [
         {
-          "label": [
-            "01 / INSTALLER"
-          ],
           "title": [
-            "Installer le binaire"
+            "Installer"
           ],
           "body": [
-            "Utilisez Homebrew ou l'installateur en une ligne. La formule Homebrew installe le binaire mais ne démarre aucun service. Avec Homebrew 6 ou plus récent, le nom complet ci-dessous est accepté directement ; pour le nom court brew install foxeditor-agent, exécutez d'abord brew tap foxterm/tap puis brew trust --formula foxterm/tap/foxeditor-agent."
+            "macOS et Linux sont tous deux pris en charge. Homebrew ou une ligne dans le terminal installe FoxEditorAgent sur ce Mac ou un hôte distant."
           ]
         },
         {
-          "label": [
-            "02 / DÉMARRER"
-          ],
           "title": [
-            "Le démarrer comme service"
+            "Démarrer"
           ],
           "body": [
-            "Installez le service en arrière-plan une fois : il démarre maintenant, au démarrage de session et redémarre en cas d'échec. Sous Linux, la commande demande sudo automatiquement ; si vous appelez sudo vous-même, passez le chemin absolu du binaire. Vérifiez-le avec la commande d'état. Pour une instance temporaire au premier plan, arrêtez le service puis exécutez foxeditor-agent start. Après une mise à jour Homebrew, relancez l'installation du service."
+            "Homebrew n’installe que le binaire, sans démarrer de service. service install le lance en arrière-plan (LaunchAgent sur macOS, sudo demandé automatiquement sur Linux) ; start lance une instance temporaire au premier plan."
           ]
         },
         {
-          "label": [
-            "03 / CONNECTER"
-          ],
           "title": [
-            "Afficher l'URI et se connecter"
+            "Connecter"
           ],
           "body": [
-            "Une fois le service démarré, affichez le jeton et l'URI de connexion, puis collez l'URI dans FoxEditor. Sur le même Mac, l'adresse est 127.0.0.1:58920. Sur un LAN, la découverte mDNS indique le port actuel et l'empreinte TLS. Le port LAN est aléatoire par défaut ; autorisez UDP 5353 et ce port dans le pare-feu, ou fixez lan.port dans agent.json."
+            "La commande token affiche une URI avec hôte, port et jeton — collez-la dans FoxEditor. En local, c’est le point de terminaison loopback ; pour un hôte distant, discover trouve le point LAN (ou un port fixe, un VPN, un tunnel SSH)."
           ]
         }
+      ],
+      "stepsLabel": [
+        "Démarrage rapide"
       ]
     }
   }
