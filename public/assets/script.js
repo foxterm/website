@@ -357,48 +357,6 @@
   init();
 })();
 
-/* FoxTerm terminal window mockup — 4-tab switching */
-(function () {
-  const root = document.getElementById("ft-mockup");
-  if (!root) return;
-  const tabs = root.querySelectorAll("[data-ft-tab]");
-  const panels = root.querySelectorAll("[data-ft-panel]");
-  const bars = root.querySelectorAll("[data-ft-bar]");
-  const titleEl = document.getElementById("ft-win-title");
-  function activate(name) {
-    tabs.forEach(function (t) {
-      const on = t.getAttribute("data-ft-tab") === name;
-      t.classList.toggle("ft-tab-active", on);
-      t.classList.toggle("ft-tab-idle", !on);
-    });
-    panels.forEach(function (p) {
-      p.classList.toggle(
-        "ft-panel-active",
-        p.getAttribute("data-ft-panel") === name,
-      );
-    });
-    bars.forEach(function (b) {
-      b.classList.toggle(
-        "ft-bar-active",
-        b.getAttribute("data-ft-bar") === name,
-      );
-    });
-    if (titleEl) {
-      tabs.forEach(function (t) {
-        if (t.getAttribute("data-ft-tab") === name) {
-          titleEl.textContent = t.getAttribute("data-ft-title");
-        }
-      });
-    }
-  }
-  tabs.forEach(function (t) {
-    t.addEventListener("click", function () {
-      activate(t.getAttribute("data-ft-tab"));
-    });
-  });
-  activate("ssh");
-})();
-
 /* ===== Engineering Advisory card: pointer-tracked spotlight ===== */
 (function () {
   var cards = document.querySelectorAll("[data-advisory-card]");

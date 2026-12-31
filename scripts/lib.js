@@ -70,7 +70,7 @@ const TRANS_ATTRS = ["alt", "title", "aria-label", "placeholder"];
 /**
  * 提取一个文档的“可翻译槽位”列表。
  * 槽位结构：{ kind:'text'|'attr', chain, idx, key(由 keygen 赋值的语义化key), val(折叠后的译文), span, attr }
- * 跳过：head（仅当 skipHead）、lang-dd-menu 切换器、script/style 子树、终端 mockup(#ft-mockup)、纯符号/空白文本。
+ * 跳过：head（仅当 skipHead）、lang-dd-menu 切换器、script/style 子树、纯符号/空白文本。
  */
 function collectSlots(doc, raw, opts = {}) {
   const slots = [];
@@ -83,7 +83,6 @@ function collectSlots(doc, raw, opts = {}) {
     if (tag === "script" || tag === "style") return;
     if (skipHead && inHead) return;
     if (hasClass(node, "lang-dd-menu")) return;
-    if (getAttr(node, "id") === "ft-mockup") return;
 
     // 可翻译属性
     if (node.attrs && !inHead) {

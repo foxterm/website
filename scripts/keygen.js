@@ -566,7 +566,6 @@ function keygen(page, doc) {
     if (tag === "script" || tag === "style") return;
     if (inHead) return;
     if (hasClass(node, "lang-dd-menu")) return;
-    if (getAttr(node, "id") === "ft-mockup") return;
 
     if (tag === "header") ctx.nav = true;
     if (tag === "footer") ctx.footer = true;
