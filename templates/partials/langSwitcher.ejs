@@ -1,12 +1,12 @@
 <div class="lang-switcher">
   <details class="lang-dd">
-    <summary class="lang-dd-btn" aria-label="<%= t["nav.langAria"] %>">
+    <summary class="lang-dd-btn" aria-label="<%= t["nav.langAria"] || t["site.nav.langAria"] || "Language" %>">
     <img
               src="/assets/globe.svg"
-              alt="<%= t["nav.langCurrent.0"] %>"
+              alt="<%= t["nav.langCurrent.0"] || lang.label %>"
               class="lang-dd-globe"
             />
-      <span class="lang-dd-current"><%= t["nav.langCurrent.0"] %></span>
+      <span class="lang-dd-current"><%= t["nav.langCurrent.0"] || lang.label %></span>
       <span class="lang-dd-caret" aria-hidden="true"></span>
     </summary>
     <ul class="lang-dd-menu">

@@ -29,30 +29,22 @@
       <div
         class="prose prose-invert max-w-none space-y-8 text-zinc-300 text-sm sm:text-base leading-relaxed"
       >
-        <!-- Scope: both products -->
+        <!-- Scope: all products -->
         <div class="p-6 rounded-2xl bg-sky-500/10 border border-sky-500/20">
           <div class="flex flex-wrap items-center gap-3 mb-4">
+            <% for (const [idx, productItem] of productLinks.entries()) { %>
+            <% if (idx > 0) { %><span class="text-zinc-600 text-xs">+</span><% } %>
             <span
               class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-200"
             >
               <img
-                src="/assets/FoxTerm.svg"
+                src="<%= productItem.logo %>"
                 alt=""
-                class="w-5 h-5 rounded-full bg-white/90 p-0.5"
+                class="w-5 h-5 rounded-full ring-1 ring-white/10 object-contain"
               />
-              <%= t["brand.foxterm.0"] %>
+              <%= t[productItem.key] %>
             </span>
-            <span class="text-zinc-600 text-xs">+</span>
-            <span
-              class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-200"
-            >
-              <img
-                src="/assets/uchat-ai.png"
-                alt=""
-                class="w-5 h-5 rounded-full ring-1 ring-white/10"
-              />
-              <%= t["brand.uchatAI.0"] %>
-            </span>
+            <% } %>
           </div>
           <h2 class="text-lg font-bold text-sky-300 mb-3 mt-0">
             <%= t["content.scope.title.0"] %>
@@ -212,6 +204,22 @@
             <li><%= t["content.ai.items.1.0"] %></li>
             <li><%= t["content.ai.items.2.0"] %></li>
             <li><%= t["content.ai.items.3.0"] %></li>
+          </ul>
+        </section>
+
+        <!-- Appendix: FoxGit -->
+        <section
+          class="p-6 rounded-2xl bg-zinc-900/40 border border-sky-500/20"
+        >
+          <h2 class="text-xl font-bold text-sky-300 mb-4 mt-0">
+            <%= t["content.git.title.0"] %>
+          </h2>
+          <p><%= t["content.git.body.0"] %></p>
+          <ul class="list-disc pl-6 space-y-2 text-zinc-400">
+            <li><%= t["content.git.items.0.0"] %></li>
+            <li><%= t["content.git.items.1.0"] %></li>
+            <li><%= t["content.git.items.2.0"] %></li>
+            <li><%= t["content.git.items.3.0"] %></li>
           </ul>
         </section>
 

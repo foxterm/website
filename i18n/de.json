@@ -6,14 +6,184 @@
   },
   "_shared": {
     "brand": {
-      "productsLabel": ["Produkte"],
-      "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"],
-      "advisory": ["Beratung"]
+      "productsLabel": [
+        "Produkte"
+      ],
+      "foxterm": [
+        "FoxTerm"
+      ],
+      "uchatAI": [
+        "UChat AI"
+      ],
+      "advisory": [
+        "Beratung"
+      ],
+      "foxgit": [
+        "FoxGit"
+      ]
+    },
+    "site": {
+      "nav": {
+        "appsLabel": "Apps",
+        "studio": "App-Studio",
+        "about": "Über",
+        "explore": "Apps entdecken",
+        "download": "Herunterladen",
+        "openMenu": "Menü öffnen",
+        "menu": "Menü",
+        "learnMore": "Entdecken",
+        "allApps": "Alle Apps",
+        "available": "Im App Store",
+        "langAria": "Sprache",
+        "privacy": "Datenschutzerklärung",
+        "terms": "Nutzungsbedingungen",
+        "seeFeatures": "So funktioniert's",
+        "contact": "Kontakt"
+      },
+      "familyLabel": "Mehr aus dem Studio"
+    },
+    "standards": {
+      "label": "Gemeinsame Standards",
+      "title": "Andere Werkzeuge. Dieselben Grundsätze.",
+      "subtitle": "Alles, was wir ausliefern, folgt denselben Regeln für Technik und Datenschutz. Das sind keine Versprechen für die Zukunft — der Code arbeitet bereits so.",
+      "privacyLink": "Gemeinsame Datenschutzerklärung lesen",
+      "termsLink": "Nutzungsbedingungen lesen",
+      "items": [
+        {
+          "title": "Standardmäßig auf deinem Gerät",
+          "body": "Repositorys, Prompts und Serverdaten bleiben dort, wo du sie ablegst. Wenn eine Funktion das Netzwerk braucht, verbindet sie sich nur mit Zielen, die du wählst."
+        },
+        {
+          "title": "Nativ, nicht verpackt",
+          "body": "Swift, SwiftUI und Metal — für Apple-Plattformen gebaut, nicht als Browser im App-Gewand. Schneller Start, geringer Overhead und Bedienelemente, die sich zu Hause fühlen."
+        },
+        {
+          "title": "Kein Konto. Kein Tracking.",
+          "body": "Keine Registrierung, keine Analyse-SDKs, kein Werbenetzwerk und kein Profil über Apps hinweg. Wir betreiben keinen Server zwischen dir und deiner Arbeit."
+        },
+        {
+          "title": "Klare, gemeinsame Regeln",
+          "body": "Eine Datenschutzerklärung und ein Satz Nutzungsbedingungen gelten für alle Produkte der Familie. Wir sagen in klarer Sprache, was die Apps tun und wohin sie sich verbinden."
+        }
+      ]
     }
   },
   "_seo": {
     "index": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard",
+      "description": "Drei native Apple-Apps aus einem unabhängigen Studio: FoxTerm für SSH, SFTP, VNC und Container, FoxGit für lokal orientiertes Git und UChat AI für modellagnostische KI-Agenten. Keine Konten, keine Werbung, kein Tracking.",
+      "keywords": "FoxTerm, FoxGit, UChat AI, native macOS-Apps, native iOS-Apps, SSH-Client, Git-Client, KI-Agent, lokale KI, Datenschutz",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "Deutsch",
+      "revisit-after": "7 days",
+      "og:type": "website",
+      "og:locale": "de_DE",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard",
+      "og:description": "Drei native Apple-Apps aus einem unabhängigen Studio: FoxTerm für SSH, SFTP, VNC und Container, FoxGit für lokal orientiertes Git und UChat AI für modellagnostische KI-Agenten. Keine Konten, keine Werbung, kein Tracking.",
+      "og:url": "https://foxterm.app/de/",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard",
+      "twitter:description": "Drei native Apple-Apps aus einem unabhängigen Studio: FoxTerm für SSH, SFTP, VNC und Container, FoxGit für lokal orientiertes Git und UChat AI für modellagnostische KI-Agenten. Keine Konten, keine Werbung, kein Tracking.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/de/\",\"name\":\"FoxTerm\",\"description\":\"Drei native Apple-Apps aus einem unabhängigen Studio: FoxTerm für SSH, SFTP, VNC und Container, FoxGit für lokal orientiertes Git und UChat AI für modellagnostische KI-Agenten. Keine Konten, keine Werbung, kein Tracking.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/de/#apps\",\"name\":\"FoxTerm, FoxGit & UChat AI — Drei native Apple-Apps, ein Standard\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/de/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/de/foxgit\",\"downloadUrl\":\"https://apps.apple.com/de/app/id6854274081\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/de/uchat\",\"downloadUrl\":\"https://apps.apple.com/de/app/id6503210454\"}}]}]}"
+    },
+    "about": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "Über | FoxTerm, FoxGit & UChat AI — Drei native Apps, ein Standard",
+      "description": "Die Geschichte und die technischen Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Swift, keine Telemetrie, keine Web-Wrapper.",
+      "keywords": "FoxTerm Über uns, SSH-Client, Terminal-Emulator, macOS SSH, iOS Terminal, Swift SSH-Client, nativer Terminal, sicherer Terminal, FoxTerm Geschichte, UChat AI, FoxGit",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "Deutsch",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "de_DE",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "Über | FoxTerm, FoxGit & UChat AI — Drei native Apps, ein Standard",
+      "og:description": "Die Geschichte und die technischen Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Swift, keine Telemetrie, keine Web-Wrapper.",
+      "og:url": "https://foxterm.app/de/about",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/de/about\",\"inLanguage\":\"de\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"Die Geschichte und die technischen Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Swift, keine Telemetrie, keine Web-Wrapper.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de//foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/de//foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/de//uchat\"}]}",
+      "twitter:title": "Über | FoxTerm, FoxGit & UChat AI — Drei native Apps, ein Standard",
+      "twitter:description": "Die Geschichte und die technischen Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Swift, keine Telemetrie, keine Web-Wrapper."
+    },
+    "contact": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "Kontakt & Projektarbeit - FoxTerm | Direkter Draht zum Entwickler",
+      "description": "Direkter Draht zum FoxTerm-Kernarchitekten: Produktsupport, Bug-Meldungen – oder Auftragsentwicklung mit React, React Native, Go, Swift u. v. m., persönlich von einem unabhängigen Ingenieur umgesetzt.",
+      "keywords": "FoxTerm Kontakt, FoxTerm Support, SSH-Client Support, Developer-Feedback, Terminal-Hilfe, Projektarbeit, Auftrag, React Entwicklung, React Native Entwicklung, Go Entwicklung, Swift Entwicklung",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "Deutsch",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "de_DE",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "Kontakt - FoxTerm",
+      "og:description": "Direkter Draht zum Kernarchitekten. Produktsupport, Bug-Meldungen – oder Projekte, die es wert sind, richtig gebaut zu werden.",
+      "og:url": "https://foxterm.app/de/contact",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"Kontakt - FoxTerm\",\"url\":\"https://foxterm.app/de/contact\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"Direkte Support-Seite für FoxTerm-Nutzer, um den Kernentwickler zu erreichen.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Kontakt\",\"item\":\"https://foxterm.app/de/contact\"}]}}"
+    },
+    "privacy": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "Datenschutzerklärung - FoxTerm, FoxGit & UChat AI",
+      "description": "Datenschutzerklärung für FoxTerm, FoxGit und UChat AI. Keine Telemetrie, Verschlüsselung auf dem Gerät und klare Regeln für KI-Anbieter, API-Schlüssel, Repositorys und lokale Modelle.",
+      "keywords": "FoxTerm Datenschutz, keine Telemetrie, Terminal-Datenschutz, SSH-Sicherheit, Datenschutz, Secure-Enclave-Verschlüsselung, UChat AI",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "Deutsch",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "de_DE",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "Datenschutzerklärung - FoxTerm, FoxGit & UChat AI",
+      "og:description": "Datenschutzerklärung für FoxTerm, FoxGit und UChat AI. Keine Telemetrie, Verschlüsselung auf dem Gerät und klare Regeln für KI-Anbieter, API-Schlüssel, Repositorys und lokale Modelle.",
+      "og:url": "https://foxterm.app/de/privacy",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Datenschutzerklärung - FoxTerm\",\"url\":\"https://foxterm.app/de/privacy\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"FoxTerm-Datenschutzerklärung: Schutz durch Null-Telemetrie, lokale Verschlüsselung und vollständige Nutzerdatenhoheit.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Datenschutzerklärung\",\"item\":\"https://foxterm.app/de/privacy\"}]}}",
+      "twitter:title": "Datenschutzerklärung - FoxTerm, FoxGit & UChat AI",
+      "twitter:description": "Datenschutzerklärung für FoxTerm, FoxGit und UChat AI. Keine Telemetrie, Verschlüsselung auf dem Gerät und klare Regeln für KI-Anbieter, API-Schlüssel, Repositorys und lokale Modelle."
+    },
+    "terms": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "Nutzungsbedingungen - FoxTerm, FoxGit & UChat AI",
+      "description": "Nutzungsbedingungen für FoxTerm, FoxGit und UChat AI. Lizenzierung, zulässige Nutzung, Verantwortung bei Git und KI sowie Haftungsausschlüsse.",
+      "keywords": "FoxTerm Nutzungsbedingungen, EULA, Lizenzvereinbarung, App-Store-Bedingungen, UChat AI",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "Deutsch",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "de_DE",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "Nutzungsbedingungen - FoxTerm, FoxGit & UChat AI",
+      "og:description": "Nutzungsbedingungen für FoxTerm, FoxGit und UChat AI. Lizenzierung, zulässige Nutzung, Verantwortung bei Git und KI sowie Haftungsausschlüsse.",
+      "og:url": "https://foxterm.app/de/terms",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Nutzungsbedingungen - FoxTerm\",\"url\":\"https://foxterm.app/de/terms\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"FoxTerm Nutzungsbedingungen: kostenlose Lizenzierung, zulässige Nutzung und rechtliche Haftungsausschlüsse.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Nutzungsbedingungen\",\"item\":\"https://foxterm.app/de/terms\"}]}}",
+      "twitter:title": "Nutzungsbedingungen - FoxTerm, FoxGit & UChat AI",
+      "twitter:description": "Nutzungsbedingungen für FoxTerm, FoxGit und UChat AI. Lizenzierung, zulässige Nutzung, Verantwortung bei Git und KI sowie Haftungsausschlüsse."
+    },
+    "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - SSH-, VNC-, SFTP-, Docker-Client & lokale KI für macOS & iOS | Terminal-App",
       "description": "FoxTerm ist eine datenschutzfreundliche native Terminal-App für macOS und iOS. Sie bietet ultraschnelles SSH, SFTP, Metal-beschleunigtes VNC, Echtzeit-Linux-Telemetrie, visuelle Docker/Podman-Verwaltung und private KI-Befehlsvorschläge direkt auf dem Gerät, angetrieben von deinen eigenen GGUF-Modellen. Null Telemetrie. Für immer kostenlos.",
@@ -41,115 +211,1221 @@
       "twitter:image:alt": "FoxTerm Terminal-App",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"Erfordert macOS 14.0 oder neuer, iOS 17.0 oder neuer.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"Komplett kostenlos; alle Funktionen und unbegrenzte Knoten inklusive\"},\"description\":\"Datenschutzfreundliches natives Terminal für macOS und iOS mit SSH, SFTP, Metal-beschleunigtem VNC, Live-Telemetrie, Docker- und Podman-Verwaltung sowie On-Device-KI-Befehlsvorschlägen mit lokalen GGUF-Modellen.\",\"downloadUrl\":\"https://apps.apple.com/de/app/foxterm/id6760452891\",\"featureList\":\"Komplett kostenlos auf macOS, iOS und iPadOS; unbegrenzte Knoten; null Telemetrie; Secure-Enclave-Schlüsselschutz; lokale GGUF-Modelle; KI-Befehlsvorschläge auf dem Gerät\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\",\"inLanguage\":\"de-DE\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Funktionen\",\"item\":\"https://foxterm.app/de/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Einsatzbereiche\",\"item\":\"https://foxterm.app/de/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architektur\",\"item\":\"https://foxterm.app/de/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Sicherheit\",\"item\":\"https://foxterm.app/de/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Kostenlos\",\"item\":\"https://foxterm.app/de/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/de/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"Download\",\"item\":\"https://foxterm.app/de/#download\"}]}]}"
     },
-    "about": {
+    "foxgit": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "Über uns | FoxTerm & UChat AI — zwei native Apps, ein Standard",
-      "description": "Die Geschichte und die Engineering-Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client) und UChat AI (nativer AI-Agent). Swift, null Telemetrie, keine Web-Wrapper.",
-      "keywords": "FoxTerm Über uns, SSH-Client, Terminal-Emulator, macOS SSH, iOS Terminal, Swift SSH-Client, nativer Terminal, sicherer Terminal, FoxTerm Geschichte, UChat AI",
+      "title": "FoxGit — Nativer Git-Client für macOS und iOS mit lokaler KI",
+      "description": "FoxGit ist ein nativer, offline-orientierter Git-Client für macOS und iOS. Zeilenweise stagen, Historie prüfen, Konflikte lösen und KI auf dem Gerät nutzen — mit libgit2, libssh2 und ohne Shell.",
+      "keywords": "FoxGit, nativer Git-Client, macOS Git-Client, iOS Git-Client, libgit2, KI auf dem Gerät, lokale KI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "Deutsch",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "de_DE",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "Über uns | FoxTerm & UChat AI — zwei native Apps, ein Standard",
-      "og:description": "Die Geschichte und die Engineering-Prinzipien hinter FoxTerm (nativer SSH/SFTP/VNC-Client) und UChat AI (nativer AI-Agent). Swift, null Telemetrie, keine Web-Wrapper.",
-      "og:url": "https://foxterm.app/de/about",
+      "og:title": "FoxGit — Nativer Git-Client für macOS und iOS mit lokaler KI",
+      "og:description": "FoxGit ist ein nativer, offline-orientierter Git-Client für macOS und iOS. Zeilenweise stagen, Historie prüfen, Konflikte lösen und KI auf dem Gerät nutzen — mit libgit2, libssh2 und ohne Shell.",
+      "og:url": "https://foxterm.app/de/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"Über FoxTerm\",\"url\":\"https://foxterm.app/de/about\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"Die Geschichte hinter FoxTerm — ein nativer SSH-, SFTP-, VNC- und Docker-Client für macOS und iOS.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Über uns\",\"item\":\"https://foxterm.app/de/about\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxGit",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxGit — Nativer Git-Client für macOS und iOS mit lokaler KI",
+      "twitter:description": "FoxGit ist ein nativer, offline-orientierter Git-Client für macOS und iOS. Zeilenweise stagen, Historie prüfen, Konflikte lösen und KI auf dem Gerät nutzen — mit libgit2, libssh2 und ohne Shell.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxGit",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"description\":\"FoxGit ist ein nativer, offline-orientierter Git-Client für macOS und iOS. Zeilenweise stagen, Historie prüfen, Konflikte lösen und KI auf dem Gerät nutzen — mit libgit2, libssh2 und ohne Shell.\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 14+, iOS 17+\",\"featureList\":\"libgit2, Lokale KI, Keine Shell, macOS + iOS, App Sandbox, Keine Telemetrie\",\"downloadUrl\":\"https://apps.apple.com/de/app/id6854274081\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Apps\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"FoxGit\",\"item\":\"https://foxterm.app/de/foxgit\"}]}]}"
     },
-    "contact": {
+    "uchat": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "Kontakt & Projektarbeit - FoxTerm | Direkter Draht zum Entwickler",
-      "description": "Direkter Draht zum FoxTerm-Kernarchitekten: Produktsupport, Bug-Meldungen – oder Auftragsentwicklung mit React, React Native, Go, Swift u. v. m., persönlich von einem unabhängigen Ingenieur umgesetzt.",
-      "keywords": "FoxTerm Kontakt, FoxTerm Support, SSH-Client Support, Developer-Feedback, Terminal-Hilfe, Projektarbeit, Auftrag, React Entwicklung, React Native Entwicklung, Go Entwicklung, Swift Entwicklung",
+      "title": "UChat AI — Nativer KI-Agent für Mac, iPhone und iPad",
+      "description": "UChat AI ist ein nativer KI-Agent mit Zustimmung zuerst, 28+ Modellanbietern, lokalen GGUF-Modellen, echten Arbeitsbereichswerkzeugen und privatem iCloud-Sync. Kein Konto, keine Analyse.",
+      "keywords": "UChat AI, nativer KI-Agent, macOS KI-Agent, iOS KI-Agent, lokales GGUF, OpenAI, Anthropic, DeepSeek, Ollama, MCP",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "Deutsch",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "de_DE",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "Kontakt - FoxTerm",
-      "og:description": "Direkter Draht zum Kernarchitekten. Produktsupport, Bug-Meldungen – oder Projekte, die es wert sind, richtig gebaut zu werden.",
-      "og:url": "https://foxterm.app/de/contact",
+      "og:title": "UChat AI — Nativer KI-Agent für Mac, iPhone und iPad",
+      "og:description": "UChat AI ist ein nativer KI-Agent mit Zustimmung zuerst, 28+ Modellanbietern, lokalen GGUF-Modellen, echten Arbeitsbereichswerkzeugen und privatem iCloud-Sync. Kein Konto, keine Analyse.",
+      "og:url": "https://foxterm.app/de/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"Kontakt - FoxTerm\",\"url\":\"https://foxterm.app/de/contact\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"Direkte Support-Seite für FoxTerm-Nutzer, um den Kernentwickler zu erreichen.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Kontakt\",\"item\":\"https://foxterm.app/de/contact\"}]}}"
-    },
-    "privacy": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "Datenschutzerklärung - FoxTerm & UChat AI",
-      "description": "Datenschutzerklärung für FoxTerm und UChat AI. Null Telemetrie, Verschlüsselung auf dem Gerät und klare Regeln für AI-Anbieter, API-Keys und lokale Modelle.",
-      "keywords": "FoxTerm Datenschutz, keine Telemetrie, Terminal-Datenschutz, SSH-Sicherheit, Datenschutz, Secure-Enclave-Verschlüsselung, UChat AI",
-      "author": "FoxTerm",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "Deutsch",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "de_DE",
-      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "Datenschutzerklärung - FoxTerm & UChat AI",
-      "og:description": "Datenschutzerklärung für FoxTerm und UChat AI. Null Telemetrie, Verschlüsselung auf dem Gerät und klare Regeln für AI-Anbieter, API-Keys und lokale Modelle.",
-      "og:url": "https://foxterm.app/de/privacy",
-      "og:site_name": "FoxTerm",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Datenschutzerklärung - FoxTerm\",\"url\":\"https://foxterm.app/de/privacy\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"FoxTerm-Datenschutzerklärung: Schutz durch Null-Telemetrie, lokale Verschlüsselung und vollständige Nutzerdatenhoheit.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Datenschutzerklärung\",\"item\":\"https://foxterm.app/de/privacy\"}]}}"
-    },
-    "terms": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "Nutzungsbedingungen - FoxTerm & UChat AI",
-      "description": "Nutzungsbedingungen für FoxTerm und UChat AI. Lizenzierung, zulässige Nutzung, Verantwortung der KI-Anbieter und Haftungsausschlüsse.",
-      "keywords": "FoxTerm Nutzungsbedingungen, EULA, Lizenzvereinbarung, App-Store-Bedingungen, UChat AI",
-      "author": "FoxTerm",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "Deutsch",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "de_DE",
-      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "Nutzungsbedingungen - FoxTerm & UChat AI",
-      "og:description": "Nutzungsbedingungen für FoxTerm und UChat AI. Lizenzierung, zulässige Nutzung, Verantwortung der KI-Anbieter und Haftungsausschlüsse.",
-      "og:url": "https://foxterm.app/de/terms",
-      "og:site_name": "FoxTerm",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Nutzungsbedingungen - FoxTerm\",\"url\":\"https://foxterm.app/de/terms\",\"inLanguage\":\"de-DE\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/de/\"},\"description\":\"FoxTerm Nutzungsbedingungen: kostenlose Lizenzierung, zulässige Nutzung und rechtliche Haftungsausschlüsse.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Nutzungsbedingungen\",\"item\":\"https://foxterm.app/de/terms\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "UChat AI",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "UChat AI — Nativer KI-Agent für Mac, iPhone und iPad",
+      "twitter:description": "UChat AI ist ein nativer KI-Agent mit Zustimmung zuerst, 28+ Modellanbietern, lokalen GGUF-Modellen, echten Arbeitsbereichswerkzeugen und privatem iCloud-Sync. Kein Konto, keine Analyse.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "UChat AI",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"description\":\"UChat AI ist ein nativer KI-Agent mit Zustimmung zuerst, 28+ Modellanbietern, lokalen GGUF-Modellen, echten Arbeitsbereichswerkzeugen und privatem iCloud-Sync. Kein Konto, keine Analyse.\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 15+, iOS/iPadOS 18+\",\"featureList\":\"28+ Anbieter, Lokales GGUF, Zustimmung zuerst, MCP, iCloud-Sync, Kein Konto\",\"downloadUrl\":\"https://apps.apple.com/de/app/id6503210454\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Apps\",\"item\":\"https://foxterm.app/de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"UChat AI\",\"item\":\"https://foxterm.app/de/uchat\"}]}]}"
     }
   },
   "index": {
-    "nav": {
-      "logo": ["FoxTerm"],
+    "home": {
+      "hero": {
+        "badge": [
+          "Unabhängige Apple-native Software · Drei Apps · Keine Telemetrie"
+        ],
+        "title": [
+          "Drei Apps.",
+          "Ein Standard."
+        ],
+        "subtitle": [
+          "FoxTerm, FoxGit und UChat AI stammen aus demselben kleinen Studio und folgen derselben Regel: Deine Arbeit gehört auf deine Geräte. Keine Konten, keine Werbung, kein Tracking — nur schnelle native Werkzeuge, die sich für deinen Mac, dein iPhone und dein iPad gemacht anfühlen."
+        ],
+        "cta": [
+          [
+            "Apps entdecken"
+          ],
+          [
+            "Unsere Grundsätze lesen"
+          ]
+        ]
+      },
+      "apps": {
+        "label": [
+          "01 / DIE APPS"
+        ],
+        "title": [
+          "Wähle dein nächstes Werkzeug."
+        ],
+        "subtitle": [
+          "Ein natives Terminal, ein nativer Git-Client und ein nativer KI-Agent. Jede App ist für sich vollständig; zusammen decken sie die Arbeit zwischen Terminal und Modell ab."
+        ]
+      },
+      "principles": {
+        "label": [
+          "02 / GEMEINSAME STANDARDS"
+        ]
+      },
+      "closing": {
+        "label": [
+          "03 / AUS DEM STUDIO"
+        ],
+        "title": [
+          "Kleines Studio. Hoher Anspruch."
+        ],
+        "body": [
+          "FoxTerm, FoxGit und UChat AI werden von einem unabhängigen Entwickler gebaut, der lieber drei durchdachte Werkzeuge ausliefert als zehn hastige. Deshalb ist jede Oberfläche nativ, jede Voreinstellung datenschutzfreundlich und jede Aussage im Quellcode nachprüfbar."
+        ],
+        "cta": [
+          "Die Geschichte lesen"
+        ]
+      }
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
       "links": [
-        ["Funktionen"],
-        ["Einsatzbereiche"],
-        ["Architektur"],
-        ["Sicherheit"],
-        ["Kostenlos"],
-        ["FAQ"],
-        ["UChat AI"]
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple-signiert"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "advisory": {
+      "title": [
+        "Die Technik hinter FoxTerm.",
+        "Jetzt für Ihr Team."
+      ],
+      "body": [
+        "Von App-Sandbox-Architektur über On-Device-KI bis zur Swift/C++-Leistung: Das Team hinter FoxTerm, FoxGit und UChat AI hilft Ihrem Team, native Apple-Systeme souverän auszuliefern."
+      ],
+      "cta": [
+        "Beratung entdecken"
+      ]
+    }
+  },
+  "about": {
+    "nav": {
+      "logo": [
+        "FoxTerm"
       ],
       "langAria": "Sprache",
-      "langCurrent": ["Deutsch"],
-      "getApp": ["App laden"]
+      "langCurrent": [
+        "Deutsch"
+      ],
+      "backToHome": [
+        "Zurück zur Startseite"
+      ]
     },
+    "content": {
+      "badge": [
+        "SWIFT · C · KEINE KOMPROMISSE"
+      ],
+      "title": [
+        "Software sollte",
+        "schnell, privat und für die Ewigkeit gebaut sein."
+      ],
+      "lede": [
+        "Drei Apps, ein Standard. FoxTerm ist ein nativer Terminal-Client für macOS und iOS; FoxGit ist ein nativer, lokal orientierter Git-Client für macOS und iOS; und UChat AI ist ein nativer KI-Agent für Mac, iPhone und iPad. Alle sind in Swift geschrieben, ohne Electron, ohne Web-Wrapper und ohne Telemetrie."
+      ],
+      "sections": [
+        {
+          "label": [
+            "01 / WO ES BEGANN"
+          ],
+          "title": [
+            "Die Tools waren nicht gut genug. Also habe ich eines geschrieben."
+          ],
+          "body": [
+            "SSH ist die Schnittstelle, auf der Infrastruktur läuft. Hier finden nächtliche Deploys statt, werden Server debuggt, werden Dinge repariert. Jeder Client, den ich ausprobiert habe, fühlte sich entweder nach 2004 an oder verlangte ein Abo für Funktionen, die nativ sein sollten.",
+            "FoxTerm begann als persönliches Werkzeug — ein Terminal-Client, der tatsächlich die Design-Sprache von macOS und iOS respektiert, auf nativen Frameworks läuft und nicht nach Hause telefoniert. Daraus wurde etwas, das es wert war, geteilt zu werden.",
+            "Keine Telemetrie. Keine Accounts. Keine Feature-Gates hinter Paywalls. Einfach ein Werkzeug, das seinen Job macht und sich zurückzieht."
+          ]
+        },
+        {
+          "label": [
+            "03 / UNTER DER HAUBE"
+          ],
+          "title": [
+            "Der Tech-Stack — weil er zählt."
+          ],
+          "specs": [
+            {
+              "label": [
+                "Sprachen"
+              ],
+              "value": [
+                "Swift · C"
+              ]
+            },
+            {
+              "label": [
+                "Protokolle"
+              ],
+              "value": [
+                "SSH · SFTP · VNC · Git · Docker · MCP"
+              ]
+            },
+            {
+              "label": [
+                "Sicherheit"
+              ],
+              "value": [
+                "Secure Enclave · Keychain · App Sandbox"
+              ]
+            },
+            {
+              "label": [
+                "Plattformen"
+              ],
+              "value": [
+                "macOS · iOS · iPadOS"
+              ]
+            },
+            {
+              "label": [
+                "Vertrieb"
+              ],
+              "value": [
+                "App Store"
+              ]
+            },
+            {
+              "label": [
+                "Preise"
+              ],
+              "value": [
+                "Im App Store angegeben"
+              ]
+            }
+          ]
+        },
+        {
+          "label": [
+            "04 / DER ENTWICKLER"
+          ],
+          "body": [
+            "Ich bin Softwareentwickler und arbeite mit Swift, Go und React. Diese Apps liegen mir am meisten am Herzen — jede Zeile Code entsteht nach demselben Maßstab, den ich an Werkzeuge anlege, die ich täglich nutze.",
+            "Neben diesen Apps übernehme ich ausgewählte Auftragsprojekte — Arbeit, bei der Handwerklichkeit zählt und die Latte hoch liegt. Wenn du etwas baust, das diese Aufmerksamkeit verdient,",
+            "."
+          ],
+          "links": [
+            [
+              "lass uns sprechen"
+            ]
+          ],
+          "specs": [
+            {
+              "label": [
+                "Protokolle"
+              ]
+            },
+            {
+              "label": [
+                "Sprachen"
+              ]
+            },
+            {
+              "label": [
+                "Telemetrie"
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Die Apps entdecken"
+          ],
+          "body": [
+            "FoxTerm ist völlig kostenlos, mit allen Funktionen und unbegrenzten Nodes; FoxGit bringt natives Git und KI auf dem Gerät auf Mac, iPhone und iPad; und UChat AI ist ebenfalls kostenlos, mit allen Funktionen freigeschaltet."
+          ],
+          "links": [
+            [
+              "Im App Store laden"
+            ],
+            [
+              "Kontakt aufnehmen"
+            ],
+            [
+              "UChat AI entdecken"
+            ]
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "Startseite"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple-signiert"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "nav": {
+      "logo": [
+        "FoxTerm"
+      ],
+      "langAria": "Sprache",
+      "langCurrent": [
+        "Deutsch"
+      ],
+      "backToHome": [
+        "Zurück zur Startseite"
+      ]
+    },
+    "content": {
+      "badge": [
+        "INDIE-MANUFAKTUR · DIREKTE LEITUNG"
+      ],
+      "title": [
+        "Direkte Leitung zum",
+        "Kernarchitekten"
+      ],
+      "lede": [
+        "FoxTerm wird unabhängig und mit kompromissloser Präzision entwickelt. Keine Unternehmensbürokratie, keine AI-Support-Bots, keine vorgefertigten Templates.",
+        "Jede Codezeile wird von einem unabhängigen Ingenieur handwerklich erstellt, und jede E-Mail landet direkt bei dem Entwickler, der hinter der Engine steht. Du hast einen Bug-Bericht, eine Performance-Einsicht oder eine ambitionierte Funktionsidee? Schreib uns direkt."
+      ],
+      "sections": {
+        "0": {
+          "badge": [
+            "Auftragsarbeit · SELECT ENGAGEMENTS"
+          ],
+          "title": [
+            "Übergeben Sie Ihr Projekt an",
+            "den Entwickler hinter FoxTerm"
+          ],
+          "body": [
+            "Jede Zeile von FoxTerm stammt aus der Hand eines unabhängigen Entwicklers – Ihr Projekt erhält denselben Standard: keine Untervergabe, keine Vorlagen, kein „wird schon laufen“-Code. Ich nehme nur Projekte an, die eine gründliche Umsetzung verdienen, und stehe für das Ergebnis gerade.",
+            "Moderne Web-Frontends, produktionsreife Oberflächen mit komplexen Interaktionen",
+            "iOS / Android Cross-Platform: eine Codebasis für beide Plattformen",
+            "Hochparallele Dienste, APIs, Cloud-native und Developer-Tooling",
+            "Web-Geschäftssysteme, CMS und schnell umsetzbare Server-Lösungen",
+            "Native Entwicklung im Apple-Ökosystem: macOS / iOS",
+            "Performance-kritischer Code, Low-Level-Module und Embedded-Systeme",
+            "Beschreiben Sie kurz den Hintergrund, die Ziele und den Zeitrahmen per E-Mail. Je konkreter, desto besser.",
+            "Technische Lösung und klare Offerte innerhalb von 48 Stunden. Keine vagen Aussagen.",
+            "Git-basierte, stufenweise Lieferung; Code prüfbar, auditierbar, übergabebereit.",
+            "Angemessene Wartungsphase nach der Übergabe. Ich verschwinde nicht.",
+            "So arbeite ich: Wir sprechen zuerst, bevor wir bauen. Wenn ein Projekt nicht wirklich passt, sage ich es Ihnen offen — ich sage Ihnen lieber die Wahrheit, als Arbeit anzunehmen, die nicht zu Ihnen passt."
+          ],
+          "label": [
+            "01 / Anwendungen",
+            "02 / Backend & Services",
+            "03 / Systeme & Native",
+            "01 / Kontakt",
+            "02 / Angebot",
+            "03 / Entwicklung",
+            "04 / Wartung"
+          ],
+          "specs": [
+            {
+              "label": [
+                "Application"
+              ],
+              "value": [
+                "React",
+                "React Native"
+              ]
+            },
+            {
+              "label": [
+                "APIs & Systems"
+              ],
+              "value": [
+                "Go",
+                "PHP"
+              ]
+            },
+            {
+              "label": [
+                "Systems & Embedded"
+              ],
+              "value": [
+                "Swift",
+                "C"
+              ]
+            },
+            {
+              "label": [
+                "Projektarbeit · Auftrag"
+              ]
+            }
+          ],
+          "links": [
+            [
+              "foxterm@icloud.com"
+            ],
+            [
+              "Projekt besprechen"
+            ]
+          ]
+        },
+        "-1": {
+          "specs": [
+            {
+              "label": [
+                "Support- & Entwickleranfrage"
+              ]
+            }
+          ]
+        }
+      },
+      "links": [
+        [
+          "admin@foxterm.app"
+        ],
+        [
+          "E-Mail senden"
+        ]
+      ],
+      "cards": [
+        {
+          "title": [
+            "01 / BUG-MELDUNGEN"
+          ],
+          "body": [
+            "Bitte gib deine macOS-/iOS-Systemversion, das Verbindungsprotokoll (SSH, SFTP, VNC, Docker) und die Schritte zur Reproduktion an."
+          ]
+        },
+        {
+          "title": [
+            "02 / FUNKTIONSWÜNSCHE"
+          ],
+          "body": [
+            "Du hast eine Idee für Terminal-Emulation, eigene Schriften oder Container-Tools? Wir priorisieren Workflows von echten Techies."
+          ]
+        },
+        {
+          "title": [
+            "03 / SUPPORT & FEEDBACK"
+          ],
+          "body": [
+            "FoxTerm ist komplett kostenlos — es gibt keine Pro-Version, keine Abrechnung, kein Abo und keinen Aktivierungscode. Bei Einrichtungsfragen, Fehlerberichten oder Funktionswünschen senden Sie einfach eine Nachricht."
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "Startseite"
+        ],
+        [
+          "Über uns"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple-signiert"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "nav": {
+      "logo": [
+        "FoxTerm"
+      ],
+      "langAria": "Sprache",
+      "langCurrent": [
+        "Deutsch"
+      ],
+      "backToHome": [
+        "Zurück zur Startseite"
+      ]
+    },
+    "content": {
+      "badge": [
+        "Rechtsdokument"
+      ],
+      "title": [
+        "Datenschutzerklärung"
+      ],
+      "lede": [
+        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm, FoxGit und UChat AI"
+      ],
+      "scope": {
+        "title": [
+          "Geltungsbereich: FoxTerm, FoxGit & UChat AI"
+        ],
+        "body": [
+          "Dieses Dokument gilt für die drei Apps von FoxTerm: FoxTerm (Terminal- und Serververwaltung), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Zusammen werden sie als die Apps bezeichnet.",
+          "Klauseln zu einer bestimmten Funktion gelten für die App, die sie anbietet. Die folgenden Anhänge enthalten zusätzliche Bestimmungen für UChat AI und FoxGit. Die Zusage, keine Telemetrie zu betreiben, gilt für alle drei Apps."
+        ]
+      },
+      "commitment": {
+        "title": [
+          "Unser Versprechen: Keine Telemetrie"
+        ],
+        "body": [
+          "Die Apps beruhen auf dem Prinzip, dass deine Infrastruktur, Repositorys, Zugangsdaten, Gespräche und Arbeitsabläufe ausschließlich dir gehören. Wir handeln nach einer strikten",
+          " und erheben, übertragen oder speichern keine deiner Betriebsdaten auf externen Servern.",
+          "Null-Telemetrie-Richtlinie"
+        ]
+      },
+      "sections": [
+        {
+          "title": [
+            "1. Daten, die wir erheben"
+          ],
+          "body": [
+            "Die Apps erfassen keine Telemetriedaten. Konkret:"
+          ],
+          "items": [
+            [
+              "Keine Analysen, Nutzungsverfolgung oder Verhaltensüberwachung"
+            ],
+            [
+              "Standardmäßig keine Absturzberichte an Drittanbieter-Server"
+            ],
+            [
+              "Keine Verbindungsprotokolle, Befehlsverläufe, Repository-Inhalte oder Sitzungsmetadaten"
+            ],
+            [
+              "Keine IP-Adressen, Hostnamen, Repository-URLs oder Server-Fingerprints werden übertragen"
+            ],
+            [
+              "Keine SSH-Schlüssel, Passwörter, API-Schlüssel oder Zugangsdaten verlassen je dein Gerät"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "2. Lokale Datenspeicherung & Verschlüsselung"
+          ],
+          "body": [
+            "Alle sensiblen Daten werden ausschließlich auf deinem Gerät unter Verwendung der nativen Sicherheitsframeworks von Apple gespeichert:"
+          ],
+          "items": [
+            [
+              " SSH-Private-Keys werden verschlüsselt und durch die Secure-Enclave-Hardware deines Geräts geschützt, sofern vorhanden",
+              "Secure-Enclave-Schutz:"
+            ],
+            [
+              " Zugangsdaten und Passwörter werden in deiner lokalen iCloud-Keychain gespeichert, verschlüsselt durch Apples Hardware-Verschlüsselung",
+              "Keychain-Isolierung:"
+            ],
+            [
+              " Verbindungsprofile und Einstellungen werden lokal auf deinem Gerät gespeichert; die iCloud-Synchronisierung erfolgt ausschließlich über deinen privaten iCloud-Container, von Apple Ende-zu-Ende verschlüsselt",
+              "Lokale Konfiguration:"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "3. Netzwerkkommunikation"
+          ],
+          "body": [
+            "Die Apps verbinden sich nur mit Servern, Anbietern und Zielen, die du ausdrücklich konfigurierst:"
+          ],
+          "items": [
+            [
+              "Alle Verbindungen (SSH, VNC, SFTP, Docker/Podman) laufen direkt von deinem Gerät zu deinen Servern"
+            ],
+            [
+              "Wir betreiben keine Proxy-Server, Relays oder Vermittlungsdienste für deinen Datenverkehr"
+            ],
+            [
+              "FoxTerm hat keine In-App-Käufe, Abonnements oder Pro-Version; die App-Store-Verteilung wird vollständig von Apple abgewickelt."
+            ],
+            [
+              "Es sind keine Analyse-SDKs von Drittanbietern in die App eingebettet"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "4. iCloud-Synchronisierung"
+          ],
+          "body": [
+            "Wenn du die iCloud-Konfigurationssynchronisierung aktivierst:"
+          ],
+          "items": [
+            [
+              "Synchronisierte Daten werden ausschließlich in deinem persönlichen iCloud-Account gespeichert, nicht auf unseren Servern"
+            ],
+            [
+              "Der Synchronisierungs-Transport wird vollständig von Apples CloudKit-Infrastruktur verwaltet und verschlüsselt"
+            ],
+            [
+              "Private Keys werden",
+              " über iCloud synchronisiert; sie bleiben isoliert in der Secure Enclave jedes Geräts",
+              "niemals"
+            ],
+            [
+              "Du kannst die iCloud-Synchronisierung jederzeit in den App-Einstellungen oder in den iCloud-Systemeinstellungen deaktivieren"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "5. Keine Käufe oder Abonnements"
+          ],
+          "body": [
+            "FoxTerm ist komplett kostenlos und bietet weder Abonnements, In-App-Käufe oder Aktivierungscodes noch eine Pro-Version an. Wir fordern keine App-Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
+          ],
+          "items": []
+        },
+        {
+          "title": [
+            "6. Drittanbieter-Dienste"
+          ],
+          "body": [
+            "Die Apps binden keine Dienste Dritter für Analytik, Werbung oder Datenerfassung ein. Sie interagieren nur mit den folgenden externen Diensten:"
+          ],
+          "items": [
+            [
+              "Apple App Store und CloudKit-Dienste (unterliegen der Apple-Datenschutzerklärung)"
+            ],
+            [
+              "SSH-, VNC-, SFTP-, Docker/Podman-Server, die du explizit konfigurierst und mit denen du dich direkt verbindest"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "7. Kinderschutz"
+          ],
+          "body": [
+            "Die Apps erfassen wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren (oder dem geltenden Alter in deiner Gerichtsbarkeit). Die Apps sind professionelle Werkzeuge für technische Nutzer."
+          ]
+        },
+        {
+          "title": [
+            "8. Änderungen dieser Erklärung"
+          ],
+          "body": [
+            "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Änderungen unserer Praktiken oder rechtlichen Anforderungen Rechnung zu tragen. Änderungen werden auf dieser Seite mit einem aktualisierten Revisionsdatum veröffentlicht. Wir empfehlen, diese Erklärung regelmäßig zu prüfen."
+          ]
+        },
+        {
+          "title": [
+            "9. Kontakt"
+          ],
+          "body": [
+            "Wenn du Fragen oder Bedenken zu dieser Datenschutzerklärung oder unseren Datenpraktiken hast, wende dich bitte an",
+            "."
+          ],
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
+        }
+      ],
+      "ai": {
+        "title": [
+          "Anhang: Datenschutzbestimmungen für UChat AI"
+        ],
+        "body": [
+          "UChat AI ergänzt die Datenverarbeitung um folgende Klarstellungen:"
+        ],
+        "items": [
+          [
+            "UChat AI benötigt kein Konto. Deine Prompts, Gespräche, Modellausgaben und Anhänge bleiben auf deinem Gerät, sofern du sie nicht an einen von dir gewählten AI-Anbieter sendest."
+          ],
+          [
+            "Deine eigenen API-Keys werden ausschließlich auf deinem Gerät gespeichert (sofern verfügbar im System-Schlüsselbund) und direkt an den von dir konfigurierten Anbieter gesendet. Wir erhalten, vermitteln oder speichern sie nicht."
+          ],
+          [
+            "Wenn du einen Cloud-Provider wie OpenAI, Anthropic, Google Gemini, DeepSeek oder OpenRouter oder einen OpenAI-kompatiblen Endpunkt nutzt, werden die gesendeten Inhalte von diesem Dritten nach dessen eigener Datenschutzerklärung verarbeitet. Wir kontrollieren diese Verarbeitung nicht."
+          ],
+          [
+            "Ollama läuft auf deinem eigenen Rechner oder im LAN und erhält nur, was du an dieses Modell sendest. Vision, Speech, NaturalLanguage und PDF-Extraktion laufen auf dem Gerät. UChat AI enthält keine Analyse- oder Tracking-SDKs."
+          ]
+        ]
+      },
+      "git": {
+        "title": [
+          "Anhang: FoxGit-Datenschutzbestimmungen"
+        ],
+        "body": [
+          "FoxGit ergänzt folgende Klarstellungen zu Repositorys, Zugangsdaten und lokaler KI:"
+        ],
+        "items": [
+          [
+            "FoxGit benötigt kein Konto. Repositorys werden über den Dateiauswahldialog, per Finder-Drag-and-Drop oder über sicherheitsbezogene Lesezeichen geöffnet. Die Inhalte bleiben auf deinem Gerät, es sei denn, du klonst, holst oder pushst ausdrücklich zu einem von dir konfigurierten Remote."
+          ],
+          [
+            "Hosting-Token, SSH-Schlüssel und Passphrasen werden in der Apple Keychain gespeichert. Netzwerkzugriff erfolgt nur beim Klonen, Holen, Pushen oder Abfragen eines Hosting-Anbieters mit deinen eingegebenen Zugangsdaten."
+          ],
+          [
+            "Optionale KI-Funktionen laufen vollständig auf dem Gerät über llama.cpp. Modelle werden von dir aus separat bezogenen GGUF-Dateien importiert; FoxGit lädt keine Modelle herunter, und Quellcode, Prompts und Repository-Inhalte verlassen das Gerät nie."
+          ],
+          [
+            "Die iOS-File-Provider-Erweiterung teilt Repository-Lesezeichen nur über die App Group der App mit FoxGit. FoxGit enthält keine Analyse-, Telemetrie- oder Tracking-SDKs Dritter."
+          ]
+        ]
+      }
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "Startseite"
+        ],
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple-signiert"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "terms": {
+    "nav": {
+      "logo": [
+        "FoxTerm"
+      ],
+      "langAria": "Sprache",
+      "langCurrent": [
+        "Deutsch"
+      ],
+      "backToHome": [
+        "Zurück zur Startseite"
+      ]
+    },
+    "content": {
+      "badge": [
+        "Rechtsdokument"
+      ],
+      "title": [
+        "Nutzungsbedingungen"
+      ],
+      "lede": [
+        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm, FoxGit und UChat AI"
+      ],
+      "scope": {
+        "title": [
+          "Geltungsbereich: FoxTerm, FoxGit & UChat AI"
+        ],
+        "body": [
+          "Dieses Dokument gilt für die drei Apps von FoxTerm: FoxTerm (Terminal- und Serververwaltung), FoxGit (nativer Git-Client) und UChat AI (nativer KI-Agent). Zusammen werden sie als die Apps bezeichnet.",
+          "Klauseln zu einer bestimmten Funktion gelten für die App, die sie anbietet. Die folgenden Anhänge enthalten zusätzliche Bestimmungen für UChat AI und FoxGit."
+        ]
+      },
+      "sections": [
+        {
+          "title": [
+            "1. Lizenzgewährung"
+          ],
+          "body": [
+            "Vorbehaltlich dieser Bedingungen gewähren wir dir eine eingeschränkte, nicht exklusive, nicht übertragbare, widerrufbare Lizenz zu Folgendem:"
+          ],
+          "items": [
+            [
+              "Herunterladen, Installieren und Nutzen der App auf deinen persönlichen Apple-Geräten (macOS und iOS), die dir gehören oder von dir kontrolliert werden, in Übereinstimmung mit den Apple-App-Store-Nutzungsbedingungen"
+            ],
+            [
+              "Die App für private oder kommerzielle Serververwaltung nutzen — alle Funktionen enthalten, ohne Knotenlimit"
+            ],
+            [
+              "Auf alle Funktionen der App auf macOS, iPhone und iPad zugreifen und sie nutzen"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "2. Kostenlose Lizenz — keine Käufe"
+          ],
+          "body": [
+            "FoxTerm ist auf macOS, iPhone und iPad komplett kostenlos. Es gibt keine Pro-Version und keine Abonnements, In-App-Käufe, Aktivierungscodes oder kostenpflichtigen Stufen. Für die Nutzung jeder Funktion ist kein Kauf erforderlich. Die App wird ausschließlich über den App Store vertrieben."
+          ]
+        },
+        {
+          "title": [
+            "3. Keine Abonnements oder In-App-Käufe"
+          ],
+          "body": [
+            "Alle Funktionen von FoxTerm sind kostenlos verfügbar. Wir verkaufen weder eine Pro-Version noch Abonnements, Lizenzen oder Aktivierungscodes und verarbeiten keine Zahlungs- oder Abrechnungsdaten."
+          ],
+          "items": []
+        },
+        {
+          "title": [
+            "4. Zulässige Nutzung"
+          ],
+          "body": [
+            "Du verpflichtest dich, die App nicht für Folgendes zu verwenden:"
+          ],
+          "items": [
+            [
+              "Gegen geltendes lokales, staatliches, nationales oder internationales Recht oder Vorschriften zu verstoßen"
+            ],
+            [
+              "Unbefugten Zugriff auf Computersysteme, Netzwerke oder Daten zu erlangen, zu denen du keine Zugriffsberechtigung hast"
+            ],
+            [
+              "Malware, Ransomware oder anderen bösartigen Code zu verbreiten"
+            ],
+            [
+              "Denial-of-Service-Angriffe oder andere störende Aktivitäten durchzuführen"
+            ],
+            [
+              "Die App zurückzuentwickeln, zu dekompilieren, zu disassemblieren oder zu versuchen, den Quellcode der App abzuleiten, außer es ist nach geltendem Recht zulässig"
+            ],
+            [
+              "Urheberrechts- oder Schutzvermerke zu entfernen, zu verändern oder zu verschleiern"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "5. Geistiges Eigentum"
+          ],
+          "body": [
+            "Die App, einschließlich aller Inhalte, Funktionen, Funktionalitäten, Quelltexte, Grafiken, des Designs, der Logos und Icons, ist ausschließliches Eigentum von FoxTerm und durch internationale Urheber-, Marken- und andere Gesetze zum geistigen Eigentum geschützt. Du darfst ohne unsere ausdrückliche schriftliche Genehmigung keinen Teil der App reproduzieren, verbreiten, verändern, abgeleitete Werke schaffen, öffentlich zeigen oder verwerten."
+          ]
+        },
+        {
+          "title": [
+            "6. Drittanbieter-Server & Inhalte"
+          ],
+          "body": [
+            "Die App ist ein Client-Werkzeug, das dich mit Servern und Infrastruktur verbindet, die unter deiner Kontrolle stehen oder für die du eine Zugriffsberechtigung hast. Wir sind nicht verantwortlich für:"
+          ],
+          "items": [
+            [
+              "Inhalt, Sicherheit, Verfügbarkeit oder Betrieb von Drittanbieter-Servern, mit denen du dich verbindest"
+            ],
+            [
+              "Jegliche Handlungen, die du mithilfe der App auf Remote-Servern oder -Infrastruktur vornimmst"
+            ],
+            [
+              "Datenverluste oder Systemschäden, die aus deiner Nutzung der App entstehen"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "7. Gewährleistungsausschluss"
+          ],
+          "body": [
+            "DIE APP WIRD OHNE JEGLICHE GEWÄHRLEISTUNG, WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND, „WIE VORHANDEN\" UND „WIE VERFÜGBAR\" BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF STILLSCHWEIGENDE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DES EIGENTUMSRECHTS UND DER NICHTVERLETZUNG VON RECHTEN. Wir übernehmen keine Gewähr dafür, dass:"
+          ],
+          "items": [
+            [
+              "Die App ununterbrochen, sicher oder zu einem bestimmten Zeitpunkt oder Ort verfügbar ist"
+            ],
+            [
+              "Etwaige Fehler oder Mängel behoben werden"
+            ],
+            [
+              "Die App frei von Viren oder anderen schädlichen Komponenten ist"
+            ],
+            [
+              "Die Ergebnisse aus der Nutzung der App deinen Anforderungen oder Erwartungen entsprechen"
+            ]
+          ]
+        },
+        {
+          "title": [
+            "8. Haftungsbeschränkung"
+          ],
+          "body": [
+            "IN KEINEM FALL HAFTET FOXTERM FÜR IRGENDWELCHE MITTELBAREN, ZUFÄLLIGEN, BESONDEREN, FOLGE- ODER STRAFSCHADEN, EINSCHLIESSLICH, JEDOCH NICHT DARAUF BESCHRÄNKT, ENTGANGENEN GEWINN, DATENVERLUST, NUTZUNGSAUSFALL, GOODWILL ODER ANDERE IMMATERIELLE VERLUSTE, DIE AUS DEINEM ZUGRIFF AUF ODER DEINER NUTZUNG DER APP BZW. DER UNMÖGLICHKEIT DES ZUGRIFFS ODER DER NUTZUNG ENTSTEHEN."
+          ]
+        },
+        {
+          "title": [
+            "9. Beendigung"
+          ],
+          "body": [
+            "Wir können deine Lizenz zur Nutzung der App jederzeit, ohne vorherige Ankündigung oder Haftung, aus beliebigem Grund beenden oder aussetzen, insbesondere wenn du gegen diese Bedingungen verstößt. Mit der Beendigung erlischt dein Recht zur Nutzung der App sofort. Bestimmungen, die ihrem Wesen nach über die Beendigung hinaus Bestand haben sollen, bleiben bestehen, einschließlich Eigentumsregelungen, Gewährleistungsausschlüssen, Freistellung und Haftungsbeschränkungen."
+          ]
+        },
+        {
+          "title": [
+            "10. Änderungen der Bedingungen"
+          ],
+          "body": [
+            "Wir behalten uns das Recht vor, nach eigenem Ermessen diese Bedingungen jederzeit zu ändern oder zu ersetzen. Wir werden über wesentliche Änderungen in angemessener Weise informieren. Deine weitere Nutzung der App nach Veröffentlichung überarbeiteter Bedingungen gilt als Annahme dieser Änderungen."
+          ]
+        },
+        {
+          "title": [
+            "11. Anwendbares Recht"
+          ],
+          "body": [
+            "Diese Bedingungen unterliegen dem Recht der Rechtsordnung, in der wir tätig sind, und werden entsprechend ausgelegt, unter Ausschluss von Kollisionsnormen."
+          ]
+        },
+        {
+          "title": [
+            "12. Kontakt"
+          ],
+          "body": [
+            "Wenn du Fragen zu diesen Bedingungen hast, wende dich bitte an",
+            "."
+          ],
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
+        }
+      ],
+      "ai": {
+        "title": [
+          "Anhang: Zusätzliche Bedingungen für UChat AI"
+        ],
+        "body": [
+          "Die folgenden Bedingungen gelten speziell für UChat AI:"
+        ],
+        "items": [
+          [
+            "UChat AI ist ein Client für AI-Dienste Dritter. Du bringst deinen eigenen API-Key oder Endpunkt mit und bist für dein Konto, deine Keys, die Nutzung sowie alle Gebühren des gewählten Anbieters verantwortlich."
+          ],
+          [
+            "Drittanbieter (einschließlich OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter und jeder OpenAI-kompatible Endpunkt) sind unabhängige Dienste und unterliegen deren eigenen Bedingungen und Datenschutzerklärungen. Wir kontrollieren weder Verfügbarkeit noch Preise, Modellverhalten oder Datenverarbeitung."
+          ],
+          [
+            "AI-generierte Ausgaben können ungenau, unvollständig oder unangemessen sein und dienen nur als Referenz. Du bist für die Prüfung sowie für alle darauf basierenden Entscheidungen oder Handlungen verantwortlich."
+          ],
+          [
+            "UChat AI ist komplett kostenlos: Alle Funktionen sind freigeschaltet. Es gibt keine Pro-Version, keine Abonnements, keine Werbung und keine In-App-Käufe; ein Kauf ist nicht erforderlich. Ollama und selbst gehostete Endpunkte konfigurierst und betreibst du selbst; wir sind dafür nicht verantwortlich."
+          ]
+        ]
+      },
+      "git": {
+        "title": [
+          "Anhang: Zusätzliche FoxGit-Bedingungen"
+        ],
+        "body": [
+          "Die folgenden Bedingungen gelten speziell für FoxGit:"
+        ],
+        "items": [
+          [
+            "FoxGit ist ein Client für Git-Repositorys. Du bist verantwortlich für die Repositorys, die du öffnest, die Remotes, mit denen du dich verbindest, und die Zugangsdaten, die du angibst. Git-Hosting-Anbieter sind eigenständige Dienste, die ihren eigenen Bedingungen unterliegen."
+          ],
+          [
+            "FoxGit führt Git-Operationen lokal über libgit2 und libssh2 aus. Du bist dafür verantwortlich, Commits, Merges, Rebase-Operationen, Pushes und andere Vorgänge vor oder nach ihrer Ausführung zu prüfen."
+          ],
+          [
+            "Optionale KI-Ausgaben können ungenau oder unvollständig sein und dienen nur als Referenz. Du bist dafür verantwortlich, generierte Commit-Nachrichten, Prüfberichte, Release Notes und alle darauf basierenden Entscheidungen zu prüfen."
+          ],
+          [
+            "FoxGit kann Modelldateien Dritter auflisten oder verlinken. Diese Modelle unterliegen ihren eigenen Lizenzen; FoxGit lädt keine Modellgewichte herunter und gibt sie nicht weiter."
+          ],
+          [
+            "FoxGit wird über den App Store vertrieben. Verfügbarkeit, Preis und Kauf unterliegen den App Store-Nutzungsbedingungen von Apple und dem dort angezeigten Eintrag."
+          ]
+        ]
+      }
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "Startseite"
+        ],
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple-signiert"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "foxterm": {
     "hero": {
       "badge": [
         "100 % nativ für Apple-Plattformen · KI auf dem Gerät · Keine Telemetrie · Für immer kostenlos"
       ],
-      "title": ["Deine Infrastruktur, fest im Griff — mit", "FoxTerm"],
+      "title": [
+        "Deine Infrastruktur, fest im Griff — mit",
+        "FoxTerm"
+      ],
       "tags": [
-        ["SSH"],
-        ["VNC"],
-        ["SFTP"],
-        ["Docker"],
-        ["Podman"],
-        ["Lokale KI"]
+        [
+          "SSH"
+        ],
+        [
+          "VNC"
+        ],
+        [
+          "SFTP"
+        ],
+        [
+          "Docker"
+        ],
+        [
+          "Podman"
+        ],
+        [
+          "Lokale KI"
+        ]
       ],
       "subtitle": [
         "Das native All-in-One-Terminal für macOS und iOS. SSH, SFTP, Metal-beschleunigtes VNC, Echtzeit-Überwachung von Linux und visuelle Docker/Podman-Verwaltung — sicher, blitzschnell und bereit in dem Moment, in dem du es öffnest. Jetzt mit privaten KI-Befehlsvorschlägen direkt auf dem Gerät, angetrieben von deinen eigenen lokalen GGUF-Modellen."
@@ -157,24 +1433,34 @@
       "cta": [
         {
           "alt": "Laden im Apple App Store",
-          "caption": ["Gratis auf iPhone & iPad"],
-          "label": ["Laden für macOS & iOS"]
+          "caption": [
+            "Gratis auf iPhone & iPad"
+          ],
+          "label": [
+            "Laden für macOS & iOS"
+          ]
         }
       ]
     },
     "trust": {
       "items": [
         {
-          "value": ["6-in-1"],
+          "value": [
+            "6-in-1"
+          ],
           "body": [
             "SSH · SFTP · VNC · Container · Telemetrie · lokale KI in einem Fenster"
           ]
         },
         {
-          "body": ["Zugangsdaten & Schlüssel bleiben auf deinem Gerät"]
+          "body": [
+            "Zugangsdaten & Schlüssel bleiben auf deinem Gerät"
+          ]
         },
         {
-          "body": ["Telemetrie, Analysen oder Tracker von Drittanbietern"]
+          "body": [
+            "Telemetrie, Analysen oder Tracker von Drittanbietern"
+          ]
         },
         {
           "body": [
@@ -184,7 +1470,11 @@
       ]
     },
     "architecture": {
-      "title": ["Performance perfektioniert.", ".", "Klarheit gestaltet"],
+      "title": [
+        "Performance perfektioniert.",
+        ".",
+        "Klarheit gestaltet"
+      ],
       "lede": [
         "Keine Web-Wrapper, kein Bloat. FoxTerm paart minimalistisches Industriedesign mit kompromissloser nativer Render-Performance."
       ],
@@ -207,134 +1497,207 @@
           ]
         },
         {
-          "title": ["Geometrische Präzision", "02 / HIERARCHIE"],
+          "title": [
+            "Geometrische Präzision",
+            "02 / HIERARCHIE"
+          ],
           "body": [
             "Saubere Low-Poly-Facetten, die visuelles Rauschen eliminieren und eine scharfe, ablenkungsfreie Entwicklerumgebung bieten.",
             "Kontrastreiche Schattierung, gestaltet für Dark-Mode-Umgebungen."
           ]
         },
         {
-          "title": ["Vereinigter Workflow", "03 / STABILITÄT"],
+          "title": [
+            "Vereinigter Workflow",
+            "03 / STABILITÄT"
+          ],
           "body": [
             "Vereinigt Remote-Shell, Dateiübertragung, GUI-Desktop und Container-Verwaltung in einer einzigen, kohärenten Oberfläche.",
             "Ineinandergreifende Geometrie, die sichere Netzwerkprotokolle widerspiegelt."
           ]
         },
         {
-          "title": ["04 / EFFIZIENZ"],
+          "title": [
+            "04 / EFFIZIENZ"
+          ],
           "body": [
             "Zusammenlaufende Linien, die Komplexität in mühelose Workflows bündeln."
           ]
         },
         {
-          "badge": ["GRID-GITTER: EIN", "RENDER: TTF-SCHRIFT", "⬇ TTF", "⬇ SVG"]
+          "badge": [
+            "GRID-GITTER: EIN",
+            "RENDER: TTF-SCHRIFT",
+            "⬇ TTF",
+            "⬇ SVG"
+          ]
         }
       ],
-      "badge": [" VEKTORGEOMETRIE & IKONOGRAFIE", "TYP: IKONEN-SCHRIFT"]
+      "badge": [
+        " VEKTORGEOMETRIE & IKONOGRAFIE",
+        "TYP: IKONEN-SCHRIFT"
+      ]
     },
     "security": {
-      "badge": ["Zero-Trust-Sicherheitsarchitektur"],
-      "title": ["Lokalisierte Verschlüsselung,", "Vollständige Datenhoheit"],
+      "badge": [
+        "Zero-Trust-Sicherheitsarchitektur"
+      ],
+      "title": [
+        "Lokalisierte Verschlüsselung,",
+        "Vollständige Datenhoheit"
+      ],
       "lede": [
         "Deine Server-Schlüssel sind dein wichtigstes Gut. FoxTerm erzwingt strikte Null-Telemetrie mit 100 % lokalisierter Verschlüsselung und Hardware-Isolierung."
       ],
       "cards": [
         {
-          "badge": ["01 / KEINE TELEMETRIE"],
+          "badge": [
+            "01 / KEINE TELEMETRIE"
+          ],
           "body": [
             "Keine Telemetrie oder Aktivitätsverfolgung. Verbindungs-Logs verlassen niemals deine lokale Umgebung, und lokale KI-Prompts bleiben auf deinem Gerät."
           ]
         },
         {
-          "badge": ["02 / SECURE ENCLAVE"],
+          "badge": [
+            "02 / SECURE ENCLAVE"
+          ],
           "body": [
             "Nutzt Apple Keychain & Secure Enclave Hardware-Isolierung für die Private-Key-Speicherung."
           ]
         },
         {
-          "badge": ["03 / NATIVE KRYPTOGRAFIE"],
+          "badge": [
+            "03 / NATIVE KRYPTOGRAFIE"
+          ],
           "body": [
             "Angetrieben von C-nativen Engines mit voller Unterstützung für Ed25519 und moderne Cipher-Suites."
           ]
         },
         {
-          "badge": ["04 / ICLOUD-SYNC"],
+          "badge": [
+            "04 / ICLOUD-SYNC"
+          ],
           "body": [
             "Nahtlose Konfigurationssynchronisierung ausschließlich über deinen privaten, verschlüsselten iCloud-Container."
           ]
         }
       ],
       "sandbox": {
-        "title": ["Jeder Build läuft in der App Sandbox"],
+        "title": [
+          "Jeder Build läuft in der App Sandbox"
+        ],
         "body": [
           "FoxTerm wird mit der App-Sandbox-Berechtigung ausgeliefert: Es arbeitet in seinem eigenen Container, statt auf Ihrem Mac umherzustreifen, und Konfigurations- und Sitzungsdaten bleiben dort, wo das System sie isoliert. Serverpasswörter und SSH-Private Schlüssel existieren nie als einfache Dateien — sie liegen im Schlüsselbund und werden, wo die Hardware es erlaubt, im Secure Enclave versiegelt."
         ],
         "tags": [
-          ["App Sandbox"],
-          ["Schlüsselbund & Secure Enclave"],
-          ["App Store"]
+          [
+            "App Sandbox"
+          ],
+          [
+            "Schlüsselbund & Secure Enclave"
+          ],
+          [
+            "App Store"
+          ]
         ]
       }
     },
     "features": {
-      "title": ["Umfassende Fähigkeiten"],
+      "title": [
+        "Umfassende Fähigkeiten"
+      ],
       "lede": [
         "Alles, was moderne Server-Verwaltung braucht, in einem Workflow vereint — jetzt mit privaten lokalen KI-Befehlsvorschlägen."
       ],
       "cards": [
         {
-          "badge": ["SSH"],
-          "title": ["Hochperformantes SSH"],
+          "badge": [
+            "SSH"
+          ],
+          "title": [
+            "Hochperformantes SSH"
+          ],
           "body": [
             "Unterstützt Ed25519-Schlüssel, Split-Pane-Tabs, Befehlsschnipsel und intelligente automatische Wiederverbindung mit Millisekunden-Antwortzeiten."
           ]
         },
         {
-          "badge": ["MON"],
-          "title": ["Echtzeit-Überwachung"],
+          "badge": [
+            "MON"
+          ],
+          "title": [
+            "Echtzeit-Überwachung"
+          ],
           "body": [
             "Aktive Visualisierung von CPU, Speicher, Disk-I/O, Netzwerkdurchsatz und GPU/VRAM-Metriken."
           ]
         },
         {
-          "badge": ["SFTP"],
-          "title": ["SFTP-Dateiübertragung"],
+          "badge": [
+            "SFTP"
+          ],
+          "title": [
+            "SFTP-Dateiübertragung"
+          ],
           "body": [
             "Drag-and-Drop-Dateiübertragung, In-App-Editor und Berechtigungssteuerung."
           ]
         },
         {
-          "badge": ["VNC"],
-          "title": ["Metal-beschleunigtes VNC"],
+          "badge": [
+            "VNC"
+          ],
+          "title": [
+            "Metal-beschleunigtes VNC"
+          ],
           "body": [
             "Hardwarebeschleunigte VNC-Engine für flüssigen Remote-Desktop-Zugriff, abgestimmt auf Touch und Gesten."
           ]
         },
         {
-          "badge": ["CTL"],
-          "title": ["Container-Orchestrierung"],
+          "badge": [
+            "CTL"
+          ],
+          "title": [
+            "Container-Orchestrierung"
+          ],
           "body": [
             "Visuelles Dashboard für Container, Images und Volumes, mit Unterstützung für Rootless-Container und Echtzeit-Log-Streaming."
           ]
         },
         {
-          "badge": ["GGUF"],
-          "title": ["Lokale GGUF-Modelle"],
+          "badge": [
+            "GGUF"
+          ],
+          "title": [
+            "Lokale GGUF-Modelle"
+          ],
           "body": [
             "Importiere lokale GGUF-Modelle von deinem Mac oder einem externen Laufwerk und halte genau eines aktiv. Prüfe Architektur, maximale Kontextlänge und Quantisierung vor der Nutzung. Modelldateien bleiben an ihrem Ort, der Zugriff wird vor jedem Laden erneut geprüft, und inaktive Modelle werden automatisch entladen."
           ],
-          "link": ["Empfohlene Modelle"]
+          "link": [
+            "Empfohlene Modelle"
+          ]
         },
         {
-          "badge": ["AI"],
-          "title": ["Private Befehlsvorschläge"],
+          "badge": [
+            "AI"
+          ],
+          "title": [
+            "Private Befehlsvorschläge"
+          ],
           "body": [
             "Während du in einer SSH-Sitzung tippst, schlägt ein lokales Modell den vervollständigten Befehl vor. Übernimm ihn mit ⌘↩︎ oder der Schaltfläche „Übernehmen“ oder ignoriere ihn einfach. Prompts verlassen dein Gerät nicht, und Befehle werden erst ausgeführt, wenn du sie absendest."
           ]
         },
         {
-          "badge": ["KOSTENLOS"],
-          "title": ["Kostenlos auf macOS, iPhone & iPad"],
+          "badge": [
+            "KOSTENLOS"
+          ],
+          "title": [
+            "Kostenlos auf macOS, iPhone & iPad"
+          ],
           "body": [
             "Alle Funktionen — SSH, SFTP, VNC, Telemetrie, Container und lokale KI — sind auf macOS, iPhone und iPad kostenlos, mit unbegrenzten Knoten. Keine Abos, Aktivierungscodes oder In-App-Käufe."
           ]
@@ -342,78 +1705,126 @@
       ]
     },
     "ggufGuide": {
-      "badge": ["MODELL-GUIDE"],
-      "title": ["Empfohlene Modelle", "für die SSH-Vervollständigung"],
+      "badge": [
+        "MODELL-GUIDE"
+      ],
+      "title": [
+        "Empfohlene Modelle",
+        "für die SSH-Vervollständigung"
+      ],
       "lede": [
         "Optimiert für Inline-Befehlsvorschläge in Millisekunden über llama.cpp und Metal. Wähle einen Q4_K_M-Build passend zum Arbeitsspeicher deines Geräts:"
       ],
       "labels": {
-        "size": ["Größe"],
-        "quant": ["Quantisierung"],
-        "devices": ["Geeignet für"]
+        "size": [
+          "Größe"
+        ],
+        "quant": [
+          "Quantisierung"
+        ],
+        "devices": [
+          "Geeignet für"
+        ]
       },
       "models": [
         {
-          "tier": ["Stufe 01 · Leichtgewicht"],
-          "devices": ["iPhone / iPad (6–8 GB RAM) & Mac (8 GB RAM)"],
+          "tier": [
+            "Stufe 01 · Leichtgewicht"
+          ],
+          "devices": [
+            "iPhone / iPad (6–8 GB RAM) & Mac (8 GB RAM)"
+          ],
           "feature": [
             "Blitzschnelle Inline-Vervollständigung ohne Speicherdruck auf iOS."
           ]
         },
         {
-          "tier": ["Stufe 02 · Ausgewogen"],
-          "devices": ["Mac (16 GB RAM) & iPad (12–16 GB RAM)"],
+          "tier": [
+            "Stufe 02 · Ausgewogen"
+          ],
+          "devices": [
+            "Mac (16 GB RAM) & iPad (12–16 GB RAM)"
+          ],
           "feature": [
             "Beste Balance aus Tempo und Genauigkeit für Docker, Regex und komplexe Flags."
           ]
         },
         {
-          "tier": ["Stufe 03 · High-End"],
-          "devices": ["Mac (24 GB+ RAM)"],
+          "tier": [
+            "Stufe 03 · High-End"
+          ],
+          "devices": [
+            "Mac (24 GB+ RAM)"
+          ],
           "feature": [
             "Höchste Genauigkeit für verschachtelte Shell-Skripte und exotische CLI-Tools."
           ]
         }
       ],
-      "download": ["Auf Hugging Face herunterladen"],
+      "download": [
+        "Auf Hugging Face herunterladen"
+      ],
       "warning": {
-        "title": ["Übergroße Modelle und Thinking-Modelle meiden"],
+        "title": [
+          "Übergroße Modelle und Thinking-Modelle meiden"
+        ],
         "body": [
           "Lade nur die einzelne Datei mit der Endung -q4_k_m.gguf herunter. Meide allgemeine Modelle mit 8B+, Q8-/FP16-Dateien sowie Thinking- oder Reasoning-Modelle — sie laden langsamer und lassen deinem Terminal weniger Speicher."
         ]
       }
     },
     "useCases": {
-      "badge": ["Gemacht für deine Arbeitsweise"],
-      "title": ["Ein Werkzeugkasten für jeden", "Remote-Workflow"],
+      "badge": [
+        "Gemacht für deine Arbeitsweise"
+      ],
+      "title": [
+        "Ein Werkzeugkasten für jeden",
+        "Remote-Workflow"
+      ],
       "lede": [
         "Vom On-Call-Einsatz in der Produktion bis zum Tüfteln am Wochenende im Homelab — FoxTerm passt sich deiner Art an, Maschinen zu verwalten."
       ],
       "cards": [
         {
-          "badge": ["OPS"],
-          "title": ["SRE & DevOps On-Call"],
+          "badge": [
+            "OPS"
+          ],
+          "title": [
+            "SRE & DevOps On-Call"
+          ],
           "body": [
             "Öffne eine Sitzung in Sekunden, verfolge Container-Logs und lese Live-Werte für CPU, Arbeitsspeicher und Disk-I/O, bevor aus einer Kleinigkeit ein Ausfall wird."
           ]
         },
         {
-          "badge": ["LAB"],
-          "title": ["Homelab & Self-Hoster"],
+          "badge": [
+            "LAB"
+          ],
+          "title": [
+            "Homelab & Self-Hoster"
+          ],
           "body": [
             "Betreibe Router, NAS-Geräte und Docker/Podman-Stacks von deinem Mac oder Telefon aus — kein Jump-Host, kein Cloud-Gateway, kein Mittelsmann."
           ]
         },
         {
-          "badge": ["NET"],
-          "title": ["Netzwerk- & Edge-Ingenieure"],
+          "badge": [
+            "NET"
+          ],
+          "title": [
+            "Netzwerk- & Edge-Ingenieure"
+          ],
           "body": [
             "Erreiche OpenWrt-, IoT- und Remote-Edge-Geräte über SSH, SFTP und flüssiges Metal-VNC — selbst über eine unzuverlässige Mobilfunkverbindung."
           ]
         },
         {
-          "badge": ["MOB"],
-          "title": ["Mobile-First-Admins"],
+          "badge": [
+            "MOB"
+          ],
+          "title": [
+            "Mobile-First-Admins"
+          ],
           "body": [
             "Steuere ein vollwertiges Terminal, übertrage Dateien und starte einen Container neu vom iPhone oder iPad aus — mit nativem Touch, Gesten und Shortcuts."
           ]
@@ -421,117 +1832,218 @@
       ]
     },
     "comparison": {
-      "title": ["Architektonische Überlegenheit"],
+      "title": [
+        "Architektonische Überlegenheit"
+      ],
       "lede": [
         "FoxTerm im Vergleich zu klassischen CLI-Tools und cloudabhängigen SaaS-Apps."
       ],
       "table": {
         "head": [
-          ["Dimension"],
-          ["FoxTerm"],
-          ["Klassische CLI-Tools"],
-          ["Cloud-Sync-SaaS-Apps"]
+          [
+            "Dimension"
+          ],
+          [
+            "FoxTerm"
+          ],
+          [
+            "Klassische CLI-Tools"
+          ],
+          [
+            "Cloud-Sync-SaaS-Apps"
+          ]
         ],
         "rows": [
           [
-            ["Datenschutz & Telemetrie"],
-            ["✓ 100 % lokal / Keine Telemetrie"],
-            ["✓ Nur lokal"],
-            ["✗ Zentralisierter Cloud-Sync"]
+            [
+              "Datenschutz & Telemetrie"
+            ],
+            [
+              "✓ 100 % lokal / Keine Telemetrie"
+            ],
+            [
+              "✓ Nur lokal"
+            ],
+            [
+              "✗ Zentralisierter Cloud-Sync"
+            ]
           ],
           [
-            ["Schlüssel-Schutz"],
-            ["✓ Secure-Enclave-Hardware"],
-            ["~ Einfaches Dateisystem"],
-            ["✗ Drittanbieter-Cloud-Server"]
+            [
+              "Schlüssel-Schutz"
+            ],
+            [
+              "✓ Secure-Enclave-Hardware"
+            ],
+            [
+              "~ Einfaches Dateisystem"
+            ],
+            [
+              "✗ Drittanbieter-Cloud-Server"
+            ]
           ],
           [
-            ["Container-UI"],
-            ["✓ Native Docker- & Podman-GUI"],
-            ["✗ Nur CLI-Kommandozeile"],
-            ["~ Einfacher Log-Viewer"]
+            [
+              "Container-UI"
+            ],
+            [
+              "✓ Native Docker- & Podman-GUI"
+            ],
+            [
+              "✗ Nur CLI-Kommandozeile"
+            ],
+            [
+              "~ Einfacher Log-Viewer"
+            ]
           ],
           [
-            ["Render-Engine"],
-            ["✓ Natives Swift & Metal"],
-            ["~ Einfache Text-Darstellung"],
-            ["✗ Schwerer Electron-Wrapper"]
+            [
+              "Render-Engine"
+            ],
+            [
+              "✓ Natives Swift & Metal"
+            ],
+            [
+              "~ Einfache Text-Darstellung"
+            ],
+            [
+              "✗ Schwerer Electron-Wrapper"
+            ]
           ],
           [
-            ["Plattformabdeckung"],
-            ["✓ macOS + iOS — komplett kostenlos"],
-            ["✗ Desktop/Mobil getrennt"],
-            ["~ Separate Käufe"]
+            [
+              "Plattformabdeckung"
+            ],
+            [
+              "✓ macOS + iOS — komplett kostenlos"
+            ],
+            [
+              "✗ Desktop/Mobil getrennt"
+            ],
+            [
+              "~ Separate Käufe"
+            ]
           ],
           [
-            ["KI auf dem Gerät"],
-            ["✓ Lokale GGUF & Befehlsvorschläge"],
-            ["✗ Keine integrierte KI"],
-            ["✗ Prompt-Daten verlassen das Gerät"]
+            [
+              "KI auf dem Gerät"
+            ],
+            [
+              "✓ Lokale GGUF & Befehlsvorschläge"
+            ],
+            [
+              "✗ Keine integrierte KI"
+            ],
+            [
+              "✗ Prompt-Daten verlassen das Gerät"
+            ]
           ]
         ]
       }
     },
     "pricing": {
-      "badge": ["Komplett kostenlos"],
-      "title": ["Jede Funktion ist kostenlos."],
+      "badge": [
+        "Komplett kostenlos"
+      ],
+      "title": [
+        "Jede Funktion ist kostenlos."
+      ],
       "lede": [
         "SSH, SFTP, VNC, Live-Telemetrie, Containerverwaltung und lokale KI-Befehlsvorschläge — alles kostenlos auf macOS, iPhone und iPad, mit unbegrenzten Knoten. Keine Abos, keine In-App-Käufe, keine Aktivierungscodes."
       ],
       "free": {
-        "title": ["Für immer kostenlos"],
-        "tag": ["Kein Abo"],
+        "title": [
+          "Für immer kostenlos"
+        ],
+        "tag": [
+          "Kein Abo"
+        ],
         "lede": [
           "Alle Funktionen, unbegrenzte Knoten, auf macOS, iOS und iPadOS."
         ],
         "items": [
-          ["Vollwertiges SSH-Terminal mit Split-Panes, Tabs und Snippets"],
-          ["SFTP-Übertragungen, Metal-VNC und Echtzeit-Telemetrie"],
-          ["Visuelle Docker & Podman-Verwaltung"],
-          ["Lokale GGUF-Modelle und private SSH-Befehlsvorschläge"],
-          ["Secure-Enclave Keys, keine Telemetrie, iCloud-Sync"],
-          ["Unbegrenzte Knoten (Server) auf macOS, iPhone und iPad"]
+          [
+            "Vollwertiges SSH-Terminal mit Split-Panes, Tabs und Snippets"
+          ],
+          [
+            "SFTP-Übertragungen, Metal-VNC und Echtzeit-Telemetrie"
+          ],
+          [
+            "Visuelle Docker & Podman-Verwaltung"
+          ],
+          [
+            "Lokale GGUF-Modelle und private SSH-Befehlsvorschläge"
+          ],
+          [
+            "Secure-Enclave Keys, keine Telemetrie, iCloud-Sync"
+          ],
+          [
+            "Unbegrenzte Knoten (Server) auf macOS, iPhone und iPad"
+          ]
         ],
-        "button": ["Kostenlos laden"]
+        "button": [
+          "Kostenlos laden"
+        ]
       }
     },
     "whyFree": {
-      "badge": ["Warum kostenlos"],
-      "title": ["Kostenlos mit Absicht.", "Ohne Haken."],
+      "badge": [
+        "Warum kostenlos"
+      ],
+      "title": [
+        "Kostenlos mit Absicht.",
+        "Ohne Haken."
+      ],
       "lede": [
         "FoxTerm wird durch unsere Engineering-Beratung finanziert – nicht durch Abos, Werbung oder deine Daten. So können wir eine vollständige, unbeschränkte App anbieten."
       ],
       "reasons": [
         {
-          "title": ["Beratung finanziert die Entwicklung"],
+          "title": [
+            "Beratung finanziert die Entwicklung"
+          ],
           "body": [
             "Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, nicht aus der App. Es gibt keinen Druck, Paywalls, Knotenlimits oder Aktivierungscodes einzubauen."
           ]
         },
         {
-          "title": ["Keine Werbung. Kein Tracking."],
+          "title": [
+            "Keine Werbung. Kein Tracking."
+          ],
           "body": [
             "Kein Ad-SDK, keine Analyse, kein Konto. Schlüssel und Sitzungen bleiben auf deinen Geräten – kostenlos kostet dich nicht deine Privatsphäre."
           ]
         },
         {
-          "title": ["Eine Edition, alle Funktionen"],
+          "title": [
+            "Eine Edition, alle Funktionen"
+          ],
           "body": [
             "Kein Pro-Tarif, kein Upgrade-Button, keine Funktionssperren. SSH, SFTP, VNC, Live-Telemetrie und Container sind für alle enthalten."
           ]
         }
       ],
-      "cta": ["Beratung entdecken"]
+      "cta": [
+        "Beratung entdecken"
+      ]
     },
     "faq": {
-      "badge": ["Häufig gestellte Fragen"],
-      "title": ["Alles, was du über", "FoxTerm", " wissen musst"],
+      "badge": [
+        "Häufig gestellte Fragen"
+      ],
+      "title": [
+        "Alles, was du über",
+        "FoxTerm",
+        " wissen musst"
+      ],
       "lede": [
         "Kostenlose Funktionen, Sicherheit und native Leistung — einfach erklärt."
       ],
       "items": [
         {
-          "q": [" Was ist FoxTerm und welche Kernfunktionen bietet es?"],
+          "q": [
+            " Was ist FoxTerm und welche Kernfunktionen bietet es?"
+          ],
           "answer": [
             "FoxTerm ist eine All-in-One, datenschutzfreundliche Server-Verwaltungs-App, nativ für macOS und iOS entwickelt. Sie vereint hochperformanten",
             ",",
@@ -577,7 +2089,9 @@
           ]
         },
         {
-          "q": [" Welche Plattformen und Betriebssysteme werden unterstützt?"],
+          "q": [
+            " Welche Plattformen und Betriebssysteme werden unterstützt?"
+          ],
           "answer": [
             "FoxTerm ist nativ für Apple-Plattformen entwickelt: Es läuft auf macOS 14.0 oder neuer und iOS/iPadOS 17.0 oder neuer, einschließlich iPhone und iPad, mit allen Funktionen komplett kostenlos und ohne Knotenlimits. Es gibt keine Windows-, Android- oder Linux-Desktop-Version — FoxTerm ist ausschließlich für den nativen Apple-Stack entwickelt."
           ]
@@ -607,7 +2121,9 @@
           ]
         },
         {
-          "q": [" Warum ist FoxTerm kostenlos?"],
+          "q": [
+            " Warum ist FoxTerm kostenlos?"
+          ],
           "answer": [
             "FoxTerm wird durch unsere Engineering-Beratung finanziert – nicht durch Abos, Werbung oder deine Daten. Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, daher gibt es keinen Druck, Paywalls, Knotenlimits oder Aktivierungscodes einzubauen. Alle Funktionen sind auf macOS, iPhone und iPad kostenlos."
           ]
@@ -621,7 +2137,9 @@
           ]
         },
         {
-          "q": ["Warum werden nur lokale Modelle unterstützt?"],
+          "q": [
+            "Warum werden nur lokale Modelle unterstützt?"
+          ],
           "answer": [
             "Aus Gründen der Privatsphäre müssen Prompts und Befehls-Kontext auf deinem Gerät bleiben. Cloud-KI würde bedeuten, sie an einen Modellanbieter zu senden — zusammen mit Konto, API-Schlüssel und Netzwerkverbindung. FoxTerm geht diesen Weg bewusst nicht: Die KI nutzt ausschließlich die von dir importierten lokalen GGUF-Modelle und läuft vollständig auf dem Gerät über llama.cpp. Kein Konto, kein API-Schlüssel, kein Cloud-KI-Dienst, keine Prompt-Uploads. In der gesamten App bedeutet das null Telemetrie, null Analytics und null Drittanbieter-Tracker — maximale Privatsphäre durch Architektur, nicht durch eine Einstellung. Dein Modell, dein Gerät, deine Daten."
           ]
@@ -653,50 +2171,97 @@
       ]
     },
     "download": {
-      "title": ["FoxTerm laden und in Sekunden verbinden"],
+      "title": [
+        "FoxTerm laden und in Sekunden verbinden"
+      ],
       "subtitle": [
         "Mac · iPhone · iPad — alle Funktionen sind kostenlos, mit unbegrenzten Knoten. Keine Abos, keine In-App-Käufe."
       ],
       "buttons": [
         {
           "alt": "Im App Store laden",
-          "label": ["Lade es im App Store"]
+          "label": [
+            "Lade es im App Store"
+          ]
         }
       ],
       "reqs": [
         {
-          "label": ["macOS"],
-          "value": ["14.0 Sonoma oder neuer"]
+          "label": [
+            "macOS"
+          ],
+          "value": [
+            "14.0 Sonoma oder neuer"
+          ]
         },
         {
-          "label": ["iOS / iPadOS"],
-          "value": ["17.0 oder neuer"]
+          "label": [
+            "iOS / iPadOS"
+          ],
+          "value": [
+            "17.0 oder neuer"
+          ]
         },
         {
-          "label": ["Licensing"],
-          "value": ["Kostenlos auf macOS, iOS & iPadOS"]
+          "label": [
+            "Licensing"
+          ],
+          "value": [
+            "Kostenlos auf macOS, iOS & iPadOS"
+          ]
         },
         {
-          "label": ["Trust"],
-          "value": ["Signiert & sandbox-isoliert"]
+          "label": [
+            "Trust"
+          ],
+          "value": [
+            "Signiert & sandbox-isoliert"
+          ]
         }
       ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["Über uns"],
-        ["Kontakt"],
-        ["Datenschutz"],
-        ["Nutzungsbedingungen"],
-        [""],
-        [""],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["CN-Spiegel:", " | Global:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple-signiert"
@@ -719,165 +2284,204 @@
       ]
     },
     "advisory": {
-      "title": ["Die Technik hinter FoxTerm.", "Jetzt für Ihr Team."],
-      "body": [
-        "Von App-Sandbox-Architektur über On-Device-KI bis zur Swift/C++-Leistung: Das Team hinter FoxTerm und UChat AI hilft Ihrem Team, native Apple-Systeme souverän auszuliefern."
-      ],
-      "cta": ["Beratung entdecken"]
-    }
-  },
-  "about": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "langAria": "Sprache",
-      "langCurrent": ["Deutsch"],
-      "backToHome": ["Zurück zur Startseite"]
-    },
-    "content": {
-      "badge": ["SWIFT · C · KEINE KOMPROMISSE"],
       "title": [
-        "Software sollte",
-        "schnell, privat und für die Ewigkeit gebaut sein."
+        "Die Technik hinter FoxTerm.",
+        "Jetzt für Ihr Team."
       ],
-      "lede": [
-        "Zwei Apps, ein Standard. FoxTerm ist ein nativer Terminal-Client für macOS und iOS; UChat AI ist ein nativer AI-Agent für Mac, iPhone und iPad. Beide sind in Swift geschrieben, ohne Electron, ohne Web-Wrapper und ohne Telemetrie."
+      "body": [
+        "Von App-Sandbox-Architektur über On-Device-KI bis zur Swift/C++-Leistung: Das Team hinter FoxTerm, FoxGit und UChat AI hilft Ihrem Team, native Apple-Systeme souverän auszuliefern."
       ],
-      "sections": [
+      "cta": [
+        "Beratung entdecken"
+      ]
+    }
+  },
+  "foxgit": {
+    "hero": {
+      "badge": [
+        "Natives Git · macOS 14+ & iOS 17+"
+      ],
+      "title": [
+        "Git, zu Hause auf",
+        "Apple-Geräten."
+      ],
+      "subtitle": [
+        "Ein vollständiger Git-Arbeitsbereich auf Basis von libgit2 und SwiftUI. Stage zeilenweise, lies die Historie, löse Konflikte, pushe zu Remotes oder lass ein lokales Modell einen Diff erklären — ohne Shell, ohne Unterprozess, ohne Konto."
+      ],
+      "tags": [
+        [
+          "libgit2"
+        ],
+        [
+          "Lokale KI"
+        ],
+        [
+          "Keine Shell"
+        ],
+        [
+          "macOS + iOS"
+        ],
+        [
+          "App Sandbox"
+        ],
+        [
+          "Keine Telemetrie"
+        ]
+      ],
+      "cta": [
+        "Im App Store laden"
+      ],
+      "note": [
+        "Verfügbar für Mac und iPhone. Git-Operationen bleiben lokal, KI läuft auf dem Gerät."
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / IN FOXGIT"
+      ],
+      "title": [
+        "Der ganze Git-Workflow, ohne die App zu verlassen."
+      ],
+      "items": [
         {
-          "label": ["01 / WARUM FOXTERM"],
           "title": [
-            "Die Tools waren nicht gut genug. Also habe ich eines geschrieben."
+            "Eine echte Git-Engine"
           ],
           "body": [
-            "SSH ist die Schnittstelle, auf der Infrastruktur läuft. Hier finden nächtliche Deploys statt, werden Server debuggt, werden Dinge repariert. Jeder Client, den ich ausprobiert habe, fühlte sich entweder nach 2004 an oder verlangte ein Abo für Funktionen, die nativ sein sollten.",
-            "FoxTerm begann als persönliches Werkzeug — ein Terminal-Client, der tatsächlich die Design-Sprache von macOS und iOS respektiert, auf nativen Frameworks läuft und nicht nach Hause telefoniert. Daraus wurde etwas, das es wert war, geteilt zu werden.",
-            "Keine Telemetrie. Keine Accounts. Keine Feature-Gates hinter Paywalls. Einfach ein Werkzeug, das seinen Job macht und sich zurückzieht."
+            "Jeder Vorgang läuft prozessintern über libgit2 und libssh2. Kein /usr/bin/git, keine Shell, kein versteckter Unterprozess — ein nativer Client, den du prüfen kannst."
           ]
         },
         {
-          "label": ["02 / ENGINEERING-PRINZIPIEN"],
           "title": [
-            "Worauf FoxTerm aufbaut — und was niemals Kompromisse eingehen wird."
-          ],
-          "subsections": [
-            {
-              "title": ["Nativ zuerst"]
-            },
-            {
-              "title": ["Datenschutz durch Architektur"]
-            },
-            {
-              "title": ["Performance"]
-            },
-            {
-              "title": ["Für die Ewigkeit"]
-            }
+            "Präzise stagen"
           ],
           "body": [
-            "Swift und C — nicht Electron, kein Web-Wrapper. FoxTerm spricht direkt mit AppKit und UIKit, sodass es sich anfühlt, als wäre es auf deinem Mac und iPhone geboren, nicht aus einem Browser-Tab portiert.",
-            "Keine Telemetrie. Verbindungsdaten, Schlüssel und Sitzungsverlauf verlassen niemals das Gerät. Schlüssel leben im Secure Enclave, wenn verfügbar — nicht auf einem Cloud-Server irgendwo.",
-            "Kaltstart unter 400 ms. Terminal-Rendering mit nativen Frameraten. Kein JavaScript-Engine-Overhead, keine Startup-Splash-Screens, keine künstlichen Verzögerungen.",
-            "Kostenloser Download mit allen Funktionen und ohne Knotenlimit. Keine Abos, Aktivierungscodes oder künstlichen Stufen."
+            "Stage oder unstage Dateien, Hunks und einzelne Zeilen und prüfe vor dem Commit einen Diff mit Syntaxhervorhebung. Teiländerungen bleiben sichtbar."
           ]
         },
         {
-          "label": ["03 / UNTER DER HAUBE"],
-          "title": ["Der Tech-Stack — weil er zählt."],
-          "specs": [
-            {
-              "label": ["Sprachen"],
-              "value": ["Swift · C"]
-            },
-            {
-              "label": ["Protokolle"],
-              "value": ["SSH · SFTP · VNC · Docker"]
-            },
-            {
-              "label": ["Sicherheit"],
-              "value": ["Secure Enclave · Keychain · App Sandbox"]
-            },
-            {
-              "label": ["Plattformen"],
-              "value": ["macOS 14+ · iOS 17+ · iPadOS"]
-            },
-            {
-              "label": ["Vertrieb"],
-              "value": ["Mac App Store"]
-            },
-            {
-              "label": ["Preise"],
-              "value": ["Kostenlos — keine Abos oder Käufe"]
-            }
+          "title": [
+            "Historie, die man lesen kann"
+          ],
+          "body": [
+            "Ein zusammenhängender Commit-Graph, Blame, Branches, Tags, Suche und Dateihistorie machen nachvollziehbar, wie ein Repository hierher kam."
           ]
         },
         {
-          "label": ["04 / DER ENTWICKLER"],
-          "body": [
-            "Ich bin Softwareingenieur und arbeite mit Swift, Go und React. FoxTerm ist das Produkt, das mir am wichtigsten ist — jede Codezeile wird mit demselben Standard geschrieben, den ich von Tools erwarte, die ich täglich benutze.",
-            "Neben FoxTerm übernehme ich ausgewählte Auftragsprojekte — Arbeit, bei der Handwerklichkeit zählt und die Latte hoch liegt. Wenn du etwas baust, das diese Aufmerksamkeit verdient,",
-            "."
+          "title": [
+            "Bis zum Ende bringen"
           ],
-          "links": [["lass uns sprechen"]],
-          "specs": [
-            {
-              "label": ["Protokolle"]
-            },
-            {
-              "label": ["Sprachen"]
-            },
-            {
-              "label": ["Telemetrie"]
-            }
+          "body": [
+            "Mergen, Rebase, Cherry-Pick, Revert, Stash und Konflikte lösen. Fetch, Push, mit Remotes vergleichen und Pull Requests der Hosting-Plattform verfolgen."
           ]
         },
         {
-          "title": ["Probiere beide Apps"],
-          "body": [
-            "FoxTerm ist komplett kostenlos mit allen Funktionen und unbegrenzten Knoten; UChat AI ist ebenfalls kostenlos mit allen freigeschalteten Funktionen."
+          "title": [
+            "KI, die lokal bleibt"
           ],
-          "links": [
-            ["Im App Store laden"],
-            ["Kontakt aufnehmen"],
-            ["UChat AI entdecken"]
+          "body": [
+            "Importiere ein GGUF-Modell für Commit-Nachrichten, Änderungsprüfungen, Diff-Erklärungen und Release Notes. Der Quellcode verlässt dein Gerät nie."
+          ]
+        },
+        {
+          "title": [
+            "Nativ auf jedem Bildschirm"
+          ],
+          "body": [
+            "macOS-Arbeitsbereiche mit mehreren Tabs, iPhone- und iPad-Layouts, FSEvents-Aktualisierung und ein im Dateien-App sichtbares File-Provider-Volume — alles aus einem gemeinsamen Kern."
           ]
         }
+      ]
+    },
+    "faq": {
+      "title": [
+        "FoxGit, ganz offen."
       ],
-      "uchat": {
-        "label": ["AUCH VON FOXTERM"],
-        "title": ["Das ist UChat AI"],
-        "tagline": [
-          "Deine Modelle, deine Keys, deine Gespräche — auf deinem Gerät."
-        ],
-        "body": [
-          "Dieselbe Besessenheit für native Handwerkskunst steckt in der zweiten App. UChat AI ist ein zu 100 % nativer AI-Agent für Mac, iPhone und iPad: Bring deinen eigenen Key für OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter oder Ollama mit und gib ihm einen Workspace – Dateien, Git, Web, PDFs, Bilder, Audio und Gedächtnis.",
-          "Er arbeitet in einer Sandbox, in der Zustimmung zuerst kommt, ohne Shell, ohne Konto und ohne Telemetrie. Dazwischen gibt es keinen FoxTerm-Server – nur Swift, deinen Rechner und die Modelle, die du wählst."
-        ],
-        "items": [
-          ["Eigener API-Key — kein Konto, kein Abo, kein Mittelsmann"],
-          [
-            "Cloud- und lokale Modelle in einer App, von OpenAI und Gemini bis Ollama auf deinem Mac"
+      "items": [
+        {
+          "q": [
+            "Braucht FoxGit ein Konto?"
           ],
-          [
-            "Null Telemetrie: Prompts, Gespräche und Keys laufen nie über unsere Server"
+          "answer": [
+            "Nein. Es gibt kein Kontosystem und keine Analyse. Öffne ein lokales Repository oder verbinde dich mit einem Remote deiner Wahl."
+          ]
+        },
+        {
+          "q": [
+            "Führt es den Befehl git aus?"
           ],
-          ["100 % natives SwiftUI für macOS 15+ und iOS 18+"]
-        ],
-        "stats": [["Konten nötig"], ["Telemetrie"], ["Natives Swift"]],
-        "cta": ["UChat AI entdecken"]
-      }
+          "answer": [
+            "Nein. Git-Operationen rufen libgit2 direkt auf, SSH nutzt libssh2. FoxGit startet nie git, eine Shell oder einen anderen Prozess."
+          ]
+        },
+        {
+          "q": [
+            "Kann ich KI offline nutzen?"
+          ],
+          "answer": [
+            "Ja. Die KI-Funktionen laufen vollständig auf dem Gerät über llama.cpp. Importiere dein eigenes GGUF-Modell, und dein Code bleibt auf Mac, iPhone oder iPad."
+          ]
+        },
+        {
+          "q": [
+            "Funktioniert es mit meinen vorhandenen Repositorys?"
+          ],
+          "answer": [
+            "Ja. Öffne lokale Repositorys oder klone HTTPS- und SSH-Remotes. Dein Arbeitsbaum bleibt an seinem Ort, Git-Operationen laufen prozessintern."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "Hol dir FoxGit."
+      ],
+      "body": [
+        "FoxGit ist im App Store für macOS und iOS verfügbar. Öffne ein lokales Repository oder klone das Remote, das du wählst."
+      ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["Startseite"],
-        ["Datenschutz"],
-        ["Nutzungsbedingungen"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["CN-Spiegel:", " | Global:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple-signiert"
@@ -898,520 +2502,263 @@
           "alt": "SAST Passed"
         }
       ]
-    }
-  },
-  "contact": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "langAria": "Sprache",
-      "langCurrent": ["Deutsch"],
-      "backToHome": ["Zurück zur Startseite"]
     },
-    "content": {
-      "badge": ["INDIE-MANUFAKTUR · DIREKTE LEITUNG"],
-      "title": ["Direkte Leitung zum", "Kernarchitekten"],
+    "ggufGuide": {
+      "badge": [
+        "MODELL-GUIDE"
+      ],
+      "title": [
+        "Empfohlene Modelle",
+        "für lokale Git-KI"
+      ],
       "lede": [
-        "FoxTerm wird unabhängig und mit kompromissloser Präzision entwickelt. Keine Unternehmensbürokratie, keine AI-Support-Bots, keine vorgefertigten Templates.",
-        "Jede Codezeile wird von einem unabhängigen Ingenieur handwerklich erstellt, und jede E-Mail landet direkt bei dem Entwickler, der hinter der Engine steht. Du hast einen Bug-Bericht, eine Performance-Einsicht oder eine ambitionierte Funktionsidee? Schreib uns direkt."
+        "Die KI von FoxGit läuft vollständig auf dem Gerät — über llama.cpp und Metal. Diese Q4_K_M-Modelle decken Commits, Diff-Erklärungen, Audits und Release Notes ab. Lade ein Modell separat herunter und importiere es dann unter Einstellungen → KI-Modelle."
       ],
-      "sections": {
-        "0": {
-          "badge": ["Auftragsarbeit · SELECT ENGAGEMENTS"],
-          "title": [
-            "Übergeben Sie Ihr Projekt an",
-            "den Entwickler hinter FoxTerm"
-          ],
-          "body": [
-            "Jede Zeile von FoxTerm stammt aus der Hand eines unabhängigen Entwicklers – Ihr Projekt erhält denselben Standard: keine Untervergabe, keine Vorlagen, kein „wird schon laufen“-Code. Ich nehme nur Projekte an, die eine gründliche Umsetzung verdienen, und stehe für das Ergebnis gerade.",
-            "Moderne Web-Frontends, produktionsreife Oberflächen mit komplexen Interaktionen",
-            "iOS / Android Cross-Platform: eine Codebasis für beide Plattformen",
-            "Hochparallele Dienste, APIs, Cloud-native und Developer-Tooling",
-            "Web-Geschäftssysteme, CMS und schnell umsetzbare Server-Lösungen",
-            "Native Entwicklung im Apple-Ökosystem: macOS / iOS",
-            "Performance-kritischer Code, Low-Level-Module und Embedded-Systeme",
-            "Beschreiben Sie kurz den Hintergrund, die Ziele und den Zeitrahmen per E-Mail. Je konkreter, desto besser.",
-            "Technische Lösung und klare Offerte innerhalb von 48 Stunden. Keine vagen Aussagen.",
-            "Git-basierte, stufenweise Lieferung; Code prüfbar, auditierbar, übergabebereit.",
-            "Angemessene Wartungsphase nach der Übergabe. Ich verschwinde nicht.",
-            "So arbeite ich: Wir sprechen zuerst, bevor wir bauen. Wenn ein Projekt nicht wirklich passt, sage ich es Ihnen offen — ich sage Ihnen lieber die Wahrheit, als Arbeit anzunehmen, die nicht zu Ihnen passt."
-          ],
-          "label": [
-            "01 / Anwendungen",
-            "02 / Backend & Services",
-            "03 / Systeme & Native",
-            "01 / Kontakt",
-            "02 / Angebot",
-            "03 / Entwicklung",
-            "04 / Wartung"
-          ],
-          "specs": [
-            {
-              "label": ["Application"],
-              "value": ["React", "React Native"]
-            },
-            {
-              "label": ["APIs & Systems"],
-              "value": ["Go", "PHP"]
-            },
-            {
-              "label": ["Systems & Embedded"],
-              "value": ["Swift", "C"]
-            },
-            {
-              "label": ["Projektarbeit · Auftrag"]
-            }
-          ],
-          "links": [["foxterm@icloud.com"], ["Projekt besprechen"]]
-        },
-        "-1": {
-          "specs": [
-            {
-              "label": ["Support- & Entwickleranfrage"]
-            }
-          ]
-        }
-      },
-      "links": [["admin@foxterm.app"], ["E-Mail senden"]],
-      "cards": [
-        {
-          "title": ["01 / BUG-MELDUNGEN"],
-          "body": [
-            "Bitte gib deine macOS-/iOS-Systemversion, das Verbindungsprotokoll (SSH, SFTP, VNC, Docker) und die Schritte zur Reproduktion an."
-          ]
-        },
-        {
-          "title": ["02 / FUNKTIONSWÜNSCHE"],
-          "body": [
-            "Du hast eine Idee für Terminal-Emulation, eigene Schriften oder Container-Tools? Wir priorisieren Workflows von echten Techies."
-          ]
-        },
-        {
-          "title": ["03 / SUPPORT & FEEDBACK"],
-          "body": [
-            "FoxTerm ist komplett kostenlos — es gibt keine Pro-Version, keine Abrechnung, kein Abo und keinen Aktivierungscode. Bei Einrichtungsfragen, Fehlerberichten oder Funktionswünschen senden Sie einfach eine Nachricht."
-          ]
-        }
-      ]
-    },
-    "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["Startseite"],
-        ["Über uns"],
-        ["Datenschutz"],
-        ["Nutzungsbedingungen"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
-      ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["CN-Spiegel:", " | Global:", "foxterm.cn", "foxterm.app"],
-      "badges": [
-        {
-          "alt": "Apple-signiert"
-        },
-        {
-          "alt": "Secure Enclave"
-        },
-        {
-          "alt": "App Sandbox"
-        },
-        {
-          "alt": "Zero Telemetry"
-        },
-        {
-          "alt": "Native Swift & C"
-        },
-        {
-          "alt": "SAST Passed"
-        }
-      ]
-    }
-  },
-  "privacy": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "langAria": "Sprache",
-      "langCurrent": ["Deutsch"],
-      "backToHome": ["Zurück zur Startseite"]
-    },
-    "content": {
-      "badge": ["Rechtsdokument"],
-      "title": ["Datenschutzerklärung"],
-      "lede": [
-        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm und UChat AI"
-      ],
-      "scope": {
-        "title": ["Geltungsbereich: FoxTerm & UChat AI"],
-        "body": [
-          "Dieses Dokument gilt für beide von FoxTerm veröffentlichten Apps: FoxTerm (Terminal- und Serververwaltung) und UChat AI (nativer AI-Agent). Zusammen werden sie im Folgenden als die Apps bezeichnet.",
-          "Klauseln zu einer bestimmten Funktion gelten nur für die App, die diese Funktion anbietet. Der Anhang unten enthält die zusätzlichen Bestimmungen für UChat AI. Die Null-Telemetrie-Zusage gilt für beide Apps."
-        ]
-      },
-      "commitment": {
-        "title": ["Unser Versprechen: Keine Telemetrie"],
-        "body": [
-          "FoxTerm basiert auf dem Grundsatz, dass deine Server-Infrastruktur, deine Zugangsdaten und deine Workflows ausschließlich dir gehören. Wir arbeiten unter einer strikten",
-          " und erheben, übertragen oder speichern keine deiner Betriebsdaten auf externen Servern.",
-          "Null-Telemetrie-Richtlinie"
-        ]
-      },
-      "sections": [
-        {
-          "title": ["1. Daten, die wir erheben"],
-          "body": ["FoxTerm erhebt absolut keine Telemetrie-Daten. Konkret:"],
-          "items": [
-            ["Keine Analysen, Nutzungsverfolgung oder Verhaltensüberwachung"],
-            ["Standardmäßig keine Absturzberichte an Drittanbieter-Server"],
-            ["Keine Verbindungs-Logs, Befehlshistorie oder Sitzungs-Metadaten"],
-            [
-              "Keine übertragenen IP-Adressen, Hostnamen oder Server-Fingerprints"
-            ],
-            [
-              "Keine SSH-Schlüssel, Passwörter oder Authentifizierungsdaten verlassen jemals dein Gerät"
-            ]
-          ]
-        },
-        {
-          "title": ["2. Lokale Datenspeicherung & Verschlüsselung"],
-          "body": [
-            "Alle sensiblen Daten werden ausschließlich auf deinem Gerät unter Verwendung der nativen Sicherheitsframeworks von Apple gespeichert:"
-          ],
-          "items": [
-            [
-              " SSH-Private-Keys werden verschlüsselt und durch die Secure-Enclave-Hardware deines Geräts geschützt, sofern vorhanden",
-              "Secure-Enclave-Schutz:"
-            ],
-            [
-              " Zugangsdaten und Passwörter werden in deiner lokalen iCloud-Keychain gespeichert, verschlüsselt durch Apples Hardware-Verschlüsselung",
-              "Keychain-Isolierung:"
-            ],
-            [
-              " Verbindungsprofile und Einstellungen werden lokal auf deinem Gerät gespeichert; die iCloud-Synchronisierung erfolgt ausschließlich über deinen privaten iCloud-Container, von Apple Ende-zu-Ende verschlüsselt",
-              "Lokale Konfiguration:"
-            ]
-          ]
-        },
-        {
-          "title": ["3. Netzwerkkommunikation"],
-          "body": [
-            "FoxTerm baut direkte Peer-to-Peer-Verbindungen ausschließlich zu Servern auf, die du explizit konfigurierst:"
-          ],
-          "items": [
-            [
-              "Alle Verbindungen (SSH, VNC, SFTP, Docker/Podman) laufen direkt von deinem Gerät zu deinen Servern"
-            ],
-            [
-              "Wir betreiben keine Proxy-Server, Relays oder Vermittlungsdienste für deinen Datenverkehr"
-            ],
-            [
-              "FoxTerm hat keine In-App-Käufe, Abonnements oder Pro-Version; die App-Store-Verteilung wird vollständig von Apple abgewickelt."
-            ],
-            [
-              "Es sind keine Analyse-SDKs von Drittanbietern in die App eingebettet"
-            ]
-          ]
-        },
-        {
-          "title": ["4. iCloud-Synchronisierung"],
-          "body": [
-            "Wenn du die iCloud-Konfigurationssynchronisierung aktivierst:"
-          ],
-          "items": [
-            [
-              "Synchronisierte Daten werden ausschließlich in deinem persönlichen iCloud-Account gespeichert, nicht auf unseren Servern"
-            ],
-            [
-              "Der Synchronisierungs-Transport wird vollständig von Apples CloudKit-Infrastruktur verwaltet und verschlüsselt"
-            ],
-            [
-              "Private Keys werden",
-              " über iCloud synchronisiert; sie bleiben isoliert in der Secure Enclave jedes Geräts",
-              "niemals"
-            ],
-            [
-              "Du kannst die iCloud-Synchronisierung jederzeit in den App-Einstellungen oder in den iCloud-Systemeinstellungen deaktivieren"
-            ]
-          ]
-        },
-        {
-          "title": ["5. Keine Käufe oder Abonnements"],
-          "body": [
-            "FoxTerm ist komplett kostenlos und bietet weder Abonnements, In-App-Käufe oder Aktivierungscodes noch eine Pro-Version an. Wir fordern keine App-Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
-          ],
-          "items": []
-        },
-        {
-          "title": ["6. Drittanbieter-Dienste"],
-          "body": [
-            "FoxTerm integriert keine Analyse-, Werbe- oder Datenerhebungsdienste von Drittanbietern. Die einzigen externen Dienste, mit denen FoxTerm interagiert, sind:"
-          ],
-          "items": [
-            [
-              "Apple App Store und CloudKit-Dienste (unterliegen der Apple-Datenschutzerklärung)"
-            ],
-            [
-              "SSH-, VNC-, SFTP-, Docker/Podman-Server, die du explizit konfigurierst und mit denen du dich direkt verbindest"
-            ]
-          ]
-        },
-        {
-          "title": ["7. Kinderschutz"],
-          "body": [
-            "FoxTerm erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren (bzw. dem in deiner Rechtsordnung geltenden Alter). Die App ist ein professionelles Werkzeug für Entwickler und für die Nutzung durch Fachkräfte vorgesehen."
-          ]
-        },
-        {
-          "title": ["8. Änderungen dieser Erklärung"],
-          "body": [
-            "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren, um Änderungen unserer Praktiken oder rechtlichen Anforderungen Rechnung zu tragen. Änderungen werden auf dieser Seite mit einem aktualisierten Revisionsdatum veröffentlicht. Wir empfehlen, diese Erklärung regelmäßig zu prüfen."
-          ]
-        },
-        {
-          "title": ["9. Kontakt"],
-          "body": [
-            "Wenn du Fragen oder Bedenken zu dieser Datenschutzerklärung oder unseren Datenpraktiken hast, wende dich bitte an",
-            "."
-          ],
-          "links": [["admin@foxterm.app"]]
-        }
-      ],
-      "ai": {
-        "title": ["Anhang: Datenschutzbestimmungen für UChat AI"],
-        "body": [
-          "UChat AI ergänzt die Datenverarbeitung um folgende Klarstellungen:"
+      "labels": {
+        "size": [
+          "Größe"
         ],
-        "items": [
-          [
-            "UChat AI benötigt kein Konto. Deine Prompts, Gespräche, Modellausgaben und Anhänge bleiben auf deinem Gerät, sofern du sie nicht an einen von dir gewählten AI-Anbieter sendest."
-          ],
-          [
-            "Deine eigenen API-Keys werden ausschließlich auf deinem Gerät gespeichert (sofern verfügbar im System-Schlüsselbund) und direkt an den von dir konfigurierten Anbieter gesendet. Wir erhalten, vermitteln oder speichern sie nicht."
-          ],
-          [
-            "Wenn du einen Cloud-Provider wie OpenAI, Anthropic, Google Gemini, DeepSeek oder OpenRouter oder einen OpenAI-kompatiblen Endpunkt nutzt, werden die gesendeten Inhalte von diesem Dritten nach dessen eigener Datenschutzerklärung verarbeitet. Wir kontrollieren diese Verarbeitung nicht."
-          ],
-          [
-            "Ollama läuft auf deinem eigenen Rechner oder im LAN und erhält nur, was du an dieses Modell sendest. Vision, Speech, NaturalLanguage und PDF-Extraktion laufen auf dem Gerät. UChat AI enthält keine Analyse- oder Tracking-SDKs."
-          ]
-        ]
-      }
-    },
-    "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["Startseite"],
-        ["Über uns"],
-        ["Kontakt"],
-        ["Nutzungsbedingungen"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
-      ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["CN-Spiegel:", " | Global:", "foxterm.cn", "foxterm.app"],
-      "badges": [
-        {
-          "alt": "Apple-signiert"
-        },
-        {
-          "alt": "Secure Enclave"
-        },
-        {
-          "alt": "App Sandbox"
-        },
-        {
-          "alt": "Zero Telemetry"
-        },
-        {
-          "alt": "Native Swift & C"
-        },
-        {
-          "alt": "SAST Passed"
-        }
-      ]
-    }
-  },
-  "terms": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "langAria": "Sprache",
-      "langCurrent": ["Deutsch"],
-      "backToHome": ["Zurück zur Startseite"]
-    },
-    "content": {
-      "badge": ["Rechtsdokument"],
-      "title": ["Nutzungsbedingungen"],
-      "lede": [
-        "Zuletzt aktualisiert: Dezember 2026 · Gilt für FoxTerm und UChat AI",
-        "Bitte lies diese Nutzungsbedingungen („Bedingungen\", „Nutzungsbedingungen\") sorgfältig, bevor du die FoxTerm-App (die „App\") nutzt, die von FoxTerm („uns\", „wir\" oder „unser\") betrieben wird. Dein Zugriff auf und deine Nutzung der App setzen voraus, dass du diese Bedingungen akzeptierst und einhältst. Diese Bedingungen gelten für alle Nutzer und sonstigen Personen, die auf die App zugreifen oder sie nutzen."
-      ],
-      "scope": {
-        "title": ["Geltungsbereich: FoxTerm & UChat AI"],
-        "body": [
-          "Dieses Dokument gilt für beide von FoxTerm veröffentlichten Apps: FoxTerm (Terminal- und Serververwaltung) und UChat AI (nativer AI-Agent). Zusammen werden sie im Folgenden als die Apps bezeichnet.",
-          "Klauseln zu einer bestimmten Funktion gelten nur für die App, die diese Funktion anbietet. Der Anhang unten enthält die zusätzlichen Bestimmungen für UChat AI. Die Null-Telemetrie-Zusage gilt für beide Apps."
+        "quant": [
+          "Quantisierung"
+        ],
+        "devices": [
+          "Geeignet für"
         ]
       },
-      "sections": [
+      "models": [
         {
-          "title": ["1. Lizenzgewährung"],
-          "body": [
-            "Vorbehaltlich dieser Bedingungen gewähren wir dir eine eingeschränkte, nicht exklusive, nicht übertragbare, widerrufbare Lizenz zu Folgendem:"
+          "tier": [
+            "Stufe 01 · Leichtgewicht"
           ],
-          "items": [
-            [
-              "Herunterladen, Installieren und Nutzen der App auf deinen persönlichen Apple-Geräten (macOS und iOS), die dir gehören oder von dir kontrolliert werden, in Übereinstimmung mit den Apple-App-Store-Nutzungsbedingungen"
-            ],
-            [
-              "Die App für private oder kommerzielle Serververwaltung nutzen — alle Funktionen enthalten, ohne Knotenlimit"
-            ],
-            [
-              "Auf alle Funktionen der App auf macOS, iPhone und iPad zugreifen und sie nutzen"
-            ]
-          ]
-        },
-        {
-          "title": ["2. Kostenlose Lizenz — keine Käufe"],
-          "body": [
-            "FoxTerm ist auf macOS, iPhone und iPad komplett kostenlos. Es gibt keine Pro-Version und keine Abonnements, In-App-Käufe, Aktivierungscodes oder kostenpflichtigen Stufen. Für die Nutzung jeder Funktion ist kein Kauf erforderlich. Die App wird ausschließlich über den App Store vertrieben."
-          ]
-        },
-        {
-          "title": ["3. Keine Abonnements oder In-App-Käufe"],
-          "body": [
-            "Alle Funktionen von FoxTerm sind kostenlos verfügbar. Wir verkaufen weder eine Pro-Version noch Abonnements, Lizenzen oder Aktivierungscodes und verarbeiten keine Zahlungs- oder Abrechnungsdaten."
+          "devices": [
+            "iPhone / iPad (6–8 GB RAM) & Mac (8 GB RAM)"
           ],
-          "items": []
+          "feature": [
+            "Schnelle Commit-Nachrichten für alltägliche Änderungen mit moderatem Speicherbedarf."
+          ]
         },
         {
-          "title": ["4. Zulässige Nutzung"],
-          "body": [
-            "Du verpflichtest dich, die App nicht für Folgendes zu verwenden:"
+          "tier": [
+            "Stufe 02 · Ausgewogen"
           ],
-          "items": [
-            [
-              "Gegen geltendes lokales, staatliches, nationales oder internationales Recht oder Vorschriften zu verstoßen"
-            ],
-            [
-              "Unbefugten Zugriff auf Computersysteme, Netzwerke oder Daten zu erlangen, zu denen du keine Zugriffsberechtigung hast"
-            ],
-            ["Malware, Ransomware oder anderen bösartigen Code zu verbreiten"],
-            [
-              "Denial-of-Service-Angriffe oder andere störende Aktivitäten durchzuführen"
-            ],
-            [
-              "Die App zurückzuentwickeln, zu dekompilieren, zu disassemblieren oder zu versuchen, den Quellcode der App abzuleiten, außer es ist nach geltendem Recht zulässig"
-            ],
-            [
-              "Urheberrechts- oder Schutzvermerke zu entfernen, zu verändern oder zu verschleiern"
-            ]
-          ]
-        },
-        {
-          "title": ["5. Geistiges Eigentum"],
-          "body": [
-            "Die App, einschließlich aller Inhalte, Funktionen, Funktionalitäten, Quelltexte, Grafiken, des Designs, der Logos und Icons, ist ausschließliches Eigentum von FoxTerm und durch internationale Urheber-, Marken- und andere Gesetze zum geistigen Eigentum geschützt. Du darfst ohne unsere ausdrückliche schriftliche Genehmigung keinen Teil der App reproduzieren, verbreiten, verändern, abgeleitete Werke schaffen, öffentlich zeigen oder verwerten."
-          ]
-        },
-        {
-          "title": ["6. Drittanbieter-Server & Inhalte"],
-          "body": [
-            "Die App ist ein Client-Werkzeug, das dich mit Servern und Infrastruktur verbindet, die unter deiner Kontrolle stehen oder für die du eine Zugriffsberechtigung hast. Wir sind nicht verantwortlich für:"
+          "devices": [
+            "Mac (16 GB RAM) & iPad (12–16 GB RAM)"
           ],
-          "items": [
-            [
-              "Inhalt, Sicherheit, Verfügbarkeit oder Betrieb von Drittanbieter-Servern, mit denen du dich verbindest"
-            ],
-            [
-              "Jegliche Handlungen, die du mithilfe der App auf Remote-Servern oder -Infrastruktur vornimmst"
-            ],
-            [
-              "Datenverluste oder Systemschäden, die aus deiner Nutzung der App entstehen"
-            ]
+          "feature": [
+            "Mehr Code-Denkfähigkeit für Audits und Release Notes."
           ]
         },
         {
-          "title": ["7. Gewährleistungsausschluss"],
-          "body": [
-            "DIE APP WIRD OHNE JEGLICHE GEWÄHRLEISTUNG, WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND, „WIE VORHANDEN\" UND „WIE VERFÜGBAR\" BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF STILLSCHWEIGENDE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DES EIGENTUMSRECHTS UND DER NICHTVERLETZUNG VON RECHTEN. Wir übernehmen keine Gewähr dafür, dass:"
+          "tier": [
+            "Stufe 03 · High-End"
           ],
-          "items": [
-            [
-              "Die App ununterbrochen, sicher oder zu einem bestimmten Zeitpunkt oder Ort verfügbar ist"
-            ],
-            ["Etwaige Fehler oder Mängel behoben werden"],
-            ["Die App frei von Viren oder anderen schädlichen Komponenten ist"],
-            [
-              "Die Ergebnisse aus der Nutzung der App deinen Anforderungen oder Erwartungen entsprechen"
-            ]
-          ]
-        },
-        {
-          "title": ["8. Haftungsbeschränkung"],
-          "body": [
-            "IN KEINEM FALL HAFTET FOXTERM FÜR IRGENDWELCHE MITTELBAREN, ZUFÄLLIGEN, BESONDEREN, FOLGE- ODER STRAFSCHADEN, EINSCHLIESSLICH, JEDOCH NICHT DARAUF BESCHRÄNKT, ENTGANGENEN GEWINN, DATENVERLUST, NUTZUNGSAUSFALL, GOODWILL ODER ANDERE IMMATERIELLE VERLUSTE, DIE AUS DEINEM ZUGRIFF AUF ODER DEINER NUTZUNG DER APP BZW. DER UNMÖGLICHKEIT DES ZUGRIFFS ODER DER NUTZUNG ENTSTEHEN."
-          ]
-        },
-        {
-          "title": ["9. Beendigung"],
-          "body": [
-            "Wir können deine Lizenz zur Nutzung der App jederzeit, ohne vorherige Ankündigung oder Haftung, aus beliebigem Grund beenden oder aussetzen, insbesondere wenn du gegen diese Bedingungen verstößt. Mit der Beendigung erlischt dein Recht zur Nutzung der App sofort. Bestimmungen, die ihrem Wesen nach über die Beendigung hinaus Bestand haben sollen, bleiben bestehen, einschließlich Eigentumsregelungen, Gewährleistungsausschlüssen, Freistellung und Haftungsbeschränkungen."
-          ]
-        },
-        {
-          "title": ["10. Änderungen der Bedingungen"],
-          "body": [
-            "Wir behalten uns das Recht vor, nach eigenem Ermessen diese Bedingungen jederzeit zu ändern oder zu ersetzen. Wir werden über wesentliche Änderungen in angemessener Weise informieren. Deine weitere Nutzung der App nach Veröffentlichung überarbeiteter Bedingungen gilt als Annahme dieser Änderungen."
-          ]
-        },
-        {
-          "title": ["11. Anwendbares Recht"],
-          "body": [
-            "Diese Bedingungen unterliegen dem Recht der Rechtsordnung, in der wir tätig sind, und werden entsprechend ausgelegt, unter Ausschluss von Kollisionsnormen."
-          ]
-        },
-        {
-          "title": ["12. Kontakt"],
-          "body": [
-            "Wenn du Fragen zu diesen Bedingungen hast, wende dich bitte an",
-            "."
+          "devices": [
+            "Mac (24 GB+ RAM)"
           ],
-          "links": [["admin@foxterm.app"]]
+          "feature": [
+            "Die stärkste Wahl in diesem Leitfaden für gründliche Audits und größere Diffs."
+          ]
         }
       ],
-      "ai": {
-        "title": ["Anhang: Zusätzliche Bedingungen für UChat AI"],
-        "body": ["Die folgenden Bedingungen gelten speziell für UChat AI:"],
-        "items": [
-          [
-            "UChat AI ist ein Client für AI-Dienste Dritter. Du bringst deinen eigenen API-Key oder Endpunkt mit und bist für dein Konto, deine Keys, die Nutzung sowie alle Gebühren des gewählten Anbieters verantwortlich."
-          ],
-          [
-            "Drittanbieter (einschließlich OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter und jeder OpenAI-kompatible Endpunkt) sind unabhängige Dienste und unterliegen deren eigenen Bedingungen und Datenschutzerklärungen. Wir kontrollieren weder Verfügbarkeit noch Preise, Modellverhalten oder Datenverarbeitung."
-          ],
-          [
-            "AI-generierte Ausgaben können ungenau, unvollständig oder unangemessen sein und dienen nur als Referenz. Du bist für die Prüfung sowie für alle darauf basierenden Entscheidungen oder Handlungen verantwortlich."
-          ],
-          [
-            "UChat AI ist komplett kostenlos: Alle Funktionen sind freigeschaltet. Es gibt keine Pro-Version, keine Abonnements, keine Werbung und keine In-App-Käufe; ein Kauf ist nicht erforderlich. Ollama und selbst gehostete Endpunkte konfigurierst und betreibst du selbst; wir sind dafür nicht verantwortlich."
-          ]
+      "download": [
+        "Auf Hugging Face herunterladen"
+      ],
+      "warning": {
+        "title": [
+          "KI ist optional. Das Modell gehört dir."
+        ],
+        "body": [
+          "FoxGit enthält keine Modellgewichte und lädt sie auch nicht herunter. Lade die einzelne Q4_K_M-.gguf-Datei beim Herausgeber herunter, importiere sie aus Dateien und prüfe die Lizenz vor der Nutzung. Der integrierte Katalog enthält außerdem Qwen2.5-Coder 0.5B, Llama 3.2 3B und DeepSeek-Coder 6.7B."
         ]
       }
+    }
+  },
+  "uchat": {
+    "hero": {
+      "badge": [
+        "Nativer KI-Agent · macOS 15+ & iOS/iPadOS 18+"
+      ],
+      "title": [
+        "Jedes Modell. Echte Werkzeuge.",
+        "Ein nativer Agent."
+      ],
+      "subtitle": [
+        "Bring deinen eigenen API-Schlüssel mit oder lade ein lokales GGUF-Modell und lass UChat AI Dateien lesen, Arbeitsbereiche bearbeiten, mit Git arbeiten, im Web browsen, PDFs extrahieren und Bilder verstehen — in einer Sandbox, die mit Zustimmung arbeitet. Kein Konto, keine Shell, kein eingebetteter Browser."
+      ],
+      "tags": [
+        [
+          "28+ Anbieter"
+        ],
+        [
+          "Lokales GGUF"
+        ],
+        [
+          "Zustimmung zuerst"
+        ],
+        [
+          "MCP"
+        ],
+        [
+          "iCloud-Sync"
+        ],
+        [
+          "Kein Konto"
+        ]
+      ],
+      "cta": [
+        "Im App Store laden"
+      ],
+      "note": [
+        "Kostenlos auf Mac, iPhone, iPad und iPhone Duo. Eigenen Schlüssel nutzen oder lokal starten."
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / IN UCHAT AI"
+      ],
+      "title": [
+        "Ein Agent, der seine Arbeit zeigt."
+      ],
+      "items": [
+        {
+          "title": [
+            "Jedes Modell, deine Schlüssel"
+          ],
+          "body": [
+            "Native Adapter für 28+ Anbieter — von OpenAI, Anthropic und Gemini bis DeepSeek, Ollama und LM Studio. Schlüssel bleiben in der System-Keychain und gehen direkt an den Anbieter deiner Wahl."
+          ]
+        },
+        {
+          "title": [
+            "Echte Werkzeuge, echter Arbeitsbereich"
+          ],
+          "body": [
+            "Dateien lesen, Ordner bearbeiten, mit Git arbeiten, im Web browsen, PDFs extrahieren, OCR ausführen und Bilder verstehen. Der Zugriff ist ausdrücklich und plattformbewusst."
+          ]
+        },
+        {
+          "title": [
+            "Zustimmung zuerst"
+          ],
+          "body": [
+            "Schreiben, Uploads, Netzwerkanfragen und MCP-Aufrufe benötigen deine Zustimmung. Arbeitsbereiche starten schreibgeschützt; private und lokale Hosts fragen immer."
+          ]
+        },
+        {
+          "title": [
+            "Arbeit, die man sieht"
+          ],
+          "body": [
+            "Aufgabenpläne, klärende Auswahlmöglichkeiten, eine geordnete Spur und echte Dateidiffs machen jeden Schritt vorher und nachher sichtbar."
+          ]
+        },
+        {
+          "title": [
+            "Gedächtnis und MCP"
+          ],
+          "body": [
+            "Langzeitgedächtnis synchronisiert über deine private iCloud-Datenbank. Offizielle oder eigene MCP-Server folgen denselben Regeln für Zustimmung und Protokollierung."
+          ]
+        },
+        {
+          "title": [
+            "Deins auf allen Apple-Geräten"
+          ],
+          "body": [
+            "Gespräche, Einstellungen, Gedächtnis und MCP-Server synchronisieren über private iCloud. API-Schlüssel laufen über iCloud Keychain; Arbeitsbereiche werden pro Gerät freigegeben."
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "UChat AI, ganz offen."
+      ],
+      "items": [
+        {
+          "q": [
+            "Braucht UChat AI ein Konto?"
+          ],
+          "answer": [
+            "Nein. Es gibt kein UChat-Konto, keinen Chat-Relay des Entwicklers und keine Analyse. Die Synchronisierung folgt deinem eigenen iCloud-Konto."
+          ]
+        },
+        {
+          "q": [
+            "Wo werden meine API-Schlüssel gespeichert?"
+          ],
+          "answer": [
+            "In der System-Keychain, synchronisiert über iCloud Keychain. Anfragen gehen direkt an den konfigurierten Anbieter; wir empfangen, vermitteln oder speichern deine Schlüssel nie."
+          ]
+        },
+        {
+          "q": [
+            "Läuft es ohne Cloud?"
+          ],
+          "answer": [
+            "Ja. Lade ein GGUF-Modell und chatte vollständig lokal über llama.cpp. Cloud-Anbieter sind optional, lokale Modelle brauchen genügend Arbeitsspeicher."
+          ]
+        },
+        {
+          "q": [
+            "Ist UChat AI kostenlos?"
+          ],
+          "answer": [
+            "Ja. Alle Funktionen sind frei: kein Pro-Tarif, kein Abo, keine Werbung und keine In-App-Käufe. Gebühren Dritter fallen separat an."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "Nimm deinen Agenten mit."
+      ],
+      "body": [
+        "UChat AI ist kostenlos im App Store für Mac, iPhone, iPad und iPhone Duo. Bring deinen eigenen Schlüssel mit oder starte mit einem lokalen GGUF-Modell."
+      ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["Startseite"],
-        ["Über uns"],
-        ["Kontakt"],
-        ["Datenschutz"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["CN-Spiegel:", " | Global:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "Über uns"
+        ],
+        [
+          "Kontakt"
+        ],
+        [
+          "Datenschutz"
+        ],
+        [
+          "Nutzungsbedingungen"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "CN-Spiegel:",
+        " | Global:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple-signiert"

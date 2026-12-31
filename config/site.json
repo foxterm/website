@@ -13,14 +13,21 @@
       "eb06668f88f4a52451a8076a0b0b1110.txt",
       "GeoLite2-Country.mmdb"
     ],
-    "copyDirs": ["assets"],
+    "copyDirs": [
+      "assets"
+    ],
     "outputDir": "out",
     "tailwind": {
       "input": "input.css",
       "output": "assets/tailwind.min.css"
     },
-    "minifyJs": ["assets/script.js", "assets/tailwind.min.js"],
-    "minifyCss": ["assets/style.css"]
+    "minifyJs": [
+      "assets/script.js",
+      "assets/tailwind.min.js"
+    ],
+    "minifyCss": [
+      "assets/style.css"
+    ]
   },
   "meta": {
     "ogType": "website",
@@ -35,7 +42,10 @@
     "revisitAfter": "7 days",
     "manifest": "/assets/site.webmanifest",
     "favicon": "/favicon.ico",
-    "css": ["/assets/tailwind.min.css", "/assets/style.css"],
+    "css": [
+      "/assets/tailwind.min.css",
+      "/assets/style.css"
+    ],
     "script": "/assets/script.js"
   },
   "langs": {
@@ -132,7 +142,40 @@
       "priority": 0.9,
       "enPriority": 1,
       "sitemap": true,
-      "localized": true
+      "localized": true,
+      "nav": "site"
+    },
+    "foxterm": {
+      "path": "/foxterm",
+      "changefreq": "weekly",
+      "priority": 0.9,
+      "enPriority": 0.9,
+      "sitemap": true,
+      "localized": true,
+      "nav": "product",
+      "faq": true
+    },
+    "foxgit": {
+      "path": "/foxgit",
+      "changefreq": "weekly",
+      "priority": 0.9,
+      "enPriority": 0.9,
+      "sitemap": true,
+      "localized": true,
+      "nav": "product",
+      "template": "product",
+      "faq": true
+    },
+    "uchat": {
+      "path": "/uchat",
+      "changefreq": "weekly",
+      "priority": 0.9,
+      "enPriority": 0.9,
+      "sitemap": true,
+      "localized": true,
+      "nav": "product",
+      "template": "product",
+      "faq": true
     },
     "about": {
       "path": "/about",
@@ -168,42 +211,24 @@
     }
   },
   "nav": {
-    "index": {
+    "site": {
       "container": "max-w-7xl",
-      "logoSize": "text-2xl",
-      "links": [
-        {
-          "href": "#features"
-        },
-        {
-          "href": "#use-cases"
-        },
-        {
-          "href": "#architecture"
-        },
-        {
-          "href": "#security"
-        },
-        {
-          "href": "#pricing"
-        },
-        {
-          "href": "#faq"
-        },
-        {
-          "href": "https://uchat.cn/"
-        }
-      ],
+      "cta": {
+        "href": "#apps",
+        "labelKey": "site.nav.explore",
+        "style": "site"
+      }
+    },
+    "product": {
+      "container": "max-w-7xl",
       "cta": {
         "href": "#download",
-        "labelKey": "nav.getApp.0",
-        "style": "index"
+        "labelKey": "site.nav.download",
+        "style": "product"
       }
     },
     "legal": {
-      "container": "max-w-4xl",
-      "logoSize": "text-xl",
-      "links": [],
+      "container": "max-w-7xl",
       "cta": {
         "href": "/",
         "labelKey": "nav.backToHome.0",
@@ -213,19 +238,50 @@
   },
   "products": [
     {
-      "href": "/",
+      "id": "foxterm",
+      "page": "foxterm",
+      "href": "/foxterm",
       "logo": "/assets/FoxTerm.svg",
-      "key": "brand.foxterm.0"
+      "key": "brand.foxterm.0",
+      "accent": "#ff6a00",
+      "accentRgb": "255, 106, 0",
+      "storeId": "6760452891"
     },
     {
-      "href": "https://uchat.cn/",
+      "id": "foxgit",
+      "page": "foxgit",
+      "href": "/foxgit",
+      "logo": "/assets/FoxGit.svg",
+      "key": "brand.foxgit.0",
+      "accent": "#38bdf8",
+      "accentRgb": "56, 189, 248",
+      "icons": [
+        "terminal",
+        "layers",
+        "history",
+        "merge",
+        "sparkles",
+        "devices"
+      ],
+      "storeId": "6854274081"
+    },
+    {
+      "id": "uchat",
+      "page": "uchat",
+      "href": "/uchat",
       "logo": "/assets/uchat-ai.png",
-      "key": "brand.uchatAI.0"
-    },
-    {
-      "href": "https://advisory.foxterm.app/",
-      "logo": "/assets/advisory.svg",
-      "key": "brand.advisory.0"
+      "key": "brand.uchatAI.0",
+      "accent": "#8b5cf6",
+      "accentRgb": "139, 92, 246",
+      "icons": [
+        "sparkles",
+        "layers",
+        "shield",
+        "list",
+        "link",
+        "devices"
+      ],
+      "storeId": "6503210454"
     }
   ],
   "footer": {

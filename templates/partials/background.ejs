@@ -1,6 +1,6 @@
 <!-- Ambient Background: twin radial glow + fading fine grid -->
 <div
-  class="ambient-bg<%= ambientTheme === 'ai' ? ' ambient-bg--ai' : '' %>"
+  class="ambient-bg<%= ambientTheme && ambientTheme !== 'fox' ? ' ambient-bg--' + ambientTheme : '' %>"
   aria-hidden="true"
 >
   <div class="ambient-glow"></div>

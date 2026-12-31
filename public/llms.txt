@@ -1,87 +1,46 @@
 # FoxTerm
 
-> FoxTerm is a high-performance, fully native All-in-One terminal and server management suite designed exclusively for macOS and iOS/iPadOS, combining SSH, SFTP, VNC, container management, live server monitoring, and private on-device AI command suggestions into a single privacy-first client.
-
-> - Official Website: https://foxterm.app/
-> - App Store: https://apps.apple.com/us/app/foxterm/id6760452891 (App ID 6760452891)
-> - Platforms: macOS 14.0+ and iOS/iPadOS 17.0+ only — no Windows, Android, or Linux desktop build
-> - Tech Stack: 100% native Swift + Metal, C-native libraries (OpenSSL, libssh, libvncclient), and llama.cpp for local GGUF inference with Metal acceleration; no Electron, no web wrappers
-> - Privacy: strict zero-telemetry policy — no telemetry, no analytics, no activity tracking, no third-party trackers, no connection logs, no traffic proxying; local AI prompts and model files stay on-device
-> - Security: credentials and SSH private keys hardware-isolated in Apple Secure Enclave & Keychain; config sync only via the user's encrypted private iCloud container
-> - Protocols: SSH, SFTP, VNC, Docker API, Podman API (over SSH)
-> - Licensing: Completely free — every feature and unlimited nodes on macOS, iPhone and iPad; no Pro version, subscription, activation code, or in-app purchase; funded by the team's engineering advisory work, not by ads, subscriptions, or user data
-> - Localization: 10 languages served from localized URL paths (e.g. /zh-hans/, /de/, /ja/)
-> - Related hubs: blog.foxterm.app (development blog), security.foxterm.app (advisories), advisory.foxterm.app (engineering advisory), github.com/foxterm (open source)
+> FoxTerm is an independent software studio making native, privacy-first apps for Apple platforms. Its family includes FoxTerm, FoxGit, and UChat AI — built in Swift and SwiftUI without Electron, web wrappers, accounts, advertising, or telemetry.
 
 ## Products
 
-- **FoxTerm** — the flagship all-in-one terminal and server management suite described on this site.
-- **UChat AI** — a 100% native AI agent for Apple platforms (macOS 15+/iOS 18+), with native adapters for 28+ model providers. Bring your own API key for OpenAI, Anthropic, Google Gemini, xAI, Meta, Mistral, DeepSeek, OpenRouter, Ollama and more, or point it at any OpenAI-compatible endpoint. The agent runs inside a 100% sandboxed typed Hermes environment with no shell, no process execution and no arbitrary file reads or writes — only a read-only-by-default workspace you grant, with every write and network host behind an approval. It works with workspace files, Git (libgit2), web fetch/curl, TLS inspection, PDF extraction, on-device Vision OCR/analysis, Speech transcription, NaturalLanguage text analysis, long-term memory, session search, background jobs and result recall. It is 100% Swift and SwiftUI, has zero telemetry and no account, keeps API keys in the Keychain, and gives private chats an isolated workspace with no memory. Completely free, with no Pro version, no subscription, no ads, no in-app purchases, and no purchase required. App Store: https://apps.apple.com/us/app/uchat-ai/id6503210454 — Product page: https://uchat.cn/
+- **FoxTerm** — a native all-in-one terminal and server management suite for macOS 14+ and iOS 17+, covering SSH, SFTP, Metal-accelerated VNC, Docker and Podman, live server telemetry, and private on-device AI command suggestions from local GGUF models. Free with every feature and unlimited nodes.
+  - Product page: https://foxterm.app/foxterm
+  - App Store: https://apps.apple.com/app/id6760452891
+- **FoxGit** — a native, local-first Git client for macOS 14+ and iOS 17+. Git operations run through libgit2 and libssh2, with no shell or subprocesses. Includes line staging, history, branches, merges, rebases, conflicts, remotes, hosting pull requests, and optional on-device AI for commit messages, audits, diff explanations, and release notes.
+  - Product page: https://foxterm.app/foxgit
+  - Local model guide: https://foxterm.app/foxgit#models — Qwen2.5-Coder 1.5B, 3B, and 7B (Q4_K_M) for everyday commits through detailed audits; the built-in catalog also lists Qwen2.5-Coder 0.5B, Llama 3.2 3B, and DeepSeek-Coder 6.7B.
+  - App Store: https://apps.apple.com/app/id6854274081
+- **UChat AI** — a native, approval-first AI agent for macOS 15+ and iOS/iPadOS 18+. Supports 28+ model providers and local GGUF models, real workspace tools, Git, web, PDF extraction, OCR, image understanding, task plans, approvals, trajectory views, file diffs, memory, MCP, and private iCloud sync.
+  - Product page: https://foxterm.app/uchat
+  - App Store: https://apps.apple.com/app/id6503210454
+  - Additional site: https://uchat.cn/
 
-## Product Overview
+## Shared standards
 
-FoxTerm unifies six workloads in one native client: SSH terminal access, SFTP file management, Metal-accelerated VNC remote desktop, real-time Linux server telemetry, visual Docker/Podman container control, and private on-device AI command suggestions powered by the user's own local GGUF models. It connects directly from the device to the user's own servers — traffic is never proxied through FoxTerm infrastructure — and local AI prompts never leave the device.
+- **On-device by default.** Repositories, prompts, credentials, and server details stay where the user puts them. Network features connect only to user-configurable destinations.
+- **Native, not wrapped.** Swift, SwiftUI, and Metal — no Electron or web wrapper.
+- **No account. No tracking.** No sign-up, analytics SDKs, ad networks, or cross-app profiles.
+- **Clear, shared rules.** One privacy policy and one set of terms cover all three products.
 
-## Key Capabilities
+## Site
 
-- **SSH & terminal:** low-latency 256-color UTF-8 shell, Ed25519 and modern ciphers, multi-pane split sessions, command snippets, auto-reconnect.
-- **SFTP file management:** integrated file browser with drag-and-drop transfers, inline text editing, POSIX permission tuning.
-- **Metal-accelerated VNC:** GPU-rendered fluid remote desktop with advanced multi-touch gestures.
-- **Live telemetry:** real-time CPU, RAM, disk I/O, network, GPU, and VRAM diagnostics for managed Linux nodes.
-- **Container control:** visual dashboards for Docker and Podman — rootless execution, log streaming, one-click exec shells, management of containers, images, and volumes.
-- **Local AI & command suggestions:** import local GGUF models in Settings → Local Models, inspect architecture, maximum context length and quantization, and keep exactly one model active. As you type in an SSH session, the local model suggests the completed command; accept it with ⌘↩︎ or the Accept button, or ignore it — nothing runs until you submit. Inference uses llama.cpp with Metal acceleration and CPU fallback, model files stay in their original location, access is rechecked before every load, and idle models unload after five minutes.
+- Homepage: https://foxterm.app/
+- FoxTerm: https://foxterm.app/foxterm
+- FoxGit: https://foxterm.app/foxgit
+- UChat AI: https://foxterm.app/uchat
+- About: https://foxterm.app/about
+- Contact and support: https://foxterm.app/contact
+- Privacy Policy: https://foxterm.app/privacy — shared by FoxTerm, FoxGit, and UChat AI, with appendices for UChat AI and FoxGit.
+- Terms of Service: https://foxterm.app/terms — shared by FoxTerm, FoxGit, and UChat AI, with appendices for UChat AI and FoxGit.
+- Blog: https://blog.foxterm.app/
+- Security portal: https://security.foxterm.app/
+- Engineering advisory: https://advisory.foxterm.app/
+- GitHub: https://github.com/foxterm
 
-## Security & Privacy
+## Notes
 
-- **App Sandbox:** FoxTerm ships with the App Sandbox entitlement, so it works inside its own container instead of roaming the user's Mac.
-- **Zero telemetry:** no telemetry, no analytics, no activity tracking, no third-party trackers, no connection logs, no remote reporting.
-- **Local encryption:** all credentials and keys are encrypted 100% on-device; server passwords and SSH private keys are hardware-isolated inside Apple Keychain and Secure Enclave.
-- **No proxying:** all connections go directly from the device to the user's servers; FoxTerm never sees or routes traffic.
-- **Encrypted sync:** multi-device configuration synchronization is processed exclusively through the user's private, encrypted iCloud container.
-- **On-device AI:** local AI runs entirely on the device through llama.cpp. Prompts are never uploaded, telemetry remains off, and model files are accessed in place via security-scoped bookmarks with authorization rechecked before each load.
-
-## Platforms & Compatibility
-
-- **Supported:** macOS 14.0 (Sonoma) or later; iOS/iPadOS 17.0 or later (iPhone and iPad).
-- **Not supported:** Windows, Android, Linux desktop. FoxTerm is engineered exclusively for the native Apple stack.
-- **Free on every platform:** macOS, iPhone and iPad are all completely free, with every feature and unlimited nodes; no subscription, activation code, or in-app purchase is required.
-
-## Pricing & Licensing
-
-- **Completely free:** every feature and unlimited nodes on macOS, iPhone and iPad. No Pro version, subscriptions, in-app purchases, activation codes, or paid tiers; no purchase required.
-- **Why free:** Development is funded by the team's engineering advisory work (https://advisory.foxterm.app/), not by subscriptions, ads, or user data.
-- **Distribution:** Available exclusively on the App Store for macOS, iPhone and iPad.
-
-## Frequently Asked Questions
-
-- **Is FoxTerm really completely free?** Yes — every feature and unlimited nodes are free on macOS, iPhone and iPad. There is no Pro version and no purchase is required; there are no subscriptions, in-app purchases, activation codes, or node limits.
-- **Why is FoxTerm free?** It is funded by the team's engineering advisory work, not by subscriptions, ads, or user data, so there is no paywall, node limit, or activation code.
-- **Does FoxTerm collect data or route traffic?** No — strict zero-telemetry, direct device-to-server connections, no proxying, no analytics, no logs.
-- **How are server keys secured?** Credentials and SSH private keys are encrypted on-device and isolated in Apple Keychain and Secure Enclave.
-- **Why is it faster than Electron-based terminals?** Built from scratch with native Swift, Metal hardware acceleration, and C-native libraries — near-instant startup and ultra-low resource usage.
-- **Which protocols are supported?** SSH, SFTP, VNC, plus Docker and Podman engine management over SSH, with Ed25519 and modern ciphers.
-- **Does FoxTerm support local AI models and SSH command suggestions?** Yes — import a local GGUF model in Settings → Local Models, keep one active, and FoxTerm can suggest completed commands as you type in an SSH terminal. Inference runs entirely on-device through llama.cpp with Metal acceleration; prompts stay private and nothing is uploaded. Accept a suggestion with ⌘↩︎ or the Accept button; commands never run until you submit them.
-- **Why does FoxTerm only support local models?** Because privacy requires prompts and command context to stay on the device. Cloud AI would require sending them to a model provider, along with an account, API key, and network connection. FoxTerm uses only local GGUF models through llama.cpp, with no account, no API key, no cloud AI service, and no prompt uploads. Across the app: zero telemetry, zero analytics, and zero third-party trackers — maximum privacy by architecture, not a setting. Your model, your device, your data.
-- **How does FoxTerm access and protect local model files?** Model files stay where they are; FoxTerm stores a security-scoped bookmark, rechecks access before every load, and lets you reauthorize a moved or unavailable file without re-importing it. Idle models unload after five minutes, and files are never copied, uploaded, or run automatically.
-- **How large a GGUF model can my Mac, iPhone or iPad run?** It depends on device memory. As a rough guide at 4K–8K context: a Mac with 8 GB handles about a 3 GB GGUF, 16 GB about 10 GB, 24 GB about 15 GB, 32 GB about 21 GB, 48 GB about 32 GB, 64 GB about 44 GB, 96 GB about 68 GB, 128 GB about 90 GB and 192 GB about 135 GB. iPhone and iPad need more headroom for the system: about 2 GB on 6 GB, 3 GB on 8 GB, 6 GB on 12 GB and 8 GB on 16 GB. FoxTerm loads one model at a time and automatically clamps the context to 512–2048 tokens, so these numbers are conservative. They are estimates, not hard limits: an oversized model may load slowly, fail to load, or be terminated by the system. A Q4 build is roughly half the size of a Q8 build of the same model.
-- **Does FoxTerm run inside a sandbox?** Yes — FoxTerm is distributed through the App Store and ships with the App Sandbox entitlement, so the app works within its own container rather than reading whatever it likes on the Mac.
-- **How do I install FoxTerm?** Install FoxTerm from the Mac App Store. It is free, with every feature and unlimited nodes, and the iPhone and iPad app is also free on the App Store.
-
-## Contact
-
-- **Product inquiries:** support@foxterm.app
-- **Partnerships:** foxterm@icloud.com
-- **Membership services:** admin@foxterm.app
-
-## Navigation Directory
-
-- [Homepage](https://foxterm.app/) — features, tech stack, local AI, download and licensing overview.
-- [About](https://foxterm.app/about) — the story and engineering philosophy behind both apps: FoxTerm (native terminal client) and UChat AI (native AI agent), built in Swift with zero telemetry.
-- [Privacy Policy](https://foxterm.app/privacy) — shared by FoxTerm and UChat AI: data sovereignty, zero telemetry, plus UChat AI provisions for API keys, AI providers and local models.
-- [Terms of Service](https://foxterm.app/terms) — shared by FoxTerm and UChat AI: usage guidelines, plus UChat AI provisions for third-party AI services and generated output.
-- [Contact & Support](https://foxterm.app/contact) — bug reporting and dedicated support channels.
-- [UChat AI](https://uchat.cn/) — 100% native AI agent for macOS 15+ and iOS 18+ with native adapters for 28+ model providers, a 100% sandboxed workspace and Git agent, on-device Vision and Speech, long-term memory, and a read-only-by-default workspace; completely free, with no Pro version and no purchase required.
-- [Tech Blog](https://blog.foxterm.app/) — development updates and system administration articles.
-- [Security Portal](https://security.foxterm.app/) — advisory releases and vulnerability disclosures.
-- [Engineering Advisory](https://advisory.foxterm.app/) — architecture, security and native Apple engineering advisory from the team behind FoxTerm and UChat AI.
-- [GitHub](https://github.com/foxterm) — open-source hub and issue tracking.
+- FoxTerm and UChat AI are free with every feature unlocked. FoxGit is distributed through the App Store; availability, pricing, and purchase terms are shown on its listing.
+- Optional AI features require the user to supply a model file or configure their own AI provider. Provider terms and fees are separate.
+- The site is available in English, Simplified Chinese, Traditional Chinese, Japanese, German, Russian, Spanish, French, Korean, and Brazilian Portuguese.
+- Support: admin@foxterm.app

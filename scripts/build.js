@@ -26,6 +26,14 @@ const PARTIALS = {
     path.join(TPL, "partials", "background.ejs"),
     "utf8",
   ),
+  advisory: fs.readFileSync(
+    path.join(TPL, "partials", "advisory.ejs"),
+    "utf8",
+  ),
+  modelGuide: fs.readFileSync(
+    path.join(TPL, "partials", "modelGuide.ejs"),
+    "utf8",
+  ),
   langSwitcher: fs.readFileSync(
     path.join(TPL, "partials", "langSwitcher.ejs"),
     "utf8",
@@ -68,9 +76,10 @@ const FAQ_ANSWER_ORDER = {
 };
 
 function faqAnswerText(t, i) {
-  const order = FAQ_ANSWER_ORDER[i];
+  const hasMultipleParts = t[`faq.items.${i}.answer.1`] !== undefined;
+  const order = hasMultipleParts ? FAQ_ANSWER_ORDER[i] : undefined;
   // 未登记顺序的多段答案无法可靠还原，跳过而不是输出错乱文本
-  if (!order && t[`faq.items.${i}.answer.1`] !== undefined) return "";
+  if (hasMultipleParts && !order) return "";
   const parts = [];
   if (order) {
     for (const n of order) {
@@ -161,7 +170,11 @@ function renderPage(langCode, pageName) {
     ...CFG.nav[navKey],
     type: navKey,
   };
-  navCfg.cta = { ...navCfg.cta, href: localizeHref(navCfg.cta.href) };
+  navCfg.cta = {
+    ...CFG.nav[navKey].cta,
+    ...(cfg.cta || {}),
+    href: localizeHref((cfg.cta && cfg.cta.href) || CFG.nav[navKey].cta.href),
+  };
   navCfg.links = (navCfg.links || []).map((l) => ({
     ...l,
     href: localizeHref(l.href),
@@ -173,15 +186,37 @@ function renderPage(langCode, pageName) {
     ...l,
     href: localizeHref(l.href),
   }));
-  // 全站产品清单（页脚产品行）
+  // 全站产品清单（导航、首页卡片、页脚、产品页交叉推荐共用）
+  const isZh = /^zh/i.test(langCode);
+  const pickMedia = (media) => {
+    if (!media) return undefined;
+    if (typeof media === "string") return media;
+    return isZh ? media.zh || media.en : media.en || media.zh;
+  };
+  const productHero = (product, field) => {
+    const local = packs[langCode]?.[product.page]?.hero?.[field];
+    const fallback = enPack?.[product.page]?.hero?.[field];
+    return local !== undefined ? local : fallback;
+  };
   const productLinks = (CFG.products || []).map((p) => ({
     ...p,
     href: localizeHref(p.href),
+    previewUrl: pickMedia(p.preview),
+    galleryUrls: pickMedia(p.gallery) || [],
+    phoneUrl: pickMedia(p.phone),
+    summary: productHero(p, "subtitle") || [],
+    badge: productHero(p, "badge") || [],
+    tags: productHero(p, "tags") || [],
+    storeUrl: p.storeId
+      ? `https://apps.apple.com/${lang.storefront}/app/id${p.storeId}`
+      : null,
+    active: p.page === pageName,
   }));
+  const product = productLinks.find((p) => p.page === pageName) || null;
 
   // 首页 JSON-LD 补充 FAQPage（语言包里的 jsonld 保持静态，构建时注入 FAQ）
   const seo = { ...(pack._seo[pageName] || {}) };
-  if (pageName === "index" && seo.jsonld) {
+  if (cfg.faq && seo.jsonld) {
     try {
       const ld = JSON.parse(seo.jsonld);
       const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
@@ -222,6 +257,8 @@ function renderPage(langCode, pageName) {
     navCfg,
     footerLinks,
     productLinks,
+    product,
+    currentPage: pageName,
     defaultDir: CFG.langs[CFG.site.defaultLang].dir,
     htmlLang: lang.htmlLang,
   };
@@ -229,12 +266,25 @@ function renderPage(langCode, pageName) {
   locals.langSwitcher = ejs.render(PARTIALS.langSwitcher, locals);
   locals.nav = ejs.render(PARTIALS.nav, locals);
   locals.footer = ejs.render(PARTIALS.footer, locals);
+  locals.advisory = ejs.render(PARTIALS.advisory, locals);
+  if (pageName === "foxgit")
+    locals.modelGuide = ejs.render(PARTIALS.modelGuide, locals);
   locals.background = ejs.render(PARTIALS.background, {
-    ambientTheme: pageName === "uchat" ? "ai" : "fox",
+    ambientTheme:
+      pageName === "index"
+        ? "family"
+        : pageName === "uchat"
+          ? "ai"
+          : pageName === "foxgit"
+            ? "git"
+            : "fox",
   });
   if (cfg.localized) locals.head = ejs.render(PARTIALS.head, locals);
 
-  const tpl = fs.readFileSync(path.join(TPL, pageName + ".ejs"), "utf8");
+  const tpl = fs.readFileSync(
+    path.join(TPL, (cfg.template || pageName) + ".ejs"),
+    "utf8",
+  );
   return ejs.render(tpl, locals);
 }
 

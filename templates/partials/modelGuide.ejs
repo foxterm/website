@@ -1,0 +1,102 @@
+<!-- Local AI Model Guide -->
+<section id="models" class="relative z-10 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+    <div class="max-w-3xl">
+      <span class="product-badge">
+        <span
+          class="w-1.5 h-1.5 rounded-full"
+          style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+        ></span>
+        <%= t["ggufGuide.badge.0"] %>
+      </span>
+      <h2 class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]">
+        <%= t["ggufGuide.title.0"] %>
+        <span class="product-gradient-text"><%= t["ggufGuide.title.1"] %></span>
+      </h2>
+      <p class="mt-4 text-sm sm:text-base leading-relaxed text-zinc-400">
+        <%= t["ggufGuide.lede.0"] %>
+      </p>
+    </div>
+
+    <%
+      const models = [
+        {
+          name: "Qwen2.5-Coder 1.5B Instruct",
+          file: "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+          size: "~0.99 GB",
+          url: "https://huggingface.co/bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+        },
+        {
+          name: "Qwen2.5-Coder 3B Instruct",
+          file: "Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+          size: "~1.93 GB",
+          url: "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+        },
+        {
+          name: "Qwen2.5-Coder 7B Instruct",
+          file: "Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+          size: "~4.68 GB",
+          url: "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/main/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+        },
+      ];
+    %>
+
+    <div class="mt-9 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+      <% for (let i = 0; i < 3; i++) { const m = models[i]; %>
+      <div class="model-card">
+        <div class="flex items-center justify-between gap-3">
+          <span class="product-badge">
+            <span
+              class="w-1.5 h-1.5 rounded-full"
+              style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+            ></span>
+            <%= t["ggufGuide.models." + i + ".tier.0"] %>
+          </span>
+          <span class="model-card__format">GGUF</span>
+        </div>
+
+        <h3 class="model-card__name"><%= m.name %></h3>
+        <code class="model-card__file"><%= m.file %></code>
+
+        <div class="model-card__stats">
+          <div class="model-card__stat">
+            <div class="model-card__stat-label"><%= t["ggufGuide.labels.size.0"] %></div>
+            <div class="model-card__stat-value"><%= m.size %></div>
+          </div>
+          <div class="model-card__stat">
+            <div class="model-card__stat-label"><%= t["ggufGuide.labels.quant.0"] %></div>
+            <div class="model-card__stat-value model-card__stat-value--accent">Q4_K_M</div>
+          </div>
+        </div>
+
+        <div class="model-card__label"><%= t["ggufGuide.labels.devices.0"] %></div>
+        <p class="model-card__devices"><%= t["ggufGuide.models." + i + ".devices.0"] %></p>
+        <p class="model-card__feature"><%= t["ggufGuide.models." + i + ".feature.0"] %></p>
+
+        <a
+          href="<%= m.url %>"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="model-card__download"
+        >
+          <span><%= t["ggufGuide.download.0"] %></span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </a>
+      </div>
+      <% } %>
+    </div>
+
+    <div class="mt-8 sm:mt-10 flex items-start gap-3 rounded-2xl bg-amber-500/5 border border-amber-500/20 p-5 sm:p-6">
+      <span
+        class="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-400 font-mono text-[11px] font-bold"
+        >!</span
+      >
+      <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+        <strong class="block text-zinc-200 mb-1"
+          ><%= t["ggufGuide.warning.title.0"] %></strong
+        >
+        <%= t["ggufGuide.warning.body.0"] %>
+      </p>
+    </div>
+  </div>
+</section>

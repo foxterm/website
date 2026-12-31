@@ -10,12 +10,15 @@
     <!-- Navigation -->
     <%- nav %>
 
-    <% const uchatLink = productLinks.find((p) => p.key === "brand.uchatAI.0") || { href: "https://uchat.cn/" }; %>
+    <%
+      const uchatLink = productLinks.find((p) => p.key === "brand.uchatAI.0") || { href: "https://uchat.cn/" };
+      const foxgitLink = productLinks.find((p) => p.key === "brand.foxgit.0") || { href: "/foxgit" };
+    %>
 
     <!-- Main Content -->
     <main class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
       <!-- Hero -->
-      <div class="mb-14 text-left">
+      <div class="mb-12 sm:mb-14 text-left">
         <div
           class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-fox-500/10 border border-fox-500/20 text-fox-500 text-xs font-mono font-medium mb-6"
         >
@@ -36,6 +39,46 @@
           <%= t["content.lede.0"] %>
         </p>
       </div>
+
+      <!-- Product family -->
+      <section class="mb-14 sm:mb-16" aria-labelledby="about-products">
+        <h2
+          id="about-products"
+          class="font-mono text-[10px] font-bold uppercase tracking-[0.22em] text-fox-500 mb-5"
+        >
+          <%= t["brand.productsLabel.0"] %>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <% for (const p of productLinks) { %>
+          <a
+            href="<%= p.href %>"
+            class="about-app-card"
+            style="--accent-rgb: <%= p.accentRgb %>"
+            aria-label="<%= t[p.key] %> — <%= t['site.nav.learnMore'] %>"
+          >
+            <img
+              src="<%= p.logo %>"
+              alt=""
+              width="54"
+              height="54"
+              class="about-app-card__icon"
+              loading="lazy"
+            />
+            <h3 class="about-app-card__name"><%= t[p.key] %></h3>
+            <p class="about-app-card__summary"><%= p.summary[0] %></p>
+            <div class="about-app-card__tags">
+              <% for (const tag of p.tags.slice(0, 2)) { %>
+              <span class="about-app-card__tag"><%= tag[0] %></span>
+              <% } %>
+            </div>
+            <span class="about-app-card__cta">
+              <%= t["site.nav.learnMore"] %>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+          </a>
+          <% } %>
+        </div>
+      </section>
 
       <!-- The Origin Story -->
       <section class="mb-16">
@@ -66,7 +109,67 @@
         </div>
       </section>
 
-      <!-- Philosophy Grid -->
+      <!-- Shared standards -->
+      <section class="mb-16">
+        <div
+          class="text-fox-500 font-mono font-bold text-xs mb-6 tracking-widest uppercase"
+        >
+          <span class="text-zinc-600">02 /</span>
+          <%= t["standards.label"] %>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">
+          <%= t["standards.title"] %>
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+          <%= t["standards.subtitle"] %>
+        </p>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <% for (let i = 0; i < 4; i++) { %>
+          <div class="standard-card">
+            <div class="standard-card__number">0<%= i + 1 %></div>
+            <div class="standard-card__icon">
+              <% if (i === 0) { %>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2" /><path d="M8 20h8M12 16v4" /></svg>
+              <% } else if (i === 1) { %>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 7v5c0 3.8 2.7 6.4 7 8 4.3-1.6 7-4.2 7-8V7l-7-3.5Z" /><path d="m9 12 2 2 4-4" /></svg>
+              <% } else if (i === 2) { %>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12c2.2-4.4 5.5-6.6 10-6.6 2.2 0 4.1.5 6 1.5" /><path d="M20 12c-2.2 4.4-5.5 6.6-10 6.6-2.2 0-4.1-.5-6-1.5" /><path d="m17.5 4.5 2.7 2.4-2.7 2.4M6.5 19.5l-2.7-2.4 2.7-2.4" /></svg>
+              <% } else { %>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10a2 2 0 0 1 2 2v14l-7-3-7 3V6a2 2 0 0 1 2-2Z" /><path d="M9 9h6M9 13h4" /></svg>
+              <% } %>
+            </div>
+            <h3 class="mt-6 text-base font-bold tracking-tight text-white">
+              <%= t["standards.items." + i + ".title"] %>
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm leading-relaxed text-zinc-400">
+              <%= t["standards.items." + i + ".body"] %>
+            </p>
+          </div>
+          <% } %>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <a
+            href="<%= urlPath(lang.dir, '/privacy') %>"
+            class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-fox-500"></span>
+            <%= t["standards.privacyLink"] %>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true" class="w-3 h-3 text-zinc-600"><path d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+          <a
+            href="<%= urlPath(lang.dir, '/terms') %>"
+            class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-zinc-600"></span>
+            <%= t["standards.termsLink"] %>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true" class="w-3 h-3 text-zinc-600"><path d="M2.5 9.5 9.5 2.5M4.5 2.5h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Tech Stack -->
       <section class="mb-16">
         <div
           class="text-fox-500 font-mono font-bold text-xs mb-6 tracking-widest"
@@ -77,132 +180,6 @@
           <%= t["content.sections.1.title.0"] %>
         </h2>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div
-            class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
-          >
-            <div
-              class="w-10 h-10 rounded-xl bg-fox-500/10 border border-fox-500/25 flex items-center justify-center text-fox-500 mb-4 shadow-[0_0_15px_rgba(255,104,0,0.15)]"
-            >
-              <svg
-                class="w-5 h-5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
-                ></path>
-              </svg>
-            </div>
-            <h3 class="font-bold text-white text-sm mb-2">
-              <%= t["content.sections.1.subsections.0.title.0"] %>
-            </h3>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              <%= t["content.sections.1.body.0"] %>
-            </p>
-          </div>
-
-          <div
-            class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
-          >
-            <div
-              class="w-10 h-10 rounded-xl bg-fox-500/10 border border-fox-500/25 flex items-center justify-center text-fox-500 mb-4 shadow-[0_0_15px_rgba(255,104,0,0.15)]"
-            >
-              <svg
-                class="w-5 h-5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M16.5 10.5V6.75a4.5 4.5 0 00-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"
-                ></path>
-              </svg>
-            </div>
-            <h3 class="font-bold text-white text-sm mb-2">
-              <%= t["content.sections.1.subsections.1.title.0"] %>
-            </h3>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              <%= t["content.sections.1.body.1"] %>
-            </p>
-          </div>
-
-          <div
-            class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
-          >
-            <div
-              class="w-10 h-10 rounded-xl bg-fox-500/10 border border-fox-500/25 flex items-center justify-center text-fox-500 mb-4 shadow-[0_0_15px_rgba(255,104,0,0.15)]"
-            >
-              <svg
-                class="w-5 h-5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"
-                ></path>
-              </svg>
-            </div>
-            <h3 class="font-bold text-white text-sm mb-2">
-              <%= t["content.sections.1.subsections.2.title.0"] %>
-            </h3>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              <%= t["content.sections.1.body.2"] %>
-            </p>
-          </div>
-
-          <div
-            class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
-          >
-            <div
-              class="w-10 h-10 rounded-xl bg-fox-500/10 border border-fox-500/25 flex items-center justify-center text-fox-500 mb-4 shadow-[0_0_15px_rgba(255,104,0,0.15)]"
-            >
-              <svg
-                class="w-5 h-5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
-                ></path>
-              </svg>
-            </div>
-            <h3 class="font-bold text-white text-sm mb-2">
-              <%= t["content.sections.1.subsections.3.title.0"] %>
-            </h3>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              <%= t["content.sections.1.body.3"] %>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Tech Stack -->
-      <section class="mb-16">
-        <div
-          class="text-fox-500 font-mono font-bold text-xs mb-6 tracking-widest"
-        >
-          <%= t["content.sections.2.label.0"] %>
-        </div>
-        <h2 class="text-xl sm:text-2xl font-bold text-white mb-8">
-          <%= t["content.sections.2.title.0"] %>
-        </h2>
-
         <div
           class="p-6 sm:p-8 rounded-3xl bg-zinc-900/50 border border-zinc-800 backdrop-blur-xl relative overflow-hidden shadow-2xl"
         >
@@ -211,191 +188,18 @@
           ></div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
+            <% for (let i = 0; i < 6; i++) { %>
             <div>
               <div
                 class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
               >
-                <%= t["content.sections.2.specs.0.label.0"] %>
+                <%= t["content.sections.1.specs." + i + ".label.0"] %>
               </div>
               <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.0.value.0"] %>
+                <%= t["content.sections.1.specs." + i + ".value.0"] %>
               </div>
-            </div>
-            <div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
-              >
-                <%= t["content.sections.2.specs.1.label.0"] %>
-              </div>
-              <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.1.value.0"] %>
-              </div>
-            </div>
-            <div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
-              >
-                <%= t["content.sections.2.specs.2.label.0"] %>
-              </div>
-              <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.2.value.0"] %>
-              </div>
-            </div>
-            <div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
-              >
-                <%= t["content.sections.2.specs.3.label.0"] %>
-              </div>
-              <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.3.value.0"] %>
-              </div>
-            </div>
-            <div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
-              >
-                <%= t["content.sections.2.specs.4.label.0"] %>
-              </div>
-              <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.4.value.0"] %>
-              </div>
-            </div>
-            <div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest mb-1"
-              >
-                <%= t["content.sections.2.specs.5.label.0"] %>
-              </div>
-              <div class="text-sm text-white font-semibold">
-                <%= t["content.sections.2.specs.5.value.0"] %>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- UChat AI -->
-      <section class="mb-16">
-        <div
-          class="text-sky-400 font-mono font-bold text-xs mb-6 tracking-widest"
-        >
-          <%= t["content.uchat.label.0"] %>
-        </div>
-
-        <div
-          class="p-6 sm:p-10 rounded-3xl bg-gradient-to-br from-sky-500/10 via-violet-500/5 to-fuchsia-500/10 border border-sky-500/20 backdrop-blur-xl relative overflow-hidden shadow-2xl"
-        >
-          <div
-            class="absolute -right-16 -top-16 w-72 h-72 bg-sky-500/15 blur-[100px] rounded-full pointer-events-none"
-          ></div>
-          <div
-            class="absolute -left-16 -bottom-16 w-72 h-72 bg-fuchsia-500/10 blur-[100px] rounded-full pointer-events-none"
-          ></div>
-
-          <div
-            class="relative z-10 flex flex-col sm:flex-row items-start sm:items-center gap-5 mb-8"
-          >
-            <img
-              src="/assets/uchat-ai.png"
-              alt=""
-              class="w-16 h-16 rounded-2xl ring-1 ring-white/20 shadow-lg shadow-sky-500/20"
-            />
-            <div>
-              <h2
-                class="text-2xl sm:text-3xl font-extrabold ai-gradient-text mb-2"
-              >
-                <%= t["content.uchat.title.0"] %>
-              </h2>
-              <p class="text-sm text-zinc-300">
-                <%= t["content.uchat.tagline.0"] %>
-              </p>
-            </div>
-          </div>
-
-          <div
-            class="relative z-10 space-y-4 text-zinc-300 text-sm sm:text-base leading-relaxed"
-          >
-            <p><%= t["content.uchat.body.0"] %></p>
-            <p><%= t["content.uchat.body.1"] %></p>
-          </div>
-
-          <div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8">
-            <% for (const i of [0, 1, 2, 3]) { %>
-            <div
-              class="flex items-start gap-3 p-4 rounded-2xl bg-zinc-950/40 border border-white/5"
-            >
-              <span
-                class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-md bg-sky-500/15 border border-sky-400/25 flex items-center justify-center text-sky-300 text-[10px] font-bold"
-                >✓</span
-              >
-              <p class="text-xs text-zinc-300 leading-relaxed">
-                <%= t["content.uchat.items." + i + ".0"] %>
-              </p>
             </div>
             <% } %>
-          </div>
-
-          <div
-            class="relative z-10 grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-white/10"
-          >
-            <div class="text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">
-                0
-              </div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
-              >
-                <%= t["content.uchat.stats.0.0"] %>
-              </div>
-            </div>
-            <div class="text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">
-                0
-              </div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
-              >
-                <%= t["content.uchat.stats.1.0"] %>
-              </div>
-            </div>
-            <div class="text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">
-                100%
-              </div>
-              <div
-                class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
-              >
-                <%= t["content.uchat.stats.2.0"] %>
-              </div>
-            </div>
-          </div>
-
-          <div class="relative z-10 mt-8 text-center">
-            <a
-              href="<%= uchatLink.href %>"
-              class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/30 text-sky-200 font-semibold text-sm transition-all duration-300 shadow-[0_0_20px_rgba(56,189,248,0.2)] hover:shadow-[0_0_28px_rgba(56,189,248,0.4)] active:scale-95"
-            >
-              <img
-                src="/assets/uchat-ai.png"
-                alt=""
-                class="w-4 h-4 rounded-full ring-1 ring-white/10"
-              />
-              <span><%= t["content.uchat.cta.0"] %></span>
-              <svg
-                class="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                ></path>
-              </svg>
-            </a>
           </div>
         </div>
       </section>
@@ -405,7 +209,7 @@
         <div
           class="text-fox-500 font-mono font-bold text-xs mb-6 tracking-widest"
         >
-          <%= t["content.sections.3.label.0"] %>
+          <%= t["content.sections.2.label.0"] %>
         </div>
 
         <div
@@ -418,14 +222,14 @@
           <div
             class="space-y-4 text-zinc-300 text-sm sm:text-base leading-relaxed"
           >
-            <p><%= t["content.sections.3.body.0"] %></p>
+            <p><%= t["content.sections.2.body.0"] %></p>
             <p>
-              <%= t["content.sections.3.body.1"] %>
+              <%= t["content.sections.2.body.1"] %>
               <a
-                href="/contact"
+                href="<%= urlPath(lang.dir, '/contact') %>"
                 class="text-fox-500 hover:text-fox-400 underline underline-offset-2 transition-colors"
-                ><%= t["content.sections.3.links.0.0"] %></a
-              ><%= t["content.sections.3.body.2"] %>
+                ><%= t["content.sections.2.links.0.0"] %></a
+              ><%= t["content.sections.2.body.2"] %>
             </p>
           </div>
 
@@ -435,12 +239,12 @@
           >
             <div class="text-center">
               <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">
-                5
+                6
               </div>
               <div
                 class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
               >
-                <%= t["content.sections.3.specs.0.label.0"] %>
+                <%= t["content.sections.2.specs.0.label.0"] %>
               </div>
             </div>
             <div class="text-center">
@@ -450,7 +254,7 @@
               <div
                 class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
               >
-                <%= t["content.sections.3.specs.1.label.0"] %>
+                <%= t["content.sections.2.specs.1.label.0"] %>
               </div>
             </div>
             <div class="text-center">
@@ -460,7 +264,7 @@
               <div
                 class="text-[10px] font-mono text-zinc-500 uppercase tracking-widest"
               >
-                <%= t["content.sections.3.specs.2.label.0"] %>
+                <%= t["content.sections.2.specs.2.label.0"] %>
               </div>
             </div>
           </div>
@@ -478,15 +282,15 @@
           <h2
             class="text-xl sm:text-2xl font-bold text-white mb-3 relative z-10"
           >
-            <%= t["content.sections.4.title.0"] %>
+            <%= t["content.sections.3.title.0"] %>
           </h2>
           <p
             class="text-zinc-400 text-sm leading-relaxed mb-6 max-w-md mx-auto relative z-10"
           >
-            <%= t["content.sections.4.body.0"] %>
+            <%= t["content.sections.3.body.0"] %>
           </p>
           <div
-            class="flex flex-col sm:flex-row items-center justify-center gap-3 relative z-10"
+            class="flex flex-wrap flex-col sm:flex-row items-center justify-center gap-3 relative z-10"
           >
             <a
               href="https://apps.apple.com/<%= lang.storefront %>/app/foxterm/id6760452891"
@@ -499,7 +303,18 @@
                   d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
                 ></path>
               </svg>
-              <span><%= t["content.sections.4.links.0.0"] %></span>
+              <span><%= t["content.sections.3.links.0.0"] %></span>
+            </a>
+            <a
+              href="<%= foxgitLink.href %>"
+              class="px-6 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 text-zinc-100 font-semibold text-sm transition-all duration-300 active:scale-95 flex items-center gap-2"
+            >
+              <img
+                src="/assets/FoxGit.svg"
+                alt=""
+                class="w-4 h-4 rounded-[4px]"
+              />
+              <span><%= t["brand.foxgit.0"] %></span>
             </a>
             <a
               href="<%= uchatLink.href %>"
@@ -510,13 +325,13 @@
                 alt=""
                 class="w-4 h-4 rounded-full ring-1 ring-white/10"
               />
-              <span><%= t["content.sections.4.links.2.0"] %></span>
+              <span><%= t["content.sections.3.links.2.0"] %></span>
             </a>
             <a
               href="<%= urlPath(lang.dir, '/contact') %>"
               class="px-6 py-3 rounded-xl bg-zinc-800/60 hover:bg-zinc-700/60 border border-zinc-700/50 text-zinc-200 font-semibold text-sm transition-all duration-200 active:scale-95"
             >
-              <%= t["content.sections.4.links.1.0"] %>
+              <%= t["content.sections.3.links.1.0"] %>
             </a>
           </div>
         </div>

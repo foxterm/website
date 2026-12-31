@@ -6,14 +6,184 @@
   },
   "_shared": {
     "brand": {
-      "productsLabel": ["제품"],
-      "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"],
-      "advisory": ["자문"]
+      "productsLabel": [
+        "제품"
+      ],
+      "foxterm": [
+        "FoxTerm"
+      ],
+      "uchatAI": [
+        "UChat AI"
+      ],
+      "advisory": [
+        "자문"
+      ],
+      "foxgit": [
+        "FoxGit"
+      ]
+    },
+    "site": {
+      "nav": {
+        "appsLabel": "앱",
+        "studio": "앱 스튜디오",
+        "about": "소개",
+        "explore": "앱 살펴보기",
+        "download": "다운로드",
+        "openMenu": "메뉴 열기",
+        "menu": "메뉴",
+        "learnMore": "자세히 보기",
+        "allApps": "모든 앱",
+        "available": "App Store에서 제공 중",
+        "langAria": "언어",
+        "privacy": "개인정보 처리방침",
+        "terms": "이용약관",
+        "seeFeatures": "작동 방식 보기",
+        "contact": "문의하기"
+      },
+      "familyLabel": "같은 스튜디오의 앱"
+    },
+    "standards": {
+      "label": "공통 원칙",
+      "title": "도구는 달라도, 타협하지 않는 것은 같습니다.",
+      "subtitle": "우리가 만드는 모든 제품은 같은 엔지니어링과 개인정보 보호 원칙을 따릅니다. 로드맵의 약속이 아니라, 이미 코드가 그렇게 동작한다는 뜻입니다.",
+      "privacyLink": "공통 개인정보 처리방침 읽기",
+      "termsLink": "이용약관 읽기",
+      "items": [
+        {
+          "title": "기본은 내 기기 안에서",
+          "body": "저장소, 프롬프트, 서버 정보는 당신이 둔 곳에 남습니다. 네트워크가 필요한 기능은 당신이 정한 목적지에만 연결합니다."
+        },
+        {
+          "title": "감싼 것이 아닌, 네이티브",
+          "body": "Swift, SwiftUI, Metal을 Apple 플랫폼을 위해 만들었습니다. 브라우저를 앱으로 감싼 것이 아닙니다. 빠르게 시작하고 가볍게 동작하며, 시스템에 어울리는 컨트롤을 제공합니다."
+        },
+        {
+          "title": "계정 없음. 추적 없음.",
+          "body": "가입도, 분석 SDK도, 광고 네트워크도, 앱 간 프로필도 없습니다. 당신과 일 사이에 서는 서버를 우리는 운영하지 않습니다."
+        },
+        {
+          "title": "명확하고 공통된 규칙",
+          "body": "개인정보 처리방침과 이용약관은 제품군 전체에 적용됩니다. 앱이 무엇을 하고 어떻게 연결하는지 평이한 언어로 설명합니다."
+        }
+      ]
     }
   },
   "_seo": {
     "index": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
+      "keywords": "FoxTerm, FoxGit, UChat AI, Apple 네이티브 앱, macOS 앱, iOS 앱, SSH 클라이언트, Git 클라이언트, AI 에이전트, 로컬 AI, 개인정보",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "7 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "og:description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
+      "og:url": "https://foxterm.app/ko/",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "twitter:description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/ko/\",\"name\":\"FoxTerm\",\"description\":\"한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/ko/#apps\",\"name\":\"FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxgit\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6854274081\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/ko/uchat\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6503210454\"}}]}]}"
+    },
+    "about": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
+      "description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
+      "keywords": "FoxTerm 소개, SSH 클라이언트, 터미널 에뮬레이터, macOS SSH, iOS 터미널, Swift SSH 클라이언트, 네이티브 터미널, 보안 터미널, FoxTerm 스토리, UChat AI, FoxGit",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
+      "og:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
+      "og:url": "https://foxterm.app/ko/about",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/ko/about\",\"inLanguage\":\"ko\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko//foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/ko//foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/ko//uchat\"}]}",
+      "twitter:title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
+      "twitter:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음."
+    },
+    "contact": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "문의 및 수주 개발 - FoxTerm | 개발자 직통",
+      "description": "FoxTerm 핵심 설계자와 직통: 제품 지원, 버그 보고, 또는 React, React Native, Go, Swift 등의 수주 개발. 독립 엔지니어가 직접 진행합니다.",
+      "keywords": "FoxTerm 문의, FoxTerm 지원, SSH 클라이언트 지원, 개발자 피드백, 터미널 도움말 센터, 수주 개발, React 개발, React Native 개발, Go 개발, Swift 개발",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "문의하기 - FoxTerm",
+      "og:description": "핵심 설계자에게 직접 연결되는 라인. 제품 지원, 버그 보고 — 또는 제대로 만들 가치가 있는 프로젝트.",
+      "og:url": "https://foxterm.app/ko/contact",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"문의하기 - FoxTerm\",\"url\":\"https://foxterm.app/ko/contact\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 사용자가 핵심 개발자에게 직접 닿을 수 있는 지원 페이지.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"문의하기\",\"item\":\"https://foxterm.app/ko/contact\"}]}}"
+    },
+    "privacy": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
+      "description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
+      "keywords": "FoxTerm 개인정보, 제로 텔레메트리, 터미널 개인 정보, SSH 보안, 데이터 보호, Secure Enclave 암호화, UChat AI",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
+      "og:description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
+      "og:url": "https://foxterm.app/ko/privacy",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"개인정보 처리방침 - FoxTerm\",\"url\":\"https://foxterm.app/ko/privacy\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 개인정보 처리방침: 제로 텔레메트리 보호, 로컬 암호화, 사용자 데이터의 완전한 주권을 설명합니다.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"개인정보 처리방침\",\"item\":\"https://foxterm.app/ko/privacy\"}]}}",
+      "twitter:title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
+      "twitter:description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙."
+    },
+    "terms": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "이용약관 - FoxTerm, FoxGit, UChat AI",
+      "description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
+      "keywords": "FoxTerm 서비스 약관, EULA, 라이선스 계약, App Store 약관, UChat AI",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "이용약관 - FoxTerm, FoxGit, UChat AI",
+      "og:description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
+      "og:url": "https://foxterm.app/ko/terms",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"서비스 약관 - FoxTerm\",\"url\":\"https://foxterm.app/ko/terms\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 서비스 약관: 무료 라이선스, 허용되는 사용, 법적 면책 조항.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"서비스 약관\",\"item\":\"https://foxterm.app/ko/terms\"}]}}",
+      "twitter:title": "이용약관 - FoxTerm, FoxGit, UChat AI",
+      "twitter:description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항."
+    },
+    "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm - macOS 및 iOS용 SSH, VNC, SFTP, Docker & 로컬 AI 클라이언트 | 터미널 앱",
       "description": "FoxTerm은 macOS와 iOS를 위한 개인정보 보호 중심의 네이티브 터미널 앱입니다. 빠른 SSH, SFTP, Metal 가속 VNC, Linux 실시간 텔레메트리, Docker/Podman 시각적 관리, 직접 준비한 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안을 제공합니다. 제로 텔레메트리. 영구 무료.",
@@ -41,629 +211,158 @@
       "twitter:image:alt": "FoxTerm 터미널 앱",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"macOS 14.0 이상, iOS 17.0 이상이 필요합니다.\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"완전 무료; 모든 기능과 무제한 노드 포함\"},\"description\":\"macOS 및 iOS용 개인정보 보호 중심 네이티브 터미널. SSH, SFTP, Metal 가속 VNC, 실시간 텔레메트리, Docker 및 Podman 관리, 로컬 GGUF 모델 기반 온디바이스 AI 명령 제안을 제공합니다.\",\"downloadUrl\":\"https://apps.apple.com/kr/app/foxterm/id6760452891\",\"featureList\":\"macOS, iOS, iPadOS에서 완전 무료; 무제한 노드; 제로 텔레메트리; Secure Enclave 키 보호; 로컬 GGUF 모델; 온디바이스 AI 명령 제안\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\",\"inLanguage\":\"ko-KR\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"기능\",\"item\":\"https://foxterm.app/ko/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"사용 사례\",\"item\":\"https://foxterm.app/ko/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"아키텍처\",\"item\":\"https://foxterm.app/ko/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"보안\",\"item\":\"https://foxterm.app/ko/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"무료\",\"item\":\"https://foxterm.app/ko/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"FAQ\",\"item\":\"https://foxterm.app/ko/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"다운로드\",\"item\":\"https://foxterm.app/ko/#download\"}]}]}"
     },
-    "about": {
+    "foxgit": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "소개 | FoxTerm 및 UChat AI —— 두 네이티브 앱, 하나의 기준",
-      "description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트)과 UChat AI(네이티브 AI 에이전트) 뒤에 담긴 이야기와 엔지니어링 원칙. Swift, 제로 텔레메트리, 웹 래퍼 없음.",
-      "keywords": "FoxTerm 소개, SSH 클라이언트, 터미널 에뮬레이터, macOS SSH, iOS 터미널, Swift SSH 클라이언트, 네이티브 터미널, 보안 터미널, FoxTerm 스토리, UChat AI",
+      "title": "FoxGit — 온디바이스 AI를 갖춘 macOS 및 iOS 네이티브 Git 클라이언트",
+      "description": "FoxGit은 macOS와 iOS를 위한 네이티브 오프라인 우선 Git 클라이언트입니다. 줄 단위 스테이징, 기록 검토, 충돌 해결, 온디바이스 AI를 libgit2와 libssh2로. 셸은 필요 없습니다.",
+      "keywords": "FoxGit, 네이티브 Git 클라이언트, macOS Git 클라이언트, iOS Git 클라이언트, libgit2, 온디바이스 AI, 로컬 AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "한국어",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "소개 | FoxTerm 및 UChat AI —— 두 네이티브 앱, 하나의 기준",
-      "og:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트)과 UChat AI(네이티브 AI 에이전트) 뒤에 담긴 이야기와 엔지니어링 원칙. Swift, 제로 텔레메트리, 웹 래퍼 없음.",
-      "og:url": "https://foxterm.app/ko/about",
+      "og:title": "FoxGit — 온디바이스 AI를 갖춘 macOS 및 iOS 네이티브 Git 클라이언트",
+      "og:description": "FoxGit은 macOS와 iOS를 위한 네이티브 오프라인 우선 Git 클라이언트입니다. 줄 단위 스테이징, 기록 검토, 충돌 해결, 온디바이스 AI를 libgit2와 libssh2로. 셸은 필요 없습니다.",
+      "og:url": "https://foxterm.app/ko/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"FoxTerm 소개\",\"url\":\"https://foxterm.app/ko/about\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm의 이야기 — macOS 및 iOS를 위한 네이티브 SSH, SFTP, VNC, Docker 클라이언트.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"소개\",\"item\":\"https://foxterm.app/ko/about\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxGit",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxGit — 온디바이스 AI를 갖춘 macOS 및 iOS 네이티브 Git 클라이언트",
+      "twitter:description": "FoxGit은 macOS와 iOS를 위한 네이티브 오프라인 우선 Git 클라이언트입니다. 줄 단위 스테이징, 기록 검토, 충돌 해결, 온디바이스 AI를 libgit2와 libssh2로. 셸은 필요 없습니다.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxGit",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"description\":\"FoxGit은 macOS와 iOS를 위한 네이티브 오프라인 우선 Git 클라이언트입니다. 줄 단위 스테이징, 기록 검토, 충돌 해결, 온디바이스 AI를 libgit2와 libssh2로. 셸은 필요 없습니다.\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 14+, iOS 17+\",\"featureList\":\"libgit2, 로컬 AI, 셸 없음, macOS + iOS, App Sandbox, 텔레메트리 없음\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6854274081\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"앱\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"FoxGit\",\"item\":\"https://foxterm.app/ko/foxgit\"}]}]}"
     },
-    "contact": {
+    "uchat": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "문의 및 수주 개발 - FoxTerm | 개발자 직통",
-      "description": "FoxTerm 핵심 설계자와 직통: 제품 지원, 버그 보고, 또는 React, React Native, Go, Swift 등의 수주 개발. 독립 엔지니어가 직접 진행합니다.",
-      "keywords": "FoxTerm 문의, FoxTerm 지원, SSH 클라이언트 지원, 개발자 피드백, 터미널 도움말 센터, 수주 개발, React 개발, React Native 개발, Go 개발, Swift 개발",
+      "title": "UChat AI — Mac, iPhone, iPad를 위한 네이티브 AI 에이전트",
+      "description": "UChat AI는 28+ 모델 제공업체, 로컬 GGUF 모델, 실제 워크스페이스 도구, 개인 iCloud 동기화를 갖춘 승인 우선 네이티브 AI 에이전트입니다. 계정도 분석도 없습니다.",
+      "keywords": "UChat AI, 네이티브 AI 에이전트, macOS AI 에이전트, iOS AI 에이전트, 로컬 GGUF, OpenAI, Anthropic, DeepSeek, Ollama, MCP",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "한국어",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "문의하기 - FoxTerm",
-      "og:description": "핵심 설계자에게 직접 연결되는 라인. 제품 지원, 버그 보고 — 또는 제대로 만들 가치가 있는 프로젝트.",
-      "og:url": "https://foxterm.app/ko/contact",
+      "og:title": "UChat AI — Mac, iPhone, iPad를 위한 네이티브 AI 에이전트",
+      "og:description": "UChat AI는 28+ 모델 제공업체, 로컬 GGUF 모델, 실제 워크스페이스 도구, 개인 iCloud 동기화를 갖춘 승인 우선 네이티브 AI 에이전트입니다. 계정도 분석도 없습니다.",
+      "og:url": "https://foxterm.app/ko/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"문의하기 - FoxTerm\",\"url\":\"https://foxterm.app/ko/contact\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 사용자가 핵심 개발자에게 직접 닿을 수 있는 지원 페이지.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"문의하기\",\"item\":\"https://foxterm.app/ko/contact\"}]}}"
-    },
-    "privacy": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "개인정보 처리방침 - FoxTerm 및 UChat AI",
-      "description": "FoxTerm 및 UChat AI 개인정보 처리방침. 제로 텔레메트리, 기기 내 암호화, AI 프로바이더·API 키·로컬 모델에 대한 명확한 규정을 확인하세요.",
-      "keywords": "FoxTerm 개인정보, 제로 텔레메트리, 터미널 개인 정보, SSH 보안, 데이터 보호, Secure Enclave 암호화, UChat AI",
-      "author": "FoxTerm",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "한국어",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "ko_KR",
-      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "개인정보 처리방침 - FoxTerm 및 UChat AI",
-      "og:description": "FoxTerm 및 UChat AI 개인정보 처리방침. 제로 텔레메트리, 기기 내 암호화, AI 프로바이더·API 키·로컬 모델에 대한 명확한 규정을 확인하세요.",
-      "og:url": "https://foxterm.app/ko/privacy",
-      "og:site_name": "FoxTerm",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"개인정보 처리방침 - FoxTerm\",\"url\":\"https://foxterm.app/ko/privacy\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 개인정보 처리방침: 제로 텔레메트리 보호, 로컬 암호화, 사용자 데이터의 완전한 주권을 설명합니다.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"개인정보 처리방침\",\"item\":\"https://foxterm.app/ko/privacy\"}]}}"
-    },
-    "terms": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "서비스 약관 - FoxTerm 및 UChat AI",
-      "description": "FoxTerm 및 UChat AI 서비스 약관. 라이선스, 허용되는 사용, AI 제공자 책임, 면책 조항.",
-      "keywords": "FoxTerm 서비스 약관, EULA, 라이선스 계약, App Store 약관, UChat AI",
-      "author": "FoxTerm",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "한국어",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "ko_KR",
-      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "서비스 약관 - FoxTerm 및 UChat AI",
-      "og:description": "FoxTerm 및 UChat AI 서비스 약관. 라이선스, 허용되는 사용, AI 제공자 책임, 면책 조항.",
-      "og:url": "https://foxterm.app/ko/terms",
-      "og:site_name": "FoxTerm",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"서비스 약관 - FoxTerm\",\"url\":\"https://foxterm.app/ko/terms\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 서비스 약관: 무료 라이선스, 허용되는 사용, 법적 면책 조항.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"서비스 약관\",\"item\":\"https://foxterm.app/ko/terms\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "UChat AI",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "UChat AI — Mac, iPhone, iPad를 위한 네이티브 AI 에이전트",
+      "twitter:description": "UChat AI는 28+ 모델 제공업체, 로컬 GGUF 모델, 실제 워크스페이스 도구, 개인 iCloud 동기화를 갖춘 승인 우선 네이티브 AI 에이전트입니다. 계정도 분석도 없습니다.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "UChat AI",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"description\":\"UChat AI는 28+ 모델 제공업체, 로컬 GGUF 모델, 실제 워크스페이스 도구, 개인 iCloud 동기화를 갖춘 승인 우선 네이티브 AI 에이전트입니다. 계정도 분석도 없습니다.\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 15+, iOS/iPadOS 18+\",\"featureList\":\"28+ 제공업체, 로컬 GGUF, 승인 우선, MCP, iCloud 동기화, 계정 불필요\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6503210454\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"앱\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"UChat AI\",\"item\":\"https://foxterm.app/ko/uchat\"}]}]}"
     }
   },
   "index": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "links": [
-        ["기능"],
-        ["사용 사례"],
-        ["아키텍처"],
-        ["보안"],
-        ["무료"],
-        ["FAQ"],
-        ["UChat AI"]
-      ],
-      "langAria": "언어",
-      "langCurrent": ["한국어"],
-      "getApp": ["앱 받기"]
-    },
-    "hero": {
-      "badge": [
-        "Apple 플랫폼 100% 네이티브 · 온디바이스 AI · 제로 텔레메트리 · 영구 무료"
-      ],
-      "title": ["인프라를 완벽하게 다루세요", "FoxTerm"],
-      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"], ["로컬 AI"]],
-      "subtitle": [
-        "macOS와 iOS를 위한 올인원 네이티브 터미널. SSH, SFTP, Metal 가속 VNC, 실시간 Linux 모니터링, 시각적 Docker/Podman 관리까지 — 안전하고 번개처럼 빠르며, 실행하는 순간 바로 쓸 수 있습니다. 이제 직접 준비한 로컬 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안까지 제공합니다."
-      ],
-      "cta": [
-        {
-          "alt": "Apple App Store에서 다운로드",
-          "caption": ["iPhone과 iPad는 무료"],
-          "label": ["macOS 및 iOS 다운로드"]
-        }
-      ]
-    },
-    "trust": {
-      "items": [
-        {
-          "value": ["6-in-1"],
-          "body": [
-            "SSH · SFTP · VNC · 컨테이너 · 텔레메트리 · 로컬 AI를 하나의 창에서"
-          ]
-        },
-        {
-          "body": ["자격 증명과 키는 기기에 그대로 보관됩니다"]
-        },
-        {
-          "body": ["텔레메트리, 분석, 서드파티 추적기 없음"]
-        },
-        {
-          "body": ["macOS, iPhone, iPad에서 — 모든 기능, 노드 제한 없음"]
-        }
-      ]
-    },
-    "architecture": {
-      "title": ["성능의 극치.", ".", "명료함의 정수"],
-      "lede": [
-        "웹 래퍼도, 불필요한 기능도 없습니다. FoxTerm은 미니멀한 산업 디자인과 타협 없는 네이티브 렌더링 성능을 결합했습니다."
-      ],
-      "cards": [
-        {
-          "title": [
-            "네이티브 성능",
-            "날카로운 면으로 정의되고,",
-            ".",
-            ".",
-            "민첩함을 위해 설계되었습니다",
-            "01 / 샤프 엣지"
-          ],
-          "body": [
-            "Swift와 Metal 가속을 기반으로 구축되어 지연이 거의 없는 명령 입력과 부드러운 화면 렌더링을 제공합니다.",
-            "브랜드 마크는 로우폴리곤 기하학 디자인을 채택하여, 복잡한 곡선을 정밀하게 계산된 벡터 면으로 대체합니다. 이는 정밀함과 속도를 상징합니다.",
-            "이 디자인 언어는 저희 소프트웨어 철학을 그대로 반영합니다.",
-            "불필요함을 덜어내고, 순수한 네이티브 실행과 최대의 효율을.",
-            "터미널의 즉각적인 반응을 강조하는 깔끔한 벡터 라인."
-          ]
-        },
-        {
-          "title": ["기하학적 정밀함", "02 / 계층 구조"],
-          "body": [
-            "깔끔한 로우폴리곤 기하학 면으로 시각적 노이즈를 없애고, 선명하고 방해 없는 개발자 워크스페이스를 제공합니다.",
-            "다크 모드 환경을 위해 정교하게 빚어진 풍부한 대비의 음영."
-          ]
-        },
-        {
-          "title": ["통합된 워크플로", "03 / 안정성"],
-          "body": [
-            "원격 셸, 파일 전송, GUI 데스크톱, 컨테이너 관리를 하나의 일관된 인터페이스로 통합합니다.",
-            "안전한 네트워크 프로토콜을 연상시키는 맞물린 기하 구조."
-          ]
-        },
-        {
-          "title": ["04 / 효율성"],
-          "body": ["복잡함을 모아 손쉬운 워크플로로 이끄는 수렴하는 라인."]
-        },
-        {
-          "badge": ["가이드 메시: ON", "렌더: TTF 폰트", "⬇ TTF", "⬇ SVG"]
-        }
-      ],
-      "badge": [" 벡터 지오메트리 & 아이코노그래피", "종류: 아이콘 폰트"]
-    },
-    "security": {
-      "badge": ["제로 트러스트 보안 아키텍처"],
-      "title": ["로컬 암호화,", "완전한 데이터 주권"],
-      "lede": [
-        "서버 키는 핵심 자산입니다. FoxTerm은 100% 로컬 암호화와 하드웨어 격리를 통해 엄격한 제로 텔레메트리를 적용합니다."
-      ],
-      "cards": [
-        {
-          "badge": ["01 / 제로 텔레메트리"],
-          "body": [
-            "텔레메트리나 활동 추적은 전혀 없습니다. 연결 로그가 로컬 환경을 떠나지 않으며, 로컬 AI 프롬프트도 기기에 남습니다."
-          ]
-        },
-        {
-          "badge": ["02 / 시큐어 엔클레이브"],
-          "body": [
-            "Apple 키체인(Keychain)과 Secure Enclave 하드웨어 격리를 활용하여 개인 키를 저장합니다."
-          ]
-        },
-        {
-          "badge": ["03 / 네이티브 암호화"],
-          "body": [
-            "C 네이티브 엔진으로 구동되며 Ed25519와 최신 암호군을 완벽하게 지원합니다."
-          ]
-        },
-        {
-          "badge": ["04 / ICLOUD 동기화"],
-          "body": [
-            "설정 동기는 오직 개인의 암호화된 iCloud 컨테이너를 통해서만 끊김 없이 이루어집니다."
-          ]
-        }
-      ],
-      "sandbox": {
-        "title": ["어떤 빌드도 App Sandbox 안에서 실행"],
-        "body": [
-          "FoxTerm은 App Sandbox 권한으로 빌드되어 배포됩니다. 자체 컨테이너 안에서만 작동하며 Mac을 돌아다니지 않습니다. 설정과 세션 데이터는 시스템이 격리하는 위치에 보관됩니다. 서버 비밀번호와 SSH 개인 키는 일반 파일로 존재하지 않으며 — 키체인에 보관되고, 하드웨어가 지원하면 Secure Enclave에 봉인됩니다."
+    "home": {
+      "hero": {
+        "badge": [
+          "독립 Apple 네이티브 소프트웨어 · 앱 3개 · 텔레메트리 없음"
         ],
-        "tags": [["앱 샌드박스"], ["키체인과 Secure Enclave"], ["App Store"]]
-      }
-    },
-    "features": {
-      "title": ["포괄적인 기능"],
-      "lede": [
-        "현대적인 서버 관리에 필요한 모든 것을 하나의 워크플로에 통합 — 이제 비공개 로컬 AI 명령 제안까지."
-      ],
-      "cards": [
-        {
-          "badge": ["SSH"],
-          "title": ["고성능 SSH"],
-          "body": [
-            "Ed25519 키, 분할 페인 탭, 명령 스니펫, 밀리초 단위 응답의 지능형 자동 재연결을 지원합니다."
-          ]
-        },
-        {
-          "badge": ["MON"],
-          "title": ["실시간 원격 측정"],
-          "body": [
-            "CPU, 메모리, 디스크 I/O, 네트워크 처리량, GPU/VRAM 지표를 시각화합니다."
-          ]
-        },
-        {
-          "badge": ["SFTP"],
-          "title": ["SFTP 파일 전송"],
-          "body": [
-            "드래그 앤 드롭 파일 전송, 앱 내 편집기, 권한 제어를 제공합니다."
-          ]
-        },
-        {
-          "badge": ["VNC"],
-          "title": ["Metal 가속 VNC"],
-          "body": [
-            "부드러운 원격 데스크톱 접근을 위한 하드웨어 가속 VNC 엔진. 터치와 제스처에 최적화되어 있습니다."
-          ]
-        },
-        {
-          "badge": ["CTL"],
-          "title": ["컨테이너 오케스트레이션"],
-          "body": [
-            "컨테이너, 이미지, 볼륨을 위한 시각적 대시보드. Rootless 런타임과 실시간 로그 스트리밍을 지원합니다."
-          ]
-        },
-        {
-          "badge": ["GGUF"],
-          "title": ["로컬 GGUF 모델"],
-          "body": [
-            "Mac 또는 외장 드라이브에서 로컬 GGUF 모델을 가져오고 하나만 활성 상태로 유지하세요. 로드하기 전에 아키텍처, 최대 컨텍스트 길이, 양자화 정보를 확인할 수 있습니다. 모델 파일은 원래 위치에 남아 있으며, 로드할 때마다 접근 권한을 다시 확인하고 유휴 모델은 자동으로 언로드합니다."
+        "title": [
+          "세 개의 앱.",
+          "하나의 원칙."
+        ],
+        "subtitle": [
+          "FoxTerm, FoxGit, UChat AI는 같은 작은 스튜디오가 같은 규칙으로 만듭니다. 당신의 작업은 당신의 기기에. 계정도, 광고도, 추적도 없이 Mac, iPhone, iPad를 위해 만든 네이티브 도구뿐입니다."
+        ],
+        "cta": [
+          [
+            "앱 살펴보기"
           ],
-          "link": ["추천 모델"]
-        },
-        {
-          "badge": ["AI"],
-          "title": ["비공개 명령 제안"],
-          "body": [
-            "SSH 세션에서 입력하는 동안 로컬 모델이 완성된 명령을 제안합니다. ⌘↩︎ 또는 '수락' 버튼으로 채택하거나 그냥 무시할 수 있습니다. 프롬프트는 기기를 떠나지 않으며, 명령은 제출하기 전까지 실행되지 않습니다."
+          [
+            "우리의 원칙 읽기"
           ]
-        },
-        {
-          "badge": ["무료"],
-          "title": ["macOS, iPhone, iPad 모두 무료"],
-          "body": [
-            "SSH, SFTP, VNC, 텔레메트리, 컨테이너, 로컬 AI 등 모든 기능을 macOS, iPhone, iPad에서 무료로 제공하며 노드 수 제한이 없습니다. 구독, 활성화 코드, 인앱 구매가 없습니다."
-          ]
-        }
-      ]
-    },
-    "ggufGuide": {
-      "badge": ["모델 가이드"],
-      "title": ["SSH 명령어 자동완성", "추천 모델"],
-      "lede": [
-        "llama.cpp와 Metal 기반의 밀리초 단위 인라인 명령어 제안에 최적화되었습니다. 기기 메모리에 맞는 Q4_K_M 버전을 선택하세요:"
-      ],
-      "labels": {
-        "size": ["크기"],
-        "quant": ["양자화"],
-        "devices": ["추천 기기"]
+        ]
       },
-      "models": [
-        {
-          "tier": ["티어 01 · 경량"],
-          "devices": ["iPhone / iPad(6–8GB RAM), Mac(8GB RAM)"],
-          "feature": [
-            "초고속 응답, iOS에서도 메모리 부담 없이 안정적으로 동작."
-          ]
-        },
-        {
-          "tier": ["티어 02 · 균형"],
-          "devices": ["Mac(16GB RAM), iPad(12–16GB RAM)"],
-          "feature": [
-            "Docker, 정규식, 복잡한 플래그에서 속도와 정확도의 황금 균형."
-          ]
-        },
-        {
-          "tier": ["티어 03 · 고성능"],
-          "devices": ["Mac(24GB 이상 RAM)"],
-          "feature": ["복잡한 셸 스크립트와 생소한 CLI 도구까지 최고의 정확도."]
-        }
-      ],
-      "download": ["Hugging Face에서 다운로드"],
-      "warning": {
-        "title": ["너무 크거나 추론(Thinking) 모델은 피하세요"],
+      "apps": {
+        "label": [
+          "01 / 앱"
+        ],
+        "title": [
+          "다음에 쓸 도구를 고르세요."
+        ],
+        "subtitle": [
+          "네이티브 터미널, 네이티브 Git 클라이언트, 네이티브 AI 에이전트. 각각 단독으로도 완전하고, 함께라면 터미널과 모델 사이의 일을 모두 다룹니다."
+        ]
+      },
+      "principles": {
+        "label": [
+          "02 / 공통 원칙"
+        ]
+      },
+      "closing": {
+        "label": [
+          "03 / 스튜디오에서"
+        ],
+        "title": [
+          "작은 스튜디오. 높은 기준."
+        ],
         "body": [
-          "-q4_k_m.gguf로 끝나는 단일 파일만 다운로드하세요. 8B 이상 범용 모델, Q8/FP16 파일, 추론(Thinking) 모델은 피하세요. 로드가 느려지고 터미널이 쓸 메모리를 줄여 줍니다."
+          "FoxTerm, FoxGit, UChat AI는 열 개의 급한 제품보다 세 개의 고민한 제품을 내놓고 싶은 독립 개발자가 만듭니다. 그래서 모든 화면이 네이티브이고, 모든 기본값이 개인정보를 우선하며, 모든 주장을 소스 코드에서 확인할 수 있습니다."
+        ],
+        "cta": [
+          "이야기 읽기"
         ]
       }
-    },
-    "useCases": {
-      "badge": ["작업하는 방식 그대로를 위해"],
-      "title": ["모든", "원격 워크플로", "를 위한 하나의 툴킷"],
-      "lede": [
-        "대기 중인 운영 장애 대응부터 주말의 홈랩 실험까지, FoxTerm은 머신을 다루는 방식에 맞춰 적응합니다."
-      ],
-      "cards": [
-        {
-          "badge": ["OPS"],
-          "title": ["SRE & DevOps 온콜"],
-          "body": [
-            "몇 초 만에 세션을 열고 컨테이너 로그를 따라가며, 작은 이상이 장애로 번지기 전에 실시간 CPU, 메모리, 디스크 I/O를 확인하세요."
-          ]
-        },
-        {
-          "badge": ["LAB"],
-          "title": ["홈랩 & 셀프 호스팅 사용자"],
-          "body": [
-            "Mac이나 휴대폰에서 라우터, NAS 장비, Docker/Podman 스택을 운영하세요 — 점프 호스트, 클라우드 게이트웨이, 중간 단계 없이."
-          ]
-        },
-        {
-          "badge": ["NET"],
-          "title": ["네트워크 & 엣지 엔지니어"],
-          "body": [
-            "SSH, SFTP, 매끄러운 Metal VNC로 OpenWrt, IoT, 원격 엣지 장비에 접근하세요 — 불안정한 셀룰러 연결에서도."
-          ]
-        },
-        {
-          "badge": ["MOB"],
-          "title": ["모바일 우선 관리자"],
-          "body": [
-            "네이티브 터치, 제스처, 단축키로 iPhone이나 iPad에서 전체 터미널을 조작하고 파일을 옮기며 컨테이너를 재시작하세요."
-          ]
-        }
-      ]
-    },
-    "comparison": {
-      "title": ["아키텍처의 우위"],
-      "lede": ["FoxTerm과 기존 CLI 도구, 클라우드 의존 SaaS 앱의 비교."],
-      "table": {
-        "head": [
-          ["기준"],
-          ["FoxTerm"],
-          ["기존 CLI 도구"],
-          ["클라우드 동기형 SaaS 앱"]
-        ],
-        "rows": [
-          [
-            ["개인 정보 & 텔레메트리"],
-            ["✓ 100% 로컬 / 제로 텔레메트리"],
-            ["✓ 로컬만"],
-            ["✗ 중앙 집중형 클라우드 동기"]
-          ],
-          [
-            ["키 보호"],
-            ["✓ Secure Enclave 하드웨어"],
-            ["~ 평문 파일 시스템"],
-            ["✗ 제3자 클라우드 서버"]
-          ],
-          [
-            ["컨테이너 UI"],
-            ["✓ 네이티브 Docker & Podman GUI"],
-            ["✗ CLI 명령줄만"],
-            ["~ 기본 로그 뷰어"]
-          ],
-          [
-            ["렌더 엔진"],
-            ["✓ 네이티브 Swift & Metal"],
-            ["~ 기본 텍스트 렌더링"],
-            ["✗ 무거운 Electron 래퍼"]
-          ],
-          [
-            ["플랫폼 지원"],
-            ["✓ macOS + iOS — 완전 무료"],
-            ["✗ 데스크톱/모바일 분리"],
-            ["~ 구매 별도"]
-          ],
-          [
-            ["온디바이스 AI"],
-            ["✓ 로컬 GGUF와 명령 힌트"],
-            ["✗ 내장 AI 없음"],
-            ["✗ 프롬프트 데이터가 기기를 떠남"]
-          ]
-        ]
-      }
-    },
-    "pricing": {
-      "badge": ["완전 무료"],
-      "title": ["모든 기능은 무료."],
-      "lede": [
-        "SSH, SFTP, VNC, 실시간 텔레메트리, 컨테이너 관리, 로컬 AI 명령 제안 — macOS, iPhone, iPad에서 모두 무료이며 노드 수 제한이 없습니다. 구독, 인앱 구매, 활성화 코드가 없습니다."
-      ],
-      "free": {
-        "title": ["영구 무료"],
-        "tag": ["구독 불필요"],
-        "lede": ["macOS, iOS, iPadOS에서 모든 기능과 무제한 노드."],
-        "items": [
-          ["분할 패인, 탭, 스니펫을 갖춘 완전한 SSH 터미널"],
-          ["SFTP 전송, Metal VNC, 실시간 텔레메트리"],
-          ["시각적 Docker & Podman 관리"],
-          ["로컬 GGUF 모델과 비공개 SSH 명령 제안"],
-          ["Secure Enclave 키, 제로 텔레메트리, iCloud 동기화"],
-          ["macOS, iPhone, iPad에서 노드(서버) 무제한"]
-        ],
-        "button": ["Free 다운로드"]
-      }
-    },
-    "whyFree": {
-      "badge": ["무료인 이유"],
-      "title": ["무료는 설계입니다.", "함정은 없습니다."],
-      "lede": [
-        "FoxTerm은 구독, 광고, 사용자 데이터가 아닌 엔지니어링 자문 사업으로 개발됩니다. 그래서 제한 없는 완전한 앱 하나를 만들 수 있습니다."
-      ],
-      "reasons": [
-        {
-          "title": ["자문 사업이 개발을 지원합니다"],
-          "body": [
-            "수익은 앱이 아니라 네이티브 Apple 엔지니어링 자문에서 나옵니다. 그래서 유료 장벽, 노드 제한, 활성화 코드를 추가할 이유가 없습니다."
-          ]
-        },
-        {
-          "title": ["광고 없음. 추적 없음."],
-          "body": [
-            "광고 SDK도, 분석도, 계정도 없습니다. 키와 세션은 기기에 남아 있습니다. 무료가 프라이버시를 대가로 요구하지 않습니다."
-          ]
-        },
-        {
-          "title": ["하나의 버전, 모든 기능"],
-          "body": [
-            "Pro 요금제도, 업그레이드 버튼도, 기능 잠금도 없습니다. SSH, SFTP, VNC, 실시간 모니터링, 컨테이너 관리가 모두에게 포함됩니다."
-          ]
-        }
-      ],
-      "cta": ["엔지니어링 자문 보기"]
-    },
-    "faq": {
-      "badge": ["자주 묻는 질문"],
-      "title": ["에 대해 알아야 할 모든 것", "FoxTerm"],
-      "lede": ["무료 기능, 보안, 네이티브 성능을 쉽게 설명합니다."],
-      "items": [
-        {
-          "q": [" FoxTerm이란 무엇이며, 어떤 핵심 기능을 제공하나요?"],
-          "answer": [
-            "FoxTerm은 macOS와 iOS를 위해 네이티브로 구축된 개인 정보 보호를 최우선으로 하는 올인원 서버 관리 앱입니다. 고성능",
-            ",",
-            ",",
-            ",",
-            ", 시각적",
-            "를 하나로 통합합니다. 또한 로컬 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안도 제공합니다.",
-            "SSH 터미널 접속",
-            "SFTP 파일 관리",
-            "Metal 가속 VNC 원격 데스크톱",
-            "실시간 시스템 원격 측정",
-            "Docker & Podman 컨테이너 제어"
-          ]
-        },
-        {
-          "q": [
-            " FoxTerm은 정말 완전 무료인가요? 유료 등급이나 노드 제한이 없나요?"
-          ],
-          "answer": [
-            "FoxTerm은 macOS, iPhone, iPad에서 완전 무료입니다. SSH 터미널, SFTP, Metal 가속 VNC, 실시간 텔레메트리, Docker 및 Podman 관리, 로컬 AI 명령 제안 등 모든 기능이 포함되며 노드 수 제한도 없습니다. 구독, 활성화 코드, 인앱 구매, 노드 제한이 없습니다. 설정은 개인 iCloud 컨테이너를 통해 안전하게 동기화됩니다."
-          ]
-        },
-        {
-          "q": [" FoxTerm은 서버 키와 연결 자격 증명을 어떻게 보호하나요?"],
-          "answer": [
-            "FoxTerm은 100% 로컬 데이터 암호화를 적용한 엄격한",
-            "으로 운영됩니다. 서버 자격 증명과 SSH 개인 키는 Apple",
-            " 내부에 하드웨어 격리되며, 제3자 서버로 데이터가 전송되는 일이 없습니다.",
-            "제로 텔레메트리 정책",
-            "Secure Enclave 및 키체인(Keychain)"
-          ]
-        },
-        {
-          "q": [
-            " FoxTerm은 Electron 기반 터미널 클라이언트와 무엇이 다른가요?"
-          ],
-          "answer": [
-            "FoxTerm은 Electron 래퍼가 아닙니다.",
-            "를 사용해 처음부터 설계되어 거의 즉시 시작, 초저자원 사용, iOS 네이티브 최적화를 제공합니다.",
-            "네이티브 Swift, Metal 하드웨어 가속, C 네이티브 라이브러리 (OpenSSL, libssh, libvncclient)"
-          ]
-        },
-        {
-          "q": [" 지원되는 플랫폼과 운영체제는 무엇인가요?"],
-          "answer": [
-            "FoxTerm은 Apple 플랫폼용으로 네이티브 개발되었습니다. macOS 14.0 이상, iOS/iPadOS 17.0 이상, iPhone 및 iPad를 지원하며 모든 기능이 완전 무료이고 노드 제한도 없습니다. Windows, Android, Linux 데스크톱 버전은 없습니다 — FoxTerm은 네이티브 Apple 스택 전용입니다."
-          ]
-        },
-        {
-          "q": [" 지원되는 프로토콜과 인증 방식은 무엇인가요?"],
-          "answer": [
-            "FoxTerm은 SSH, SFTP, VNC 연결을 지원하고, SSH를 통해 Docker 및 Podman 엔진을 관리합니다. Ed25519 같은 최신 암호와 키 형식, 분할 패인 터미널 세션, 명령 스니펫, 드래그 앤 드롭 SFTP 전송, 컨테이너·이미지·볼륨의 시각적 관리를 제공합니다."
-          ]
-        },
-        {
-          "q": [
-            " FoxTerm은 데이터를 수집하거나 내 연결을 서버로 경유시키나요?"
-          ],
-          "answer": [
-            "아니요. FoxTerm은 기기에서 직접 사용자의 서버로 연결하며 트래픽을 우회하지 않습니다. 분석, 활동 추적, 연결 로그가 없는 엄격한 제로 텔레메트리 정책을 적용합니다. 자격 증명과 개인 키는 기기 내에서 암호화되어 Apple Keychain과 Secure Enclave 안에 격리됩니다."
-          ]
-        },
-        {
-          "q": [" macOS에서 FoxTerm을 어떻게 설치하며, iOS는 무료인가요?"],
-          "answer": [
-            "macOS에서는 Mac App Store에서 FoxTerm을 설치하세요. iPhone 및 iPad 앱도 App Store에서 무료입니다. 모든 기능과 무제한 노드가 포함되며 구독, 활성화 코드, 노드 제한이 없습니다."
-          ]
-        },
-        {
-          "q": [" FoxTerm은 왜 무료인가요?"],
-          "answer": [
-            "FoxTerm은 구독, 광고, 사용자 데이터가 아닌 엔지니어링 자문 사업으로 개발됩니다. 수익은 네이티브 Apple 엔지니어링 자문에서 나오므로 유료 장벽, 노드 제한, 활성화 코드를 추가할 이유가 없습니다. 모든 기능이 macOS, iPhone, iPad에서 무료입니다."
-          ]
-        },
-        {
-          "q": ["FoxTerm은 로컬 AI 모델과 SSH 명령 제안을 지원하나요?"],
-          "answer": [
-            "네. 설정 → 로컬 모델에서 로컬 GGUF 모델을 가져와 하나를 활성 상태로 유지하면, FoxTerm이 SSH 터미널에서 입력하는 동안 완성된 명령을 제안합니다. 추론은 llama.cpp를 통해 전적으로 기기에서 실행되며 Metal로 가속됩니다. 프롬프트는 비공개로 유지되고 아무것도 업로드되지 않습니다. ⌘↩︎ 또는 '수락' 버튼으로 제안을 채택하세요. 명령은 제출하기 전까지 실행되지 않습니다."
-          ]
-        },
-        {
-          "q": ["왜 로컬 모델만 지원하나요?"],
-          "answer": [
-            "프라이버시를 지키려면 프롬프트와 명령 컨텍스트가 기기 안에 남아 있어야 합니다. 클라우드 AI는 이를 모델 제공자에게 전송해야 하고 계정, API 키, 네트워크 연결도 필요합니다. FoxTerm은 의도적으로 그 길을 가지 않습니다. AI는 직접 가져온 로컬 GGUF 모델만 사용하며 llama.cpp를 통해 전적으로 기기에서 실행됩니다. 계정도, API 키도, 클라우드 AI 서비스도 없고 프롬프트를 업로드하지 않습니다. 앱 전체에서 제로 텔레메트리, 제로 분석, 제로 서드파티 트래커 — 프라이버시 최대화는 설정이 아니라 아키텍처 자체입니다. 내 모델, 내 기기, 내 데이터."
-          ]
-        },
-        {
-          "q": ["FoxTerm은 로컬 모델 파일에 어떻게 접근하고 보호하나요?"],
-          "answer": [
-            "모델 파일은 원래 위치에 남습니다. FoxTerm은 보안 범위 북마크만 저장하고 로드할 때마다 접근 권한을 다시 확인하며, 이동되었거나 사용할 수 없는 파일도 다시 가져오지 않고 재승인할 수 있습니다. 유휴 모델은 5분 후 자동으로 언로드되며, 모델 파일은 복사, 업로드 또는 자동 실행되지 않습니다."
-          ]
-        },
-        {
-          "q": [
-            "Mac, iPhone, iPad에서 어떤 크기의 GGUF 모델을 실행할 수 있나요?"
-          ],
-          "answer": [
-            "기기 메모리에 따라 달라집니다. 모델 파일, KV 캐시, Metal과 시스템 예약 공간이 동시에 들어가야 하므로 컨텍스트가 길수록 가중치에 쓸 공간이 줄어듭니다. 4K–8K 컨텍스트 기준 대략적인 가이드: Mac 8GB는 약 3GB GGUF, 16GB는 약 10GB, 24GB는 약 15GB, 32GB는 약 21GB, 48GB는 약 32GB, 64GB는 약 44GB, 96GB는 약 68GB, 128GB는 약 90GB, 192GB는 약 135GB입니다. iPhone과 iPad는 시스템용 여유가 더 필요합니다. 6GB에서 약 2GB, 8GB에서 약 3GB, 12GB에서 약 6GB, 16GB에서 약 8GB입니다. FoxTerm은 한 번에 하나의 모델만 활성화하며, 모델의 학습 컨텍스트에 따라 컨텍스트를 512–2048 토큰으로 자동 제한합니다. 따라서 KV 캐시 사용량이 위 4K–8K 추정보다 적고, 이 수치는 보수적인 기준입니다. 이는 어림값이지 엄격한 제한이 아닙니다. 너무 큰 모델은 로딩이 느리거나 실패하거나 시스템에 의해 종료될 수 있습니다. 양자화도 중요합니다. 같은 모델에서 Q4는 Q8의 약 절반 크기입니다."
-          ]
-        },
-        {
-          "q": [
-            "SSH 명령어 자동완성을 가장 잘 지원하는 GGUF 모델은 무엇인가요?"
-          ],
-          "answer": [
-            "터미널 인라인 명령어 자동완성에서는 소형 코드 instruct 모델이 대형 범용 모델보다 지연 시간과 정확도 모두에서 뛰어납니다. Qwen2.5-Coder-Instruct 시리즈의 Q4_K_M 버전을 추천합니다. iPhone, iPad, 8GB Mac에는 1.5B(약 1.12GB), 16GB Mac에는 3B(약 2.0GB), 24GB 이상 Mac에는 7B(약 4.7GB)를 선택하세요. 긴 Thinking 사고 과정을 쓰는 추론 모델은 짧은 명령어 제안 응답을 늦추므로 피하세요."
-          ]
-        }
-      ]
-    },
-    "download": {
-      "title": ["FoxTerm을 다운로드하고 몇 초 만에 연결하세요"],
-      "subtitle": [
-        "Mac · iPhone · iPad — 모든 기능이 무료이며 노드 수 제한이 없습니다. 구독, 인앱 구매가 없습니다."
-      ],
-      "buttons": [
-        {
-          "alt": "App Store에서 다운로드",
-          "label": ["App Store에서 받기"]
-        }
-      ],
-      "reqs": [
-        {
-          "label": ["macOS"],
-          "value": ["14.0 Sonoma 이상"]
-        },
-        {
-          "label": ["iOS / iPadOS"],
-          "value": ["17.0 이상"]
-        },
-        {
-          "label": ["Licensing"],
-          "value": ["macOS, iOS, iPadOS 무료"]
-        },
-        {
-          "label": ["Trust"],
-          "value": ["서명 및 샌드박스 실행"]
-        }
-      ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["소개"],
-        ["문의하기"],
-        ["개인정보 처리방침"],
-        ["서비스 약관"],
-        [""],
-        [""],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["중국 미러:", " | 글로벌:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "소개"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 서명"
@@ -686,30 +385,50 @@
       ]
     },
     "advisory": {
-      "title": ["FoxTerm을 만든 엔지니어링.", "이제 여러분의 팀에."],
-      "body": [
-        "App Sandbox 설계부터 온디바이스 AI, Swift/C++ 성능까지. FoxTerm과 UChat AI를 만든 팀이 여러분의 팀이 네이티브 Apple 시스템을 자신 있게 출시하도록 돕습니다."
+      "title": [
+        "FoxTerm을 만든 엔지니어링.",
+        "이제 여러분의 팀에."
       ],
-      "cta": ["엔지니어링 자문 보기"]
+      "body": [
+        "App Sandbox 설계부터 온디바이스 AI, Swift/C++ 성능까지. FoxTerm, FoxGit, UChat AI를 만든 팀이 여러분의 팀이 네이티브 Apple 시스템을 자신 있게 출시하도록 돕습니다."
+      ],
+      "cta": [
+        "엔지니어링 자문 보기"
+      ]
     }
   },
   "about": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "언어",
-      "langCurrent": ["한국어"],
-      "backToHome": ["홈으로"]
+      "langCurrent": [
+        "한국어"
+      ],
+      "backToHome": [
+        "홈으로"
+      ]
     },
     "content": {
-      "badge": ["SWIFT · C · 타협 없음"],
-      "title": ["소프트웨어는", "빠르고, 프라이빗하고, 오래 가야 합니다."],
+      "badge": [
+        "SWIFT · C · 타협 없음"
+      ],
+      "title": [
+        "소프트웨어는",
+        "빠르고, 프라이빗하고, 오래 가야 합니다."
+      ],
       "lede": [
-        "두 앱, 하나의 기준. FoxTerm은 macOS·iOS용 네이티브 터미널 클라이언트, UChat AI는 Mac·iPhone·iPad용 네이티브 AI 에이전트입니다. 둘 다 Swift로 작성했고 Electron도, 웹 래퍼도, 텔레메트리도 없습니다."
+        "세 개의 앱, 하나의 원칙. FoxTerm은 macOS와 iOS를 위한 네이티브 터미널 클라이언트, FoxGit은 macOS와 iOS를 위한 네이티브 로컬 우선 Git 클라이언트, UChat AI는 Mac, iPhone, iPad를 위한 네이티브 AI 에이전트입니다. 모두 Swift로 작성되었고 Electron도, 웹 래퍼도, 텔레메트리도 없습니다."
       ],
       "sections": [
         {
-          "label": ["01 / FoxTerm을 선택하는 이유"],
-          "title": ["기존 도구로는 부족했다. 그래서 직접 만들었다."],
+          "label": [
+            "01 / 시작점"
+          ],
+          "title": [
+            "기존 도구로는 부족했다. 그래서 직접 만들었다."
+          ],
           "body": [
             "SSH는 인프라가 작동하는 인터페이스입니다. 심야 배포, 서버 디버깅, 문제 수정 — 모든 것이 여기서 이루어집니다. 시도한 클라이언트는 どれも 2004년에 멈춘 듯하거나 네이티브 기능에 구독료를 요구하고 있었습니다.",
             "FoxTerm은 개인 도구로 시작되었습니다 — macOS와 iOS 디자인 언어를 진정으로 존중하고, 네이티브 프레임워크로 동작하며, 외부로 통신하지 않는 터미널 클라이언트. 그것은 공유할 가치가 있는 것이 되었습니다.",
@@ -717,125 +436,149 @@
           ]
         },
         {
-          "label": ["02 / 엔지니어링 원칙"],
+          "label": [
+            "03 / 내부 구조"
+          ],
           "title": [
-            "FoxTerm이 기반으로 하는 것 — 그리고 절대 타협하지 않을 것."
+            "스택 — 중요하기 때문입니다."
           ],
-          "subsections": [
-            {
-              "title": ["네이티브 우선"]
-            },
-            {
-              "title": ["아키텍처에 의한 프라이버시"]
-            },
-            {
-              "title": ["퍼포먼스"]
-            },
-            {
-              "title": ["오래 가도록"]
-            }
-          ],
-          "body": [
-            "Swift와 C — Electron도, Web 래퍼도 아닙니다. FoxTerm은 AppKit과 UIKit과 직접 대화하므로, 브라우저 탭에서 옮겨온 것이 아니라 Mac과 iPhone에 태어난 듯한 느낌입니다.",
-            "텔레메트리 제로. 연결 데이터, 키, 세션 기록이 디바이스를 떠나지 않습니다. 키는 가능한 경우 Secure Enclave에 저장됩니다 — 어딘가의 클라우드 서버가 아닌.",
-            "콜드 런치 400ms 미만. 네이티브 프레임 레이트의 터미널 렌더링. JavaScript 엔진 오버헤드도, 시작 스플래시 화면도, 인위적인 지연도 없습니다.",
-            "모든 기능과 노드 제한 없이 무료로 다운로드하세요. 구독, 활성화 코드, 인위적 등급이 없습니다."
-          ]
-        },
-        {
-          "label": ["03 / 내부 구조"],
-          "title": ["스택 — 중요하기 때문입니다."],
           "specs": [
             {
-              "label": ["언어"],
-              "value": ["Swift · C"]
+              "label": [
+                "언어"
+              ],
+              "value": [
+                "Swift · C"
+              ]
             },
             {
-              "label": ["프로토콜"],
-              "value": ["SSH · SFTP · VNC · Docker"]
+              "label": [
+                "프로토콜"
+              ],
+              "value": [
+                "SSH · SFTP · VNC · Git · Docker · MCP"
+              ]
             },
             {
-              "label": ["보안"],
-              "value": ["Secure Enclave · Keychain · App Sandbox"]
+              "label": [
+                "보안"
+              ],
+              "value": [
+                "Secure Enclave · Keychain · App Sandbox"
+              ]
             },
             {
-              "label": ["플랫폼"],
-              "value": ["macOS 14+ · iOS 17+ · iPadOS"]
+              "label": [
+                "플랫폼"
+              ],
+              "value": [
+                "macOS · iOS · iPadOS"
+              ]
             },
             {
-              "label": ["배포"],
-              "value": ["Mac App Store"]
+              "label": [
+                "배포"
+              ],
+              "value": [
+                "App Store"
+              ]
             },
             {
-              "label": ["가격"],
-              "value": ["무료 — 구독이나 구매 없음"]
+              "label": [
+                "가격"
+              ],
+              "value": [
+                "App Store 표시 기준"
+              ]
             }
           ]
         },
         {
-          "label": ["04 / 개발자"],
+          "label": [
+            "04 / 개발자"
+          ],
           "body": [
-            "저는 Swift, Go, React로 작업하는 소프트웨어 엔지니어입니다. FoxTerm은 가장 공들여 만드는 제품입니다 — 모든 코드는 제가 매일 사용하는 도구에서 기대하는 기준으로 작성됩니다.",
-            "FoxTerm 외에도 엄선된 수주 프로젝트를 진행합니다 — 기술이 중요하고 기준이 높은 작업. 그런 수준의 관심을 deserve하는 것을 만들고 있다면",
+            "저는 Swift, Go, React를 사용하는 소프트웨어 엔지니어입니다. 이 앱들은 제가 가장 아끼는 작업이며, 매일 쓰는 도구에 기대하는 기준으로 한 줄씩 작성합니다.",
+            "이 앱들 외에도 엄선된 수주 프로젝트를 진행합니다 — 기술이 중요하고 기준이 높은 작업. 그런 수준의 관심을 받을 만한 것을 만들고 있다면,",
             "."
           ],
-          "links": [["연락 주세요"]],
+          "links": [
+            [
+              "연락 주세요"
+            ]
+          ],
           "specs": [
             {
-              "label": ["프로토콜"]
+              "label": [
+                "프로토콜"
+              ]
             },
             {
-              "label": ["언어"]
+              "label": [
+                "언어"
+              ]
             },
             {
-              "label": ["텔레메트리"]
+              "label": [
+                "텔레메트리"
+              ]
             }
           ]
         },
         {
-          "title": ["두 앱 모두 사용해 보세요"],
+          "title": [
+            "앱 살펴보기"
+          ],
           "body": [
-            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료이며, UChat AI도 모든 기능이 무료로 해제되어 있습니다."
+            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료입니다. FoxGit은 네이티브 Git과 온디바이스 AI를 Mac, iPhone, iPad에 제공합니다. UChat AI도 모든 기능이 열린 무료 앱입니다."
           ],
           "links": [
-            ["App Store에서 다운로드"],
-            ["문의하기"],
-            ["UChat AI 살펴보기"]
+            [
+              "App Store에서 다운로드"
+            ],
+            [
+              "문의하기"
+            ],
+            [
+              "UChat AI 살펴보기"
+            ]
           ]
         }
-      ],
-      "uchat": {
-        "label": ["FOXTERM의 또 다른 앱"],
-        "title": ["UChat AI를 만나보세요"],
-        "tagline": ["모델도, 키도, 대화도 모두 당신의 기기 안에."],
-        "body": [
-          "네이티브 장인정신에 대한 같은 집념을 두 번째 앱에도 담았습니다. UChat AI는 Mac·iPhone·iPad용 100% 네이티브 AI 에이전트입니다. OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama를 자기 키로 연결하고 워크스페이스를 건네면 — 파일, Git, 웹, PDF, 이미지, 오디오, 메모리까지 다룹니다.",
-          "움직이는 곳은 '승인이 먼저'인 샌드박스 안입니다. 셸도, 계정도, 텔레메트리도 없습니다. 중간에 FoxTerm 서버는 없고, Swift와 당신의 기기, 당신이 고른 모델만 있습니다."
-        ],
-        "items": [
-          ["직접 발급한 API 키 —— 계정·구독·중개인 없이"],
-          [
-            "클라우드와 로컬 모델을 한 앱에. OpenAI, Gemini부터 Mac의 Ollama까지"
-          ],
-          ["제로 텔레메트리: 프롬프트·대화·키는 당사 서버를 거치지 않습니다"],
-          ["macOS 15+ 및 iOS 18+용 100% 네이티브 SwiftUI"]
-        ],
-        "stats": [["필요한 계정"], ["텔레메트리"], ["네이티브 Swift"]],
-        "cta": ["UChat AI 살펴보기"]
-      }
+      ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["홈"],
-        ["개인정보 처리방침"],
-        ["이용약관"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["중국 미러:", " | 글로벌:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "홈"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "이용약관"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 서명"
@@ -860,22 +603,39 @@
   },
   "contact": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "언어",
-      "langCurrent": ["한국어"],
-      "backToHome": ["홈으로"]
+      "langCurrent": [
+        "한국어"
+      ],
+      "backToHome": [
+        "홈으로"
+      ]
     },
     "content": {
-      "badge": ["인디 장인정신 · 직통 라인"],
-      "title": ["핵심 설계자에게", "직통 라인"],
+      "badge": [
+        "인디 장인정신 · 직통 라인"
+      ],
+      "title": [
+        "핵심 설계자에게",
+        "직통 라인"
+      ],
       "lede": [
         "FoxTerm은 타협 없는 정밀함으로 독립적으로 설계되었습니다. 기업적인 관료 절차도, AI 지원 봇도, 정해진 답변 템플릿도 없습니다.",
         "모든 코드 줄은 독립 엔지니어가 직접 빚고, 모든 이메일은 엔진 뒤의 개발자에게 직접 전달됩니다. 버그 신고, 성능에 대한 인사이트, 야심 찬 기능 제안이 있다면 바로 메시지를 보내세요."
       ],
       "sections": {
         "0": {
-          "badge": ["수주 개발 · SELECT ENGAGEMENTS"],
-          "title": ["프로젝트는", "FoxTerm을 만든 사람", "에게"],
+          "badge": [
+            "수주 개발 · SELECT ENGAGEMENTS"
+          ],
+          "title": [
+            "프로젝트는",
+            "FoxTerm을 만든 사람",
+            "에게"
+          ],
           "body": [
             "FoxTerm의 모든 코드는 한 명의 독립 엔지니어가 직접 작성했습니다. 여러분의 프로젝트에도 같은 기준을 적용합니다: 하청 없음, 템플릿 없음, \"돌아가기만 하면 되는\" 코드는 없습니다. 깊이 파고들 가치가 있는 프로젝트만 수주하며, 결과에 책임을 집니다.",
             "최신 웹 프런트엔드, 복잡한 인터랙션의 프로덕트급 UI",
@@ -901,47 +661,86 @@
           ],
           "specs": [
             {
-              "label": ["Application"],
-              "value": ["React", "React Native"]
+              "label": [
+                "Application"
+              ],
+              "value": [
+                "React",
+                "React Native"
+              ]
             },
             {
-              "label": ["Backend & Services"],
-              "value": ["Go", "PHP"]
+              "label": [
+                "Backend & Services"
+              ],
+              "value": [
+                "Go",
+                "PHP"
+              ]
             },
             {
-              "label": ["Systems & Native"],
-              "value": ["Swift", "C"]
+              "label": [
+                "Systems & Native"
+              ],
+              "value": [
+                "Swift",
+                "C"
+              ]
             },
             {
-              "label": ["프로젝트 수주 · 위탁 개발"]
+              "label": [
+                "프로젝트 수주 · 위탁 개발"
+              ]
             }
           ],
-          "links": [["foxterm@icloud.com"], ["프로젝트 상담"]]
+          "links": [
+            [
+              "foxterm@icloud.com"
+            ],
+            [
+              "프로젝트 상담"
+            ]
+          ]
         },
         "-1": {
           "specs": [
             {
-              "label": ["지원 및 개발자 문의"]
+              "label": [
+                "지원 및 개발자 문의"
+              ]
             }
           ]
         }
       },
-      "links": [["admin@foxterm.app"], ["이메일 보내기"]],
+      "links": [
+        [
+          "admin@foxterm.app"
+        ],
+        [
+          "이메일 보내기"
+        ]
+      ],
       "cards": [
         {
-          "title": ["01 / 버그 신고"],
+          "title": [
+            "01 / 버그 신고"
+          ],
           "body": [
             "macOS/iOS 시스템 버전, 연결 프로토콜(SSH, SFTP, VNC, Docker), 재현 절차를 포함해 주세요."
           ]
         },
         {
-          "title": ["02 / 기능 제안"],
+          "title": [
+            "02 / 기능 제안"
+          ],
           "body": [
             "터미널 에뮬레이션, 커스텀 폰트, 컨테이너 도구에 대한 아이디어가 있으신가요? 개발자 지향의 워크플로를 우선합니다."
           ]
         },
         {
-          "title": ["03 / 지원 및 피드백"],
+          "title": [
+            "03 / 지원 및 피드백"
+          ],
           "body": [
             "FoxTerm은 완전 무료입니다 — Pro 버전, 결제, 구독, 활성화 코드가 없습니다. 설정 도움, 버그 신고, 기능 요청은 메시지를 보내 주세요."
           ]
@@ -949,18 +748,41 @@
       ]
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["홈"],
-        ["소개"],
-        ["개인정보 처리방침"],
-        ["서비스 약관"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["중국 미러:", " | 글로벌:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "홈"
+        ],
+        [
+          "소개"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 서명"
@@ -985,46 +807,76 @@
   },
   "privacy": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "언어",
-      "langCurrent": ["한국어"],
-      "backToHome": ["홈으로"]
+      "langCurrent": [
+        "한국어"
+      ],
+      "backToHome": [
+        "홈으로"
+      ]
     },
     "content": {
-      "badge": ["법률 문서"],
-      "title": ["개인정보 처리방침"],
-      "lede": ["최종 업데이트: 2026년 12월 · FoxTerm 및 UChat AI에 적용"],
+      "badge": [
+        "법률 문서"
+      ],
+      "title": [
+        "개인정보 처리방침"
+      ],
+      "lede": [
+        "최종 업데이트: 2026년 12월 · FoxTerm, FoxGit, UChat AI에 적용"
+      ],
       "scope": {
-        "title": ["적용 범위: FoxTerm 및 UChat AI"],
+        "title": [
+          "적용 범위: FoxTerm, FoxGit, UChat AI"
+        ],
         "body": [
-          "본 문서는 FoxTerm이 배포하는 두 앱, FoxTerm(터미널 및 서버 관리)과 UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이하 두 앱을 통칭하여 '본 앱'이라 합니다.",
-          "특정 기능에 관한 조항은 해당 기능을 제공하는 앱에만 적용됩니다. 아래 부록에 UChat AI에 대한 추가 규정을 담았습니다. 제로 텔레메트리 원칙은 두 앱 모두에 적용됩니다."
+          "이 문서는 FoxTerm이 배포하는 세 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
+          "특정 기능을 설명하는 조항은 해당 기능을 제공하는 앱에 적용됩니다. 아래 부록은 UChat AI와 FoxGit의 추가 조항을 설명합니다. 텔레메트리 없음 약속은 세 앱 모두에 적용됩니다."
         ]
       },
       "commitment": {
-        "title": ["당사의 약속: 제로 텔레메트리"],
+        "title": [
+          "당사의 약속: 제로 텔레메트리"
+        ],
         "body": [
-          "FoxTerm은 서버 인프라, 자격 증명, 워크플로가 오롯이 귀하의 것이라는 원칙 위에 구축되었습니다. 당사는 엄격한",
+          "앱은 인프라, 저장소, 자격 증명, 대화, 워크플로가 오직 사용자의 것이라는 원칙 위에 만들어졌습니다. 우리는 엄격한",
           "으로 운영되며, 외부 서버에서 귀하의 운영 데이터를 수집, 전송, 저장하지 않습니다.",
           "제로 텔레메트리 정책"
         ]
       },
       "sections": [
         {
-          "title": ["1. 수집하는 데이터"],
+          "title": [
+            "1. 수집하는 데이터"
+          ],
           "body": [
-            "FoxTerm은 원격 측정 데이터를 전혀 수집하지 않습니다. 구체적으로:"
+            "앱은 어떤 텔레메트리 데이터도 수집하지 않습니다. 구체적으로:"
           ],
           "items": [
-            ["분석, 사용 추적, 행동 모니터링 없음"],
-            ["기본적으로 제3자 서버로 전송되는 크래시 리포트 없음"],
-            ["연결 로그, 명령 기록, 세션 메타데이터 없음"],
-            ["전송되는 IP 주소, 호스트 이름, 서버 지문 없음"],
-            ["SSH 키, 비밀번호, 인증 정보가 기기를 떠나는 일이 없음"]
+            [
+              "분석, 사용 추적, 행동 모니터링 없음"
+            ],
+            [
+              "기본적으로 제3자 서버로 전송되는 크래시 리포트 없음"
+            ],
+            [
+              "연결 로그, 명령 기록, 저장소 내용 또는 세션 메타데이터를 기록하지 않습니다"
+            ],
+            [
+              "IP 주소, 호스트 이름, 저장소 URL 또는 서버 지문을 전송하지 않습니다"
+            ],
+            [
+              "SSH 키, 비밀번호, API 키 또는 인증 자격 증명은 기기를 떠나지 않습니다"
+            ]
           ]
         },
         {
-          "title": ["2. 로컬 데이터 저장 및 암호화"],
+          "title": [
+            "2. 로컬 데이터 저장 및 암호화"
+          ],
           "body": [
             "모든 민감 데이터는 Apple의 네이티브 보안 프레임워크를 사용해 오롯이 기기에 저장됩니다:"
           ],
@@ -1044,9 +896,11 @@
           ]
         },
         {
-          "title": ["3. 네트워크 통신"],
+          "title": [
+            "3. 네트워크 통신"
+          ],
           "body": [
-            "FoxTerm은 귀하가 명시적으로 구성한 서버에만 직접 P2P 연결을 설정합니다:"
+            "앱은 사용자가 명시적으로 설정한 서버, 제공업체, 목적지에만 연결합니다:"
           ],
           "items": [
             [
@@ -1058,12 +912,18 @@
             [
               "FoxTerm에는 인앱 구매, 구독, Pro 버전이 없으며, App Store 배포는 전적으로 Apple이 처리합니다."
             ],
-            ["앱에는 제3자 분석 SDK가 포함되어 있지 않습니다"]
+            [
+              "앱에는 제3자 분석 SDK가 포함되어 있지 않습니다"
+            ]
           ]
         },
         {
-          "title": ["4. iCloud 동기화"],
-          "body": ["iCloud 설정 동기를 켠 경우:"],
+          "title": [
+            "4. iCloud 동기화"
+          ],
+          "body": [
+            "iCloud 설정 동기를 켠 경우:"
+          ],
           "items": [
             [
               "동기화된 데이터는 오롯이 개인 iCloud 계정에 저장되며 당사 서버에는 저장되지 않습니다"
@@ -1082,16 +942,20 @@
           ]
         },
         {
-          "title": ["5. 구매 또는 구독 없음"],
+          "title": [
+            "5. 구매 또는 구독 없음"
+          ],
           "body": [
             "FoxTerm은 완전 무료이며 구독, 인앱 구매, 활성화 코드, Pro 버전을 제공하지 않습니다. App Store 영수증을 요청, 검증, 저장하지 않으며 구매 또는 결제 정보를 처리하지 않습니다."
           ],
           "items": []
         },
         {
-          "title": ["6. 제3자 서비스"],
+          "title": [
+            "6. 제3자 서비스"
+          ],
           "body": [
-            "FoxTerm은 어떤 제3자 분석, 광고, 데이터 수집 서비스와도 통합하지 않습니다. 상호작용하는 외부 서비스는 다음뿐입니다:"
+            "앱은 제3자 분석, 광고 또는 데이터 수집 서비스를 포함하지 않습니다. 상호 작용하는 외부 서비스는 다음과 같습니다:"
           ],
           "items": [
             [
@@ -1103,29 +967,43 @@
           ]
         },
         {
-          "title": ["7. 아동의 개인 정보"],
+          "title": [
+            "7. 아동의 개인 정보"
+          ],
           "body": [
-            "FoxTerm은 13세 미만(또는 귀하 관할 지역의 해당 연령 미만) 아동으로부터 고의로 개인 정보를 수집하지 않습니다. 이 앱은 기술 전문가가 사용하도록 설계된 전문 개발자 도구입니다."
+            "앱은 13세 미만(또는 해당 지역의 적용 연령 미만) 아동의 개인 정보를 의도적으로 수집하지 않습니다. 앱은 기술 사용자를 위한 전문 도구입니다."
           ]
         },
         {
-          "title": ["8. 본 방침의 변경"],
+          "title": [
+            "8. 본 방침의 변경"
+          ],
           "body": [
             "당사는 관행 또는 법적 요건의 변경을 반영하기 위해 본 개인정보 처리방침을 수시로 업데이트할 수 있습니다. 변경 사항은 수정 날짜와 함께 이 페이지에 게시됩니다. 정기적으로 본 방침을 검토하시길 권장합니다."
           ]
         },
         {
-          "title": ["9. 문의하기"],
+          "title": [
+            "9. 문의하기"
+          ],
           "body": [
             "본 개인정보 처리방침이나 데이터 관행에 대해 궁금한 점이나 우려 사항이 있으시면",
             "로 문의해 주세요."
           ],
-          "links": [["admin@foxterm.app"]]
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
         }
       ],
       "ai": {
-        "title": ["부록: UChat AI 개인정보 규정"],
-        "body": ["UChat AI의 데이터 처리는 다음과 같이 보완됩니다."],
+        "title": [
+          "부록: UChat AI 개인정보 규정"
+        ],
+        "body": [
+          "UChat AI의 데이터 처리는 다음과 같이 보완됩니다."
+        ],
         "items": [
           [
             "UChat AI는 계정 등록이 필요 없습니다. 프롬프트, 대화 내용, 모델 출력 및 첨부 파일은 사용자가 선택한 AI 프로바이더로 보내지 않는 한 기기에 남습니다."
@@ -1140,21 +1018,66 @@
             "Ollama는 당신의 기기 또는 LAN에서 실행되며 해당 모델에 보낸 내용만 받습니다. Vision, Speech, NaturalLanguage, PDF 추출은 기기에서 실행됩니다. UChat AI에는 분석이나 추적 SDK가 포함되지 않습니다."
           ]
         ]
+      },
+      "git": {
+        "title": [
+          "부록: FoxGit 개인정보 보호 조항"
+        ],
+        "body": [
+          "FoxGit은 저장소, 자격 증명, 로컬 AI에 대해 다음과 같이 설명합니다:"
+        ],
+        "items": [
+          [
+            "FoxGit에는 계정이 필요 없습니다. 저장소는 시스템 파일 선택기, Finder 드래그 앤 드롭 또는 보안 범위 북마크를 통해 엽니다. 설정한 원격에 명시적으로 클론, 페치, 푸시하지 않는 한 저장소 내용은 기기에 남습니다."
+          ],
+          [
+            "호스팅 토큰, SSH 키, 암호는 Apple 키체인에 저장됩니다. 네트워크는 클론, 페치, 푸시하거나 직접 입력한 자격 증명으로 호스팅 제공업체에 질의할 때만 사용합니다."
+          ],
+          [
+            "선택적 AI 기능은 llama.cpp를 통해 완전히 기기에서 실행됩니다. 모델은 별도로 얻은 GGUF 파일에서 사용자가 가져옵니다. FoxGit은 모델을 다운로드하지 않으며, 소스 코드, 프롬프트, 저장소 내용은 기기를 떠나지 않습니다."
+          ],
+          [
+            "iOS File Provider 확장은 앱의 App Group을 통해서만 FoxGit과 저장소 북마크 기록을 공유합니다. FoxGit에는 분석, 텔레메트리 또는 제3자 추적 SDK가 없습니다."
+          ]
+        ]
       }
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["홈"],
-        ["문의하기"],
-        ["소개"],
-        ["서비스 약관"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["중국 미러:", " | 글로벌:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "홈"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "소개"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 서명"
@@ -1179,28 +1102,41 @@
   },
   "terms": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "언어",
-      "langCurrent": ["한국어"],
-      "backToHome": ["홈으로"]
+      "langCurrent": [
+        "한국어"
+      ],
+      "backToHome": [
+        "홈으로"
+      ]
     },
     "content": {
-      "badge": ["법률 문서"],
-      "title": ["서비스 약관"],
+      "badge": [
+        "법률 문서"
+      ],
+      "title": [
+        "서비스 약관"
+      ],
       "lede": [
-        "최종 업데이트: 2026년 12월 · FoxTerm 및 UChat AI에 적용",
-        "FoxTerm(이하 \"저희\")이 운영하는 FoxTerm 애플리케이션(이하 \"앱\")을 사용하기 전에 본 서비스 약관(이하 \"약관\")을 주의 깊게 읽어 주시기 바랍니다. 앱에 대한 귀하의 접근과 사용은 본 약관의 수락과 준수를 조건으로 합니다. 본 약관은 앱에 접근하거나 사용하는 모든 사용자에게 적용됩니다."
+        "최종 업데이트: 2026년 12월 · FoxTerm, FoxGit, UChat AI에 적용"
       ],
       "scope": {
-        "title": ["적용 범위: FoxTerm 및 UChat AI"],
+        "title": [
+          "적용 범위: FoxTerm, FoxGit, UChat AI"
+        ],
         "body": [
-          "본 문서는 FoxTerm이 배포하는 두 앱, FoxTerm(터미널 및 서버 관리)과 UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이하 두 앱을 통칭하여 '본 앱'이라 합니다.",
-          "특정 기능에 관한 조항은 해당 기능을 제공하는 앱에만 적용됩니다. 아래 부록에 UChat AI에 대한 추가 규정을 담았습니다. 제로 텔레메트리 원칙은 두 앱 모두에 적용됩니다."
+          "이 문서는 FoxTerm이 배포하는 세 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
+          "특정 기능을 설명하는 조항은 해당 기능을 제공하는 앱에 적용됩니다. 아래 부록은 UChat AI와 FoxGit의 추가 조항을 설명합니다."
         ]
       },
       "sections": [
         {
-          "title": ["1. 라이선스 부여"],
+          "title": [
+            "1. 라이선스 부여"
+          ],
           "body": [
             "본 약관에 따라 저희는 다음을 위한 제한적이고 비독점적이며 양도 불가능하고 철회 가능한 라이선스를 부여합니다:"
           ],
@@ -1211,59 +1147,87 @@
             [
               "개인 또는 상업적 서버 관리 용도로 앱 사용 — 모든 기능 포함, 노드 제한 없음"
             ],
-            ["macOS, iPhone, iPad에서 앱의 모든 기능에 접근하고 사용"]
+            [
+              "macOS, iPhone, iPad에서 앱의 모든 기능에 접근하고 사용"
+            ]
           ]
         },
         {
-          "title": ["2. 무료 라이선스 — 구매 없음"],
+          "title": [
+            "2. 무료 라이선스 — 구매 없음"
+          ],
           "body": [
             "FoxTerm은 macOS, iPhone, iPad에서 완전 무료입니다. Pro 버전은 없으며 구독, 인앱 구매, 활성화 코드, 유료 등급도 없습니다. 어떤 기능을 사용하는 데에도 구매가 필요하지 않습니다. 앱은 App Store를 통해서만 배포됩니다."
           ]
         },
         {
-          "title": ["3. 구독 및 인앱 구매 없음"],
+          "title": [
+            "3. 구독 및 인앱 구매 없음"
+          ],
           "body": [
             "FoxTerm의 모든 기능은 무료로 제공됩니다. Pro 버전, 구독, 라이선스, 활성화 코드를 판매하지 않으며 결제나 청구 정보를 처리하지 않습니다."
           ],
           "items": []
         },
         {
-          "title": ["4. 허용되는 사용"],
+          "title": [
+            "4. 허용되는 사용"
+          ],
           "body": [
             "귀하는 다음과 같은 목적으로 앱을 사용하지 않는 데 동의합니다:"
           ],
           "items": [
-            ["적용 가능한 지역, 주, 국가, 국제 법률 또는 규정을 위반하는 행위"],
+            [
+              "적용 가능한 지역, 주, 국가, 국제 법률 또는 규정을 위반하는 행위"
+            ],
             [
               "접근 권한이 없는 컴퓨터 시스템, 네트워크, 데이터에 무단으로 접근하는 행위"
             ],
-            ["악성코드, 랜섬웨어, 기타 악성 코드를 배포하는 행위"],
-            ["서비스 거부 공격이나 기타 방해적 활동을 수행하는 행위"],
+            [
+              "악성코드, 랜섬웨어, 기타 악성 코드를 배포하는 행위"
+            ],
+            [
+              "서비스 거부 공격이나 기타 방해적 활동을 수행하는 행위"
+            ],
             [
               "관련 법률이 허용하는 경우를 제외하고 앱을 리버스 엔지니어링, 디컴파일, 디어셈블하거나 소스 코드를 도출하려 시도하는 행위"
             ],
-            ["저작권 또는 소유권 고지를 제거, 변경, 은닉하는 행위"]
+            [
+              "저작권 또는 소유권 고지를 제거, 변경, 은닉하는 행위"
+            ]
           ]
         },
         {
-          "title": ["5. 지적 재산"],
+          "title": [
+            "5. 지적 재산"
+          ],
           "body": [
             "콘텐츠, 기능, 기능성, 소스 코드, 그래픽, 디자인, 로고, 아이콘을 포함한 앱은 FoxTerm의 독점 재산이며 국제 저작권, 상표, 기타 지적 재산법의 보호를 받습니다. 당사의 명시적인 서면 허가 없이 앱의 일부를 복제, 배포, 수정, 2차적 저작물 작성, 공개 전시하거나 이용할 수 없습니다."
           ]
         },
         {
-          "title": ["6. 제3자 서버 및 콘텐츠"],
+          "title": [
+            "6. 제3자 서버 및 콘텐츠"
+          ],
           "body": [
             "앱은 귀하가 통제하거나 접근 권한을 부여받은 서버와 인프라에 연결하는 클라이언트 도구입니다. 저희는 다음에 대해 책임지지 않습니다:"
           ],
           "items": [
-            ["귀하가 연결하는 제3자 서버의 콘텐츠, 보안, 가용성, 운영"],
-            ["원격 서버나 인프라에서 앱을 사용해 귀하가 수행하는 모든 행위"],
-            ["앱 사용으로 인한 데이터 손실이나 시스템 손상"]
+            [
+              "귀하가 연결하는 제3자 서버의 콘텐츠, 보안, 가용성, 운영"
+            ],
+            [
+              "원격 서버나 인프라에서 앱을 사용해 귀하가 수행하는 모든 행위"
+            ],
+            [
+              "앱 사용으로 인한 데이터 손실이나 시스템 손상"
+            ]
           ]
         },
         {
-          "title": ["7. 보증 부인"],
+          "title": [
+            "7. 보증 부인"
+          ],
           "body": [
             "앱은 상품성, 특정 목적에의 적합성, 권원, 비침해에 대한 묵시적 보증을 포함하되 이에 국한되지 않는 명시적 또는 묵시적 일체의 보증 없이 \"있는 그대로\" 및 \"이용 가능한 상태\"로 제공됩니다. 저희는 다음을 보증하지 않습니다:"
           ],
@@ -1271,44 +1235,71 @@
             [
               "앱이 중단 없이, 안전하게, 또는 특정 시간이나 장소에서 이용 가능함"
             ],
-            ["오류나 결함이 수정될 것임"],
-            ["앱에 바이러스나 기타 유해한 구성 요소가 없음"],
-            ["앱 사용 결과가 귀하의 요구나 기대를 충족할 것임"]
+            [
+              "오류나 결함이 수정될 것임"
+            ],
+            [
+              "앱에 바이러스나 기타 유해한 구성 요소가 없음"
+            ],
+            [
+              "앱 사용 결과가 귀하의 요구나 기대를 충족할 것임"
+            ]
           ]
         },
         {
-          "title": ["8. 책임의 제한"],
+          "title": [
+            "8. 책임의 제한"
+          ],
           "body": [
             "FoxTerm은 어떠한 경우에도 앱에 대한 귀하의 접근 또는 사용, 또는 앱에 접근하거나 사용할 수 없음으로 인해 발생하는, 이익, 데이터, 사용, 영업권 또는 기타 무형 손실을 포함하되 이에 국한되지 않는 간접적, 부수적, 특별, 결과적 또는 징계적 손해에 대해 책임지지 않습니다."
           ]
         },
         {
-          "title": ["9. 해지"],
+          "title": [
+            "9. 해지"
+          ],
           "body": [
             "저희는 귀하가 본 약관을 위반한 경우를 포함하되 이에 국한되지 않는 어떤 이유로든 사전 통지나 책임 없이 앱 사용 라이선스를 즉시 해지하거나 정지할 수 있습니다. 해지 시 귀하의 앱 사용 권리는 즉시 소멸됩니다. 소유권 조항, 보증 부인, 배상, 책임 제한 등 본질상 해지 후에도 존속되어야 하는 조항은 존속됩니다."
           ]
         },
         {
-          "title": ["10. 약관의 변경"],
+          "title": [
+            "10. 약관의 변경"
+          ],
           "body": [
             "저희는 단독 재량으로 언제든 본 약관을 수정하거나 대체할 권리를 보유합니다. 중대한 변경에 대해서는 합리적인 사전 고지를 제공합니다. 개정 약관 게시 후 앱을 계속 사용하는 것은 해당 변경에 동의하는 것으로 간주됩니다."
           ]
         },
         {
-          "title": ["11. 준거법"],
+          "title": [
+            "11. 준거법"
+          ],
           "body": [
             "본 약관은 준거법 충돌 규정을 배제하고 저희가 운영되는 관할 구역의 법률에 따라 규율되고 해석됩니다."
           ]
         },
         {
-          "title": ["12. 문의하기"],
-          "body": ["본 약관에 대해 궁금한 점이 있으시면", "로 문의해 주세요."],
-          "links": [["admin@foxterm.app"]]
+          "title": [
+            "12. 문의하기"
+          ],
+          "body": [
+            "본 약관에 대해 궁금한 점이 있으시면",
+            "로 문의해 주세요."
+          ],
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
         }
       ],
       "ai": {
-        "title": ["부록: UChat AI 추가 약관"],
-        "body": ["다음 조항은 UChat AI에만 적용됩니다."],
+        "title": [
+          "부록: UChat AI 추가 약관"
+        ],
+        "body": [
+          "다음 조항은 UChat AI에만 적용됩니다."
+        ],
         "items": [
           [
             "UChat AI는 제3자 AI 서비스용 클라이언트입니다. API 키나 엔드포인트를 직접 준비해야 하며, 계정·키·사용량 및 선택한 프로바이더가 부과하는 요금에 대한 책임은 사용자에게 있습니다."
@@ -1323,21 +1314,1452 @@
             "UChat AI는 완전 무료입니다. 모든 기능이 잠금 해제되어 있습니다. Pro 버전은 없고 구독, 광고, 인앱 구매도 없으며 구매가 필요하지 않습니다. Ollama 및 자체 호스팅 엔드포인트는 당신이 설정하고 운영하는 것이며, 당사는 책임을 지지 않습니다."
           ]
         ]
+      },
+      "git": {
+        "title": [
+          "부록: FoxGit 추가 조항"
+        ],
+        "body": [
+          "다음 조항은 FoxGit에 특히 적용됩니다:"
+        ],
+        "items": [
+          [
+            "FoxGit은 Git 저장소 클라이언트입니다. 사용자는 자신이 여는 저장소, 연결하는 원격, 제공하는 자격 증명에 책임이 있습니다. Git 호스팅 제공업체는 자체 약관이 적용되는 독립 서비스입니다."
+          ],
+          [
+            "FoxGit은 libgit2와 libssh2를 통해 로컬에서 Git 작업을 실행합니다. 커밋, 병합, 리베이스, 푸시 및 기타 작업을 실행 전후에 검토할 책임은 사용자에게 있습니다."
+          ],
+          [
+            "선택적 AI 출력은 부정확하거나 불완전할 수 있으며 참고용으로만 제공됩니다. 생성된 커밋 메시지, 감사, 릴리스 노트 및 이에 기반한 결정을 검토할 책임은 사용자에게 있습니다."
+          ],
+          [
+            "FoxGit은 제3자가 게시한 모델 파일을 나열하거나 링크할 수 있습니다. 해당 모델에는 각자의 라이선스가 적용되며, FoxGit은 모델 가중치를 다운로드하거나 재배포하지 않습니다."
+          ],
+          [
+            "FoxGit은 App Store를 통해 배포됩니다. 제공 여부, 가격 및 구매는 Apple의 App Store 이용약관과 상점 페이지에 표시된 내용이 적용됩니다."
+          ]
+        ]
       }
     },
     "footer": {
-      "copyright": [" FoxTerm."],
-      "links": [
-        ["홈"],
-        ["문의하기"],
-        ["소개"],
-        ["개인정보 처리방침"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["중국 미러:", " | 글로벌:", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "홈"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "소개"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 서명"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "foxterm": {
+    "hero": {
+      "badge": [
+        "Apple 플랫폼 100% 네이티브 · 온디바이스 AI · 제로 텔레메트리 · 영구 무료"
+      ],
+      "title": [
+        "인프라를 완벽하게 다루세요",
+        "FoxTerm"
+      ],
+      "tags": [
+        [
+          "SSH"
+        ],
+        [
+          "VNC"
+        ],
+        [
+          "SFTP"
+        ],
+        [
+          "Docker"
+        ],
+        [
+          "Podman"
+        ],
+        [
+          "로컬 AI"
+        ]
+      ],
+      "subtitle": [
+        "macOS와 iOS를 위한 올인원 네이티브 터미널. SSH, SFTP, Metal 가속 VNC, 실시간 Linux 모니터링, 시각적 Docker/Podman 관리까지 — 안전하고 번개처럼 빠르며, 실행하는 순간 바로 쓸 수 있습니다. 이제 직접 준비한 로컬 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안까지 제공합니다."
+      ],
+      "cta": [
+        {
+          "alt": "Apple App Store에서 다운로드",
+          "caption": [
+            "iPhone과 iPad는 무료"
+          ],
+          "label": [
+            "macOS 및 iOS 다운로드"
+          ]
+        }
+      ]
+    },
+    "trust": {
+      "items": [
+        {
+          "value": [
+            "6-in-1"
+          ],
+          "body": [
+            "SSH · SFTP · VNC · 컨테이너 · 텔레메트리 · 로컬 AI를 하나의 창에서"
+          ]
+        },
+        {
+          "body": [
+            "자격 증명과 키는 기기에 그대로 보관됩니다"
+          ]
+        },
+        {
+          "body": [
+            "텔레메트리, 분석, 서드파티 추적기 없음"
+          ]
+        },
+        {
+          "body": [
+            "macOS, iPhone, iPad에서 — 모든 기능, 노드 제한 없음"
+          ]
+        }
+      ]
+    },
+    "architecture": {
+      "title": [
+        "성능의 극치.",
+        ".",
+        "명료함의 정수"
+      ],
+      "lede": [
+        "웹 래퍼도, 불필요한 기능도 없습니다. FoxTerm은 미니멀한 산업 디자인과 타협 없는 네이티브 렌더링 성능을 결합했습니다."
+      ],
+      "cards": [
+        {
+          "title": [
+            "네이티브 성능",
+            "날카로운 면으로 정의되고,",
+            ".",
+            ".",
+            "민첩함을 위해 설계되었습니다",
+            "01 / 샤프 엣지"
+          ],
+          "body": [
+            "Swift와 Metal 가속을 기반으로 구축되어 지연이 거의 없는 명령 입력과 부드러운 화면 렌더링을 제공합니다.",
+            "브랜드 마크는 로우폴리곤 기하학 디자인을 채택하여, 복잡한 곡선을 정밀하게 계산된 벡터 면으로 대체합니다. 이는 정밀함과 속도를 상징합니다.",
+            "이 디자인 언어는 저희 소프트웨어 철학을 그대로 반영합니다.",
+            "불필요함을 덜어내고, 순수한 네이티브 실행과 최대의 효율을.",
+            "터미널의 즉각적인 반응을 강조하는 깔끔한 벡터 라인."
+          ]
+        },
+        {
+          "title": [
+            "기하학적 정밀함",
+            "02 / 계층 구조"
+          ],
+          "body": [
+            "깔끔한 로우폴리곤 기하학 면으로 시각적 노이즈를 없애고, 선명하고 방해 없는 개발자 워크스페이스를 제공합니다.",
+            "다크 모드 환경을 위해 정교하게 빚어진 풍부한 대비의 음영."
+          ]
+        },
+        {
+          "title": [
+            "통합된 워크플로",
+            "03 / 안정성"
+          ],
+          "body": [
+            "원격 셸, 파일 전송, GUI 데스크톱, 컨테이너 관리를 하나의 일관된 인터페이스로 통합합니다.",
+            "안전한 네트워크 프로토콜을 연상시키는 맞물린 기하 구조."
+          ]
+        },
+        {
+          "title": [
+            "04 / 효율성"
+          ],
+          "body": [
+            "복잡함을 모아 손쉬운 워크플로로 이끄는 수렴하는 라인."
+          ]
+        },
+        {
+          "badge": [
+            "가이드 메시: ON",
+            "렌더: TTF 폰트",
+            "⬇ TTF",
+            "⬇ SVG"
+          ]
+        }
+      ],
+      "badge": [
+        " 벡터 지오메트리 & 아이코노그래피",
+        "종류: 아이콘 폰트"
+      ]
+    },
+    "security": {
+      "badge": [
+        "제로 트러스트 보안 아키텍처"
+      ],
+      "title": [
+        "로컬 암호화,",
+        "완전한 데이터 주권"
+      ],
+      "lede": [
+        "서버 키는 핵심 자산입니다. FoxTerm은 100% 로컬 암호화와 하드웨어 격리를 통해 엄격한 제로 텔레메트리를 적용합니다."
+      ],
+      "cards": [
+        {
+          "badge": [
+            "01 / 제로 텔레메트리"
+          ],
+          "body": [
+            "텔레메트리나 활동 추적은 전혀 없습니다. 연결 로그가 로컬 환경을 떠나지 않으며, 로컬 AI 프롬프트도 기기에 남습니다."
+          ]
+        },
+        {
+          "badge": [
+            "02 / 시큐어 엔클레이브"
+          ],
+          "body": [
+            "Apple 키체인(Keychain)과 Secure Enclave 하드웨어 격리를 활용하여 개인 키를 저장합니다."
+          ]
+        },
+        {
+          "badge": [
+            "03 / 네이티브 암호화"
+          ],
+          "body": [
+            "C 네이티브 엔진으로 구동되며 Ed25519와 최신 암호군을 완벽하게 지원합니다."
+          ]
+        },
+        {
+          "badge": [
+            "04 / ICLOUD 동기화"
+          ],
+          "body": [
+            "설정 동기는 오직 개인의 암호화된 iCloud 컨테이너를 통해서만 끊김 없이 이루어집니다."
+          ]
+        }
+      ],
+      "sandbox": {
+        "title": [
+          "어떤 빌드도 App Sandbox 안에서 실행"
+        ],
+        "body": [
+          "FoxTerm은 App Sandbox 권한으로 빌드되어 배포됩니다. 자체 컨테이너 안에서만 작동하며 Mac을 돌아다니지 않습니다. 설정과 세션 데이터는 시스템이 격리하는 위치에 보관됩니다. 서버 비밀번호와 SSH 개인 키는 일반 파일로 존재하지 않으며 — 키체인에 보관되고, 하드웨어가 지원하면 Secure Enclave에 봉인됩니다."
+        ],
+        "tags": [
+          [
+            "앱 샌드박스"
+          ],
+          [
+            "키체인과 Secure Enclave"
+          ],
+          [
+            "App Store"
+          ]
+        ]
+      }
+    },
+    "features": {
+      "title": [
+        "포괄적인 기능"
+      ],
+      "lede": [
+        "현대적인 서버 관리에 필요한 모든 것을 하나의 워크플로에 통합 — 이제 비공개 로컬 AI 명령 제안까지."
+      ],
+      "cards": [
+        {
+          "badge": [
+            "SSH"
+          ],
+          "title": [
+            "고성능 SSH"
+          ],
+          "body": [
+            "Ed25519 키, 분할 페인 탭, 명령 스니펫, 밀리초 단위 응답의 지능형 자동 재연결을 지원합니다."
+          ]
+        },
+        {
+          "badge": [
+            "MON"
+          ],
+          "title": [
+            "실시간 원격 측정"
+          ],
+          "body": [
+            "CPU, 메모리, 디스크 I/O, 네트워크 처리량, GPU/VRAM 지표를 시각화합니다."
+          ]
+        },
+        {
+          "badge": [
+            "SFTP"
+          ],
+          "title": [
+            "SFTP 파일 전송"
+          ],
+          "body": [
+            "드래그 앤 드롭 파일 전송, 앱 내 편집기, 권한 제어를 제공합니다."
+          ]
+        },
+        {
+          "badge": [
+            "VNC"
+          ],
+          "title": [
+            "Metal 가속 VNC"
+          ],
+          "body": [
+            "부드러운 원격 데스크톱 접근을 위한 하드웨어 가속 VNC 엔진. 터치와 제스처에 최적화되어 있습니다."
+          ]
+        },
+        {
+          "badge": [
+            "CTL"
+          ],
+          "title": [
+            "컨테이너 오케스트레이션"
+          ],
+          "body": [
+            "컨테이너, 이미지, 볼륨을 위한 시각적 대시보드. Rootless 런타임과 실시간 로그 스트리밍을 지원합니다."
+          ]
+        },
+        {
+          "badge": [
+            "GGUF"
+          ],
+          "title": [
+            "로컬 GGUF 모델"
+          ],
+          "body": [
+            "Mac 또는 외장 드라이브에서 로컬 GGUF 모델을 가져오고 하나만 활성 상태로 유지하세요. 로드하기 전에 아키텍처, 최대 컨텍스트 길이, 양자화 정보를 확인할 수 있습니다. 모델 파일은 원래 위치에 남아 있으며, 로드할 때마다 접근 권한을 다시 확인하고 유휴 모델은 자동으로 언로드합니다."
+          ],
+          "link": [
+            "추천 모델"
+          ]
+        },
+        {
+          "badge": [
+            "AI"
+          ],
+          "title": [
+            "비공개 명령 제안"
+          ],
+          "body": [
+            "SSH 세션에서 입력하는 동안 로컬 모델이 완성된 명령을 제안합니다. ⌘↩︎ 또는 '수락' 버튼으로 채택하거나 그냥 무시할 수 있습니다. 프롬프트는 기기를 떠나지 않으며, 명령은 제출하기 전까지 실행되지 않습니다."
+          ]
+        },
+        {
+          "badge": [
+            "무료"
+          ],
+          "title": [
+            "macOS, iPhone, iPad 모두 무료"
+          ],
+          "body": [
+            "SSH, SFTP, VNC, 텔레메트리, 컨테이너, 로컬 AI 등 모든 기능을 macOS, iPhone, iPad에서 무료로 제공하며 노드 수 제한이 없습니다. 구독, 활성화 코드, 인앱 구매가 없습니다."
+          ]
+        }
+      ]
+    },
+    "ggufGuide": {
+      "badge": [
+        "모델 가이드"
+      ],
+      "title": [
+        "SSH 명령어 자동완성",
+        "추천 모델"
+      ],
+      "lede": [
+        "llama.cpp와 Metal 기반의 밀리초 단위 인라인 명령어 제안에 최적화되었습니다. 기기 메모리에 맞는 Q4_K_M 버전을 선택하세요:"
+      ],
+      "labels": {
+        "size": [
+          "크기"
+        ],
+        "quant": [
+          "양자화"
+        ],
+        "devices": [
+          "추천 기기"
+        ]
+      },
+      "models": [
+        {
+          "tier": [
+            "티어 01 · 경량"
+          ],
+          "devices": [
+            "iPhone / iPad(6–8GB RAM), Mac(8GB RAM)"
+          ],
+          "feature": [
+            "초고속 응답, iOS에서도 메모리 부담 없이 안정적으로 동작."
+          ]
+        },
+        {
+          "tier": [
+            "티어 02 · 균형"
+          ],
+          "devices": [
+            "Mac(16GB RAM), iPad(12–16GB RAM)"
+          ],
+          "feature": [
+            "Docker, 정규식, 복잡한 플래그에서 속도와 정확도의 황금 균형."
+          ]
+        },
+        {
+          "tier": [
+            "티어 03 · 고성능"
+          ],
+          "devices": [
+            "Mac(24GB 이상 RAM)"
+          ],
+          "feature": [
+            "복잡한 셸 스크립트와 생소한 CLI 도구까지 최고의 정확도."
+          ]
+        }
+      ],
+      "download": [
+        "Hugging Face에서 다운로드"
+      ],
+      "warning": {
+        "title": [
+          "너무 크거나 추론(Thinking) 모델은 피하세요"
+        ],
+        "body": [
+          "-q4_k_m.gguf로 끝나는 단일 파일만 다운로드하세요. 8B 이상 범용 모델, Q8/FP16 파일, 추론(Thinking) 모델은 피하세요. 로드가 느려지고 터미널이 쓸 메모리를 줄여 줍니다."
+        ]
+      }
+    },
+    "useCases": {
+      "badge": [
+        "작업하는 방식 그대로를 위해"
+      ],
+      "title": [
+        "모든",
+        "원격 워크플로",
+        "를 위한 하나의 툴킷"
+      ],
+      "lede": [
+        "대기 중인 운영 장애 대응부터 주말의 홈랩 실험까지, FoxTerm은 머신을 다루는 방식에 맞춰 적응합니다."
+      ],
+      "cards": [
+        {
+          "badge": [
+            "OPS"
+          ],
+          "title": [
+            "SRE & DevOps 온콜"
+          ],
+          "body": [
+            "몇 초 만에 세션을 열고 컨테이너 로그를 따라가며, 작은 이상이 장애로 번지기 전에 실시간 CPU, 메모리, 디스크 I/O를 확인하세요."
+          ]
+        },
+        {
+          "badge": [
+            "LAB"
+          ],
+          "title": [
+            "홈랩 & 셀프 호스팅 사용자"
+          ],
+          "body": [
+            "Mac이나 휴대폰에서 라우터, NAS 장비, Docker/Podman 스택을 운영하세요 — 점프 호스트, 클라우드 게이트웨이, 중간 단계 없이."
+          ]
+        },
+        {
+          "badge": [
+            "NET"
+          ],
+          "title": [
+            "네트워크 & 엣지 엔지니어"
+          ],
+          "body": [
+            "SSH, SFTP, 매끄러운 Metal VNC로 OpenWrt, IoT, 원격 엣지 장비에 접근하세요 — 불안정한 셀룰러 연결에서도."
+          ]
+        },
+        {
+          "badge": [
+            "MOB"
+          ],
+          "title": [
+            "모바일 우선 관리자"
+          ],
+          "body": [
+            "네이티브 터치, 제스처, 단축키로 iPhone이나 iPad에서 전체 터미널을 조작하고 파일을 옮기며 컨테이너를 재시작하세요."
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "title": [
+        "아키텍처의 우위"
+      ],
+      "lede": [
+        "FoxTerm과 기존 CLI 도구, 클라우드 의존 SaaS 앱의 비교."
+      ],
+      "table": {
+        "head": [
+          [
+            "기준"
+          ],
+          [
+            "FoxTerm"
+          ],
+          [
+            "기존 CLI 도구"
+          ],
+          [
+            "클라우드 동기형 SaaS 앱"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "개인 정보 & 텔레메트리"
+            ],
+            [
+              "✓ 100% 로컬 / 제로 텔레메트리"
+            ],
+            [
+              "✓ 로컬만"
+            ],
+            [
+              "✗ 중앙 집중형 클라우드 동기"
+            ]
+          ],
+          [
+            [
+              "키 보호"
+            ],
+            [
+              "✓ Secure Enclave 하드웨어"
+            ],
+            [
+              "~ 평문 파일 시스템"
+            ],
+            [
+              "✗ 제3자 클라우드 서버"
+            ]
+          ],
+          [
+            [
+              "컨테이너 UI"
+            ],
+            [
+              "✓ 네이티브 Docker & Podman GUI"
+            ],
+            [
+              "✗ CLI 명령줄만"
+            ],
+            [
+              "~ 기본 로그 뷰어"
+            ]
+          ],
+          [
+            [
+              "렌더 엔진"
+            ],
+            [
+              "✓ 네이티브 Swift & Metal"
+            ],
+            [
+              "~ 기본 텍스트 렌더링"
+            ],
+            [
+              "✗ 무거운 Electron 래퍼"
+            ]
+          ],
+          [
+            [
+              "플랫폼 지원"
+            ],
+            [
+              "✓ macOS + iOS — 완전 무료"
+            ],
+            [
+              "✗ 데스크톱/모바일 분리"
+            ],
+            [
+              "~ 구매 별도"
+            ]
+          ],
+          [
+            [
+              "온디바이스 AI"
+            ],
+            [
+              "✓ 로컬 GGUF와 명령 힌트"
+            ],
+            [
+              "✗ 내장 AI 없음"
+            ],
+            [
+              "✗ 프롬프트 데이터가 기기를 떠남"
+            ]
+          ]
+        ]
+      }
+    },
+    "pricing": {
+      "badge": [
+        "완전 무료"
+      ],
+      "title": [
+        "모든 기능은 무료."
+      ],
+      "lede": [
+        "SSH, SFTP, VNC, 실시간 텔레메트리, 컨테이너 관리, 로컬 AI 명령 제안 — macOS, iPhone, iPad에서 모두 무료이며 노드 수 제한이 없습니다. 구독, 인앱 구매, 활성화 코드가 없습니다."
+      ],
+      "free": {
+        "title": [
+          "영구 무료"
+        ],
+        "tag": [
+          "구독 불필요"
+        ],
+        "lede": [
+          "macOS, iOS, iPadOS에서 모든 기능과 무제한 노드."
+        ],
+        "items": [
+          [
+            "분할 패인, 탭, 스니펫을 갖춘 완전한 SSH 터미널"
+          ],
+          [
+            "SFTP 전송, Metal VNC, 실시간 텔레메트리"
+          ],
+          [
+            "시각적 Docker & Podman 관리"
+          ],
+          [
+            "로컬 GGUF 모델과 비공개 SSH 명령 제안"
+          ],
+          [
+            "Secure Enclave 키, 제로 텔레메트리, iCloud 동기화"
+          ],
+          [
+            "macOS, iPhone, iPad에서 노드(서버) 무제한"
+          ]
+        ],
+        "button": [
+          "Free 다운로드"
+        ]
+      }
+    },
+    "whyFree": {
+      "badge": [
+        "무료인 이유"
+      ],
+      "title": [
+        "무료는 설계입니다.",
+        "함정은 없습니다."
+      ],
+      "lede": [
+        "FoxTerm은 구독, 광고, 사용자 데이터가 아닌 엔지니어링 자문 사업으로 개발됩니다. 그래서 제한 없는 완전한 앱 하나를 만들 수 있습니다."
+      ],
+      "reasons": [
+        {
+          "title": [
+            "자문 사업이 개발을 지원합니다"
+          ],
+          "body": [
+            "수익은 앱이 아니라 네이티브 Apple 엔지니어링 자문에서 나옵니다. 그래서 유료 장벽, 노드 제한, 활성화 코드를 추가할 이유가 없습니다."
+          ]
+        },
+        {
+          "title": [
+            "광고 없음. 추적 없음."
+          ],
+          "body": [
+            "광고 SDK도, 분석도, 계정도 없습니다. 키와 세션은 기기에 남아 있습니다. 무료가 프라이버시를 대가로 요구하지 않습니다."
+          ]
+        },
+        {
+          "title": [
+            "하나의 버전, 모든 기능"
+          ],
+          "body": [
+            "Pro 요금제도, 업그레이드 버튼도, 기능 잠금도 없습니다. SSH, SFTP, VNC, 실시간 모니터링, 컨테이너 관리가 모두에게 포함됩니다."
+          ]
+        }
+      ],
+      "cta": [
+        "엔지니어링 자문 보기"
+      ]
+    },
+    "faq": {
+      "badge": [
+        "자주 묻는 질문"
+      ],
+      "title": [
+        "에 대해 알아야 할 모든 것",
+        "FoxTerm"
+      ],
+      "lede": [
+        "무료 기능, 보안, 네이티브 성능을 쉽게 설명합니다."
+      ],
+      "items": [
+        {
+          "q": [
+            " FoxTerm이란 무엇이며, 어떤 핵심 기능을 제공하나요?"
+          ],
+          "answer": [
+            "FoxTerm은 macOS와 iOS를 위해 네이티브로 구축된 개인 정보 보호를 최우선으로 하는 올인원 서버 관리 앱입니다. 고성능",
+            ",",
+            ",",
+            ",",
+            ", 시각적",
+            "를 하나로 통합합니다. 또한 로컬 GGUF 모델로 구동되는 비공개 온디바이스 AI 명령 제안도 제공합니다.",
+            "SSH 터미널 접속",
+            "SFTP 파일 관리",
+            "Metal 가속 VNC 원격 데스크톱",
+            "실시간 시스템 원격 측정",
+            "Docker & Podman 컨테이너 제어"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm은 정말 완전 무료인가요? 유료 등급이나 노드 제한이 없나요?"
+          ],
+          "answer": [
+            "FoxTerm은 macOS, iPhone, iPad에서 완전 무료입니다. SSH 터미널, SFTP, Metal 가속 VNC, 실시간 텔레메트리, Docker 및 Podman 관리, 로컬 AI 명령 제안 등 모든 기능이 포함되며 노드 수 제한도 없습니다. 구독, 활성화 코드, 인앱 구매, 노드 제한이 없습니다. 설정은 개인 iCloud 컨테이너를 통해 안전하게 동기화됩니다."
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm은 서버 키와 연결 자격 증명을 어떻게 보호하나요?"
+          ],
+          "answer": [
+            "FoxTerm은 100% 로컬 데이터 암호화를 적용한 엄격한",
+            "으로 운영됩니다. 서버 자격 증명과 SSH 개인 키는 Apple",
+            " 내부에 하드웨어 격리되며, 제3자 서버로 데이터가 전송되는 일이 없습니다.",
+            "제로 텔레메트리 정책",
+            "Secure Enclave 및 키체인(Keychain)"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm은 Electron 기반 터미널 클라이언트와 무엇이 다른가요?"
+          ],
+          "answer": [
+            "FoxTerm은 Electron 래퍼가 아닙니다.",
+            "를 사용해 처음부터 설계되어 거의 즉시 시작, 초저자원 사용, iOS 네이티브 최적화를 제공합니다.",
+            "네이티브 Swift, Metal 하드웨어 가속, C 네이티브 라이브러리 (OpenSSL, libssh, libvncclient)"
+          ]
+        },
+        {
+          "q": [
+            " 지원되는 플랫폼과 운영체제는 무엇인가요?"
+          ],
+          "answer": [
+            "FoxTerm은 Apple 플랫폼용으로 네이티브 개발되었습니다. macOS 14.0 이상, iOS/iPadOS 17.0 이상, iPhone 및 iPad를 지원하며 모든 기능이 완전 무료이고 노드 제한도 없습니다. Windows, Android, Linux 데스크톱 버전은 없습니다 — FoxTerm은 네이티브 Apple 스택 전용입니다."
+          ]
+        },
+        {
+          "q": [
+            " 지원되는 프로토콜과 인증 방식은 무엇인가요?"
+          ],
+          "answer": [
+            "FoxTerm은 SSH, SFTP, VNC 연결을 지원하고, SSH를 통해 Docker 및 Podman 엔진을 관리합니다. Ed25519 같은 최신 암호와 키 형식, 분할 패인 터미널 세션, 명령 스니펫, 드래그 앤 드롭 SFTP 전송, 컨테이너·이미지·볼륨의 시각적 관리를 제공합니다."
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm은 데이터를 수집하거나 내 연결을 서버로 경유시키나요?"
+          ],
+          "answer": [
+            "아니요. FoxTerm은 기기에서 직접 사용자의 서버로 연결하며 트래픽을 우회하지 않습니다. 분석, 활동 추적, 연결 로그가 없는 엄격한 제로 텔레메트리 정책을 적용합니다. 자격 증명과 개인 키는 기기 내에서 암호화되어 Apple Keychain과 Secure Enclave 안에 격리됩니다."
+          ]
+        },
+        {
+          "q": [
+            " macOS에서 FoxTerm을 어떻게 설치하며, iOS는 무료인가요?"
+          ],
+          "answer": [
+            "macOS에서는 Mac App Store에서 FoxTerm을 설치하세요. iPhone 및 iPad 앱도 App Store에서 무료입니다. 모든 기능과 무제한 노드가 포함되며 구독, 활성화 코드, 노드 제한이 없습니다."
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm은 왜 무료인가요?"
+          ],
+          "answer": [
+            "FoxTerm은 구독, 광고, 사용자 데이터가 아닌 엔지니어링 자문 사업으로 개발됩니다. 수익은 네이티브 Apple 엔지니어링 자문에서 나오므로 유료 장벽, 노드 제한, 활성화 코드를 추가할 이유가 없습니다. 모든 기능이 macOS, iPhone, iPad에서 무료입니다."
+          ]
+        },
+        {
+          "q": [
+            "FoxTerm은 로컬 AI 모델과 SSH 명령 제안을 지원하나요?"
+          ],
+          "answer": [
+            "네. 설정 → 로컬 모델에서 로컬 GGUF 모델을 가져와 하나를 활성 상태로 유지하면, FoxTerm이 SSH 터미널에서 입력하는 동안 완성된 명령을 제안합니다. 추론은 llama.cpp를 통해 전적으로 기기에서 실행되며 Metal로 가속됩니다. 프롬프트는 비공개로 유지되고 아무것도 업로드되지 않습니다. ⌘↩︎ 또는 '수락' 버튼으로 제안을 채택하세요. 명령은 제출하기 전까지 실행되지 않습니다."
+          ]
+        },
+        {
+          "q": [
+            "왜 로컬 모델만 지원하나요?"
+          ],
+          "answer": [
+            "프라이버시를 지키려면 프롬프트와 명령 컨텍스트가 기기 안에 남아 있어야 합니다. 클라우드 AI는 이를 모델 제공자에게 전송해야 하고 계정, API 키, 네트워크 연결도 필요합니다. FoxTerm은 의도적으로 그 길을 가지 않습니다. AI는 직접 가져온 로컬 GGUF 모델만 사용하며 llama.cpp를 통해 전적으로 기기에서 실행됩니다. 계정도, API 키도, 클라우드 AI 서비스도 없고 프롬프트를 업로드하지 않습니다. 앱 전체에서 제로 텔레메트리, 제로 분석, 제로 서드파티 트래커 — 프라이버시 최대화는 설정이 아니라 아키텍처 자체입니다. 내 모델, 내 기기, 내 데이터."
+          ]
+        },
+        {
+          "q": [
+            "FoxTerm은 로컬 모델 파일에 어떻게 접근하고 보호하나요?"
+          ],
+          "answer": [
+            "모델 파일은 원래 위치에 남습니다. FoxTerm은 보안 범위 북마크만 저장하고 로드할 때마다 접근 권한을 다시 확인하며, 이동되었거나 사용할 수 없는 파일도 다시 가져오지 않고 재승인할 수 있습니다. 유휴 모델은 5분 후 자동으로 언로드되며, 모델 파일은 복사, 업로드 또는 자동 실행되지 않습니다."
+          ]
+        },
+        {
+          "q": [
+            "Mac, iPhone, iPad에서 어떤 크기의 GGUF 모델을 실행할 수 있나요?"
+          ],
+          "answer": [
+            "기기 메모리에 따라 달라집니다. 모델 파일, KV 캐시, Metal과 시스템 예약 공간이 동시에 들어가야 하므로 컨텍스트가 길수록 가중치에 쓸 공간이 줄어듭니다. 4K–8K 컨텍스트 기준 대략적인 가이드: Mac 8GB는 약 3GB GGUF, 16GB는 약 10GB, 24GB는 약 15GB, 32GB는 약 21GB, 48GB는 약 32GB, 64GB는 약 44GB, 96GB는 약 68GB, 128GB는 약 90GB, 192GB는 약 135GB입니다. iPhone과 iPad는 시스템용 여유가 더 필요합니다. 6GB에서 약 2GB, 8GB에서 약 3GB, 12GB에서 약 6GB, 16GB에서 약 8GB입니다. FoxTerm은 한 번에 하나의 모델만 활성화하며, 모델의 학습 컨텍스트에 따라 컨텍스트를 512–2048 토큰으로 자동 제한합니다. 따라서 KV 캐시 사용량이 위 4K–8K 추정보다 적고, 이 수치는 보수적인 기준입니다. 이는 어림값이지 엄격한 제한이 아닙니다. 너무 큰 모델은 로딩이 느리거나 실패하거나 시스템에 의해 종료될 수 있습니다. 양자화도 중요합니다. 같은 모델에서 Q4는 Q8의 약 절반 크기입니다."
+          ]
+        },
+        {
+          "q": [
+            "SSH 명령어 자동완성을 가장 잘 지원하는 GGUF 모델은 무엇인가요?"
+          ],
+          "answer": [
+            "터미널 인라인 명령어 자동완성에서는 소형 코드 instruct 모델이 대형 범용 모델보다 지연 시간과 정확도 모두에서 뛰어납니다. Qwen2.5-Coder-Instruct 시리즈의 Q4_K_M 버전을 추천합니다. iPhone, iPad, 8GB Mac에는 1.5B(약 1.12GB), 16GB Mac에는 3B(약 2.0GB), 24GB 이상 Mac에는 7B(약 4.7GB)를 선택하세요. 긴 Thinking 사고 과정을 쓰는 추론 모델은 짧은 명령어 제안 응답을 늦추므로 피하세요."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "FoxTerm을 다운로드하고 몇 초 만에 연결하세요"
+      ],
+      "subtitle": [
+        "Mac · iPhone · iPad — 모든 기능이 무료이며 노드 수 제한이 없습니다. 구독, 인앱 구매가 없습니다."
+      ],
+      "buttons": [
+        {
+          "alt": "App Store에서 다운로드",
+          "label": [
+            "App Store에서 받기"
+          ]
+        }
+      ],
+      "reqs": [
+        {
+          "label": [
+            "macOS"
+          ],
+          "value": [
+            "14.0 Sonoma 이상"
+          ]
+        },
+        {
+          "label": [
+            "iOS / iPadOS"
+          ],
+          "value": [
+            "17.0 이상"
+          ]
+        },
+        {
+          "label": [
+            "Licensing"
+          ],
+          "value": [
+            "macOS, iOS, iPadOS 무료"
+          ]
+        },
+        {
+          "label": [
+            "Trust"
+          ],
+          "value": [
+            "서명 및 샌드박스 실행"
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "소개"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 서명"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "advisory": {
+      "title": [
+        "FoxTerm을 만든 엔지니어링.",
+        "이제 여러분의 팀에."
+      ],
+      "body": [
+        "App Sandbox 설계부터 온디바이스 AI, Swift/C++ 성능까지. FoxTerm, FoxGit, UChat AI를 만든 팀이 여러분의 팀이 네이티브 Apple 시스템을 자신 있게 출시하도록 돕습니다."
+      ],
+      "cta": [
+        "엔지니어링 자문 보기"
+      ]
+    }
+  },
+  "foxgit": {
+    "hero": {
+      "badge": [
+        "네이티브 Git · macOS 14+ 및 iOS 17+"
+      ],
+      "title": [
+        "Apple 기기를 위한",
+        "Git 클라이언트."
+      ],
+      "subtitle": [
+        "libgit2와 SwiftUI로 만든 완전한 Git 워크스페이스. 줄 단위로 스테이징하고, 기록을 읽고, 충돌을 해결하고, 원격으로 푸시하고, 기기 내 모델에게 변경 사항을 설명하게 하세요. 셸도, 하위 프로세스도, 계정도 필요 없습니다."
+      ],
+      "tags": [
+        [
+          "libgit2"
+        ],
+        [
+          "로컬 AI"
+        ],
+        [
+          "셸 없음"
+        ],
+        [
+          "macOS + iOS"
+        ],
+        [
+          "App Sandbox"
+        ],
+        [
+          "텔레메트리 없음"
+        ]
+      ],
+      "cta": [
+        "App Store에서 다운로드"
+      ],
+      "note": [
+        "Mac과 iPhone에서 사용할 수 있습니다. Git 작업은 로컬에서, AI는 기기에서 실행됩니다."
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / FOXGIT 살펴보기"
+      ],
+      "title": [
+        "앱을 떠나지 않고 Git 워크플로 전체를."
+      ],
+      "items": [
+        {
+          "title": [
+            "진짜 Git 엔진"
+          ],
+          "body": [
+            "모든 작업이 libgit2와 libssh2를 통해 프로세스 안에서 실행됩니다. /usr/bin/git도, 셸도, 숨겨진 하위 프로세스도 없습니다. 감사할 수 있는 네이티브 클라이언트입니다."
+          ]
+        },
+        {
+          "title": [
+            "정밀한 스테이징"
+          ],
+          "body": [
+            "파일, 헝크, 줄 단위로 스테이징하거나 되돌린 뒤 구문 강조된 diff를 확인하고 커밋하세요. 선택하지 않은 변경도 그대로 보입니다."
+          ]
+        },
+        {
+          "title": [
+            "읽히는 기록"
+          ],
+          "body": [
+            "이어진 커밋 그래프, blame, 브랜치, 태그, 검색, 파일 기록으로 저장소가 지금에 이른 과정을 쉽게 파악할 수 있습니다."
+          ]
+        },
+        {
+          "title": [
+            "끝까지 해내기"
+          ],
+          "body": [
+            "병합, 리베이스, cherry-pick, revert, stash, 충돌 해결. fetch, push, 원격과 비교, 호스팅 Pull Request 확인까지."
+          ]
+        },
+        {
+          "title": [
+            "AI는 로컬에만"
+          ],
+          "body": [
+            "GGUF 모델을 가져와 커밋 메시지 초안, 변경 감사, diff 설명, 릴리스 노트 작성을 맡기세요. 소스 코드는 기기를 떠나지 않습니다."
+          ]
+        },
+        {
+          "title": [
+            "모든 화면에서 네이티브"
+          ],
+          "body": [
+            "멀티탭 macOS 워크스페이스, iPhone과 iPad 레이아웃, FSEvents 새로고침, 파일 앱에 보이는 File Provider 볼륨. 모두 하나의 공유 코어에서."
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "FoxGit에 대해 솔직하게."
+      ],
+      "items": [
+        {
+          "q": [
+            "FoxGit에 계정이 필요한가요?"
+          ],
+          "answer": [
+            "아니요. 계정 시스템도, 분석도 없습니다. 로컬 저장소를 열거나 선택한 원격에 연결하세요."
+          ]
+        },
+        {
+          "q": [
+            "git 명령을 실행하나요?"
+          ],
+          "answer": [
+            "아니요. Git 작업은 libgit2를 직접 호출하고 SSH는 libssh2를 사용합니다. git, 셸 또는 다른 프로세스를 실행하지 않습니다."
+          ]
+        },
+        {
+          "q": [
+            "AI를 오프라인으로 사용할 수 있나요?"
+          ],
+          "answer": [
+            "네. AI 기능은 llama.cpp를 통해 완전히 기기에서 실행됩니다. 자신의 GGUF 모델을 가져오면 코드는 Mac, iPhone, iPad에 남습니다."
+          ]
+        },
+        {
+          "q": [
+            "기존 저장소와 함께 쓸 수 있나요?"
+          ],
+          "answer": [
+            "네. 로컬 저장소를 열거나 HTTPS와 SSH로 원격을 클론할 수 있습니다. 작업 트리는 그 자리에 남고 Git 작업은 프로세스 안에서 실행됩니다."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "FoxGit을 받으세요."
+      ],
+      "body": [
+        "FoxGit은 App Store에서 macOS와 iOS용으로 제공됩니다. 로컬 저장소를 열거나 원하는 원격을 클론하세요."
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "소개"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 서명"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "ggufGuide": {
+      "badge": [
+        "모델 가이드"
+      ],
+      "title": [
+        "추천 모델",
+        "로컬 Git AI용"
+      ],
+      "lede": [
+        "FoxGit의 AI는 llama.cpp와 Metal을 통해 전부 기기에서 실행됩니다. 아래 Q4_K_M 모델은 커밋 메시지, diff 설명, 감사, 릴리스 노트를 다룹니다. 모델을 별도로 내려받은 뒤 설정 → AI 모델에서 가져오세요."
+      ],
+      "labels": {
+        "size": [
+          "크기"
+        ],
+        "quant": [
+          "양자화"
+        ],
+        "devices": [
+          "추천 기기"
+        ]
+      },
+      "models": [
+        {
+          "tier": [
+            "티어 01 · 경량"
+          ],
+          "devices": [
+            "iPhone / iPad(6–8GB RAM), Mac(8GB RAM)"
+          ],
+          "feature": [
+            "일상적인 변경을 위한 빠른 커밋 메시지. 메모리 사용량이 적당합니다."
+          ]
+        },
+        {
+          "tier": [
+            "티어 02 · 균형"
+          ],
+          "devices": [
+            "Mac(16GB RAM), iPad(12–16GB RAM)"
+          ],
+          "feature": [
+            "감사와 릴리스 노트를 위한 더 강한 코드 추론."
+          ]
+        },
+        {
+          "tier": [
+            "티어 03 · 고성능"
+          ],
+          "devices": [
+            "Mac(24GB 이상 RAM)"
+          ],
+          "feature": [
+            "자세한 감사와 큰 diff에 가장 적합한 이 가이드의 최상위 선택."
+          ]
+        }
+      ],
+      "download": [
+        "Hugging Face에서 다운로드"
+      ],
+      "warning": {
+        "title": [
+          "AI는 선택 사항입니다. 모델은 사용자의 것입니다."
+        ],
+        "body": [
+          "FoxGit은 모델 가중치를 포함하거나 다운로드하지 않습니다. 브라우저에서 단일 Q4_K_M .gguf 파일을 내려받아 파일 앱에서 가져오고, 사용 전에 라이선스를 확인하세요. 내장 카탈로그에는 Qwen2.5-Coder 0.5B, Llama 3.2 3B, DeepSeek-Coder 6.7B도 있습니다."
+        ]
+      }
+    }
+  },
+  "uchat": {
+    "hero": {
+      "badge": [
+        "네이티브 AI 에이전트 · macOS 15+ 및 iOS/iPadOS 18+"
+      ],
+      "title": [
+        "어떤 모델이든. 진짜 도구로.",
+        "하나의 네이티브 에이전트."
+      ],
+      "subtitle": [
+        "자신의 API 키를 넣거나 로컬 GGUF 모델을 불러오고, UChat AI가 파일을 읽고 워크스페이스를 편집하고 Git을 다루고 웹을 보고 PDF를 추출하고 이미지를 이해하게 하세요. 승인 우선 샌드박스 안에서. 계정도, 셸도, 내장 브라우저도 없습니다."
+      ],
+      "tags": [
+        [
+          "28+ 제공업체"
+        ],
+        [
+          "로컬 GGUF"
+        ],
+        [
+          "승인 우선"
+        ],
+        [
+          "MCP"
+        ],
+        [
+          "iCloud 동기화"
+        ],
+        [
+          "계정 불필요"
+        ]
+      ],
+      "cta": [
+        "App Store에서 다운로드"
+      ],
+      "note": [
+        "Mac, iPhone, iPad, iPhone Duo에서 무료. 자신의 키를 쓰거나 로컬 모델로 시작하세요."
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / UCHAT AI 살펴보기"
+      ],
+      "title": [
+        "작업 과정을 보여 주는 에이전트."
+      ],
+      "items": [
+        {
+          "title": [
+            "어떤 모델이든, 내 키로"
+          ],
+          "body": [
+            "OpenAI, Anthropic, Gemini부터 DeepSeek, Ollama, LM Studio까지 28+ 제공업체를 네이티브로 지원합니다. 키는 시스템 키체인에 저장되고 선택한 제공업체로 곧바로 전송됩니다."
+          ]
+        },
+        {
+          "title": [
+            "진짜 도구, 진짜 워크스페이스"
+          ],
+          "body": [
+            "파일 읽기, 폴더 편집, Git, 웹, PDF 추출, OCR, 이미지 이해. 워크스페이스 접근은 명시적으로 허용하며 플랫폼을 구분합니다."
+          ]
+        },
+        {
+          "title": [
+            "기본부터 승인 우선"
+          ],
+          "body": [
+            "쓰기, 업로드, 네트워크 요청, MCP 호출에는 승인이 필요합니다. 워크스페이스는 읽기 전용으로 시작하고, 사설 및 로컬 호스트는 항상 확인합니다."
+          ]
+        },
+        {
+          "title": [
+            "보이는 작업"
+          ],
+          "body": [
+            "작업 계획, 명확히 하기 위한 선택지, 순서가 있는 궤적, 실제 파일 diff. 모든 단계가 실행 전후로 보입니다."
+          ]
+        },
+        {
+          "title": [
+            "기억과 MCP"
+          ],
+          "body": [
+            "장기 기억은 개인 iCloud 데이터베이스로 동기화됩니다. 공식 또는 사용자 지정 MCP 서버에도 같은 승인과 감사 규칙이 적용됩니다."
+          ]
+        },
+        {
+          "title": [
+            "Apple 기기 사이에서 내 것"
+          ],
+          "body": [
+            "대화, 설정, 기억, MCP 서버는 개인 iCloud로 동기화됩니다. API 키는 iCloud 키체인을 거치고, 워크스페이스 권한은 기기마다 따로 허용합니다."
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "UChat AI에 대해 솔직하게."
+      ],
+      "items": [
+        {
+          "q": [
+            "UChat AI에 계정이 필요한가요?"
+          ],
+          "answer": [
+            "아니요. UChat 계정도, 개발자 채팅 중계도, 분석도 없습니다. 동기화는 당신의 iCloud 계정을 따릅니다."
+          ]
+        },
+        {
+          "q": [
+            "API 키는 어디에 저장되나요?"
+          ],
+          "answer": [
+            "시스템 키체인에 저장되고 iCloud 키체인으로 동기화됩니다. 요청은 설정한 제공업체로 직접 전송되며, 우리는 키를 받거나 대리 저장하지 않습니다."
+          ]
+        },
+        {
+          "q": [
+            "클라우드 없이 쓸 수 있나요?"
+          ],
+          "answer": [
+            "네. GGUF 모델을 불러오면 llama.cpp로 완전히 기기에서 대화할 수 있습니다. 클라우드 제공업체는 선택 사항이고, 로컬 모델에는 충분한 기기 메모리가 필요합니다."
+          ]
+        },
+        {
+          "q": [
+            "UChat AI는 무료인가요?"
+          ],
+          "answer": [
+            "네. 모든 기능이 열려 있습니다. Pro 등급, 구독, 광고, 인앱 구매가 없습니다. 타사 제공업체 요금은 별도입니다."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "에이전트를 어디든 데려가세요."
+      ],
+      "body": [
+        "UChat AI는 App Store에서 Mac, iPhone, iPad, iPhone Duo용으로 무료 제공됩니다. 자신의 키를 쓰거나 로컬 GGUF 모델로 시작하세요."
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "소개"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 서명"

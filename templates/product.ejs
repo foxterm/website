@@ -1,0 +1,386 @@
+<%
+  const app = product;
+  const iconMarkup = {
+    terminal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="m7 9 3 3-3 3M13 15h4"></path></svg>',
+    layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="m3 12 9 5 9-5"></path><path d="m3 16 9 5 9-5"></path></svg>',
+    history: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.6"></path><path d="M4 4v4.6h4.6"></path><path d="M12 8v4l3 2"></path></svg>',
+    merge: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"></circle><circle cx="6" cy="19" r="2"></circle><circle cx="18" cy="12" r="2"></circle><path d="M6 7v10M8 6.5h3A5 5 0 0 1 16 11.5V12"></path></svg>',
+    sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.7 8l4.5 1.7-4.5 1.7L12 16l-1.7-4.6L5.8 9.7 10.3 8 12 3.5Z"></path><path d="m18.5 15.5.8 1.5 1.5.8-1.5.8-.8 1.5-.8-1.5-1.5-.8 1.5-.8.8-1.5Z"></path></svg>',
+    devices: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="12" height="9" rx="1.5"></rect><path d="M6.5 19h6M9.5 14v5"></path><rect x="16" y="9" width="5" height="11" rx="1.5"></rect><path d="M18 17.5h1"></path></svg>',
+    shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 7v5c0 3.8 2.7 6.4 7 8 4.3-1.6 7-4.2 7-8V7l-7-3.5Z"></path><path d="m9 12 2 2 4-4"></path></svg>',
+    list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"></path><circle cx="4" cy="6" r=".8"></circle><circle cx="4" cy="12" r=".8"></circle><circle cx="4" cy="18" r=".8"></circle></svg>',
+    link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"></path><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>'
+  };
+  const otherProducts = productLinks.filter((item) => item.id !== app.id);
+  const homeHref = navCfg.logoHref;
+  const contactHref = urlPath(lang.dir, "/contact");
+%>
+<!doctype html>
+<html lang="<%- htmlLang %>" class="dark scroll-smooth">
+  <%- head %>
+
+  <body
+    class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-fox-500 selection:text-white overflow-x-hidden"
+    style="--accent-rgb: <%= app.accentRgb %>"
+  >
+    <%- background %>
+
+    <!-- Navigation -->
+    <%- nav %>
+
+    <main>
+      <!-- Hero -->
+      <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14">
+        <a
+          href="<%= homeHref %>"
+          class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.14em] text-zinc-500 hover:text-zinc-200 transition-colors"
+        >
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M13 8H3m4-4L3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <%= t["site.nav.allApps"] %>
+        </a>
+
+        <div class="mt-8 grid items-center gap-12 lg:grid-cols-[1.01fr_1fr] lg:gap-14">
+          <div>
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="product-icon-tile">
+                <img src="<%= app.logo %>" alt="" width="58" height="58" />
+              </div>
+              <div class="flex flex-col gap-2.5">
+                <span class="product-badge">
+                  <span
+                    class="w-1.5 h-1.5 rounded-full"
+                    style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"
+                  ></span>
+                  <%= t["hero.badge.0"] %>
+                </span>
+                <span class="text-[10px] font-mono uppercase tracking-[0.18em] text-zinc-500">
+                  <%= t["site.nav.available"] %>
+                </span>
+              </div>
+            </div>
+
+            <div
+              class="mt-7 font-mono text-[11px] font-semibold tracking-[0.16em]"
+              style="color: rgb(var(--accent-rgb))"
+            >
+              <%= t[app.key] %>
+            </div>
+            <h1
+              class="mt-3 text-4xl sm:text-5xl xl:text-[3.65rem] font-extrabold leading-[1.03] tracking-[-0.035em] text-balance"
+            >
+              <span class="block"><%= t["hero.title.0"] %></span>
+              <span class="product-gradient-text block"><%= t["hero.title.1"] %></span>
+            </h1>
+            <p class="mt-6 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-400">
+              <%= t["hero.subtitle.0"] %>
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-2">
+              <% for (let i = 0; i < 6; i++) { %>
+              <span class="product-tag"><%= t["hero.tags." + i + ".0"] %></span>
+              <% } %>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <a
+                href="<%= app.storeUrl %>"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="accent-cta inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-sm font-semibold"
+              >
+                <img
+                  src="/assets/apple.svg"
+                  alt=""
+                  class="w-5 h-5 brightness-0 invert object-contain"
+                />
+                <span><%= t["hero.cta.0"] %></span>
+              </a>
+              <a
+                href="#features"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] hover:bg-white/[0.06] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
+              >
+                <%= t["site.nav.seeFeatures"] %>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+            </div>
+
+            <p class="mt-4 max-w-xl text-[11px] leading-relaxed text-zinc-500">
+              <%= t["hero.note.0"] %>
+            </p>
+          </div>
+
+          <div class="product-preview lg:pl-3">
+            <% if (app.previewUrl) { %>
+            <div class="product-preview__frame">
+              <img
+                src="<%= app.previewUrl %>"
+                alt="<%= t[app.key] %>"
+                loading="eager"
+                fetchpriority="high"
+              />
+            </div>
+            <% } else { %>
+            <div class="product-mark">
+              <span class="product-mark__grid" aria-hidden="true"></span>
+              <span class="product-mark__ring" aria-hidden="true"></span>
+              <svg
+                class="product-mark__branch"
+                viewBox="0 0 520 320"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M96 260V118c0-38 24-58 62-58h50"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M148 178c0-34 24-54 60-54h42c34 0 54 20 54 54v26"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <circle cx="96" cy="268" r="8" fill="currentColor" />
+                <circle cx="208" cy="60" r="8" fill="currentColor" />
+                <circle cx="304" cy="204" r="8" fill="currentColor" />
+                <circle cx="424" cy="260" r="8" fill="currentColor" />
+              </svg>
+              <img
+                src="<%= app.logo %>"
+                alt=""
+                class="product-mark__icon"
+              />
+              <span class="product-mark__label"><%= t[app.key] %></span>
+            </div>
+            <% } %>
+            <% if (app.phoneUrl) { %>
+            <div class="product-preview__phone">
+              <img
+                src="<%= app.phoneUrl %>"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <% } %>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="relative z-10 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+          <div class="max-w-3xl">
+            <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+              <%= t["features.label.0"] %>
+            </div>
+            <h2 class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]">
+              <%= t["features.title.0"] %>
+            </h2>
+          </div>
+          <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            <% for (let i = 0; i < 6; i++) { %>
+            <div class="product-feature">
+              <div class="product-feature__icon">
+                <%- iconMarkup[app.icons[i]] || "" %>
+              </div>
+              <h3 class="mt-5 text-base font-bold tracking-tight text-white">
+                <%= t["features.items." + i + ".title.0"] %>
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm leading-relaxed text-zinc-400">
+                <%= t["features.items." + i + ".body.0"] %>
+              </p>
+            </div>
+            <% } %>
+          </div>
+        </div>
+      </section>
+
+      <% if (app.id === "foxgit") { %>
+      <%- modelGuide %>
+      <% } %>
+
+      <% if (app.galleryUrls.length) { %>
+      <!-- Showcase -->
+      <section id="screenshots" class="relative z-10 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+          <div class="max-w-3xl">
+            <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+              <%= t["showcase.label.0"] %>
+            </div>
+            <h2 class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]">
+              <%= t["showcase.title.0"] %>
+            </h2>
+          </div>
+          <div class="mt-9 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+            <% for (let i = 0; i < 3; i++) { %>
+            <figure class="product-shot">
+              <img
+                src="<%= app.galleryUrls[i] %>"
+                alt="<%= t['showcase.items.' + i + '.title.0'] %>"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="product-shot__caption">
+                <div class="text-sm font-bold tracking-tight text-white">
+                  <%= t["showcase.items." + i + ".title.0"] %>
+                </div>
+                <p class="mt-1.5 text-xs leading-relaxed text-zinc-500">
+                  <%= t["showcase.items." + i + ".body.0"] %>
+                </p>
+              </figcaption>
+            </figure>
+            <% } %>
+          </div>
+        </div>
+      </section>
+      <% } %>
+
+      <!-- Shared standards -->
+      <section id="standards" class="relative z-10 scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+          <div class="family-panel px-5 py-10 sm:px-10 sm:py-12 lg:px-14">
+            <div class="relative z-10 max-w-3xl">
+              <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+                <%= t["standards.label"] %>
+              </div>
+              <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight">
+                <%= t["standards.title"] %>
+              </h2>
+              <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+                <%= t["standards.subtitle"] %>
+              </p>
+            </div>
+            <div class="relative z-10 mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <% for (let i = 0; i < 4; i++) { %>
+              <div class="flex items-start gap-3 rounded-2xl border border-white/[0.06] bg-black/15 px-4 py-4">
+                <span
+                  class="mt-1.5 w-1.5 h-1.5 rounded-full flex-none"
+                  style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.8)"
+                ></span>
+                <span class="text-xs sm:text-sm font-semibold leading-relaxed text-zinc-200">
+                  <%= t["standards.items." + i + ".title"] %>
+                </span>
+              </div>
+              <% } %>
+            </div>
+            <div class="relative z-10 mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <a href="<%= urlPath(lang.dir, '/privacy') %>" class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors">
+                <span class="w-1.5 h-1.5 rounded-full bg-fox-500"></span>
+                <%= t["standards.privacyLink"] %>
+              </a>
+              <a href="<%= urlPath(lang.dir, '/terms') %>" class="inline-flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition-colors">
+                <span class="w-1.5 h-1.5 rounded-full bg-zinc-600"></span>
+                <%= t["standards.termsLink"] %>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="relative z-10 scroll-mt-24">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            <%= t["faq.title.0"] %>
+          </h2>
+          <div class="mt-7 space-y-3">
+            <% for (let i = 0; i < 4; i++) { %>
+            <details class="group rounded-2xl border border-white/[0.07] bg-zinc-900/35 backdrop-blur-xl open:border-white/[0.12]">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-zinc-100">
+                <span><%= t["faq.items." + i + ".q.0"] %></span>
+                <svg class="w-4 h-4 flex-none text-zinc-500 transition-transform duration-200 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16m8-8H4" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-xs sm:text-sm leading-relaxed text-zinc-400">
+                <%= t["faq.items." + i + ".answer.0"] %>
+              </div>
+            </details>
+            <% } %>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section id="download" class="relative z-10 scroll-mt-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+          <div class="download-panel px-6 py-10 sm:px-12 sm:py-14 text-center">
+            <div class="relative z-10">
+              <span class="product-badge">
+                <span class="w-1.5 h-1.5 rounded-full" style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"></span>
+                <%= t["site.nav.available"] %>
+              </span>
+              <h2 class="mt-5 text-2xl sm:text-4xl font-extrabold tracking-tight">
+                <%= t["download.title.0"] %>
+              </h2>
+              <p class="mx-auto mt-4 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-400">
+                <%= t["download.body.0"] %>
+              </p>
+              <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a
+                  href="<%= app.storeUrl %>"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="accent-cta inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-sm font-semibold"
+                >
+                  <img src="/assets/apple.svg" alt="" class="w-5 h-5 brightness-0 invert object-contain" />
+                  <span><%= t["hero.cta.0"] %></span>
+                </a>
+                <a
+                  href="<%= contactHref %>"
+                  class="inline-flex w-full sm:w-auto items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
+                >
+                  <%= t["site.nav.contact"] %>
+                </a>
+              </div>
+              <p class="mx-auto mt-4 max-w-lg text-[11px] leading-relaxed text-zinc-500">
+                <%= t["hero.note.0"] %>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Family -->
+      <section class="relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 pb-2">
+          <div class="mb-4 font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+            <%= t["site.familyLabel"] %>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <% for (const item of otherProducts) { %>
+            <a
+              href="<%= item.href %>"
+              class="cross-card"
+              style="--accent-rgb: <%= item.accentRgb %>"
+            >
+              <img
+                src="<%= item.logo %>"
+                alt=""
+                width="42"
+                height="42"
+                loading="lazy"
+                class="w-[42px] h-[42px] flex-none rounded-xl object-contain"
+              />
+              <span class="min-w-0 flex-1">
+                <span class="flex items-center gap-2 text-sm font-bold text-white">
+                  <%= t[item.key] %>
+                  <span class="text-[9px] font-mono font-medium uppercase tracking-[0.12em] text-zinc-600">
+                    <%= t["site.nav.available"] %>
+                  </span>
+                </span>
+                <span class="mt-1.5 block text-[11px] leading-relaxed text-zinc-500 line-clamp-2">
+                  <%= item.summary[0] %>
+                </span>
+              </span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="cross-card__arrow"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <% } %>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <%- footer %>
+
+    <script src="/assets/script.js" charset="utf-8"></script>
+  </body>
+</html>

@@ -440,3 +440,34 @@
     });
   });
 })();
+
+/* ===== Mobile navigation: close after navigation / outside click / Escape ===== */
+(function () {
+  var menus = document.querySelectorAll(".mobile-menu");
+  if (!menus.length) return;
+
+  document.addEventListener("click", function (event) {
+    menus.forEach(function (menu) {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    menus.forEach(function (menu) {
+      if (menu.open) {
+        menu.open = false;
+        var summary = menu.querySelector("summary");
+        if (summary) summary.focus();
+      }
+    });
+  });
+
+  menus.forEach(function (menu) {
+    menu.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        menu.open = false;
+      });
+    });
+  });
+})();

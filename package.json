@@ -1,8 +1,8 @@
 {
-  "name": "foxterm-sitegen",
+  "name": "foxterm-family-sitegen",
   "version": "1.0.0",
   "private": true,
-  "description": "FoxTerm 官网静态生成器：EJS 模板 × 语言包（i18n）→ 生成多语言纯 HTML，输出到 out/，并生成 sitemap.xml / robots.txt 等 SEO 文件",
+  "description": "FoxTerm studio website generator: EJS templates × i18n → multi-language static HTML for FoxTerm, FoxGit and UChat AI",
   "type": "commonjs",
   "scripts": {
     "build": "node scripts/build.js",

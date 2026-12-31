@@ -6,14 +6,184 @@
   },
   "_shared": {
     "brand": {
-      "productsLabel": ["产品"],
-      "foxterm": ["FoxTerm"],
-      "uchatAI": ["UChat AI"],
-      "advisory": ["技术咨询"]
+      "productsLabel": [
+        "产品"
+      ],
+      "foxterm": [
+        "FoxTerm"
+      ],
+      "uchatAI": [
+        "UChat AI"
+      ],
+      "advisory": [
+        "技术咨询"
+      ],
+      "foxgit": [
+        "FoxGit"
+      ]
+    },
+    "site": {
+      "nav": {
+        "appsLabel": "应用",
+        "studio": "应用工作室",
+        "about": "关于",
+        "explore": "探索应用",
+        "download": "下载",
+        "openMenu": "打开菜单",
+        "menu": "菜单",
+        "learnMore": "了解",
+        "allApps": "全部应用",
+        "available": "已在 App Store 上架",
+        "langAria": "语言",
+        "privacy": "隐私政策",
+        "terms": "服务条款",
+        "seeFeatures": "了解工作方式",
+        "contact": "联系我们"
+      },
+      "familyLabel": "来自同一工作室"
+    },
+    "standards": {
+      "label": "共同标准",
+      "title": "工具不同，底线相同。",
+      "subtitle": "我们发布的每一款产品都遵循同一套工程与隐私规则。这不是路线图上的承诺，而是代码已经在做的事。",
+      "privacyLink": "阅读共享隐私政策",
+      "termsLink": "阅读服务条款",
+      "items": [
+        {
+          "title": "默认留在你的设备上",
+          "body": "你的仓库、提示词和服务器信息都留在你选择的位置。功能需要联网时，只会连接你指定的目的地。"
+        },
+        {
+          "title": "原生，而非套壳",
+          "body": "Swift、SwiftUI 与 Metal 专为 Apple 平台打造，而不是把网页包成应用。启动快、开销低，控件也符合系统习惯。"
+        },
+        {
+          "title": "无需账号，不做追踪",
+          "body": "没有注册、没有分析 SDK、没有广告网络，也没有跨应用画像。我们不运营任何位于你和你的工作之间的服务器。"
+        },
+        {
+          "title": "清晰、统一的规则",
+          "body": "一份隐私政策和一套服务条款覆盖整个产品家族。应用做什么、如何联网，我们都用直白的语言写清楚。"
+        }
+      ]
     }
   },
   "_seo": {
     "index": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
+      "description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
+      "keywords": "FoxTerm, FoxGit, UChat AI, Apple 原生应用, macOS 应用, iOS 应用, SSH 客户端, Git 客户端, AI 智能体, 本地 AI, 隐私",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "7 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
+      "og:description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
+      "og:url": "https://foxterm.app/zh-hans/",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
+      "twitter:description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/zh-hans/\",\"name\":\"FoxTerm\",\"description\":\"一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/zh-hans/#apps\",\"name\":\"FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxgit\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/zh-hans/uchat\"}}]}]}"
+    },
+    "about": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
+      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
+      "keywords": "FoxTerm 关于, SSH 客户端, 终端模拟器, macOS SSH, iOS 终端, Swift SSH 客户端, 原生终端, 安全终端, FoxTerm 故事, 橙狐终端, UChat AI, FoxGit",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
+      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
+      "og:url": "https://foxterm.app/zh-hans/about",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/about\",\"inLanguage\":\"zh-Hans\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans//foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/zh-hans//foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/zh-hans//uchat\"}]}",
+      "twitter:title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
+      "twitter:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。"
+    },
+    "contact": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "联系我们与项目合作 - FoxTerm (橙狐终端) | 直达开发者",
+      "description": "直达 FoxTerm (橙狐终端) 核心架构师：产品支持、Bug 反馈，或承接 React、React Native、Go、Swift 等项目开发委托，独立工程师亲自交付。",
+      "keywords": "FoxTerm (橙狐终端) 联系, FoxTerm (橙狐终端) 支持, SSH 客户端支持, 开发者反馈, 终端帮助中心, 项目合作, 接单, React 开发, React Native 开发, Go 开发, Swift 开发",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "联系我们 - FoxTerm (橙狐终端)",
+      "og:description": "直达核心架构师。产品支持、Bug 反馈，或承接值得深挖的项目。",
+      "og:url": "https://foxterm.app/zh-hans/contact",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"联系我们 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/contact\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 用户直达核心开发者的支持页面。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"联系我们\",\"item\":\"https://foxterm.app/zh-hans/contact\"}]}}"
+    },
+    "privacy": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
+      "description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
+      "keywords": "FoxTerm (橙狐终端) 隐私, 零遥测, 终端隐私, SSH 安全, 数据保护, Secure Enclave 加密, UChat AI",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
+      "og:description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
+      "og:url": "https://foxterm.app/zh-hans/privacy",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"隐私政策 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/privacy\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 隐私政策，说明零遥测保护、本地加密与用户数据完全自主。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"隐私政策\",\"item\":\"https://foxterm.app/zh-hans/privacy\"}]}}",
+      "twitter:title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。"
+    },
+    "terms": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
+      "description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
+      "keywords": "FoxTerm 服务条款, EULA, 许可协议, App Store 条款, UChat AI",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "30 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
+      "og:description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
+      "og:url": "https://foxterm.app/zh-hans/terms",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服务条款 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/terms\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm 服务条款：免费许可、可接受使用与法律免责声明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服务条款\",\"item\":\"https://foxterm.app/zh-hans/terms\"}]}}",
+      "twitter:title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。"
+    },
+    "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm (橙狐终端) - macOS 与 iOS 上的 SSH、VNC、SFTP、Docker 与本地 AI 终端客户端",
       "description": "FoxTerm 是一款注重隐私的原生终端应用，适用于 macOS 和 iOS。提供超快 SSH、SFTP、Metal 加速 VNC、Linux 实时监控、可视化 Docker/Podman 管理，以及由你自己的 GGUF 模型驱动的私密端侧 AI 命令建议。零遥测。永久免费。",
@@ -41,603 +211,158 @@
       "twitter:image:alt": "FoxTerm (橙狐终端) 终端应用",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm (橙狐终端)\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"applicationSubCategory\":\"TerminalEmulator\",\"softwareRequirements\":\"需要 macOS 14.0 或更高版本、iOS 17.0 或更高版本。\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"description\":\"完全免费；包含全部功能且节点数量无限制\"},\"description\":\"面向 macOS 与 iOS 的隐私优先原生终端，支持 SSH、SFTP、Metal 加速 VNC、实时监控、Docker 与 Podman 管理，以及由本地 GGUF 模型驱动的端侧 AI 命令建议。\",\"downloadUrl\":\"https://apps.apple.com/cn/app/foxterm/id6760452891\",\"featureList\":\"macOS、iOS 和 iPadOS 完全免费；无限节点；零遥测；Secure Enclave 密钥保护；本地 GGUF 模型；端侧 AI 命令建议\",\"screenshot\":\"/assets/og-image.png\",\"softwareVersion\":\"1.2.0\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app\"}},{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\",\"inLanguage\":\"zh-CN\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://foxterm.app/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"功能\",\"item\":\"https://foxterm.app/zh-hans/#features\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"使用场景\",\"item\":\"https://foxterm.app/zh-hans/#use-cases\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"架构\",\"item\":\"https://foxterm.app/zh-hans/#architecture\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"安全\",\"item\":\"https://foxterm.app/zh-hans/#security\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"免费\",\"item\":\"https://foxterm.app/zh-hans/#pricing\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"常见问题\",\"item\":\"https://foxterm.app/zh-hans/#faq\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"下载\",\"item\":\"https://foxterm.app/zh-hans/#download\"}]}]}"
     },
-    "about": {
+    "foxgit": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "关于我们 | FoxTerm 与 UChat AI —— 两款原生应用，同一个标准",
-      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
-      "keywords": "FoxTerm 关于, SSH 客户端, 终端模拟器, macOS SSH, iOS 终端, Swift SSH 客户端, 原生终端, 安全终端, FoxTerm 故事, 橙狐终端, UChat AI",
+      "title": "FoxGit — 原生 macOS 与 iOS Git 客户端，支持端侧 AI",
+      "description": "FoxGit 是一款原生、离线优先的 macOS 与 iOS Git 客户端。按行暂存、审阅历史、解决冲突，并使用端侧 AI——基于 libgit2 与 libssh2，无需 shell。",
+      "keywords": "FoxGit, 原生 Git 客户端, macOS Git 客户端, iOS Git 客户端, libgit2, 端侧 AI, 本地 AI",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "简体中文",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "关于我们 | FoxTerm 与 UChat AI —— 两款原生应用，同一个标准",
-      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程理念：Swift、零遥测、不套 Web 外壳。",
-      "og:url": "https://foxterm.app/zh-hans/about",
+      "og:title": "FoxGit — 原生 macOS 与 iOS Git 客户端，支持端侧 AI",
+      "og:description": "FoxGit 是一款原生、离线优先的 macOS 与 iOS Git 客户端。按行暂存、审阅历史、解决冲突，并使用端侧 AI——基于 libgit2 与 libssh2，无需 shell。",
+      "og:url": "https://foxterm.app/zh-hans/",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"关于 FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/about\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 的故事 —— 一款面向 macOS 与 iOS 的原生 SSH、SFTP、VNC 及 Docker 客户端。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"关于\",\"item\":\"https://foxterm.app/zh-hans/about\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxGit",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxGit — 原生 macOS 与 iOS Git 客户端，支持端侧 AI",
+      "twitter:description": "FoxGit 是一款原生、离线优先的 macOS 与 iOS Git 客户端。按行暂存、审阅历史、解决冲突，并使用端侧 AI——基于 libgit2 与 libssh2，无需 shell。",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxGit",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"description\":\"FoxGit 是一款原生、离线优先的 macOS 与 iOS Git 客户端。按行暂存、审阅历史、解决冲突，并使用端侧 AI——基于 libgit2 与 libssh2，无需 shell。\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 14+, iOS 17+\",\"featureList\":\"libgit2, 本地 AI, 无 shell, macOS + iOS, App Sandbox, 零遥测\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"},\"downloadUrl\":\"https://apps.apple.com/cn/app/id6854274081\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Apps\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"FoxGit\",\"item\":\"https://foxterm.app/zh-hans/foxgit\"}]}]}"
     },
-    "contact": {
+    "uchat": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "联系我们与项目合作 - FoxTerm (橙狐终端) | 直达开发者",
-      "description": "直达 FoxTerm (橙狐终端) 核心架构师：产品支持、Bug 反馈，或承接 React、React Native、Go、Swift 等项目开发委托，独立工程师亲自交付。",
-      "keywords": "FoxTerm (橙狐终端) 联系, FoxTerm (橙狐终端) 支持, SSH 客户端支持, 开发者反馈, 终端帮助中心, 项目合作, 接单, React 开发, React Native 开发, Go 开发, Swift 开发",
+      "title": "UChat AI — 原生 AI 智能体，支持任意模型与本地 GGUF",
+      "description": "UChat AI 是一款原生、审批优先的 AI 智能体，支持 28+ 模型供应商、本地 GGUF 模型、真实工作区工具与私人 iCloud 同步。无需账号，不含分析统计。",
+      "keywords": "UChat AI, 原生 AI 智能体, macOS AI 智能体, iOS AI 智能体, 本地 GGUF, OpenAI, Anthropic, DeepSeek, Ollama, MCP",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
       "language": "简体中文",
-      "revisit-after": "30 days",
+      "revisit-after": "7 days",
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "联系我们 - FoxTerm (橙狐终端)",
-      "og:description": "直达核心架构师。产品支持、Bug 反馈，或承接值得深挖的项目。",
-      "og:url": "https://foxterm.app/zh-hans/contact",
+      "og:title": "UChat AI — 原生 AI 智能体，支持任意模型与本地 GGUF",
+      "og:description": "UChat AI 是一款原生、审批优先的 AI 智能体，支持 28+ 模型供应商、本地 GGUF 模型、真实工作区工具与私人 iCloud 同步。无需账号，不含分析统计。",
+      "og:url": "https://foxterm.app/zh-hans/",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"联系我们 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/contact\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 用户直达核心开发者的支持页面。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"联系我们\",\"item\":\"https://foxterm.app/zh-hans/contact\"}]}}"
-    },
-    "privacy": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "隐私政策 - FoxTerm (橙狐终端) 与 UChat AI",
-      "description": "FoxTerm 与 UChat AI 隐私政策。零遥测、设备端加密，并明确 AI 供应商、API Key 与本地模型的数据规则。",
-      "keywords": "FoxTerm (橙狐终端) 隐私, 零遥测, 终端隐私, SSH 安全, 数据保护, Secure Enclave 加密, UChat AI",
-      "author": "FoxTerm (橙狐终端)",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "简体中文",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "zh_CN",
-      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "隐私政策 - FoxTerm (橙狐终端) 与 UChat AI",
-      "og:description": "FoxTerm 与 UChat AI 隐私政策。零遥测、设备端加密，并明确 AI 供应商、API Key 与本地模型的数据规则。",
-      "og:url": "https://foxterm.app/zh-hans/privacy",
-      "og:site_name": "FoxTerm (橙狐终端)",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"隐私政策 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/privacy\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 隐私政策，说明零遥测保护、本地加密与用户数据完全自主。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"隐私政策\",\"item\":\"https://foxterm.app/zh-hans/privacy\"}]}}"
-    },
-    "terms": {
-      "viewport": "width=device-width, initial-scale=1",
-      "title": "服务条款 - FoxTerm (橙狐终端) 与 UChat AI",
-      "description": "FoxTerm 与 UChat AI 服务条款。许可、可接受使用、AI 服务商责任与免责声明。",
-      "keywords": "FoxTerm 服务条款, EULA, 许可协议, App Store 条款, UChat AI",
-      "author": "FoxTerm (橙狐终端)",
-      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-      "googlebot": "index, follow",
-      "language": "简体中文",
-      "revisit-after": "30 days",
-      "og:type": "website",
-      "og:locale": "zh_CN",
-      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "服务条款 - FoxTerm (橙狐终端) 与 UChat AI",
-      "og:description": "FoxTerm 与 UChat AI 服务条款。许可、可接受使用、AI 服务商责任与免责声明。",
-      "og:url": "https://foxterm.app/zh-hans/terms",
-      "og:site_name": "FoxTerm (橙狐终端)",
-      "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服务条款 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/terms\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm 服务条款：免费许可、可接受使用与法律免责声明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服务条款\",\"item\":\"https://foxterm.app/zh-hans/terms\"}]}}"
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "UChat AI",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "UChat AI — 原生 AI 智能体，支持任意模型与本地 GGUF",
+      "twitter:description": "UChat AI 是一款原生、审批优先的 AI 智能体，支持 28+ 模型供应商、本地 GGUF 模型、真实工作区工具与私人 iCloud 同步。无需账号，不含分析统计。",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "UChat AI",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"description\":\"UChat AI 是一款原生、审批优先的 AI 智能体，支持 28+ 模型供应商、本地 GGUF 模型、真实工作区工具与私人 iCloud 同步。无需账号，不含分析统计。\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 15+, iOS/iPadOS 18+\",\"featureList\":\"28+ 模型供应商, 本地 GGUF, 审批优先, MCP, iCloud 同步, 无需账号\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"},\"downloadUrl\":\"https://apps.apple.com/cn/app/id6503210454\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Apps\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"UChat AI\",\"item\":\"https://foxterm.app/zh-hans/uchat\"}]}]}"
     }
   },
   "index": {
-    "nav": {
-      "logo": ["FoxTerm"],
-      "links": [
-        ["功能"],
-        ["使用场景"],
-        ["架构"],
-        ["安全"],
-        ["免费"],
-        ["常见问题"],
-        ["UChat AI"]
-      ],
-      "langAria": "语言",
-      "langCurrent": ["简体中文"],
-      "getApp": ["获取应用"]
-    },
-    "hero": {
-      "badge": ["100% 原生 Apple 平台 · 端侧 AI · 零遥测 · 永久免费"],
-      "title": ["用", "FoxTerm (橙狐终端)", " 从容掌控你的基础设施"],
-      "tags": [["SSH"], ["VNC"], ["SFTP"], ["Docker"], ["Podman"], ["本地 AI"]],
-      "subtitle": [
-        "面向 macOS 与 iOS 的一体化原生终端。SSH、SFTP、Metal 加速 VNC、实时 Linux 监控与可视化 Docker/Podman 管理——安全、极速， 打开即用。现已支持由你自己的本地 GGUF 模型驱动的私密端侧 AI 命令建议。"
-      ],
-      "cta": [
-        {
-          "alt": "在 Apple App Store 下载",
-          "caption": ["iPhone 与 iPad 免费"],
-          "label": ["下载 macOS 与 iOS 版本"]
-        }
-      ]
-    },
-    "trust": {
-      "items": [
-        {
-          "value": ["6-in-1"],
-          "body": ["SSH · SFTP · VNC · 容器 · 监控 · 本地 AI，尽收一个窗口"]
-        },
-        {
-          "body": ["凭据与密钥只留在你的设备上"]
-        },
-        {
-          "body": ["遥测、分析与第三方追踪程序"]
-        },
-        {
-          "body": ["macOS、iPhone 和 iPad 上 — 全部功能，无节点限制"]
-        }
-      ]
-    },
-    "architecture": {
-      "title": ["性能至臻。", "。", "清晰至简"],
-      "lede": [
-        "没有 Web 套壳，没有冗余臃肿。FoxTerm (橙狐终端) 把极简的工业设计与毫不妥协的原生渲染性能合二为一。"
-      ],
-      "cards": [
-        {
-          "title": [
-            "原生性能",
-            "由锐利切面定义，",
-            "为",
-            "而生。",
-            "敏捷",
-            "01 / 锐利边缘"
-          ],
-          "body": [
-            "基于 Swift 与 Metal 加速构建，命令输入近乎零延迟，屏幕渲染流畅跟手。",
-            "品牌标识采用低多边形几何设计，以利落、精确的矢量切面取代复杂曲线，象征精准与速度。",
-            "这一设计语言正是我们软件哲学的写照：",
-            "零臃肿、纯原生执行、效率最大化。",
-            "干净的矢量线条，凸显终端即刻响应的手感。"
-          ]
-        },
-        {
-          "title": ["几何精度", "02 / 视觉层级"],
-          "body": [
-            "干净的低多边形切面消除视觉噪声，呈现锐利、无干扰的开发者工作区。",
-            "丰富的对比阴影，为深色模式环境而打磨。"
-          ]
-        },
-        {
-          "title": ["统一工作流", "03 / 稳固结构"],
-          "body": [
-            "把远程 Shell、文件传输、图形桌面与容器管理整合进同一个连贯的界面。",
-            "相互咬合的几何结构，呼应安全网络协议。"
-          ]
-        },
-        {
-          "title": ["04 / 高效汇聚"],
-          "body": ["汇聚的线条，把复杂收束为毫不费力的工作流。"]
-        },
-        {
-          "badge": ["参考网格：开", "渲染：TTF 字体", "⬇ TTF", "⬇ SVG"]
-        }
-      ],
-      "badge": [" 矢量几何与图标体系", "类型：图标字体"]
-    },
-    "security": {
-      "badge": ["零信任安全架构"],
-      "title": ["本地加密，", "数据完全自主"],
-      "lede": [
-        "你的服务器密钥就是你的核心资产。FoxTerm (橙狐终端) 严格执行零遥测，配合 100% 本地加密与硬件隔离。"
-      ],
-      "cards": [
-        {
-          "badge": ["01 / 零遥测"],
-          "body": [
-            "零遥测、零行为追踪。连接日志永远不会离开你的本地环境，本地 AI 提示词也只留在你的设备上。"
-          ]
-        },
-        {
-          "badge": ["02 / 安全隔区"],
-          "body": ["借助 Apple 钥匙串与安全隔区硬件隔离存储私钥。"]
-        },
-        {
-          "badge": ["03 / 原生加密"],
-          "body": ["由 C 语言原生引擎驱动，完整支持 Ed25519 与现代加密套件。"]
-        },
-        {
-          "badge": ["04 / 云端同步"],
-          "body": ["配置仅通过你私有的加密 iCloud 容器无缝同步。"]
-        }
-      ],
-      "sandbox": {
-        "title": ["每个版本都运行在 App Sandbox 之内"],
-        "body": [
-          "FoxTerm 以 App Sandbox 能力构建：它只在自己的容器内工作，不会在你的 Mac 上游走读取文件，配置与会话数据都留在系统隔离起来的位置。服务器密码与 SSH 私钥从不以明文文件存在——它们保存在钥匙串中，并在硬件支持时由安全隔区封装保护。"
+    "home": {
+      "hero": {
+        "badge": [
+          "独立 Apple 原生软件 · 三款应用 · 零遥测"
         ],
-        "tags": [["应用沙盒"], ["钥匙串与安全隔区"], ["App Store"]]
-      }
-    },
-    "features": {
-      "title": ["完整能力"],
-      "lede": [
-        "现代服务器管理所需的一切，统一在同一个工作流中——现已支持私密的本地 AI 命令建议。"
-      ],
-      "cards": [
-        {
-          "badge": ["SSH"],
-          "title": ["高性能 SSH"],
-          "body": [
-            "支持 Ed25519 密钥、分屏标签页、命令片段与毫秒级智能自动重连。"
-          ]
-        },
-        {
-          "badge": ["MON"],
-          "title": ["实时监控"],
-          "body": ["实时可视化 CPU、内存、磁盘 I/O、网络吞吐与 GPU/VRAM 指标。"]
-        },
-        {
-          "badge": ["SFTP"],
-          "title": ["SFTP 文件传输"],
-          "body": ["支持拖拽传输、内置编辑器与权限控制。"]
-        },
-        {
-          "badge": ["VNC"],
-          "title": ["Metal 加速 VNC"],
-          "body": [
-            "硬件加速 VNC 引擎，远程桌面流畅顺滑，并针对触控与手势做了专门调校。"
-          ]
-        },
-        {
-          "badge": ["CTL"],
-          "title": ["容器编排"],
-          "body": [
-            "容器、镜像与数据卷的可视化面板，支持无根模式运行时与实时日志流式输出。"
-          ]
-        },
-        {
-          "badge": ["GGUF"],
-          "title": ["本地 GGUF 模型"],
-          "body": [
-            "从 Mac 或外接硬盘导入本地 GGUF 模型，同时只保留一个启用模型。加载前可查看架构、最大上下文长度与量化信息。模型文件留在原位置，每次加载前都会重新校验访问权限，空闲模型自动卸载。"
+        "title": [
+          "三款应用。",
+          "同一种坚持。"
+        ],
+        "subtitle": [
+          "FoxTerm、FoxGit 与 UChat AI 出自同一个独立工作室，遵循同一条规则：你的工作属于你的设备。没有账号、没有广告、没有追踪——只有为 Mac、iPhone 与 iPad 打造的原生工具。"
+        ],
+        "cta": [
+          [
+            "探索应用"
           ],
-          "link": ["推荐模型"]
-        },
-        {
-          "badge": ["AI"],
-          "title": ["私密命令建议"],
-          "body": [
-            "在 SSH 会话中输入时，本地模型会给出补全后的完整命令。按 ⌘↩︎ 或点击「采纳」即可使用，也可以直接忽略。提示词始终留在你的设备上，命令在你确认提交前不会执行。"
+          [
+            "了解我们的原则"
           ]
-        },
-        {
-          "badge": ["免费"],
-          "title": ["macOS、iPhone 和 iPad 全部免费"],
-          "body": [
-            "SSH、SFTP、VNC、实时监控、容器管理与本地 AI 等全部功能在 macOS、iPhone 和 iPad 上免费提供，节点数量无限制。无订阅、无激活码、无应用内购买。"
-          ]
-        }
-      ]
-    },
-    "ggufGuide": {
-      "badge": ["模型指南"],
-      "title": ["SSH 命令补全", "推荐模型"],
-      "lede": [
-        "专为基于 llama.cpp 与 Metal 加速的毫秒级行内命令补全优化。请根据设备内存选择对应的 Q4_K_M 量化版本："
-      ],
-      "labels": {
-        "size": ["体积"],
-        "quant": ["量化"],
-        "devices": ["适用设备"]
+        ]
       },
-      "models": [
-        {
-          "tier": ["档位 01 · 轻量全能"],
-          "devices": ["iPhone / iPad（6GB–8GB RAM）与 Mac（8GB RAM）"],
-          "feature": ["极速响应，手机端安全不杀后台，三端通用首选。"]
-        },
-        {
-          "tier": ["档位 02 · 平衡甜点"],
-          "devices": ["Mac（16GB RAM）与 iPad（12GB–16GB RAM）"],
-          "feature": ["速度与精度的黄金平衡点，精准理解复杂管道与容器参数。"]
-        },
-        {
-          "tier": ["档位 03 · 高阶主力"],
-          "devices": ["Mac（24GB+ RAM）"],
-          "feature": ["最高准确率，轻松应对复杂 Shell 脚本与冷门运维指令。"]
-        }
-      ],
-      "download": ["前往 Hugging Face 下载"],
-      "warning": {
-        "title": ["避开体积过大或带长推理的模型"],
+      "apps": {
+        "label": [
+          "01 / 三款应用"
+        ],
+        "title": [
+          "选择你的下一件工具。"
+        ],
+        "subtitle": [
+          "一个原生终端、一个原生 Git 客户端、一个原生 AI 智能体。每款都能独当一面，合在一起，覆盖从终端到模型之间的工作。"
+        ]
+      },
+      "principles": {
+        "label": [
+          "02 / 共同标准"
+        ]
+      },
+      "closing": {
+        "label": [
+          "03 / 来自工作室"
+        ],
+        "title": [
+          "小工作室，高要求。"
+        ],
         "body": [
-          "请只下载以 -q4_k_m.gguf 结尾的单个文件；避免 8B 以上的通用大模型、Q8/FP16 文件，以及带长推理（Thinking）的推理模型。它们加载更慢，还会挤占终端可用的内存。"
+          "FoxTerm、FoxGit 与 UChat AI 由一位独立开发者打造。比起赶十个粗糙的产品，他更愿意打磨三件经得起推敲的工具。所以每个界面都是原生的，每个默认选项都优先保护隐私，每项说法都能在源码里核对。"
+        ],
+        "cta": [
+          "阅读故事"
         ]
       }
-    },
-    "useCases": {
-      "badge": ["为你的工作方式而生"],
-      "title": ["一套工具包，搞定所有", "远程工作流"],
-      "lede": [
-        "从值班时的线上故障排查，到周末折腾家庭实验室，FoxTerm (橙狐终端) 都能适配你管理机器的方式。"
-      ],
-      "cards": [
-        {
-          "badge": ["OPS"],
-          "title": ["SRE 与 DevOps 值班"],
-          "body": [
-            "几秒钟打开会话，实时追踪容器日志，在一次抖动演变成故障之前看清 CPU、内存与磁盘 I/O 的实时数据。"
-          ]
-        },
-        {
-          "badge": ["LAB"],
-          "title": ["家庭实验室与自托管玩家"],
-          "body": [
-            "从 Mac 或手机操控路由器、NAS 设备与 Docker/Podman 技术栈——不需要跳板机、不需要云网关、没有中间人。"
-          ]
-        },
-        {
-          "badge": ["NET"],
-          "title": ["网络与边缘工程师"],
-          "body": [
-            "通过 SSH、SFTP 与流畅的 Metal VNC 连接 OpenWrt、IoT 与远程边缘设备——即使在不稳定的移动网络下也能胜任。"
-          ]
-        },
-        {
-          "badge": ["MOB"],
-          "title": ["移动优先管理员"],
-          "body": [
-            "在 iPhone 或 iPad 上用原生触控、手势与快捷键，操作完整终端、传输文件、重启容器。"
-          ]
-        }
-      ]
-    },
-    "comparison": {
-      "title": ["架构优势"],
-      "lede": ["FoxTerm (橙狐终端) 对比传统 CLI 工具与依赖云端的 SaaS 应用。"],
-      "table": {
-        "head": [
-          ["维度"],
-          ["FoxTerm (橙狐终端)"],
-          ["传统 CLI 工具"],
-          ["云同步 SaaS 应用"]
-        ],
-        "rows": [
-          [
-            ["隐私与遥测"],
-            ["✓ 100% 本地 / 零遥测"],
-            ["✓ 仅本地"],
-            ["✗ 中心化云同步"]
-          ],
-          [
-            ["密钥保护"],
-            ["✓ 安全隔区硬件防护"],
-            ["~ 普通文件系统"],
-            ["✗ 第三方云服务器"]
-          ],
-          [
-            ["容器界面"],
-            ["✓ 原生 Docker 与 Podman 图形界面"],
-            ["✗ 仅命令行"],
-            ["~ 基础日志查看器"]
-          ],
-          [
-            ["渲染引擎"],
-            ["✓ 原生 Swift 与 Metal"],
-            ["~ 基础文本渲染"],
-            ["✗ Electron 重型套壳"]
-          ],
-          [
-            ["平台覆盖"],
-            ["✓ macOS + iOS — 完全免费"],
-            ["✗ 桌面/移动分离"],
-            ["~ 分别购买"]
-          ],
-          [
-            ["端侧 AI"],
-            ["✓ 本地 GGUF 与命令提示"],
-            ["✗ 无内置 AI"],
-            ["✗ 提示数据离开设备"]
-          ]
-        ]
-      }
-    },
-    "pricing": {
-      "badge": ["完全免费"],
-      "title": ["所有功能免费。"],
-      "lede": [
-        "SSH、SFTP、VNC、实时监控、容器管理与本地 AI 命令建议 — 在 macOS、iPhone 和 iPad 上全部免费，节点数量无限制。无订阅、无应用内购买、无激活码。"
-      ],
-      "free": {
-        "title": ["永久免费"],
-        "tag": ["无需订阅"],
-        "lede": ["macOS、iOS 和 iPadOS 上全部功能、无限节点。"],
-        "items": [
-          ["完整 SSH 终端， 支持分屏、标签页与命令片段"],
-          ["SFTP 传输、 Metal VNC 与实时遥测"],
-          ["可视化 Docker 与 Podman 管理"],
-          ["本地 GGUF 模型与私密 SSH 命令建议"],
-          ["Secure Enclave 密钥、零遥测、iCloud 同步"],
-          ["macOS、iPhone 和 iPad 上节点（服务器）数量无限制"]
-        ],
-        "button": ["免费下载"]
-      }
-    },
-    "whyFree": {
-      "badge": ["为什么免费"],
-      "title": ["免费，是设计的一部分。", "没有套路。"],
-      "lede": [
-        "FoxTerm 由我们的工程咨询业务资助，不靠订阅、广告或你的数据。正因如此，我们才能只做一个完整、不受限制的版本。"
-      ],
-      "reasons": [
-        {
-          "title": ["咨询业务支撑开发"],
-          "body": [
-            "我们的收入来自原生 Apple 工程咨询，而不是这款应用。因此没有压力去增加付费墙、节点限制或激活码。"
-          ]
-        },
-        {
-          "title": ["无广告，无追踪"],
-          "body": [
-            "没有广告 SDK、没有统计分析，也不需要账号。密钥和会话都留在你的设备上，免费并不以隐私为代价。"
-          ]
-        },
-        {
-          "title": ["单一版本，全部功能"],
-          "body": [
-            "没有 Pro 版、没有升级按钮、没有功能门槛。SSH、SFTP、VNC、实时监控和容器管理对所有用户开放。"
-          ]
-        }
-      ],
-      "cta": ["了解工程顾问服务"]
-    },
-    "faq": {
-      "badge": ["常见问题"],
-      "title": ["关于", "FoxTerm (橙狐终端)", "，你想知道的一切"],
-      "lede": ["免费功能、安全与原生性能 — 用简单的话说清楚。"],
-      "items": [
-        {
-          "q": [" FoxTerm (橙狐终端) 是什么？它提供哪些核心功能？"],
-          "answer": [
-            "FoxTerm (橙狐终端) 是一款为 macOS 与 iOS 原生打造的一体化、隐私优先的服务器管理应用。它整合了高性能的",
-            "、",
-            "、",
-            "、",
-            "，以及可视化的",
-            "。此外还提供由本地 GGUF 模型驱动的私密端侧 AI 命令建议。",
-            "SSH 终端",
-            "SFTP 文件管理",
-            "Metal 加速 VNC 远程桌面",
-            "实时系统监控",
-            "Docker 与 Podman 容器控制"
-          ]
-        },
-        {
-          "q": [" FoxTerm 真的完全免费吗？没有付费方案或节点限制吗？"],
-          "answer": [
-            "FoxTerm 在 macOS、iPhone 和 iPad 上完全免费。SSH 终端、SFTP、Metal 加速的 VNC、实时监控、Docker 与 Podman 管理以及本地 AI 命令建议等全部功能均已包含，节点数量无限制。没有订阅、激活码、应用内购买或节点限制。配置通过你的私人 iCloud 容器安全同步。"
-          ]
-        },
-        {
-          "q": [" FoxTerm (橙狐终端) 如何保护我的服务器密钥与连接凭据？"],
-          "answer": [
-            "FoxTerm (橙狐终端) 严格执行",
-            "，数据 100% 本地加密。服务器凭据与 SSH 私钥被硬件隔离在 Apple",
-            " 内部，数据绝不会发送到第三方服务器。",
-            "零遥测策略",
-            "安全隔区与钥匙串"
-          ]
-        },
-        {
-          "q": [" FoxTerm (橙狐终端) 与基于 Electron 的终端客户端有什么不同？"],
-          "answer": [
-            "FoxTerm (橙狐终端) 不是 Electron 套壳。它从零开始采用",
-            " 构建，启动近乎瞬时、资源占用极低，并针对 iOS 做了原生优化。",
-            "原生 Swift、Metal 硬件加速以及 C 语言原生库（OpenSSL、libssh、libvncclient）"
-          ]
-        },
-        {
-          "q": [" 支持哪些平台与操作系统？"],
-          "answer": [
-            "FoxTerm 专为 Apple 平台原生打造：支持 macOS 14.0 或更高版本以及 iOS/iPadOS 17.0 或更高版本，包括 iPhone 和 iPad，全部功能完全免费且无节点限制。没有 Windows、Android 或 Linux 桌面版 — FoxTerm 只面向原生 Apple 技术栈开发。"
-          ]
-        },
-        {
-          "q": [" 支持哪些协议与认证方式？"],
-          "answer": [
-            "FoxTerm (橙狐终端) 支持 SSH、SFTP 与 VNC 连接，并通过 SSH 管理 Docker 与 Podman 引擎。内置现代加密算法与 Ed25519 等密钥类型、分屏终端会话、命令片段、拖拽式 SFTP 传输，以及容器、镜像与数据卷的可视化管理。"
-          ]
-        },
-        {
-          "q": [
-            " FoxTerm (橙狐终端) 会收集数据，或通过它的服务器中转我的连接吗？"
-          ],
-          "answer": [
-            "不会。FoxTerm (橙狐终端) 从你的设备直连你自己的服务器，绝不代理流量。它严格执行零遥测策略——没有分析、没有活动追踪、没有连接日志。凭据与私钥在设备端加密，并隔离在 Apple Keychain 与 Secure Enclave 内部。"
-          ]
-        },
-        {
-          "q": [" 如何在 macOS 上安装 FoxTerm？iOS 版免费吗？"],
-          "answer": [
-            "在 macOS 上可从 Mac App Store 安装 FoxTerm。iPhone 和 iPad 版同样在 App Store 免费提供，包含全部功能且节点数量无限制，无订阅、无激活码、无节点限制。"
-          ]
-        },
-        {
-          "q": [" FoxTerm 为什么免费？"],
-          "answer": [
-            "FoxTerm 由我们的工程咨询业务资助，不靠订阅、广告或你的数据。我们的收入来自原生 Apple 工程咨询，因此没有动力增加付费墙、节点限制或激活码。所有功能在 macOS、iPhone 和 iPad 上都免费提供。"
-          ]
-        },
-        {
-          "q": ["FoxTerm 支持本地 AI 模型与 SSH 命令建议吗？"],
-          "answer": [
-            "支持。在「设置 → 本地模型」中导入本地 GGUF 模型并启用一个，FoxTerm 就能在 SSH 终端中输入时给出补全后的命令建议。推理完全通过 llama.cpp 在设备本地运行，并由 Metal 加速——提示词保持私密，不会上传。你可以按 ⌘↩︎ 或点击「采纳」使用建议；命令在你确认提交前不会执行。"
-          ]
-        },
-        {
-          "q": ["为什么只支持本地模型？"],
-          "answer": [
-            "因为隐私要求提示词和命令上下文留在你的设备上。云端 AI 需要把它们发送给模型服务商，还要依赖账号、API Key 和网络连接。FoxTerm 刻意不走这条路：AI 只使用你导入的本地 GGUF 模型，通过 llama.cpp 完全在设备上运行。没有账号，没有 API Key，没有云端 AI 服务，也不上传提示词。整个应用因此做到 0 遥测、0 分析、0 第三方追踪程序——隐私最大化不是某个设置项，而是架构本身。你的模型，你的设备，你的数据。"
-          ]
-        },
-        {
-          "q": ["FoxTerm 如何访问和保护本地模型文件？"],
-          "answer": [
-            "模型文件留在你指定的位置。FoxTerm 只保存一个安全范围书签，每次加载前重新校验访问权限；模型被移动或不可用时，可重新授权而不必重新导入。空闲模型会在五分钟后自动卸载，模型文件不会被复制、上传或自动执行。"
-          ]
-        },
-        {
-          "q": ["Mac、iPhone 和 iPad 能运行多大的 GGUF 模型？"],
-          "answer": [
-            "取决于设备内存。模型文件、KV 缓存，以及 Metal 与系统预留必须同时放得下，所以上下文越长，留给模型权重的空间就越小。按 4K–8K 上下文粗略估算：Mac 8GB 约可运行 3GB 的 GGUF，16GB 约 10GB，24GB 约 15GB，32GB 约 21GB，48GB 约 32GB，64GB 约 44GB，96GB 约 68GB，128GB 约 90GB，192GB 约 135GB。iPhone 和 iPad 要给系统留更多内存：6GB 约 2GB，8GB 约 3GB，12GB 约 6GB，16GB 约 8GB。FoxTerm 同一时间只启用一个模型，并按模型的训练上下文自动把上下文限制在 512–2048 tokens，KV 缓存占用比上面按 4K–8K 的估算更低，这些数字偏保守。以上是估算而非硬限制——模型过大可能加载很慢、加载失败，或被系统终止。量化也有影响：同一个模型，Q4 文件约比 Q8 小一半。"
-          ]
-        },
-        {
-          "q": ["我应该下载哪款 GGUF 模型来获得最佳的 SSH 命令补全体验？"],
-          "answer": [
-            "对于终端行内命令补全，轻量级代码指令模型在延迟和准确率上远胜于庞大的通用模型。我们推荐 Qwen2.5-Coder-Instruct 系列的 Q4_K_M 量化版本：iPhone、iPad 及 8GB 内存 Mac 推荐 1.5B（约 1.12 GB）；16GB 内存 Mac 推荐 3B（约 2.0 GB）；24GB 及以上内存 Mac 可选 7B（约 4.7 GB）。请避免使用带有长思考链（Thinking）的推理模型，以免拖慢补全响应速度。"
-          ]
-        }
-      ]
-    },
-    "download": {
-      "title": ["下载 FoxTerm (橙狐终端)，秒速连接"],
-      "subtitle": [
-        "Mac · iPhone · iPad — 全部功能免费，节点数量无限制。无订阅、无应用内购买。"
-      ],
-      "buttons": [
-        {
-          "alt": "在 App Store 获取",
-          "label": ["前往 App Store 下载"]
-        }
-      ],
-      "reqs": [
-        {
-          "label": ["macOS"],
-          "value": ["14.0 Sonoma 及以上"]
-        },
-        {
-          "label": ["iOS / iPadOS"],
-          "value": ["17.0 及以上"]
-        },
-        {
-          "label": ["Licensing"],
-          "value": ["macOS、iOS 和 iPadOS 完全免费"]
-        },
-        {
-          "label": ["Trust"],
-          "value": ["已签名、沙盒运行"]
-        }
-      ]
     },
     "footer": {
-      "copyright": [" FoxTerm (橙狐终端)."],
-      "links": [
-        ["关于"],
-        ["联系我们"],
-        ["隐私政策"],
-        ["服务条款"],
-        [""],
-        [""],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm (橙狐终端)."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 签名"
@@ -660,30 +385,50 @@
       ]
     },
     "advisory": {
-      "title": ["FoxTerm 背后的工程能力。", "现在为你所用。"],
-      "body": [
-        "从 App 沙盒架构、端侧 AI 到 Swift/C++ 性能优化，FoxTerm 与 UChat AI 背后的团队帮助你的团队更有把握地交付原生 Apple 系统。"
+      "title": [
+        "FoxTerm 背后的工程能力。",
+        "现在为你所用。"
       ],
-      "cta": ["了解工程顾问服务"]
+      "body": [
+        "从 App 沙盒架构、端侧 AI 到 Swift/C++ 性能优化，FoxTerm、FoxGit 与 UChat AI 背后的团队帮助你的团队更有把握地交付原生 Apple 系统。"
+      ],
+      "cta": [
+        "了解工程顾问服务"
+      ]
     }
   },
   "about": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "语言",
-      "langCurrent": ["简体中文"],
-      "backToHome": ["返回首页"]
+      "langCurrent": [
+        "简体中文"
+      ],
+      "backToHome": [
+        "返回首页"
+      ]
     },
     "content": {
-      "badge": ["SWIFT · C · 绝不妥协"],
-      "title": ["软件应该", "快速、私密、经久耐用。"],
+      "badge": [
+        "SWIFT · C · 绝不妥协"
+      ],
+      "title": [
+        "软件应该",
+        "快速、私密、经久耐用。"
+      ],
       "lede": [
-        "两个应用，同一种标准。FoxTerm 是面向 macOS 与 iOS 的原生终端客户端；UChat AI 是面向 Mac、iPhone 与 iPad 的原生 AI 智能体。两者都用 Swift 编写，没有 Electron，没有网页套壳，也没有遥测。"
+        "三款应用，同一种标准。FoxTerm 是面向 macOS 与 iOS 的原生终端客户端；FoxGit 是面向 macOS 与 iOS 的原生、本地优先 Git 客户端；UChat AI 是面向 Mac、iPhone 与 iPad 的原生 AI 智能体。它们都用 Swift 编写，没有 Electron，没有网页套壳，也没有遥测。"
       ],
       "sections": [
         {
-          "label": ["01 / 为什么选择 FoxTerm"],
-          "title": ["现有的工具不够好，所以我写了一个。"],
+          "label": [
+            "01 / 从这里开始"
+          ],
+          "title": [
+            "现有的工具不够好，所以我写了一个。"
+          ],
           "body": [
             "SSH 是基础设施运行的界面。深夜部署、服务器调试、紧急修复，都在这里完成。我试过的每一个客户端，要么停留在 2004 年的感觉，要么对本该原生的功能收取订阅费。",
             "FoxTerm 最初只是一个个人工具 —— 一个真正尊重 macOS 和 iOS 设计语言、运行在原生框架上、不会悄悄回传数据的终端客户端。后来发现，它值得被更多人使用。",
@@ -691,119 +436,149 @@
           ]
         },
         {
-          "label": ["02 / 工程原则"],
-          "title": ["FoxTerm 的基石 —— 也是绝不退让的底线。"],
-          "subsections": [
-            {
-              "title": ["原生优先"]
-            },
-            {
-              "title": ["架构级隐私"]
-            },
-            {
-              "title": ["极致性能"]
-            },
-            {
-              "title": ["经久耐用"]
-            }
+          "label": [
+            "03 / 底层架构"
           ],
-          "body": [
-            "Swift 和 C —— 不是 Electron，不是 Web 包装。FoxTerm 直接对话 AppKit 和 UIKit，感觉像是天生就在你的 Mac 和 iPhone 上，而不是从浏览器标签页移植过来的。",
-            "零遥测。连接数据、密钥和会话历史永远不会离开设备。密钥在可用时存放在 Secure Enclave 中 —— 而不是某个云服务器上。",
-            "冷启动低于 400 毫秒。终端渲染以原生帧率运行。没有 JavaScript 引擎开销，没有启动闪屏，没有人为延迟。",
-            "免费下载并包含全部功能，无节点限制。无订阅、无激活码、无人为分级。"
-          ]
-        },
-        {
-          "label": ["03 / 底层架构"],
-          "title": ["技术栈 —— 因为它很重要。"],
+          "title": [
+            "技术栈 —— 因为它很重要。"
+          ],
           "specs": [
             {
-              "label": ["编程语言"],
-              "value": ["Swift · C"]
+              "label": [
+                "编程语言"
+              ],
+              "value": [
+                "Swift · C"
+              ]
             },
             {
-              "label": ["支持协议"],
-              "value": ["SSH · SFTP · VNC · Docker"]
+              "label": [
+                "支持协议"
+              ],
+              "value": [
+                "SSH · SFTP · VNC · Git · Docker · MCP"
+              ]
             },
             {
-              "label": ["安全机制"],
-              "value": ["Secure Enclave · Keychain · App Sandbox"]
+              "label": [
+                "安全机制"
+              ],
+              "value": [
+                "Secure Enclave · Keychain · App Sandbox"
+              ]
             },
             {
-              "label": ["支持平台"],
-              "value": ["macOS 14+ · iOS 17+ · iPadOS"]
+              "label": [
+                "支持平台"
+              ],
+              "value": [
+                "macOS · iOS · iPadOS"
+              ]
             },
             {
-              "label": ["分发渠道"],
-              "value": ["Mac App Store"]
+              "label": [
+                "分发渠道"
+              ],
+              "value": [
+                "App Store"
+              ]
             },
             {
-              "label": ["定价模式"],
-              "value": ["免费 — 无订阅或购买"]
+              "label": [
+                "定价模式"
+              ],
+              "value": [
+                "以 App Store 页面为准"
+              ]
             }
           ]
         },
         {
-          "label": ["04 / 开发者"],
+          "label": [
+            "04 / 开发者"
+          ],
           "body": [
-            "我是一名使用 Swift、Go 和 React 的软件工程师。FoxTerm 是我最在意的产品 —— 每一行代码都按照我对日常工具的期望标准来编写。",
-            "除 FoxTerm 之外，我也承接精选委托项目 —— 那些讲究工艺、标准高的工作。如果你正在做值得这种专注度的事情，",
+            "我是一名使用 Swift、Go 与 React 的软件工程师。这些应用是我最在意的作品——每一行代码都按照我对自己每天使用的工具的标准来写。",
+            "除了这些应用，我也承接精选委托项目 —— 那些讲究工艺、标准高的工作。如果你正在做值得这种专注度的事情，",
             "。"
           ],
-          "links": [["聊聊吧"]],
+          "links": [
+            [
+              "聊聊吧"
+            ]
+          ],
           "specs": [
             {
-              "label": ["种协议"]
+              "label": [
+                "种协议"
+              ]
             },
             {
-              "label": ["种语言"]
+              "label": [
+                "种语言"
+              ]
             },
             {
-              "label": ["遥测"]
+              "label": [
+                "遥测"
+              ]
             }
           ]
         },
         {
-          "title": ["两款应用，都试试"],
+          "title": [
+            "探索应用"
+          ],
           "body": [
-            "FoxTerm 完全免费，包含全部功能且节点数量无限制；UChat AI 同样免费并解锁全部功能。"
+            "FoxTerm 完全免费，包含全部功能且节点数量不限；FoxGit 把原生 Git 与端侧 AI 带到 Mac、iPhone 与 iPad；UChat AI 同样免费，所有功能均已解锁。"
           ],
-          "links": [["在 App Store 下载"], ["联系我们"], ["了解 UChat AI"]]
+          "links": [
+            [
+              "在 App Store 下载"
+            ],
+            [
+              "联系我们"
+            ],
+            [
+              "了解 UChat AI"
+            ]
+          ]
         }
-      ],
-      "uchat": {
-        "label": ["FOXTERM 的另一款作品"],
-        "title": ["认识 UChat AI"],
-        "tagline": ["你的模型、你的密钥、你的对话，都在你的设备上。"],
-        "body": [
-          "同样对原生工艺的执念，也注入了第二款应用。UChat AI 是面向 Mac、iPhone 与 iPad 的 100% 原生 AI 智能体：用你自己的 Key 接入 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 或 Ollama，再交给它一个工作区——文件、Git、网页、PDF、图像、音频与记忆。",
-          "它运行在一个「先审批、再执行」的沙盒里，没有 Shell，没有账号，也没有遥测。中间没有 FoxTerm 服务器——只有 Swift、你的机器和由你选择的模型。"
-        ],
-        "items": [
-          ["自带 API Key —— 无需账号、无需订阅、没有中间商"],
-          [
-            "云端与本地模型合在一个应用里，从 OpenAI、Gemini 到 Mac 上的 Ollama"
-          ],
-          ["零遥测：提示词、对话与密钥都不经过我们的服务器"],
-          ["100% 原生 SwiftUI，支持 macOS 15+ 与 iOS 18+"]
-        ],
-        "stats": [["需要账号"], ["遥测数据"], ["原生 Swift"]],
-        "cta": ["了解 UChat AI"]
-      }
+      ]
     },
     "footer": {
-      "copyright": [" FoxTerm (橙狐终端)."],
-      "links": [
-        ["首页"],
-        ["隐私政策"],
-        ["服务条款"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm (橙狐终端)."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "首页"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 签名"
@@ -828,22 +603,38 @@
   },
   "contact": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "语言",
-      "langCurrent": ["简体中文"],
-      "backToHome": ["返回首页"]
+      "langCurrent": [
+        "简体中文"
+      ],
+      "backToHome": [
+        "返回首页"
+      ]
     },
     "content": {
-      "badge": ["独立匠心 · 直达通道"],
-      "title": ["直连", "核心架构师"],
+      "badge": [
+        "独立匠心 · 直达通道"
+      ],
+      "title": [
+        "直连",
+        "核心架构师"
+      ],
       "lede": [
         "FoxTerm (橙狐终端) 由独立工程师精心打造，毫不妥协。没有企业流程，没有 AI 客服机器人，没有模板化回复。",
         "每一行代码都出自一位独立工程师之手，每一封邮件都会直达引擎背后的开发者。遇到 bug、性能问题，或有大胆的功能想法？直接来信。"
       ],
       "sections": {
         "0": {
-          "badge": ["承接合作 · SELECT ENGAGEMENTS"],
-          "title": ["把项目交给", "做 FoxTerm 的人"],
+          "badge": [
+            "承接合作 · SELECT ENGAGEMENTS"
+          ],
+          "title": [
+            "把项目交给",
+            "做 FoxTerm 的人"
+          ],
           "body": [
             "FoxTerm 的每一行代码都出自一位独立工程师之手，你的项目也会得到同一条标准：不转包、不套模板、不交付“能跑就行”的代码。只承接值得深挖的工程，直接对结果负责。",
             "现代 Web 前端，交互复杂的产品级界面",
@@ -869,47 +660,86 @@
           ],
           "specs": [
             {
-              "label": ["Application"],
-              "value": ["React", "React Native"]
+              "label": [
+                "Application"
+              ],
+              "value": [
+                "React",
+                "React Native"
+              ]
             },
             {
-              "label": ["Backend & Services"],
-              "value": ["Go", "PHP"]
+              "label": [
+                "Backend & Services"
+              ],
+              "value": [
+                "Go",
+                "PHP"
+              ]
             },
             {
-              "label": ["Systems & Native"],
-              "value": ["Swift", "C"]
+              "label": [
+                "Systems & Native"
+              ],
+              "value": [
+                "Swift",
+                "C"
+              ]
             },
             {
-              "label": ["项目合作 · 委托开发"]
+              "label": [
+                "项目合作 · 委托开发"
+              ]
             }
           ],
-          "links": [["foxterm@icloud.com"], ["洽谈项目"]]
+          "links": [
+            [
+              "foxterm@icloud.com"
+            ],
+            [
+              "洽谈项目"
+            ]
+          ]
         },
         "-1": {
           "specs": [
             {
-              "label": ["支持与开发者咨询"]
+              "label": [
+                "支持与开发者咨询"
+              ]
             }
           ]
         }
       },
-      "links": [["admin@foxterm.app"], ["发送邮件"]],
+      "links": [
+        [
+          "admin@foxterm.app"
+        ],
+        [
+          "发送邮件"
+        ]
+      ],
       "cards": [
         {
-          "title": ["01 / Bug 反馈"],
+          "title": [
+            "01 / Bug 反馈"
+          ],
           "body": [
             "请附上你的 macOS / iOS 系统版本、连接协议（SSH、SFTP、VNC、Docker）以及复现步骤。"
           ]
         },
         {
-          "title": ["02 / 功能建议"],
+          "title": [
+            "02 / 功能建议"
+          ],
           "body": [
             "对终端模拟、自定义字体或容器工具有想法？我们优先考虑极客驱动的工作流。"
           ]
         },
         {
-          "title": ["03 / 支持与反馈"],
+          "title": [
+            "03 / 支持与反馈"
+          ],
           "body": [
             "FoxTerm 完全免费 — 没有 Pro 版本、账单、订阅或激活码。需要安装帮助、报告问题或提出功能建议，直接发消息即可。"
           ]
@@ -917,18 +747,41 @@
       ]
     },
     "footer": {
-      "copyright": [" FoxTerm (橙狐终端)."],
-      "links": [
-        ["首页"],
-        ["关于"],
-        ["隐私政策"],
-        ["服务条款"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm (橙狐终端)."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "首页"
+        ],
+        [
+          "关于"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 签名"
@@ -953,44 +806,76 @@
   },
   "privacy": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "语言",
-      "langCurrent": ["简体中文"],
-      "backToHome": ["返回首页"]
+      "langCurrent": [
+        "简体中文"
+      ],
+      "backToHome": [
+        "返回首页"
+      ]
     },
     "content": {
-      "badge": ["法律文件"],
-      "title": ["隐私政策"],
-      "lede": ["最后更新：2026 年 12 月 · 适用于 FoxTerm 与 UChat AI"],
+      "badge": [
+        "法律文件"
+      ],
+      "title": [
+        "隐私政策"
+      ],
+      "lede": [
+        "最后更新：2026 年 12 月 · 适用于 FoxTerm、FoxGit 与 UChat AI"
+      ],
       "scope": {
-        "title": ["适用范围：FoxTerm 与 UChat AI"],
+        "title": [
+          "适用范围：FoxTerm、FoxGit 与 UChat AI"
+        ],
         "body": [
-          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 智能体），以下合称「本应用」。",
-          "涉及具体功能的条款仅适用于提供该功能的应用；下文附录列出 UChat AI 的附加约定。零遥测承诺对两款应用同样适用。"
+          "本文件适用于由 FoxTerm 发布的三款应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。",
+          "描述特定功能的条款适用于提供该功能的应用。下文附录列出了 UChat AI 与 FoxGit 的补充条款。零遥测承诺适用于全部三款应用。"
         ]
       },
       "commitment": {
-        "title": ["我们的承诺：零遥测"],
+        "title": [
+          "我们的承诺：零遥测"
+        ],
         "body": [
-          "FoxTerm (橙狐终端) 的立足点是：你的服务器基础设施、凭据与工作流完全属于你自己。我们严格执行",
+          "本应用遵循同一原则：你的基础设施、仓库、凭据、对话与工作流只属于你。我们执行严格的",
           "，不在外部服务器上收集、传输或存储你的任何运行数据。",
           "零遥测策略"
         ]
       },
       "sections": [
         {
-          "title": ["1. 我们收集的数据"],
-          "body": ["FoxTerm (橙狐终端) 完全不收集任何遥测数据。具体包括："],
+          "title": [
+            "1. 我们收集的数据"
+          ],
+          "body": [
+            "本应用不收集任何遥测数据。具体而言："
+          ],
           "items": [
-            ["不做任何分析、使用追踪或行为监控"],
-            ["默认不向第三方服务器发送崩溃报告"],
-            ["不记录连接日志、命令历史或会话元数据"],
-            ["不传输 IP 地址、主机名或服务器指纹"],
-            ["SSH 密钥、密码与认证凭据永远不会离开你的设备"]
+            [
+              "不做任何分析、使用追踪或行为监控"
+            ],
+            [
+              "默认不向第三方服务器发送崩溃报告"
+            ],
+            [
+              "不记录连接日志、命令历史、仓库内容或会话元数据"
+            ],
+            [
+              "不传输 IP 地址、主机名、仓库 URL 或服务器指纹"
+            ],
+            [
+              "SSH 密钥、密码、API Key 或身份验证凭据不会离开你的设备"
+            ]
           ]
         },
         {
-          "title": ["2. 本地数据存储与加密"],
+          "title": [
+            "2. 本地数据存储与加密"
+          ],
           "body": [
             "所有敏感数据均通过 Apple 原生安全框架，仅存储在你的设备上："
           ],
@@ -1010,74 +895,114 @@
           ]
         },
         {
-          "title": ["3. 网络通信"],
-          "body": ["FoxTerm (橙狐终端) 仅与你明确配置的服务器建立点对点直连："],
+          "title": [
+            "3. 网络通信"
+          ],
+          "body": [
+            "本应用只会连接你明确配置的服务器、服务商与目的地："
+          ],
           "items": [
             [
               "所有连接（SSH、VNC、SFTP、Docker/Podman）均由你的设备直连你的服务器"
             ],
-            ["我们不为你的流量架设任何代理服务器、中继或中转服务"],
+            [
+              "我们不为你的流量架设任何代理服务器、中继或中转服务"
+            ],
             [
               "FoxTerm 没有应用内购买、订阅或 Pro 版本；App Store 分发完全由 Apple 处理。"
             ],
-            ["应用内不嵌入任何第三方分析 SDK"]
+            [
+              "应用内不嵌入任何第三方分析 SDK"
+            ]
           ]
         },
         {
-          "title": ["4. iCloud 同步"],
-          "body": ["当你开启 iCloud 配置同步时："],
+          "title": [
+            "4. iCloud 同步"
+          ],
+          "body": [
+            "当你开启 iCloud 配置同步时："
+          ],
           "items": [
-            ["同步数据仅存储在你个人的 iCloud 账户中，不上传至我们的服务器"],
-            ["同步传输完全由 Apple 的 CloudKit 基础设施管理并加密"],
+            [
+              "同步数据仅存储在你个人的 iCloud 账户中，不上传至我们的服务器"
+            ],
+            [
+              "同步传输完全由 Apple 的 CloudKit 基础设施管理并加密"
+            ],
             [
               "私钥",
               "通过 iCloud 同步；它们始终隔离在每台设备的 Secure Enclave 中",
               "绝不"
             ],
-            ["你可随时通过应用内设置或系统的 iCloud 设置关闭同步"]
+            [
+              "你可随时通过应用内设置或系统的 iCloud 设置关闭同步"
+            ]
           ]
         },
         {
-          "title": ["5. 无购买或订阅"],
+          "title": [
+            "5. 无购买或订阅"
+          ],
           "body": [
             "FoxTerm 完全免费，不提供订阅、应用内购买、激活码或 Pro 版本。我们不会请求、验证或存储 App Store 收据，也不处理任何购买或账单信息。"
           ],
           "items": []
         },
         {
-          "title": ["6. 第三方服务"],
+          "title": [
+            "6. 第三方服务"
+          ],
           "body": [
-            "FoxTerm (橙狐终端) 不集成任何第三方分析、广告或数据采集服务。唯一会交互的外部服务包括："
+            "本应用不集成任何第三方分析、广告或数据收集服务。它们只与以下外部服务交互："
           ],
           "items": [
-            ["Apple App Store 与 CloudKit 服务（受 Apple 隐私政策约束）"],
-            ["你明确配置并直连的 SSH、VNC、SFTP、Docker/Podman 服务器"]
+            [
+              "Apple App Store 与 CloudKit 服务（受 Apple 隐私政策约束）"
+            ],
+            [
+              "你明确配置并直连的 SSH、VNC、SFTP、Docker/Podman 服务器"
+            ]
           ]
         },
         {
-          "title": ["7. 儿童隐私"],
+          "title": [
+            "7. 儿童隐私"
+          ],
           "body": [
-            "FoxTerm (橙狐终端) 不会在知情情况下收集 13 岁以下（或你所在司法辖区适用年龄）儿童的任何个人信息。本应用是面向技术专业人士的开发者工具。"
+            "本应用不会有意收集 13 岁以下儿童（或你所在司法辖区规定的适用年龄）的个人信息。本应用是面向技术用户的专业工具。"
           ]
         },
         {
-          "title": ["8. 政策变更"],
+          "title": [
+            "8. 政策变更"
+          ],
           "body": [
             "我们可能会不时更新本隐私政策，以反映实践或法律要求的变化。任何变更都会在此页面公布，并更新修订日期。建议你定期查阅本政策。"
           ]
         },
         {
-          "title": ["9. 联系我们"],
+          "title": [
+            "9. 联系我们"
+          ],
           "body": [
             "如果你对本隐私政策或我们的数据实践有任何疑问或顾虑，请通过",
             " 与我们联系。"
           ],
-          "links": [["admin@foxterm.app"]]
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
         }
       ],
       "ai": {
-        "title": ["附录：UChat AI 隐私条款"],
-        "body": ["UChat AI 就数据处理补充如下说明："],
+        "title": [
+          "附录：UChat AI 隐私条款"
+        ],
+        "body": [
+          "UChat AI 就数据处理补充如下说明："
+        ],
         "items": [
           [
             "UChat AI 无需注册账号。你的提示词、对话内容、模型输出与附件都保存在设备上，除非你主动将其发送给你选择的 AI 供应商。"
@@ -1092,21 +1017,66 @@
             "Ollama 运行在你自己的机器或局域网上，只接收你发给该模型的内容。Vision、Speech、NaturalLanguage 与 PDF 提取都在设备本地完成。UChat AI 不包含任何统计或跟踪 SDK。"
           ]
         ]
+      },
+      "git": {
+        "title": [
+          "附录：FoxGit 隐私条款"
+        ],
+        "body": [
+          "FoxGit 就仓库、凭据与本地 AI 补充以下说明："
+        ],
+        "items": [
+          [
+            "FoxGit 无需账号。仓库通过系统文件选择器、Finder 拖放或安全作用域书签打开。除非你主动向配置的远程仓库执行克隆、抓取或推送，否则仓库内容保留在你的设备上。"
+          ],
+          [
+            "托管平台令牌、SSH 密钥与口令保存在 Apple 钥匙串。只有在克隆、抓取、推送或使用你输入的凭据查询托管平台时，才会访问网络。"
+          ],
+          [
+            "可选的 AI 功能通过 llama.cpp 完全在设备上运行。模型由你从另行获取的 GGUF 文件导入；FoxGit 不会下载模型，源代码、提示词与仓库内容也不会离开设备。"
+          ],
+          [
+            "iOS 的 File Provider 扩展仅通过本应用的 App Group 与 FoxGit 共享仓库书签记录。FoxGit 不包含分析、遥测或第三方追踪 SDK。"
+          ]
+        ]
       }
     },
     "footer": {
-      "copyright": [" FoxTerm (橙狐终端)."],
-      "links": [
-        ["首页"],
-        ["关于"],
-        ["联系我们"],
-        ["服务条款"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm (橙狐终端)."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "首页"
+        ],
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 签名"
@@ -1131,28 +1101,41 @@
   },
   "terms": {
     "nav": {
-      "logo": ["FoxTerm"],
+      "logo": [
+        "FoxTerm"
+      ],
       "langAria": "语言",
-      "langCurrent": ["简体中文"],
-      "backToHome": ["返回首页"]
+      "langCurrent": [
+        "简体中文"
+      ],
+      "backToHome": [
+        "返回首页"
+      ]
     },
     "content": {
-      "badge": ["法律文件"],
-      "title": ["服务条款"],
+      "badge": [
+        "法律文件"
+      ],
+      "title": [
+        "服务条款"
+      ],
       "lede": [
-        "最后更新：2026 年 12 月 · 适用于 FoxTerm 与 UChat AI",
-        "在使用 FoxTerm (橙狐终端) 应用（以下简称\"本应用\"，由 FoxTerm (橙狐终端) 运营，下称\"我们\"）之前，请仔细阅读本服务条款（以下简称\"本条款\"）。你对本应用的访问与使用，即表示你接受并遵守本条款。本条款适用于所有访问或使用本应用的用户。"
+        "最后更新：2026 年 12 月 · 适用于 FoxTerm、FoxGit 与 UChat AI"
       ],
       "scope": {
-        "title": ["适用范围：FoxTerm 与 UChat AI"],
+        "title": [
+          "适用范围：FoxTerm、FoxGit 与 UChat AI"
+        ],
         "body": [
-          "本文档适用于 FoxTerm 发布的两款应用：FoxTerm（终端与服务器管理）和 UChat AI（原生 AI 智能体），以下合称「本应用」。",
-          "涉及具体功能的条款仅适用于提供该功能的应用；下文附录列出 UChat AI 的附加约定。零遥测承诺对两款应用同样适用。"
+          "本文件适用于由 FoxTerm 发布的三款应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。",
+          "描述特定功能的条款适用于提供该功能的应用。下文附录列出了 UChat AI 与 FoxGit 的补充条款。"
         ]
       },
       "sections": [
         {
-          "title": ["1. 授权许可"],
+          "title": [
+            "1. 授权许可"
+          ],
           "body": [
             "在遵守本条款的前提下，我们授予你一项有限、非独占、不可转让、可撤销的许可，允许你："
           ],
@@ -1160,99 +1143,162 @@
             [
               "按照 Apple App Store 服务条款，在你拥有或控制的个人 Apple 设备（macOS 与 iOS）上下载、安装并使用本应用"
             ],
-            ["将应用用于个人或商业服务器管理 — 包含全部功能且无节点限制"],
-            ["在 macOS、iPhone 和 iPad 上访问并使用应用的全部功能"]
+            [
+              "将应用用于个人或商业服务器管理 — 包含全部功能且无节点限制"
+            ],
+            [
+              "在 macOS、iPhone 和 iPad 上访问并使用应用的全部功能"
+            ]
           ]
         },
         {
-          "title": ["2. 免费许可 — 无购买"],
+          "title": [
+            "2. 免费许可 — 无购买"
+          ],
           "body": [
             "FoxTerm 在 macOS、iPhone 和 iPad 上完全免费。没有 Pro 版本，也没有订阅、应用内购买、激活码或付费等级。使用任何功能都无需购买。应用仅通过 App Store 分发。"
           ]
         },
         {
-          "title": ["3. 无订阅或应用内购买"],
+          "title": [
+            "3. 无订阅或应用内购买"
+          ],
           "body": [
             "FoxTerm 的全部功能均可免费使用。我们不出售 Pro 版本、订阅、许可或激活码，也不处理任何支付或账单信息。"
           ],
           "items": []
         },
         {
-          "title": ["4. 可接受使用"],
-          "body": ["你同意不会将本应用用于以下行为："],
+          "title": [
+            "4. 可接受使用"
+          ],
+          "body": [
+            "你同意不会将本应用用于以下行为："
+          ],
           "items": [
-            ["违反任何适用的地方、州、国家或国际法律法规"],
-            ["未经授权访问你无权访问的计算机系统、网络或数据"],
-            ["分发恶意软件、勒索软件或其他恶意代码"],
-            ["实施拒绝服务攻击或其他破坏性活动"],
+            [
+              "违反任何适用的地方、州、国家或国际法律法规"
+            ],
+            [
+              "未经授权访问你无权访问的计算机系统、网络或数据"
+            ],
+            [
+              "分发恶意软件、勒索软件或其他恶意代码"
+            ],
+            [
+              "实施拒绝服务攻击或其他破坏性活动"
+            ],
             [
               "对本应用进行反向工程、反编译、反汇编，或试图获取其源代码，适用法律允许的情形除外"
             ],
-            ["移除、篡改或遮盖任何版权或专有声明"]
+            [
+              "移除、篡改或遮盖任何版权或专有声明"
+            ]
           ]
         },
         {
-          "title": ["5. 知识产权"],
+          "title": [
+            "5. 知识产权"
+          ],
           "body": [
             "本应用的全部内容、功能、源代码、图形、设计、标识与图标，均为 FoxTerm (橙狐终端) 的专有财产，并受国际版权、商标及其他知识产权法律保护。未经我们明确书面许可，你不得复制、分发、修改本应用的任何部分、创作衍生作品、公开展示或以其他方式加以利用。"
           ]
         },
         {
-          "title": ["6. 第三方服务器与内容"],
+          "title": [
+            "6. 第三方服务器与内容"
+          ],
           "body": [
             "本应用是一款客户端工具，用于连接由你控制、或你已获授权访问的服务器与基础设施。我们不对以下事项负责："
           ],
           "items": [
-            ["你所连接的第三方服务器的内容、安全性、可用性或运行状态"],
-            ["你通过本应用在远程服务器或基础设施上采取的任何操作"],
-            ["因你使用本应用导致的数据丢失或系统损坏"]
+            [
+              "你所连接的第三方服务器的内容、安全性、可用性或运行状态"
+            ],
+            [
+              "你通过本应用在远程服务器或基础设施上采取的任何操作"
+            ],
+            [
+              "因你使用本应用导致的数据丢失或系统损坏"
+            ]
           ]
         },
         {
-          "title": ["7. 免责声明"],
+          "title": [
+            "7. 免责声明"
+          ],
           "body": [
             "本应用按\"现状\"和\"可用\"基础提供，不提供任何明示或默示的担保，包括但不限于对适销性、特定用途适用性、所有权与不侵权的默示担保。我们不担保："
           ],
           "items": [
-            ["本应用在任何特定时间或地点都能不中断、安全或可用地运行"],
-            ["任何错误或缺陷都会被纠正"],
-            ["本应用不含病毒或其他有害组件"],
-            ["使用本应用的结果能满足你的要求或期望"]
+            [
+              "本应用在任何特定时间或地点都能不中断、安全或可用地运行"
+            ],
+            [
+              "任何错误或缺陷都会被纠正"
+            ],
+            [
+              "本应用不含病毒或其他有害组件"
+            ],
+            [
+              "使用本应用的结果能满足你的要求或期望"
+            ]
           ]
         },
         {
-          "title": ["8. 责任限制"],
+          "title": [
+            "8. 责任限制"
+          ],
           "body": [
             "在任何情况下，FoxTerm (橙狐终端) 均不对因你访问、使用或无法访问、使用本应用而导致的任何间接、附带、特殊、后果性或惩罚性损害承担责任，包括但不限于利润、数据、使用、商誉或其他无形利益的损失。"
           ]
         },
         {
-          "title": ["9. 终止"],
+          "title": [
+            "9. 终止"
+          ],
           "body": [
             "出于任何原因，包括但不限于你违反本条款，我们可立即终止或暂停你使用本应用的许可，无需事先通知或承担责任。终止后，你使用本应用的权利即刻停止。按其性质应在终止后继续有效的条款（包括所有权条款、免责声明、赔偿与责任限制）将继续有效。"
           ]
         },
         {
-          "title": ["10. 条款变更"],
+          "title": [
+            "10. 条款变更"
+          ],
           "body": [
             "我们保留自行决定随时修改或替换本条款的权利。对任何实质性变更，我们会提供合理通知。在修订条款发布后继续使用本应用，即表示你接受这些变更。"
           ]
         },
         {
-          "title": ["11. 适用法律"],
+          "title": [
+            "11. 适用法律"
+          ],
           "body": [
             "本条款受我们运营所在司法辖区的法律管辖并据其解释，不考虑其法律冲突规则。"
           ]
         },
         {
-          "title": ["12. 联系我们"],
-          "body": ["如果你对本条款有任何疑问，请通过", " 与我们联系。"],
-          "links": [["admin@foxterm.app"]]
+          "title": [
+            "12. 联系我们"
+          ],
+          "body": [
+            "如果你对本条款有任何疑问，请通过",
+            " 与我们联系。"
+          ],
+          "links": [
+            [
+              "admin@foxterm.app"
+            ]
+          ]
         }
       ],
       "ai": {
-        "title": ["附录：UChat AI 附加条款"],
-        "body": ["以下条款专门适用于 UChat AI："],
+        "title": [
+          "附录：UChat AI 附加条款"
+        ],
+        "body": [
+          "以下条款专门适用于 UChat AI："
+        ],
         "items": [
           [
             "UChat AI 是第三方 AI 服务的客户端。你需要自带 API Key 或端点，并自行负责账号、密钥、用量以及所选供应商收取的费用。"
@@ -1267,21 +1313,1453 @@
             "UChat AI 完全免费：所有功能均已解锁。没有 Pro 版本，没有订阅、广告或应用内购买，也无需购买。Ollama 与自托管端点由你配置和运营，我们不对其负责。"
           ]
         ]
+      },
+      "git": {
+        "title": [
+          "附录：FoxGit 补充条款"
+        ],
+        "body": [
+          "以下条款专门适用于 FoxGit："
+        ],
+        "items": [
+          [
+            "FoxGit 是 Git 仓库客户端。你对自己打开的仓库、连接的远程仓库以及提供的凭据负责。Git 托管平台是独立服务，适用其自身条款。"
+          ],
+          [
+            "FoxGit 通过 libgit2 与 libssh2 在本机执行 Git 操作。你应在提交、合并、变基、推送及其他操作执行前后自行审阅。"
+          ],
+          [
+            "可选的 AI 输出可能不准确或不完整，仅供参考。你需要自行审阅生成的提交信息、审计结果、发布说明，并对基于它们作出的决定负责。"
+          ],
+          [
+            "FoxGit 可能列出或链接第三方发布的模型文件。这些模型适用其各自的许可，FoxGit 不会下载或再分发模型权重。"
+          ],
+          [
+            "FoxGit 通过 App Store 分发。可用性、价格与任何购买均适用 Apple 的 App Store 服务条款及商店页面所示内容。"
+          ]
+        ]
       }
     },
     "footer": {
-      "copyright": [" FoxTerm (橙狐终端)."],
-      "links": [
-        ["首页"],
-        ["关于"],
-        ["联系我们"],
-        ["隐私政策"],
-        ["GitHub"],
-        ["Blog"],
-        ["Security Intel"]
+      "copyright": [
+        " FoxTerm (橙狐终端)."
       ],
-      "icp": ["蜀ICP备2024075062号"],
-      "mirror": ["中国镜像：", " | 全球官网：", "foxterm.cn", "foxterm.app"],
+      "links": [
+        [
+          "首页"
+        ],
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 签名"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "foxterm": {
+    "hero": {
+      "badge": [
+        "100% 原生 Apple 平台 · 端侧 AI · 零遥测 · 永久免费"
+      ],
+      "title": [
+        "用",
+        "FoxTerm (橙狐终端)",
+        " 从容掌控你的基础设施"
+      ],
+      "tags": [
+        [
+          "SSH"
+        ],
+        [
+          "VNC"
+        ],
+        [
+          "SFTP"
+        ],
+        [
+          "Docker"
+        ],
+        [
+          "Podman"
+        ],
+        [
+          "本地 AI"
+        ]
+      ],
+      "subtitle": [
+        "面向 macOS 与 iOS 的一体化原生终端。SSH、SFTP、Metal 加速 VNC、实时 Linux 监控与可视化 Docker/Podman 管理——安全、极速， 打开即用。现已支持由你自己的本地 GGUF 模型驱动的私密端侧 AI 命令建议。"
+      ],
+      "cta": [
+        {
+          "alt": "在 Apple App Store 下载",
+          "caption": [
+            "iPhone 与 iPad 免费"
+          ],
+          "label": [
+            "下载 macOS 与 iOS 版本"
+          ]
+        }
+      ]
+    },
+    "trust": {
+      "items": [
+        {
+          "value": [
+            "6-in-1"
+          ],
+          "body": [
+            "SSH · SFTP · VNC · 容器 · 监控 · 本地 AI，尽收一个窗口"
+          ]
+        },
+        {
+          "body": [
+            "凭据与密钥只留在你的设备上"
+          ]
+        },
+        {
+          "body": [
+            "遥测、分析与第三方追踪程序"
+          ]
+        },
+        {
+          "body": [
+            "macOS、iPhone 和 iPad 上 — 全部功能，无节点限制"
+          ]
+        }
+      ]
+    },
+    "architecture": {
+      "title": [
+        "性能至臻。",
+        "。",
+        "清晰至简"
+      ],
+      "lede": [
+        "没有 Web 套壳，没有冗余臃肿。FoxTerm (橙狐终端) 把极简的工业设计与毫不妥协的原生渲染性能合二为一。"
+      ],
+      "cards": [
+        {
+          "title": [
+            "原生性能",
+            "由锐利切面定义，",
+            "为",
+            "而生。",
+            "敏捷",
+            "01 / 锐利边缘"
+          ],
+          "body": [
+            "基于 Swift 与 Metal 加速构建，命令输入近乎零延迟，屏幕渲染流畅跟手。",
+            "品牌标识采用低多边形几何设计，以利落、精确的矢量切面取代复杂曲线，象征精准与速度。",
+            "这一设计语言正是我们软件哲学的写照：",
+            "零臃肿、纯原生执行、效率最大化。",
+            "干净的矢量线条，凸显终端即刻响应的手感。"
+          ]
+        },
+        {
+          "title": [
+            "几何精度",
+            "02 / 视觉层级"
+          ],
+          "body": [
+            "干净的低多边形切面消除视觉噪声，呈现锐利、无干扰的开发者工作区。",
+            "丰富的对比阴影，为深色模式环境而打磨。"
+          ]
+        },
+        {
+          "title": [
+            "统一工作流",
+            "03 / 稳固结构"
+          ],
+          "body": [
+            "把远程 Shell、文件传输、图形桌面与容器管理整合进同一个连贯的界面。",
+            "相互咬合的几何结构，呼应安全网络协议。"
+          ]
+        },
+        {
+          "title": [
+            "04 / 高效汇聚"
+          ],
+          "body": [
+            "汇聚的线条，把复杂收束为毫不费力的工作流。"
+          ]
+        },
+        {
+          "badge": [
+            "参考网格：开",
+            "渲染：TTF 字体",
+            "⬇ TTF",
+            "⬇ SVG"
+          ]
+        }
+      ],
+      "badge": [
+        " 矢量几何与图标体系",
+        "类型：图标字体"
+      ]
+    },
+    "security": {
+      "badge": [
+        "零信任安全架构"
+      ],
+      "title": [
+        "本地加密，",
+        "数据完全自主"
+      ],
+      "lede": [
+        "你的服务器密钥就是你的核心资产。FoxTerm (橙狐终端) 严格执行零遥测，配合 100% 本地加密与硬件隔离。"
+      ],
+      "cards": [
+        {
+          "badge": [
+            "01 / 零遥测"
+          ],
+          "body": [
+            "零遥测、零行为追踪。连接日志永远不会离开你的本地环境，本地 AI 提示词也只留在你的设备上。"
+          ]
+        },
+        {
+          "badge": [
+            "02 / 安全隔区"
+          ],
+          "body": [
+            "借助 Apple 钥匙串与安全隔区硬件隔离存储私钥。"
+          ]
+        },
+        {
+          "badge": [
+            "03 / 原生加密"
+          ],
+          "body": [
+            "由 C 语言原生引擎驱动，完整支持 Ed25519 与现代加密套件。"
+          ]
+        },
+        {
+          "badge": [
+            "04 / 云端同步"
+          ],
+          "body": [
+            "配置仅通过你私有的加密 iCloud 容器无缝同步。"
+          ]
+        }
+      ],
+      "sandbox": {
+        "title": [
+          "每个版本都运行在 App Sandbox 之内"
+        ],
+        "body": [
+          "FoxTerm 以 App Sandbox 能力构建：它只在自己的容器内工作，不会在你的 Mac 上游走读取文件，配置与会话数据都留在系统隔离起来的位置。服务器密码与 SSH 私钥从不以明文文件存在——它们保存在钥匙串中，并在硬件支持时由安全隔区封装保护。"
+        ],
+        "tags": [
+          [
+            "应用沙盒"
+          ],
+          [
+            "钥匙串与安全隔区"
+          ],
+          [
+            "App Store"
+          ]
+        ]
+      }
+    },
+    "features": {
+      "title": [
+        "完整能力"
+      ],
+      "lede": [
+        "现代服务器管理所需的一切，统一在同一个工作流中——现已支持私密的本地 AI 命令建议。"
+      ],
+      "cards": [
+        {
+          "badge": [
+            "SSH"
+          ],
+          "title": [
+            "高性能 SSH"
+          ],
+          "body": [
+            "支持 Ed25519 密钥、分屏标签页、命令片段与毫秒级智能自动重连。"
+          ]
+        },
+        {
+          "badge": [
+            "MON"
+          ],
+          "title": [
+            "实时监控"
+          ],
+          "body": [
+            "实时可视化 CPU、内存、磁盘 I/O、网络吞吐与 GPU/VRAM 指标。"
+          ]
+        },
+        {
+          "badge": [
+            "SFTP"
+          ],
+          "title": [
+            "SFTP 文件传输"
+          ],
+          "body": [
+            "支持拖拽传输、内置编辑器与权限控制。"
+          ]
+        },
+        {
+          "badge": [
+            "VNC"
+          ],
+          "title": [
+            "Metal 加速 VNC"
+          ],
+          "body": [
+            "硬件加速 VNC 引擎，远程桌面流畅顺滑，并针对触控与手势做了专门调校。"
+          ]
+        },
+        {
+          "badge": [
+            "CTL"
+          ],
+          "title": [
+            "容器编排"
+          ],
+          "body": [
+            "容器、镜像与数据卷的可视化面板，支持无根模式运行时与实时日志流式输出。"
+          ]
+        },
+        {
+          "badge": [
+            "GGUF"
+          ],
+          "title": [
+            "本地 GGUF 模型"
+          ],
+          "body": [
+            "从 Mac 或外接硬盘导入本地 GGUF 模型，同时只保留一个启用模型。加载前可查看架构、最大上下文长度与量化信息。模型文件留在原位置，每次加载前都会重新校验访问权限，空闲模型自动卸载。"
+          ],
+          "link": [
+            "推荐模型"
+          ]
+        },
+        {
+          "badge": [
+            "AI"
+          ],
+          "title": [
+            "私密命令建议"
+          ],
+          "body": [
+            "在 SSH 会话中输入时，本地模型会给出补全后的完整命令。按 ⌘↩︎ 或点击「采纳」即可使用，也可以直接忽略。提示词始终留在你的设备上，命令在你确认提交前不会执行。"
+          ]
+        },
+        {
+          "badge": [
+            "免费"
+          ],
+          "title": [
+            "macOS、iPhone 和 iPad 全部免费"
+          ],
+          "body": [
+            "SSH、SFTP、VNC、实时监控、容器管理与本地 AI 等全部功能在 macOS、iPhone 和 iPad 上免费提供，节点数量无限制。无订阅、无激活码、无应用内购买。"
+          ]
+        }
+      ]
+    },
+    "ggufGuide": {
+      "badge": [
+        "模型指南"
+      ],
+      "title": [
+        "SSH 命令补全",
+        "推荐模型"
+      ],
+      "lede": [
+        "专为基于 llama.cpp 与 Metal 加速的毫秒级行内命令补全优化。请根据设备内存选择对应的 Q4_K_M 量化版本："
+      ],
+      "labels": {
+        "size": [
+          "体积"
+        ],
+        "quant": [
+          "量化"
+        ],
+        "devices": [
+          "适用设备"
+        ]
+      },
+      "models": [
+        {
+          "tier": [
+            "档位 01 · 轻量全能"
+          ],
+          "devices": [
+            "iPhone / iPad（6GB–8GB RAM）与 Mac（8GB RAM）"
+          ],
+          "feature": [
+            "极速响应，手机端安全不杀后台，三端通用首选。"
+          ]
+        },
+        {
+          "tier": [
+            "档位 02 · 平衡甜点"
+          ],
+          "devices": [
+            "Mac（16GB RAM）与 iPad（12GB–16GB RAM）"
+          ],
+          "feature": [
+            "速度与精度的黄金平衡点，精准理解复杂管道与容器参数。"
+          ]
+        },
+        {
+          "tier": [
+            "档位 03 · 高阶主力"
+          ],
+          "devices": [
+            "Mac（24GB+ RAM）"
+          ],
+          "feature": [
+            "最高准确率，轻松应对复杂 Shell 脚本与冷门运维指令。"
+          ]
+        }
+      ],
+      "download": [
+        "前往 Hugging Face 下载"
+      ],
+      "warning": {
+        "title": [
+          "避开体积过大或带长推理的模型"
+        ],
+        "body": [
+          "请只下载以 -q4_k_m.gguf 结尾的单个文件；避免 8B 以上的通用大模型、Q8/FP16 文件，以及带长推理（Thinking）的推理模型。它们加载更慢，还会挤占终端可用的内存。"
+        ]
+      }
+    },
+    "useCases": {
+      "badge": [
+        "为你的工作方式而生"
+      ],
+      "title": [
+        "一套工具包，搞定所有",
+        "远程工作流"
+      ],
+      "lede": [
+        "从值班时的线上故障排查，到周末折腾家庭实验室，FoxTerm (橙狐终端) 都能适配你管理机器的方式。"
+      ],
+      "cards": [
+        {
+          "badge": [
+            "OPS"
+          ],
+          "title": [
+            "SRE 与 DevOps 值班"
+          ],
+          "body": [
+            "几秒钟打开会话，实时追踪容器日志，在一次抖动演变成故障之前看清 CPU、内存与磁盘 I/O 的实时数据。"
+          ]
+        },
+        {
+          "badge": [
+            "LAB"
+          ],
+          "title": [
+            "家庭实验室与自托管玩家"
+          ],
+          "body": [
+            "从 Mac 或手机操控路由器、NAS 设备与 Docker/Podman 技术栈——不需要跳板机、不需要云网关、没有中间人。"
+          ]
+        },
+        {
+          "badge": [
+            "NET"
+          ],
+          "title": [
+            "网络与边缘工程师"
+          ],
+          "body": [
+            "通过 SSH、SFTP 与流畅的 Metal VNC 连接 OpenWrt、IoT 与远程边缘设备——即使在不稳定的移动网络下也能胜任。"
+          ]
+        },
+        {
+          "badge": [
+            "MOB"
+          ],
+          "title": [
+            "移动优先管理员"
+          ],
+          "body": [
+            "在 iPhone 或 iPad 上用原生触控、手势与快捷键，操作完整终端、传输文件、重启容器。"
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "title": [
+        "架构优势"
+      ],
+      "lede": [
+        "FoxTerm (橙狐终端) 对比传统 CLI 工具与依赖云端的 SaaS 应用。"
+      ],
+      "table": {
+        "head": [
+          [
+            "维度"
+          ],
+          [
+            "FoxTerm (橙狐终端)"
+          ],
+          [
+            "传统 CLI 工具"
+          ],
+          [
+            "云同步 SaaS 应用"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "隐私与遥测"
+            ],
+            [
+              "✓ 100% 本地 / 零遥测"
+            ],
+            [
+              "✓ 仅本地"
+            ],
+            [
+              "✗ 中心化云同步"
+            ]
+          ],
+          [
+            [
+              "密钥保护"
+            ],
+            [
+              "✓ 安全隔区硬件防护"
+            ],
+            [
+              "~ 普通文件系统"
+            ],
+            [
+              "✗ 第三方云服务器"
+            ]
+          ],
+          [
+            [
+              "容器界面"
+            ],
+            [
+              "✓ 原生 Docker 与 Podman 图形界面"
+            ],
+            [
+              "✗ 仅命令行"
+            ],
+            [
+              "~ 基础日志查看器"
+            ]
+          ],
+          [
+            [
+              "渲染引擎"
+            ],
+            [
+              "✓ 原生 Swift 与 Metal"
+            ],
+            [
+              "~ 基础文本渲染"
+            ],
+            [
+              "✗ Electron 重型套壳"
+            ]
+          ],
+          [
+            [
+              "平台覆盖"
+            ],
+            [
+              "✓ macOS + iOS — 完全免费"
+            ],
+            [
+              "✗ 桌面/移动分离"
+            ],
+            [
+              "~ 分别购买"
+            ]
+          ],
+          [
+            [
+              "端侧 AI"
+            ],
+            [
+              "✓ 本地 GGUF 与命令提示"
+            ],
+            [
+              "✗ 无内置 AI"
+            ],
+            [
+              "✗ 提示数据离开设备"
+            ]
+          ]
+        ]
+      }
+    },
+    "pricing": {
+      "badge": [
+        "完全免费"
+      ],
+      "title": [
+        "所有功能免费。"
+      ],
+      "lede": [
+        "SSH、SFTP、VNC、实时监控、容器管理与本地 AI 命令建议 — 在 macOS、iPhone 和 iPad 上全部免费，节点数量无限制。无订阅、无应用内购买、无激活码。"
+      ],
+      "free": {
+        "title": [
+          "永久免费"
+        ],
+        "tag": [
+          "无需订阅"
+        ],
+        "lede": [
+          "macOS、iOS 和 iPadOS 上全部功能、无限节点。"
+        ],
+        "items": [
+          [
+            "完整 SSH 终端， 支持分屏、标签页与命令片段"
+          ],
+          [
+            "SFTP 传输、 Metal VNC 与实时遥测"
+          ],
+          [
+            "可视化 Docker 与 Podman 管理"
+          ],
+          [
+            "本地 GGUF 模型与私密 SSH 命令建议"
+          ],
+          [
+            "Secure Enclave 密钥、零遥测、iCloud 同步"
+          ],
+          [
+            "macOS、iPhone 和 iPad 上节点（服务器）数量无限制"
+          ]
+        ],
+        "button": [
+          "免费下载"
+        ]
+      }
+    },
+    "whyFree": {
+      "badge": [
+        "为什么免费"
+      ],
+      "title": [
+        "免费，是设计的一部分。",
+        "没有套路。"
+      ],
+      "lede": [
+        "FoxTerm 由我们的工程咨询业务资助，不靠订阅、广告或你的数据。正因如此，我们才能只做一个完整、不受限制的版本。"
+      ],
+      "reasons": [
+        {
+          "title": [
+            "咨询业务支撑开发"
+          ],
+          "body": [
+            "我们的收入来自原生 Apple 工程咨询，而不是这款应用。因此没有压力去增加付费墙、节点限制或激活码。"
+          ]
+        },
+        {
+          "title": [
+            "无广告，无追踪"
+          ],
+          "body": [
+            "没有广告 SDK、没有统计分析，也不需要账号。密钥和会话都留在你的设备上，免费并不以隐私为代价。"
+          ]
+        },
+        {
+          "title": [
+            "单一版本，全部功能"
+          ],
+          "body": [
+            "没有 Pro 版、没有升级按钮、没有功能门槛。SSH、SFTP、VNC、实时监控和容器管理对所有用户开放。"
+          ]
+        }
+      ],
+      "cta": [
+        "了解工程顾问服务"
+      ]
+    },
+    "faq": {
+      "badge": [
+        "常见问题"
+      ],
+      "title": [
+        "关于",
+        "FoxTerm (橙狐终端)",
+        "，你想知道的一切"
+      ],
+      "lede": [
+        "免费功能、安全与原生性能 — 用简单的话说清楚。"
+      ],
+      "items": [
+        {
+          "q": [
+            " FoxTerm (橙狐终端) 是什么？它提供哪些核心功能？"
+          ],
+          "answer": [
+            "FoxTerm (橙狐终端) 是一款为 macOS 与 iOS 原生打造的一体化、隐私优先的服务器管理应用。它整合了高性能的",
+            "、",
+            "、",
+            "、",
+            "，以及可视化的",
+            "。此外还提供由本地 GGUF 模型驱动的私密端侧 AI 命令建议。",
+            "SSH 终端",
+            "SFTP 文件管理",
+            "Metal 加速 VNC 远程桌面",
+            "实时系统监控",
+            "Docker 与 Podman 容器控制"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm 真的完全免费吗？没有付费方案或节点限制吗？"
+          ],
+          "answer": [
+            "FoxTerm 在 macOS、iPhone 和 iPad 上完全免费。SSH 终端、SFTP、Metal 加速的 VNC、实时监控、Docker 与 Podman 管理以及本地 AI 命令建议等全部功能均已包含，节点数量无限制。没有订阅、激活码、应用内购买或节点限制。配置通过你的私人 iCloud 容器安全同步。"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm (橙狐终端) 如何保护我的服务器密钥与连接凭据？"
+          ],
+          "answer": [
+            "FoxTerm (橙狐终端) 严格执行",
+            "，数据 100% 本地加密。服务器凭据与 SSH 私钥被硬件隔离在 Apple",
+            " 内部，数据绝不会发送到第三方服务器。",
+            "零遥测策略",
+            "安全隔区与钥匙串"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm (橙狐终端) 与基于 Electron 的终端客户端有什么不同？"
+          ],
+          "answer": [
+            "FoxTerm (橙狐终端) 不是 Electron 套壳。它从零开始采用",
+            " 构建，启动近乎瞬时、资源占用极低，并针对 iOS 做了原生优化。",
+            "原生 Swift、Metal 硬件加速以及 C 语言原生库（OpenSSL、libssh、libvncclient）"
+          ]
+        },
+        {
+          "q": [
+            " 支持哪些平台与操作系统？"
+          ],
+          "answer": [
+            "FoxTerm 专为 Apple 平台原生打造：支持 macOS 14.0 或更高版本以及 iOS/iPadOS 17.0 或更高版本，包括 iPhone 和 iPad，全部功能完全免费且无节点限制。没有 Windows、Android 或 Linux 桌面版 — FoxTerm 只面向原生 Apple 技术栈开发。"
+          ]
+        },
+        {
+          "q": [
+            " 支持哪些协议与认证方式？"
+          ],
+          "answer": [
+            "FoxTerm (橙狐终端) 支持 SSH、SFTP 与 VNC 连接，并通过 SSH 管理 Docker 与 Podman 引擎。内置现代加密算法与 Ed25519 等密钥类型、分屏终端会话、命令片段、拖拽式 SFTP 传输，以及容器、镜像与数据卷的可视化管理。"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm (橙狐终端) 会收集数据，或通过它的服务器中转我的连接吗？"
+          ],
+          "answer": [
+            "不会。FoxTerm (橙狐终端) 从你的设备直连你自己的服务器，绝不代理流量。它严格执行零遥测策略——没有分析、没有活动追踪、没有连接日志。凭据与私钥在设备端加密，并隔离在 Apple Keychain 与 Secure Enclave 内部。"
+          ]
+        },
+        {
+          "q": [
+            " 如何在 macOS 上安装 FoxTerm？iOS 版免费吗？"
+          ],
+          "answer": [
+            "在 macOS 上可从 Mac App Store 安装 FoxTerm。iPhone 和 iPad 版同样在 App Store 免费提供，包含全部功能且节点数量无限制，无订阅、无激活码、无节点限制。"
+          ]
+        },
+        {
+          "q": [
+            " FoxTerm 为什么免费？"
+          ],
+          "answer": [
+            "FoxTerm 由我们的工程咨询业务资助，不靠订阅、广告或你的数据。我们的收入来自原生 Apple 工程咨询，因此没有动力增加付费墙、节点限制或激活码。所有功能在 macOS、iPhone 和 iPad 上都免费提供。"
+          ]
+        },
+        {
+          "q": [
+            "FoxTerm 支持本地 AI 模型与 SSH 命令建议吗？"
+          ],
+          "answer": [
+            "支持。在「设置 → 本地模型」中导入本地 GGUF 模型并启用一个，FoxTerm 就能在 SSH 终端中输入时给出补全后的命令建议。推理完全通过 llama.cpp 在设备本地运行，并由 Metal 加速——提示词保持私密，不会上传。你可以按 ⌘↩︎ 或点击「采纳」使用建议；命令在你确认提交前不会执行。"
+          ]
+        },
+        {
+          "q": [
+            "为什么只支持本地模型？"
+          ],
+          "answer": [
+            "因为隐私要求提示词和命令上下文留在你的设备上。云端 AI 需要把它们发送给模型服务商，还要依赖账号、API Key 和网络连接。FoxTerm 刻意不走这条路：AI 只使用你导入的本地 GGUF 模型，通过 llama.cpp 完全在设备上运行。没有账号，没有 API Key，没有云端 AI 服务，也不上传提示词。整个应用因此做到 0 遥测、0 分析、0 第三方追踪程序——隐私最大化不是某个设置项，而是架构本身。你的模型，你的设备，你的数据。"
+          ]
+        },
+        {
+          "q": [
+            "FoxTerm 如何访问和保护本地模型文件？"
+          ],
+          "answer": [
+            "模型文件留在你指定的位置。FoxTerm 只保存一个安全范围书签，每次加载前重新校验访问权限；模型被移动或不可用时，可重新授权而不必重新导入。空闲模型会在五分钟后自动卸载，模型文件不会被复制、上传或自动执行。"
+          ]
+        },
+        {
+          "q": [
+            "Mac、iPhone 和 iPad 能运行多大的 GGUF 模型？"
+          ],
+          "answer": [
+            "取决于设备内存。模型文件、KV 缓存，以及 Metal 与系统预留必须同时放得下，所以上下文越长，留给模型权重的空间就越小。按 4K–8K 上下文粗略估算：Mac 8GB 约可运行 3GB 的 GGUF，16GB 约 10GB，24GB 约 15GB，32GB 约 21GB，48GB 约 32GB，64GB 约 44GB，96GB 约 68GB，128GB 约 90GB，192GB 约 135GB。iPhone 和 iPad 要给系统留更多内存：6GB 约 2GB，8GB 约 3GB，12GB 约 6GB，16GB 约 8GB。FoxTerm 同一时间只启用一个模型，并按模型的训练上下文自动把上下文限制在 512–2048 tokens，KV 缓存占用比上面按 4K–8K 的估算更低，这些数字偏保守。以上是估算而非硬限制——模型过大可能加载很慢、加载失败，或被系统终止。量化也有影响：同一个模型，Q4 文件约比 Q8 小一半。"
+          ]
+        },
+        {
+          "q": [
+            "我应该下载哪款 GGUF 模型来获得最佳的 SSH 命令补全体验？"
+          ],
+          "answer": [
+            "对于终端行内命令补全，轻量级代码指令模型在延迟和准确率上远胜于庞大的通用模型。我们推荐 Qwen2.5-Coder-Instruct 系列的 Q4_K_M 量化版本：iPhone、iPad 及 8GB 内存 Mac 推荐 1.5B（约 1.12 GB）；16GB 内存 Mac 推荐 3B（约 2.0 GB）；24GB 及以上内存 Mac 可选 7B（约 4.7 GB）。请避免使用带有长思考链（Thinking）的推理模型，以免拖慢补全响应速度。"
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "下载 FoxTerm (橙狐终端)，秒速连接"
+      ],
+      "subtitle": [
+        "Mac · iPhone · iPad — 全部功能免费，节点数量无限制。无订阅、无应用内购买。"
+      ],
+      "buttons": [
+        {
+          "alt": "在 App Store 获取",
+          "label": [
+            "前往 App Store 下载"
+          ]
+        }
+      ],
+      "reqs": [
+        {
+          "label": [
+            "macOS"
+          ],
+          "value": [
+            "14.0 Sonoma 及以上"
+          ]
+        },
+        {
+          "label": [
+            "iOS / iPadOS"
+          ],
+          "value": [
+            "17.0 及以上"
+          ]
+        },
+        {
+          "label": [
+            "Licensing"
+          ],
+          "value": [
+            "macOS、iOS 和 iPadOS 完全免费"
+          ]
+        },
+        {
+          "label": [
+            "Trust"
+          ],
+          "value": [
+            "已签名、沙盒运行"
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm (橙狐终端)."
+      ],
+      "links": [
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 签名"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "advisory": {
+      "title": [
+        "FoxTerm 背后的工程能力。",
+        "现在为你所用。"
+      ],
+      "body": [
+        "从 App 沙盒架构、端侧 AI 到 Swift/C++ 性能优化，FoxTerm、FoxGit 与 UChat AI 背后的团队帮助你的团队更有把握地交付原生 Apple 系统。"
+      ],
+      "cta": [
+        "了解工程顾问服务"
+      ]
+    }
+  },
+  "foxgit": {
+    "hero": {
+      "badge": [
+        "原生 Git · macOS 14+ 与 iOS 17+"
+      ],
+      "title": [
+        "为 Apple 设备而生的",
+        "Git 客户端。"
+      ],
+      "subtitle": [
+        "以 libgit2 与 SwiftUI 构建的完整 Git 工作区。按行暂存、阅读历史、解决冲突、推送到远程，或让端侧模型解释一次改动——无需 shell、无需子进程、无需账号。"
+      ],
+      "tags": [
+        [
+          "libgit2"
+        ],
+        [
+          "本地 AI"
+        ],
+        [
+          "无 shell"
+        ],
+        [
+          "macOS + iOS"
+        ],
+        [
+          "App Sandbox"
+        ],
+        [
+          "零遥测"
+        ]
+      ],
+      "cta": [
+        "在 App Store 下载"
+      ],
+      "note": [
+        "支持 Mac 与 iPhone。Git 操作留在本地，AI 在设备上运行。"
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / 了解 FOXGIT"
+      ],
+      "title": [
+        "完整的 Git 工作流，不必离开应用。"
+      ],
+      "items": [
+        {
+          "title": [
+            "真正的 Git 引擎"
+          ],
+          "body": [
+            "每一步操作都通过 libgit2 与 libssh2 在进程内完成。没有 /usr/bin/git，没有 shell，也没有隐藏子进程——只有可审计的原生客户端。"
+          ]
+        },
+        {
+          "title": [
+            "精确暂存"
+          ],
+          "body": [
+            "按文件、区块或单行暂存与取消暂存，提交前查看带语法高亮的差异。未被选中的改动始终保持可见。"
+          ]
+        },
+        {
+          "title": [
+            "一眼读懂历史"
+          ],
+          "body": [
+            "连贯的提交图、blame、分支、标签、搜索与文件历史，让你看清仓库如何走到今天。"
+          ]
+        },
+        {
+          "title": [
+            "把流程走完"
+          ],
+          "body": [
+            "合并、变基、cherry-pick、还原、储藏与冲突解决；抓取、推送、与远程比较，并跟进托管平台的 Pull Request。"
+          ]
+        },
+        {
+          "title": [
+            "AI 只在本机"
+          ],
+          "body": [
+            "导入 GGUF 模型，生成提交信息、审计改动、解释差异、起草发布说明。源代码从不离开你的设备。"
+          ]
+        },
+        {
+          "title": [
+            "每个屏幕都原生"
+          ],
+          "body": [
+            "多标签 macOS 工作区、iPhone 与 iPad 布局、FSEvents 刷新，以及可在“文件”中访问的 File Provider 卷——全部共用同一套核心。"
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "关于 FoxGit，直说。"
+      ],
+      "items": [
+        {
+          "q": [
+            "FoxGit 需要账号吗？"
+          ],
+          "answer": [
+            "不需要。它没有账号系统，也不含分析统计。打开本地仓库，或连接你选择的远程即可。"
+          ]
+        },
+        {
+          "q": [
+            "它会调用 git 命令吗？"
+          ],
+          "answer": [
+            "不会。Git 操作直接调用 libgit2，SSH 使用 libssh2。FoxGit 从不启动 git、shell 或其他进程。"
+          ]
+        },
+        {
+          "q": [
+            "可以离线使用 AI 吗？"
+          ],
+          "answer": [
+            "可以。AI 功能通过 llama.cpp 完全在设备上运行。导入你自己的 GGUF 模型，代码就留在你的 Mac、iPhone 或 iPad 上。"
+          ]
+        },
+        {
+          "q": [
+            "FoxGit 支持哪些仓库？"
+          ],
+          "answer": [
+            "支持本地仓库，也可以通过 HTTPS 与 SSH 克隆远程仓库。工作树保留在你选择的位置，Git 操作在进程内完成。"
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "下载 FoxGit。"
+      ],
+      "body": [
+        "FoxGit 已在 App Store 提供，支持 macOS 与 iOS。打开本地仓库，或克隆你选择的远程仓库。"
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm (橙狐终端)."
+      ],
+      "links": [
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 签名"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "ggufGuide": {
+      "badge": [
+        "模型指南"
+      ],
+      "title": [
+        "推荐模型",
+        "适用于本地 Git AI"
+      ],
+      "lede": [
+        "FoxGit 的 AI 功能全部在设备上运行，基于 llama.cpp 与 Metal。以下 Q4_K_M 模型覆盖提交信息、差异解释、代码审计与发布说明。请单独下载模型，然后在“设置 → AI 模型”中导入。"
+      ],
+      "labels": {
+        "size": [
+          "体积"
+        ],
+        "quant": [
+          "量化"
+        ],
+        "devices": [
+          "适用设备"
+        ]
+      },
+      "models": [
+        {
+          "tier": [
+            "档位 01 · 轻量全能"
+          ],
+          "devices": [
+            "iPhone / iPad（6GB–8GB RAM）与 Mac（8GB RAM）"
+          ],
+          "feature": [
+            "适合日常改动的快速提交信息，内存占用适中。"
+          ]
+        },
+        {
+          "tier": [
+            "档位 02 · 平衡甜点"
+          ],
+          "devices": [
+            "Mac（16GB RAM）与 iPad（12GB–16GB RAM）"
+          ],
+          "feature": [
+            "为审计与发布说明提供更强的代码推理。"
+          ]
+        },
+        {
+          "tier": [
+            "档位 03 · 高阶主力"
+          ],
+          "devices": [
+            "Mac（24GB+ RAM）"
+          ],
+          "feature": [
+            "本指南中最适合详细审计与较大差异的模型。"
+          ]
+        }
+      ],
+      "download": [
+        "前往 Hugging Face 下载"
+      ],
+      "warning": {
+        "title": [
+          "AI 是可选项，模型属于你。"
+        ],
+        "body": [
+          "FoxGit 不内置模型，也不会下载模型权重。请在浏览器中下载单个 Q4_K_M .gguf 文件，从“文件”导入，并在使用前确认模型许可证。内置目录还收录了 Qwen2.5-Coder 0.5B、Llama 3.2 3B 与 DeepSeek-Coder 6.7B。"
+        ]
+      }
+    }
+  },
+  "uchat": {
+    "hero": {
+      "badge": [
+        "原生 AI 智能体 · macOS 15+ 与 iOS/iPadOS 18+"
+      ],
+      "title": [
+        "任意模型，真实工具。",
+        "一个原生智能体。"
+      ],
+      "subtitle": [
+        "填入自己的 API Key，或加载本地 GGUF 模型；让 UChat AI 读取文件、编辑工作区、操作 Git、浏览网页、提取 PDF、理解图片，并在审批优先的沙箱里完成工作。无需账号、没有 shell、没有内嵌浏览器。"
+      ],
+      "tags": [
+        [
+          "28+ 模型供应商"
+        ],
+        [
+          "本地 GGUF"
+        ],
+        [
+          "审批优先"
+        ],
+        [
+          "MCP"
+        ],
+        [
+          "iCloud 同步"
+        ],
+        [
+          "无需账号"
+        ]
+      ],
+      "cta": [
+        "在 App Store 下载"
+      ],
+      "note": [
+        "Mac、iPhone、iPad 与 iPhone Duo 均可免费使用。自带 Key，或运行本地模型。"
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / 了解 UCHAT AI"
+      ],
+      "title": [
+        "每一步，都看得见。"
+      ],
+      "items": [
+        {
+          "title": [
+            "任意模型，自己的密钥"
+          ],
+          "body": [
+            "原生适配 28+ 供应商，从 OpenAI、Anthropic、Gemini 到 DeepSeek、Ollama 与 LM Studio。密钥保存在系统钥匙串，并直接发送给你选择的供应商。"
+          ]
+        },
+        {
+          "title": [
+            "真实工具，真实工作区"
+          ],
+          "body": [
+            "读取文件、编辑工作区、操作 Git、浏览网页、提取 PDF、运行 OCR、理解图片。工作区权限明确授权，并带有平台标记。"
+          ]
+        },
+        {
+          "title": [
+            "默认审批优先"
+          ],
+          "body": [
+            "写入、上传、网络请求与 MCP 调用都需要你的批准。工作区默认只读；私有地址与本地地址始终询问。"
+          ]
+        },
+        {
+          "title": [
+            "过程清晰可见"
+          ],
+          "body": [
+            "任务计划、澄清选项、按顺序排列的轨迹以及真实的文件差异，让每一步在发生前后都可见。"
+          ]
+        },
+        {
+          "title": [
+            "记忆与 MCP"
+          ],
+          "body": [
+            "长期记忆通过你的私人 iCloud 数据库同步。官方或自定义 MCP 服务器都遵循同样的审批与审计规则。"
+          ]
+        },
+        {
+          "title": [
+            "在你的 Apple 设备之间同步"
+          ],
+          "body": [
+            "对话、设置、记忆与 MCP 服务器通过私人 iCloud 同步；API Key 通过 iCloud 钥匙串同步；工作区权限由每台设备单独授权。"
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "关于 UChat AI，直说。"
+      ],
+      "items": [
+        {
+          "q": [
+            "UChat AI 需要账号吗？"
+          ],
+          "answer": [
+            "不需要。没有 UChat 账号、没有开发者聊天中继、没有分析统计。同步跟随你自己的 iCloud 账号。"
+          ]
+        },
+        {
+          "q": [
+            "API Key 存在哪里？"
+          ],
+          "answer": [
+            "保存在系统钥匙串，并通过 iCloud 钥匙串同步。请求直接发送给你配置的供应商；我们不会接收、代理或保存你的密钥。"
+          ]
+        },
+        {
+          "q": [
+            "可以完全不用云端吗？"
+          ],
+          "answer": [
+            "可以。加载 GGUF 模型后，通过 llama.cpp 完全在本机对话。云端供应商是可选项，本地模型需要足够的设备内存。"
+          ]
+        },
+        {
+          "q": [
+            "UChat AI 免费吗？"
+          ],
+          "answer": [
+            "免费。所有功能都已解锁：没有 Pro 版本、没有订阅、没有广告、没有内购。第三方供应商的费用另计。"
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "把你的智能体带在身边。"
+      ],
+      "body": [
+        "UChat AI 已在 App Store 免费提供，支持 Mac、iPhone、iPad 与 iPhone Duo。自带 API Key，或从本地 GGUF 模型开始。"
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm (橙狐终端)."
+      ],
+      "links": [
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
       "badges": [
         {
           "alt": "Apple 签名"

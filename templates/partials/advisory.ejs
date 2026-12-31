@@ -1,0 +1,315 @@
+      <!-- Engineering Advisory -->
+      <section
+        id="advisory"
+        class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 <%= currentPage === 'index' ? 'pt-16 sm:pt-24 pb-0' : 'pt-0 pb-10 sm:pb-14' %>"
+        aria-labelledby="advisory-title"
+      >
+        <div
+          class="advisory-card relative isolate overflow-hidden rounded-[30px] p-5 sm:p-10 lg:p-12"
+          data-advisory-card
+        >
+          <div class="advisory-mesh" aria-hidden="true"></div>
+          <div class="advisory-spotlight" aria-hidden="true"></div>
+
+          <div
+            class="relative z-10 grid items-center gap-9 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-10"
+          >
+            <div class="relative z-10">
+              <div class="flex items-start gap-3">
+                <img
+                  src="/assets/advisory.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                  decoding="async"
+                  class="advisory-mark h-8 w-8 flex-none rounded-full"
+                />
+                <p
+                  class="font-mono text-[9px] sm:text-[10px] leading-[1.45] tracking-[0.12em] text-zinc-500"
+                >
+                  <span class="text-zinc-300">FoxTerm</span>
+                  <span class="mx-1 text-zinc-700">×</span>
+                  <span class="text-zinc-300">FoxGit</span>
+                  <span class="mx-1 text-zinc-700">×</span>
+                  <span class="text-zinc-300">UChat AI</span>
+                  <span class="mx-1.5 text-zinc-700">/</span>
+                  <span class="advisory-brand-word"
+                    ><%= t["brand.advisory.0"] %></span
+                  >
+                </p>
+              </div>
+
+              <h2
+                id="advisory-title"
+                class="mt-6 text-[2rem] sm:text-[2.5rem] lg:text-[2.9rem] font-extrabold leading-[1.04] tracking-tight text-white text-balance"
+              >
+                <span class="block"><%= t["advisory.title.0"] %></span>
+                <span class="orange-gradient-text block"
+                  ><%= t["advisory.title.1"] %></span
+                >
+              </h2>
+
+              <p
+                class="mt-5 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-400"
+              >
+                <%= t["advisory.body.0"] %>
+              </p>
+
+              <div class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <a class="advisory-cta" href="https://advisory.foxterm.app/">
+                  <span><%= t["advisory.cta.0"] %></span>
+                  <svg
+                    class="advisory-cta-arrow"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M3.5 12.5 12.5 3.5M6.2 3.5h6.3v6.3"
+                      stroke="currentColor"
+                      stroke-width="1.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+                <span
+                  class="font-mono text-[10px] sm:text-[11px] tracking-[0.04em] text-zinc-500"
+                  >advisory.foxterm.app</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="advisory-art relative mx-auto w-full max-w-[420px]"
+              aria-hidden="true"
+            >
+              <div class="advisory-art-glow"></div>
+              <span class="advisory-coordinate advisory-coordinate--tl"
+                >ADVISORY / 001</span
+              >
+              <span class="advisory-coordinate advisory-coordinate--tr"
+                >SWIFT ↔ C</span
+              >
+              <span class="advisory-coordinate advisory-coordinate--bl"
+                >SANDBOX / 100%</span
+              >
+              <span class="advisory-coordinate advisory-coordinate--br"
+                >TELEMETRY / 0</span
+              >
+              <svg
+                class="advisory-crystal"
+                viewBox="0 0 500 470"
+                fill="none"
+                focusable="false"
+              >
+                <defs>
+                  <radialGradient id="advisory-halo" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#FF8000" stop-opacity=".22" />
+                    <stop
+                      offset=".44"
+                      stop-color="#FF8000"
+                      stop-opacity=".06"
+                    />
+                    <stop offset="1" stop-color="#FF8000" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient
+                    id="advisory-core"
+                    cx="50%"
+                    cy="50%"
+                    r="50%"
+                  >
+                    <stop offset="0" stop-color="#FFF2DF" stop-opacity=".95" />
+                    <stop
+                      offset=".4"
+                      stop-color="#FFB25C"
+                      stop-opacity=".38"
+                    />
+                    <stop offset="1" stop-color="#FF8000" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle
+                  class="advisory-halo"
+                  cx="250"
+                  cy="237"
+                  r="222"
+                  fill="url(#advisory-halo)"
+                />
+                <g
+                  class="advisory-dial"
+                  stroke="rgba(255,255,255,0.08)"
+                  stroke-width="1"
+                >
+                  <circle
+                    cx="250"
+                    cy="237"
+                    r="190"
+                    stroke-dasharray="1 10"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="250" cy="237" r="156" />
+                </g>
+                <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
+                  <path d="M28 224H472M250 10V462" />
+                </g>
+                <g
+                  stroke="rgba(255,255,255,0.2)"
+                  stroke-width="1"
+                  stroke-linecap="round"
+                >
+                  <path
+                    d="M250 10v12M250 450v12M22 224h12M466 224h12"
+                  />
+                </g>
+
+                <!-- Faceted crystal: 24 triangles, 8-fold radial mesh -->
+                <g
+                  stroke="rgba(255,255,255,0.16)"
+                  stroke-width="0.8"
+                  stroke-linejoin="round"
+                >
+                  <polygon
+                    points="250,40 111,150 186,114"
+                    fill="rgba(255,255,255,0.085)"
+                  />
+                  <polygon
+                    points="250,40 186,114 250,224"
+                    fill="rgba(255,255,255,0.025)"
+                  />
+                  <polygon
+                    points="111,150 186,114 250,224"
+                    fill="rgba(255,128,0,0.10)"
+                  />
+                  <polygon
+                    points="250,40 250,224 314,112"
+                    fill="rgba(255,255,255,0.035)"
+                  />
+                  <polygon
+                    points="250,40 314,112 389,150"
+                    fill="rgba(255,255,255,0.075)"
+                  />
+                  <polygon
+                    points="250,224 314,112 389,150"
+                    fill="rgba(255,94,0,0.065)"
+                  />
+
+                  <polygon
+                    points="111,150 65,292 145,216"
+                    fill="rgba(255,128,0,0.07)"
+                  />
+                  <polygon
+                    points="111,150 145,216 250,224"
+                    fill="rgba(255,255,255,0.018)"
+                  />
+                  <polygon
+                    points="65,292 145,216 250,224"
+                    fill="rgba(255,255,255,0.055)"
+                  />
+
+                  <polygon
+                    points="65,292 163,405 151,317"
+                    fill="rgba(255,255,255,0.025)"
+                  />
+                  <polygon
+                    points="65,292 151,317 250,224"
+                    fill="rgba(255,128,0,0.09)"
+                  />
+                  <polygon
+                    points="163,405 151,317 250,224"
+                    fill="rgba(255,255,255,0.035)"
+                  />
+
+                  <polygon
+                    points="163,405 250,434 224,354"
+                    fill="rgba(255,255,255,0.06)"
+                  />
+                  <polygon
+                    points="163,405 224,354 250,224"
+                    fill="rgba(255,255,255,0.02)"
+                  />
+                  <polygon
+                    points="250,434 224,354 250,224"
+                    fill="rgba(255,94,0,0.06)"
+                  />
+
+                  <polygon
+                    points="250,434 337,405 305,362"
+                    fill="rgba(255,255,255,0.025)"
+                  />
+                  <polygon
+                    points="250,434 305,362 250,224"
+                    fill="rgba(255,191,71,0.05)"
+                  />
+                  <polygon
+                    points="337,405 305,362 250,224"
+                    fill="rgba(255,255,255,0.04)"
+                  />
+
+                  <polygon
+                    points="337,405 435,292 361,292"
+                    fill="rgba(255,128,0,0.065)"
+                  />
+                  <polygon
+                    points="337,405 361,292 250,224"
+                    fill="rgba(255,255,255,0.018)"
+                  />
+                  <polygon
+                    points="435,292 361,292 250,224"
+                    fill="rgba(255,255,255,0.05)"
+                  />
+
+                  <polygon
+                    points="435,292 389,150 335,205"
+                    fill="rgba(255,255,255,0.02)"
+                  />
+                  <polygon
+                    points="435,292 335,205 250,224"
+                    fill="rgba(255,191,71,0.055)"
+                  />
+                  <polygon
+                    points="389,150 335,205 250,224"
+                    fill="rgba(255,255,255,0.035)"
+                  />
+                </g>
+                <path
+                  d="M250 40 111 150 65 292 163 405 250 434 337 405 435 292 389 150Z"
+                  stroke="rgba(255,236,217,0.44)"
+                  stroke-width="1"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M250 40 186 114M111 150 186 114M389 150 335 205M435 292 361 292M337 405 305 362M163 405 224 354M65 292 145 216"
+                  stroke="rgba(255,226,200,0.34)"
+                  stroke-width="0.9"
+                  stroke-linecap="round"
+                />
+
+                <circle cx="250" cy="224" r="34" fill="url(#advisory-core)" />
+                <circle
+                  cx="250"
+                  cy="224"
+                  r="10.5"
+                  stroke="rgba(255,191,111,0.35)"
+                  stroke-width="0.8"
+                />
+                <circle cx="250" cy="224" r="3.3" fill="#FFE8CB" />
+                <g
+                  fill="#080A0F"
+                  stroke="rgba(255,180,100,0.75)"
+                  stroke-width="1"
+                >
+                  <circle cx="250" cy="40" r="2.4" />
+                  <circle cx="111" cy="150" r="2.2" />
+                  <circle cx="389" cy="150" r="2.2" />
+                  <circle cx="65" cy="292" r="2.2" />
+                  <circle cx="435" cy="292" r="2.2" />
+                  <circle cx="163" cy="405" r="2.2" />
+                  <circle cx="337" cy="405" r="2.2" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
