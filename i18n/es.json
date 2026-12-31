@@ -3025,7 +3025,7 @@
           "App Sandbox"
         ],
         [
-          "LSP vía agente"
+          "LSP vía FoxEditorAgent"
         ],
         [
           "Desarrollo remoto"
@@ -3293,10 +3293,10 @@
       ],
       "title": [
         "Servidores de lenguaje reales,",
-        "vía foxeditor-agent."
+        "vía FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor no incluye servidores de lenguaje: se ejecuta en el App Sandbox. La inteligencia de lenguaje viene de foxeditor-agent, que aloja el grupo de procesos stdio LSP 3.17 para varios espacios de trabajo y lenguajes, en este Mac o en un host remoto, con tramado Content-Length exacto. Los diagnósticos, el autocompletado y la navegación van directamente del servidor al editor."
+        "FoxEditor no incluye servidores de lenguaje: se ejecuta en el App Sandbox. La inteligencia de lenguaje viene de FoxEditorAgent, que aloja el grupo de procesos stdio LSP 3.17 para varios espacios de trabajo y lenguajes, en este Mac o en un host remoto, con tramado Content-Length exacto. Los diagnósticos, el autocompletado y la navegación van directamente del servidor al editor."
       ],
       "cards": [
         {
@@ -3304,7 +3304,7 @@
             "Servidores en un solo comando"
           ],
           "body": [
-            "En el host del agente, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) y Lua se instalan en ~/.foxeditor/lsp/ con un comando; cualquier otro servidor puede apuntarse directamente. FoxEditor no incluye ni ejecuta ningún servidor de lenguaje."
+            "En el host de FoxEditorAgent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) y Lua se instalan en ~/.foxeditor/lsp/ con un comando; cualquier otro servidor puede apuntarse directamente. FoxEditor no incluye ni ejecuta ningún servidor de lenguaje."
           ]
         },
         {
@@ -3312,7 +3312,7 @@
             "Trae tu propio servidor"
           ],
           "body": [
-            "En la configuración del agente, cualquier lenguaje puede apuntar a un binario propio, con sus argumentos y entorno. Orden de resolución: tu configuración, la instalación gestionada y luego el PATH del shell de inicio del agente — nvm, Homebrew, asdf y mise incluidos."
+            "En la configuración de FoxEditorAgent, cualquier lenguaje puede apuntar a un binario propio, con sus argumentos y entorno. Orden de resolución: tu configuración, la instalación gestionada y luego el PATH del shell de inicio de FoxEditorAgent — nvm, Homebrew, asdf y mise incluidos."
           ]
         },
         {
@@ -3320,12 +3320,12 @@
             "Local o remoto, el mismo grupo"
           ],
           "body": [
-            "Tanto si el agente corre en este Mac como en un host remoto, es él quien aloja los servidores; los diagnósticos y el autocompletado vuelven a FoxEditor por la misma conexión QUIC cifrada."
+            "Tanto si FoxEditorAgent corre en este Mac como en un host remoto, es él quien aloja los servidores; los diagnósticos y el autocompletado vuelven a FoxEditor por la misma conexión QUIC cifrada."
           ]
         }
       ],
       "commandsLabel": [
-        "Instala y revisa los servidores con el agente:"
+        "Instala y revisa los servidores con FoxEditorAgent:"
       ],
       "serversLabel": [
         "Servidores populares"
@@ -3340,7 +3340,7 @@
         "Sensación local."
       ],
       "lede": [
-        "Conecta FoxEditor a foxeditor-agent — un único binario Go estático para macOS y Linux, arm64 y amd64 — mediante una conexión QUIC/TLS 1.3 autenticada por token. Los archivos, servidores de lenguaje, terminales, tareas y puertos viven al otro lado; la edición se queda aquí."
+        "Conecta FoxEditor a FoxEditorAgent — un único binario Go estático para macOS y Linux, arm64 y amd64 — mediante una conexión QUIC/TLS 1.3 autenticada por token. Los archivos, servidores de lenguaje, terminales, tareas y puertos viven al otro lado; la edición se queda aquí."
       ],
       "cards": [
         {
@@ -3372,7 +3372,7 @@
             "Una caída no mata el trabajo"
           ],
           "body": [
-            "Las sesiones de terminal, LSP, tareas y vigilancia pertenecen al daemon, no al transporte. Sobreviven a una caída con una ventana de reanudación de 300 segundos, y los eventos en búfer se reproducen en orden."
+            "Las sesiones de terminal, LSP, tareas y vigilancia pertenecen a FoxEditorAgent, no al transporte. Sobreviven a una caída con una ventana de reanudación de 300 segundos, y los eventos en búfer se reproducen en orden."
           ]
         }
       ],
@@ -3386,7 +3386,7 @@
         "Instálalo en el host remoto y pega la URI impresa en FoxEditor:"
       ],
       "cta": [
-        "Leer foxeditor-agent en GitHub"
+        "Leer FoxEditorAgent en GitHub"
       ]
     }
   }

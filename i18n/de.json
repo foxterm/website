@@ -3026,7 +3026,7 @@
           "App Sandbox"
         ],
         [
-          "LSP über Agent"
+          "LSP über FoxEditorAgent"
         ],
         [
           "Remote-Entwicklung"
@@ -3294,10 +3294,10 @@
       ],
       "title": [
         "Echte Language-Server,",
-        "über foxeditor-agent."
+        "über FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor selbst bringt keine Language-Server mit – es läuft in der App-Sandbox. Die Sprachintelligenz kommt von foxeditor-agent: Er hostet den LSP-3.17-stdio-Prozesspool für mehrere Workspaces und Sprachen, auf diesem Mac oder einem Remote-Host, mit exakter Content-Length-Rahmung. Diagnosen, Vervollständigung und Navigation gehen direkt vom Server zum Editor."
+        "FoxEditor selbst bringt keine Language-Server mit – es läuft in der App-Sandbox. Die Sprachintelligenz kommt von FoxEditorAgent, der den LSP-3.17-stdio-Prozesspool für mehrere Workspaces und Sprachen hostet – auf diesem Mac oder einem Remote-Host, mit exakter Content-Length-Rahmung. Diagnosen, Vervollständigung und Navigation gehen direkt vom Server zum Editor."
       ],
       "cards": [
         {
@@ -3305,7 +3305,7 @@
             "Sprachserver mit einem Befehl"
           ],
           "body": [
-            "Auf dem Agent-Host werden Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) und Lua mit einem Befehl in ~/.foxeditor/lsp/ installiert – andere Server kannst du direkt angeben. FoxEditor selbst enthält und startet keine Language-Server."
+            "Auf dem FoxEditorAgent-Host werden Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) und Lua mit einem Befehl in ~/.foxeditor/lsp/ installiert – andere Server kannst du direkt angeben. FoxEditor selbst enthält und startet keine Language-Server."
           ]
         },
         {
@@ -3313,7 +3313,7 @@
             "Bring deinen eigenen Server"
           ],
           "body": [
-            "In der Agent-Konfiguration kann jede Sprache auf ein Binary deiner Wahl zeigen, mit eigenen Argumenten und Umgebung. Auflösungsreihenfolge: deine Konfiguration, die verwaltete Installation, dann der Login-Shell-PATH des Agenten – nvm, Homebrew, asdf und mise inklusive."
+            "In der FoxEditorAgent-Konfiguration kann jede Sprache auf ein Binary deiner Wahl zeigen, mit eigenen Argumenten und Umgebung. Auflösungsreihenfolge: deine Konfiguration, die verwaltete Installation, dann der Login-Shell-PATH von FoxEditorAgent – nvm, Homebrew, asdf und mise inklusive."
           ]
         },
         {
@@ -3321,12 +3321,12 @@
             "Lokal oder remote, derselbe Pool"
           ],
           "body": [
-            "Ob der Agent auf demselben Mac oder einem Remote-Host läuft – er hostet die Server und streamt Diagnosen und Vervollständigungen über dieselbe verschlüsselte QUIC-Verbindung an FoxEditor."
+            "Ob FoxEditorAgent auf demselben Mac oder einem Remote-Host läuft – er hostet die Server und streamt Diagnosen und Vervollständigungen über dieselbe verschlüsselte QUIC-Verbindung an FoxEditor."
           ]
         }
       ],
       "commandsLabel": [
-        "Server mit dem Agent installieren und prüfen:"
+        "Server mit FoxEditorAgent installieren und prüfen:"
       ],
       "serversLabel": [
         "Beliebte Server"
@@ -3341,7 +3341,7 @@
         "Fühlt sich lokal an."
       ],
       "lede": [
-        "Verbinde FoxEditor mit foxeditor-agent – ein statisches Go-Binary für macOS und Linux, arm64 und amd64 – über eine tokengeschützte QUIC/TLS-1.3-Verbindung. Dateien, Language-Server, Terminals, Tasks und Ports liegen auf der anderen Seite; das Editing bleibt hier."
+        "Verbinde FoxEditor mit FoxEditorAgent – ein statisches Go-Binary für macOS und Linux, arm64 und amd64 – über eine tokengeschützte QUIC/TLS-1.3-Verbindung. Dateien, Language-Server, Terminals, Tasks und Ports liegen auf der anderen Seite; das Editing bleibt hier."
       ],
       "cards": [
         {
@@ -3373,7 +3373,7 @@
             "Abbrüche töten keine Arbeit"
           ],
           "body": [
-            "Terminal-, LSP-, Task- und Dateiüberwachungs-Sitzungen gehören dem Daemon, nicht dem Transport. Sie überstehen einen Verbindungsabbruch mit einem 300-Sekunden-Fenster zum Wiederaufnehmen; gepufferte Events werden der Reihe nach abgespielt."
+            "Terminal-, LSP-, Task- und Dateiüberwachungs-Sitzungen gehören FoxEditorAgent, nicht dem Transport. Sie überstehen einen Verbindungsabbruch mit einem 300-Sekunden-Fenster zum Wiederaufnehmen; gepufferte Events werden der Reihe nach abgespielt."
           ]
         }
       ],
@@ -3387,7 +3387,7 @@
         "Auf dem Remote-Host installieren und die ausgegebene URI in FoxEditor einfügen:"
       ],
       "cta": [
-        "foxeditor-agent auf GitHub lesen"
+        "FoxEditorAgent auf GitHub lesen"
       ]
     }
   }

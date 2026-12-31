@@ -3026,7 +3026,7 @@
           "App Sandbox"
         ],
         [
-          "語言服務經 Agent"
+          "語言服務經 FoxEditorAgent"
         ],
         [
           "遠端開發"
@@ -3294,10 +3294,10 @@
       ],
       "title": [
         "真正的語言伺服器，",
-        "由 foxeditor-agent 提供。"
+        "由 FoxEditorAgent 提供。"
       ],
       "lede": [
-        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自 foxeditor-agent：它在目前的 Mac 或遠端主機上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
+        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自 FoxEditorAgent：它在目前的 Mac 或遠端主機上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
       ],
       "cards": [
         {
@@ -3305,7 +3305,7 @@
             "一條指令，裝好語言伺服器"
           ],
           "body": [
-            "在 Agent 主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）與 Lua 可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
+            "在 FoxEditorAgent 主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）與 Lua 可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
           ]
         },
         {
@@ -3313,7 +3313,7 @@
             "也可以用自己的伺服器"
           ],
           "body": [
-            "在 Agent 設定中，任何語言都可以指定你自己的二進位、參數與環境變數。查找順序是：使用者設定 → 託管安裝 → Agent 登入 Shell 的 PATH——nvm、Homebrew、asdf 與 mise 都能找到。"
+            "在 FoxEditorAgent 設定中，任何語言都可以指定你自己的二進位、參數與環境變數。查找順序是：使用者設定 → 託管安裝 → FoxEditorAgent 登入 Shell 的 PATH——nvm、Homebrew、asdf 與 mise 都能找到。"
           ]
         },
         {
@@ -3321,12 +3321,12 @@
             "本地或遠端，同一個行程池"
           ],
           "body": [
-            "無論 Agent 執行在同一台 Mac 還是遠端主機，語言伺服器都由它託管，診斷與補全透過同一條加密 QUIC 連線傳回 FoxEditor。"
+            "無論 FoxEditorAgent 執行在同一台 Mac 還是遠端主機，語言伺服器都由它託管，診斷與補全透過同一條加密 QUIC 連線傳回 FoxEditor。"
           ]
         }
       ],
       "commandsLabel": [
-        "用 Agent 安裝與檢查語言伺服器："
+        "用 FoxEditorAgent 安裝與檢查語言伺服器："
       ],
       "serversLabel": [
         "常用語言伺服器"
@@ -3341,7 +3341,7 @@
         "本機般順手。"
       ],
       "lede": [
-        "把 FoxEditor 連接到 foxeditor-agent——一個面向 macOS 與 Linux（arm64、amd64）的純 Go 靜態二進位——透過一條經 Token 認證的 QUIC/TLS 1.3 連線。檔案、語言伺服器、終端、任務與連接埠都在遠端，編輯留在本機。"
+        "把 FoxEditor 連接到 FoxEditorAgent——一個面向 macOS 與 Linux（arm64、amd64）的純 Go 靜態二進位——透過一條經 Token 認證的 QUIC/TLS 1.3 連線。檔案、語言伺服器、終端、任務與連接埠都在遠端，編輯留在本機。"
       ],
       "cards": [
         {
@@ -3373,7 +3373,7 @@
             "斷線不中斷工作"
           ],
           "body": [
-            "終端、LSP、任務與檔案監聽工作階段由守護程序持有，而不是某條連線。斷線後預設保留 300 秒恢復視窗，重連後依序重播事件。"
+            "終端、LSP、任務與檔案監聽工作階段由 FoxEditorAgent 持有，而不是某條連線。斷線後預設保留 300 秒恢復視窗，重連後依序重播事件。"
           ]
         }
       ],
@@ -3387,7 +3387,7 @@
         "在遠端主機安裝，再把列出的 URI 貼進 FoxEditor："
       ],
       "cta": [
-        "在 GitHub 查看 foxeditor-agent"
+        "在 GitHub 查看 FoxEditorAgent"
       ]
     }
   }

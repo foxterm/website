@@ -3027,7 +3027,7 @@
           "App Sandbox"
         ],
         [
-          "에이전트 경유 LSP"
+          "FoxEditorAgent 경유 LSP"
         ],
         [
           "원격 개발"
@@ -3295,10 +3295,10 @@
       ],
       "title": [
         "진짜 언어 서버,",
-        "foxeditor-agent를 통해."
+        "FoxEditorAgent를 통해."
       ],
       "lede": [
-        "FoxEditor는 언어 서버를 포함하지 않으며 App Sandbox 안에서 실행됩니다. 언어 지능은 foxeditor-agent가 제공합니다. 이 Mac 또는 원격 호스트에서 멀티 워크스페이스·멀티 언어 LSP 3.17 stdio 프로세스 풀을 호스팅하고 Content-Length 프레임을 정확히 처리합니다. 진단, 자동 완성, 이동은 서버에서 편집기로 곧바로 전달됩니다."
+        "FoxEditor는 언어 서버를 포함하지 않으며 App Sandbox 안에서 실행됩니다. 언어 지능은 FoxEditorAgent가 제공합니다. 이 Mac 또는 원격 호스트에서 멀티 워크스페이스·멀티 언어 LSP 3.17 stdio 프로세스 풀을 호스팅하고 Content-Length 프레임을 정확히 처리합니다. 진단, 자동 완성, 이동은 서버에서 편집기로 곧바로 전달됩니다."
       ],
       "cards": [
         {
@@ -3306,7 +3306,7 @@
             "언어 서버, 명령 하나로"
           ],
           "body": [
-            "에이전트 호스트에서 Go(gopls), TypeScript, PHP(Intelephense), Python(Pyright), Rust(rust-analyzer), C/C++(clangd), Lua를 명령 하나로 ~/.foxeditor/lsp/에 설치합니다. 다른 서버도 직접 지정할 수 있습니다. FoxEditor 자체는 언어 서버를 포함하거나 실행하지 않습니다."
+            "FoxEditorAgent 호스트에서 Go(gopls), TypeScript, PHP(Intelephense), Python(Pyright), Rust(rust-analyzer), C/C++(clangd), Lua를 명령 하나로 ~/.foxeditor/lsp/에 설치합니다. 다른 서버도 직접 지정할 수 있습니다. FoxEditor 자체는 언어 서버를 포함하거나 실행하지 않습니다."
           ]
         },
         {
@@ -3314,7 +3314,7 @@
             "내 서버를 그대로"
           ],
           "body": [
-            "에이전트 설정에서 원하는 언어마다 원하는 바이너리, 인자, 환경 변수를 지정할 수 있습니다. 탐색 순서는 사용자 설정 → 관리 설치 → 에이전트 로그인 셸 PATH — nvm, Homebrew, asdf, mise 모두 찾습니다."
+            "FoxEditorAgent 설정에서 원하는 언어마다 원하는 바이너리, 인자, 환경 변수를 지정할 수 있습니다. 탐색 순서는 사용자 설정 → 관리 설치 → FoxEditorAgent 로그인 셸 PATH — nvm, Homebrew, asdf, mise 모두 찾습니다."
           ]
         },
         {
@@ -3322,12 +3322,12 @@
             "로컬이든 원격이든 같은 풀"
           ],
           "body": [
-            "에이전트가 같은 Mac에서 돌든 원격 호스트에서 돌든, 서버를 호스팅하는 것은 에이전트입니다. 진단과 완성은 같은 암호화 QUIC 연결로 FoxEditor에 돌아옵니다."
+            "FoxEditorAgent가 같은 Mac에서 돌든 원격 호스트에서 돌든, 서버를 호스팅하는 것은 FoxEditorAgent입니다. 진단과 완성은 같은 암호화 QUIC 연결로 FoxEditor에 돌아옵니다."
           ]
         }
       ],
       "commandsLabel": [
-        "에이전트로 언어 서버 설치·확인:"
+        "FoxEditorAgent로 언어 서버 설치·확인:"
       ],
       "serversLabel": [
         "주요 서버"
@@ -3342,7 +3342,7 @@
         "로컬 같은 손맛."
       ],
       "lede": [
-        "FoxEditor를 foxeditor-agent — macOS와 Linux(arm64, amd64)용 단일 정적 Go 바이너리 — 에 토큰 인증 QUIC/TLS 1.3 연결 하나로 연결합니다. 파일, 언어 서버, 터미널, 작업, 포트는 저쪽에 있고 편집은 여기 있습니다."
+        "FoxEditor를 FoxEditorAgent — macOS와 Linux(arm64, amd64)용 단일 정적 Go 바이너리 — 에 토큰 인증 QUIC/TLS 1.3 연결 하나로 연결합니다. 파일, 언어 서버, 터미널, 작업, 포트는 저쪽에 있고 편집은 여기 있습니다."
       ],
       "cards": [
         {
@@ -3374,7 +3374,7 @@
             "연결이 끊겨도 작업은 산다"
           ],
           "body": [
-            "터미널, LSP, 작업, 파일 감시 세션은 연결이 아니라 데몬이 소유합니다. 연결이 끊겨도 기본 300초 재개 창 안에서 살아 있고, 버퍼된 이벤트는 순서대로 재생됩니다."
+            "터미널, LSP, 작업, 파일 감시 세션은 연결이 아니라 FoxEditorAgent가 소유합니다. 연결이 끊겨도 기본 300초 재개 창 안에서 살아 있고, 버퍼된 이벤트는 순서대로 재생됩니다."
           ]
         }
       ],
@@ -3388,7 +3388,7 @@
         "원격 호스트에 설치한 뒤 출력된 URI를 FoxEditor에 붙여넣으세요:"
       ],
       "cta": [
-        "GitHub에서 foxeditor-agent 보기"
+        "GitHub에서 FoxEditorAgent 보기"
       ]
     }
   }
