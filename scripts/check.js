@@ -22,6 +22,13 @@ function outPath(code, pageName) {
   );
 }
 
+function urlPath(langDir, pageRel) {
+  const base = langDir === "/" ? "" : langDir.replace(/\/+$/, "");
+  let p = base + (pageRel || "");
+  if (!pageRel) p += "/";
+  return p || "/";
+}
+
 const packs = {};
 for (const [code] of LANGS)
   packs[code] = JSON.parse(
@@ -94,6 +101,35 @@ for (const [pageName, cfg] of PAGES) {
       );
     }
 
+    // hreflang：每个语言版本 + 一条 x-default，URL 必须指向同页
+    if (cfg.localized) {
+      const pageRel = pageName === "index" ? "" : cfg.path;
+      const alternates = [
+        ...raw.matchAll(
+          /<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g,
+        ),
+      ].map((m) => ({ hreflang: m[1], href: m[2] }));
+      if (alternates.length !== LANGS.length + 1) {
+        issues.push(
+          `[hreflang] ${code}/${pageName} 期望 ${LANGS.length + 1} 条，实际 ${alternates.length}`,
+        );
+      }
+      for (const [, l] of LANGS) {
+        const expected =
+          CFG.site.baseUrl.replace(/\/$/, "") + urlPath(l.dir, pageRel);
+        if (
+          !alternates.some(
+            (a) => a.hreflang === l.hreflang && a.href === expected,
+          )
+        )
+          issues.push(
+            `[hreflang] ${code}/${pageName} 缺少 ${l.hreflang} → ${expected}`,
+          );
+      }
+      if (!alternates.some((a) => a.hreflang === "x-default"))
+        issues.push(`[hreflang] ${code}/${pageName} 缺少 x-default`);
+    }
+
     // title（对照语言包 _seo，实体解码后比较）
     if (cfg.localized && packs[code]._seo && packs[code]._seo[pageName]) {
       const expected = packs[code]._seo[pageName].title;
@@ -155,6 +191,11 @@ for (const f of CFG.site.copyFiles)
   if (!fs.existsSync(path.join(OUT, f))) issues.push(`[静态] 缺失 ${f}`);
 for (const d of CFG.site.copyDirs)
   if (!fs.existsSync(path.join(OUT, d))) issues.push(`[静态] 缺失目录 ${d}`);
+for (const p of CFG.products || []) {
+  if (!p.cardPreview) continue;
+  if (!fs.existsSync(path.join(OUT, p.cardPreview)))
+    issues.push(`[静态] 缺失 ${p.cardPreview}`);
+}
 
 // 4) minify 断言
 {
@@ -220,6 +261,38 @@ for (const [pageName, cfg] of PAGES) {
     try {
       const ld = JSON.parse(m[1]);
       const nodes = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
+      if (pageName === "index") {
+        const apps = nodes.filter(
+          (n) => n && n["@type"] === "SoftwareApplication",
+        );
+        for (const p of CFG.products || []) {
+          const app = apps.find(
+            (n) => n["@id"] && String(n["@id"]).endsWith("#app-" + p.id),
+          );
+          if (!app) {
+            issues.push(`[SEO] ${code}/${pageName} 缺少 ${p.id} 的 SoftwareApplication`);
+            continue;
+          }
+          if (app.operatingSystem !== p.operatingSystem)
+            issues.push(
+              `[SEO] ${code}/${pageName} ${p.id} operatingSystem 期望 "${p.operatingSystem}"`,
+            );
+          if (app.applicationCategory !== "DeveloperApplication")
+            issues.push(
+              `[SEO] ${code}/${pageName} ${p.id} 缺少 DeveloperApplication`,
+            );
+          if (
+            !app.offers ||
+            app.offers.price === undefined ||
+            !app.offers.priceCurrency
+          )
+            issues.push(`[SEO] ${code}/${pageName} ${p.id} 缺少 offers 价格`);
+          if (!app.downloadUrl || !app.downloadUrl.includes("/id" + p.storeId))
+            issues.push(
+              `[SEO] ${code}/${pageName} ${p.id} App Store 链接异常`,
+            );
+        }
+      }
       if (!cfg.faq) continue;
       const faq = nodes.find((n) => n && n["@type"] === "FAQPage");
       if (!faq || !Array.isArray(faq.mainEntity) || !faq.mainEntity.length)

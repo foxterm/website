@@ -243,6 +243,10 @@
       "href": "/foxterm",
       "logo": "/assets/FoxTerm.svg",
       "key": "brand.foxterm.0",
+      "cardPreview": "/assets/preview-foxterm.webp",
+      "platform": "macOS + iOS",
+      "operatingSystem": "macOS, iOS",
+      "price": "0",
       "accent": "#ff6a00",
       "accentRgb": "255, 106, 0",
       "storeId": "6760452891"
@@ -253,6 +257,10 @@
       "href": "/foxgit",
       "logo": "/assets/FoxGit.svg",
       "key": "brand.foxgit.0",
+      "cardPreview": "/assets/preview-foxgit.webp",
+      "platform": "macOS + iOS",
+      "operatingSystem": "macOS, iOS",
+      "price": "0",
       "accent": "#38bdf8",
       "accentRgb": "56, 189, 248",
       "icons": [
@@ -291,6 +299,10 @@
       "href": "/uchat",
       "logo": "/assets/uchat-ai.png",
       "key": "brand.uchatAI.0",
+      "cardPreview": "/assets/preview-uchat.webp",
+      "platform": "macOS + iOS",
+      "operatingSystem": "macOS, iOS",
+      "price": "0",
       "accent": "#8b5cf6",
       "accentRgb": "139, 92, 246",
       "icons": [
@@ -519,6 +531,13 @@
           "target": true
         }
       ]
+    }
+  },
+  "socialProof": {
+    "rating": {
+      "enabled": false,
+      "value": "4.9",
+      "label": "App Store Rating"
     }
   }
 }

@@ -211,12 +211,17 @@ function renderPage(langCode, pageName) {
     return {
       ...p,
       href: localizeHref(p.href),
+      cardPreviewUrl: p.cardPreview || null,
+      platform: p.platform || "",
+      operatingSystem: p.operatingSystem || "macOS, iOS",
+      price: p.price || "0",
       previewUrl: pickMedia(p.preview),
       gallery,
       phoneUrl: pickMedia(p.phone),
       summary: productHero(p, "subtitle") || [],
       badge: productHero(p, "badge") || [],
       tags: productHero(p, "tags") || [],
+      pricing: t["home.apps.pricing." + p.id] || "",
       storeUrl: p.storeId
         ? `https://apps.apple.com/${lang.storefront}/app/id${p.storeId}`
         : null,
@@ -227,6 +232,54 @@ function renderPage(langCode, pageName) {
 
   // 首页 JSON-LD 补充 FAQPage（语言包里的 jsonld 保持静态，构建时注入 FAQ）
   const seo = { ...(pack._seo[pageName] || {}) };
+
+  // 首页：在语言包基础节点（Organization / WebSite）之后，为三款应用输出
+  // SoftwareApplication 节点。价格、平台与 App Store 链接都来自 config/site.json，
+  // 因而每个语言/商店区域都会得到各自本地化的链接与定价说明。
+  if (pageName === "index" && seo.jsonld) {
+    try {
+      const ld = JSON.parse(seo.jsonld);
+      const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
+      const baseNodes = graph.filter(
+        (n) =>
+          n &&
+          n["@type"] !== "ItemList" &&
+          n["@type"] !== "SoftwareApplication",
+      );
+      const apps = productLinks.map((p) => ({
+        "@type": "SoftwareApplication",
+        "@id": `${canonicalUrl.split("#")[0]}#app-${p.id}`,
+        name: t[p.key],
+        description: (p.summary && p.summary[0]) || "",
+        operatingSystem: p.operatingSystem,
+        applicationCategory: "DeveloperApplication",
+        url: baseUrl + p.href,
+        image: baseUrl + p.logo,
+        screenshot: p.cardPreviewUrl ? baseUrl + p.cardPreviewUrl : undefined,
+        downloadUrl: p.storeUrl,
+        featureList: p.tags.map((tag) => tag[0]).join(", "),
+        inLanguage: lang.htmlLang,
+        publisher: { "@id": `${baseUrl}/#organization` },
+        offers: {
+          "@type": "Offer",
+          price: p.price,
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: p.storeUrl,
+          description: p.pricing,
+        },
+      }));
+      seo.jsonld = JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [...baseNodes, ...apps],
+      });
+    } catch (e) {
+      console.warn(
+        `  [seo] ${langCode}/${pageName} JSON-LD 基础节点解析失败: ${e.message}`,
+      );
+    }
+  }
+
   if (cfg.faq && seo.jsonld) {
     try {
       const ld = JSON.parse(seo.jsonld);
@@ -269,6 +322,7 @@ function renderPage(langCode, pageName) {
     footerLinks,
     productLinks,
     product,
+    socialProof: CFG.socialProof || {},
     currentPage: pageName,
     defaultDir: CFG.langs[CFG.site.defaultLang].dir,
     htmlLang: lang.htmlLang,

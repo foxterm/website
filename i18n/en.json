@@ -109,7 +109,8 @@
         "seeFeatures": "See how it works",
         "contact": "Contact us"
       },
-      "familyLabel": "More from the studio"
+      "familyLabel": "More from the studio",
+      "appStoreCta": "Download on the App Store"
     },
     "standards": {
       "label": "Shared standards",
@@ -155,9 +156,9 @@
     },
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm, FoxGit & UChat AI — Three Native Apple Apps, One Standard",
-      "description": "Three native Apple apps from one independent studio: FoxTerm for SSH, SFTP, VNC and containers, FoxGit for local-first Git, and UChat AI for model-agnostic AI agents. No accounts, no ads, no tracking.",
-      "keywords": "FoxTerm, FoxGit, UChat AI, native macOS apps, native iOS apps, SSH client, Git client, AI agent, local AI, privacy",
+      "title": "FoxTerm Studio — Native macOS & iOS SSH Terminal, Git Client & Local AI Agent",
+      "description": "FoxTerm Studio builds a native macOS SSH client, a libgit2 Git client for Mac & iOS, and a local GGUF AI agent — zero telemetry, no accounts.",
+      "keywords": "FoxTerm Studio, native macOS SSH client, libgit2 Git client for Mac & iOS, local GGUF AI agent, zero telemetry, native iOS apps, developer tools",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -166,8 +167,8 @@
       "og:type": "website",
       "og:locale": "en_US",
       "og:locale:alternate": "zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxTerm, FoxGit & UChat AI — Three Native Apple Apps, One Standard",
-      "og:description": "Three native Apple apps from one independent studio: FoxTerm for SSH, SFTP, VNC and containers, FoxGit for local-first Git, and UChat AI for model-agnostic AI agents. No accounts, no ads, no tracking.",
+      "og:title": "FoxTerm Studio — Native macOS & iOS SSH Terminal, Git Client & Local AI Agent",
+      "og:description": "FoxTerm Studio builds a native macOS SSH client, a libgit2 Git client for Mac & iOS, and a local GGUF AI agent — zero telemetry, no accounts.",
       "og:url": "https://foxterm.app/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -175,8 +176,8 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm, FoxGit and UChat AI — three native Apple apps",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm, FoxGit & UChat AI — Three Native Apple Apps, One Standard",
-      "twitter:description": "Three native Apple apps from one independent studio: FoxTerm for SSH, SFTP, VNC and containers, FoxGit for local-first Git, and UChat AI for model-agnostic AI agents. No accounts, no ads, no tracking.",
+      "twitter:title": "FoxTerm Studio — Native macOS & iOS SSH Terminal, Git Client & Local AI Agent",
+      "twitter:description": "FoxTerm Studio builds a native macOS SSH client, a libgit2 Git client for Mac & iOS, and a local GGUF AI agent — zero telemetry, no accounts.",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm, FoxGit and UChat AI — three native Apple apps",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/\",\"name\":\"FoxTerm\",\"description\":\"Three native Apple apps from one independent studio: FoxTerm for SSH, SFTP, VNC and containers, FoxGit for local-first Git, and UChat AI for model-agnostic AI agents. No accounts, no ads, no tracking.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/#apps\",\"name\":\"FoxTerm, FoxGit & UChat AI — Three Native Apple Apps, One Standard\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/foxgit\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/uchat\"}}]}]}"
@@ -383,11 +384,83 @@
         ],
         "subtitle": [
           "A native terminal, a native Git client and a native AI agent. Each is complete on its own; together they cover the work between your terminal and the model."
+        ],
+        "pricing": {
+          "foxterm": "Free Forever",
+          "foxgit": "Free to Try · One-Time Purchase",
+          "uchat": "Free · BYOK / Local GGUF"
+        }
+      },
+      "workflow": {
+        "label": [
+          "END-TO-END WORKFLOW"
+        ],
+        "title": [
+          "Prompt. Review. Ship."
+        ],
+        "steps": [
+          {
+            "title": [
+              "Generate and refine the code"
+            ]
+          },
+          {
+            "title": [
+              "Review the diff and commit line by line"
+            ]
+          },
+          {
+            "title": [
+              "Deploy over SSH, Docker or Podman"
+            ]
+          }
         ]
       },
       "principles": {
         "label": [
           "02 / SHARED STANDARDS"
+        ]
+      },
+      "proof": {
+        "label": [
+          "BY THE NUMBERS"
+        ],
+        "title": [
+          "Independent by design."
+        ],
+        "items": [
+          {
+            "value": [
+              "3"
+            ],
+            "label": [
+              "native Apple apps"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "accounts required"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "tracking SDKs"
+            ]
+          },
+          {
+            "value": [
+              "28+"
+            ],
+            "label": [
+              "AI model providers"
+            ]
+          }
         ]
       },
       "closing": {

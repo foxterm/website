@@ -40,7 +40,8 @@
         "seeFeatures": "작동 방식 보기",
         "contact": "문의하기"
       },
-      "familyLabel": "같은 스튜디오의 앱"
+      "familyLabel": "같은 스튜디오의 앱",
+      "appStoreCta": "App Store에서 다운로드"
     },
     "standards": {
       "label": "공통 원칙",
@@ -71,9 +72,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
-      "description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
-      "keywords": "FoxTerm, FoxGit, UChat AI, Apple 네이티브 앱, macOS 앱, iOS 앱, SSH 클라이언트, Git 클라이언트, AI 에이전트, 로컬 AI, 개인정보",
+      "title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
+      "description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
+      "keywords": "FoxTerm Studio, 네이티브 macOS SSH 클라이언트, libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, 텔레메트리 없음, iOS 네이티브 앱, 개발자 도구",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -82,8 +83,8 @@
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
-      "og:description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
+      "og:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
+      "og:description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
       "og:url": "https://foxterm.app/ko/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
@@ -91,8 +92,8 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
-      "twitter:description": "한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.",
+      "twitter:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
+      "twitter:description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/ko/\",\"name\":\"FoxTerm\",\"description\":\"한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/ko/#apps\",\"name\":\"FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxgit\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6854274081\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/ko/uchat\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6503210454\"}}]}]}"
@@ -299,11 +300,83 @@
         ],
         "subtitle": [
           "네이티브 터미널, 네이티브 Git 클라이언트, 네이티브 AI 에이전트. 각각 단독으로도 완전하고, 함께라면 터미널과 모델 사이의 일을 모두 다룹니다."
+        ],
+        "pricing": {
+          "foxterm": "영구 무료",
+          "foxgit": "무료 체험 · 일회성 구매",
+          "uchat": "무료 · BYOK / 로컬 GGUF"
+        }
+      },
+      "workflow": {
+        "label": [
+          "엔드투엔드 워크플로"
+        ],
+        "title": [
+          "프롬프트. 리뷰. 배포."
+        ],
+        "steps": [
+          {
+            "title": [
+              "코드 생성 및 다듬기"
+            ]
+          },
+          {
+            "title": [
+              "Diff 검토 후 줄 단위로 커밋"
+            ]
+          },
+          {
+            "title": [
+              "SSH·Docker·Podman으로 배포"
+            ]
+          }
         ]
       },
       "principles": {
         "label": [
           "02 / 공통 원칙"
+        ]
+      },
+      "proof": {
+        "label": [
+          "숫자로 보기"
+        ],
+        "title": [
+          "독립 개발, 타협 없는 기준."
+        ],
+        "items": [
+          {
+            "value": [
+              "3"
+            ],
+            "label": [
+              "Apple 네이티브 앱"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "계정 필요"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "추적 SDK"
+            ]
+          },
+          {
+            "value": [
+              "28+"
+            ],
+            "label": [
+              "AI 모델 제공업체"
+            ]
+          }
         ]
       },
       "closing": {

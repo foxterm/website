@@ -40,7 +40,8 @@
         "seeFeatures": "了解工作方式",
         "contact": "联系我们"
       },
-      "familyLabel": "来自同一工作室"
+      "familyLabel": "来自同一工作室",
+      "appStoreCta": "在 App Store 下载"
     },
     "standards": {
       "label": "共同标准",
@@ -71,9 +72,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
-      "description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
-      "keywords": "FoxTerm, FoxGit, UChat AI, Apple 原生应用, macOS 应用, iOS 应用, SSH 客户端, Git 客户端, AI 智能体, 本地 AI, 隐私",
+      "title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
+      "description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
+      "keywords": "FoxTerm Studio, 原生 macOS SSH 客户端, libgit2 Git 客户端, 本地 GGUF AI 智能体, 零遥测, 原生 iOS 应用, 开发者工具",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -82,8 +83,8 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
-      "og:description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
+      "og:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
+      "og:description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
       "og:url": "https://foxterm.app/zh-hans/",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
@@ -91,8 +92,8 @@
       "og:image:height": "180",
       "og:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准",
-      "twitter:description": "一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。",
+      "twitter:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
+      "twitter:description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/zh-hans/\",\"name\":\"FoxTerm\",\"description\":\"一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/zh-hans/#apps\",\"name\":\"FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxgit\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/zh-hans/uchat\"}}]}]}"
@@ -299,11 +300,83 @@
         ],
         "subtitle": [
           "一个原生终端、一个原生 Git 客户端、一个原生 AI 智能体。每款都能独当一面，合在一起，覆盖从终端到模型之间的工作。"
+        ],
+        "pricing": {
+          "foxterm": "永久免费",
+          "foxgit": "免费试用 · 一次买断",
+          "uchat": "免费 · 自带密钥 / 本地 GGUF"
+        }
+      },
+      "workflow": {
+        "label": [
+          "端到端工作流"
+        ],
+        "title": [
+          "提示、审查、上线。"
+        ],
+        "steps": [
+          {
+            "title": [
+              "生成并打磨代码"
+            ]
+          },
+          {
+            "title": [
+              "审阅 Diff，按行提交"
+            ]
+          },
+          {
+            "title": [
+              "经由 SSH、Docker 或 Podman 部署上线"
+            ]
+          }
         ]
       },
       "principles": {
         "label": [
           "02 / 共同标准"
+        ]
+      },
+      "proof": {
+        "label": [
+          "用数字说话"
+        ],
+        "title": [
+          "独立开发，标准不减。"
+        ],
+        "items": [
+          {
+            "value": [
+              "3"
+            ],
+            "label": [
+              "款原生 Apple 应用"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "个账号要求"
+            ]
+          },
+          {
+            "value": [
+              "0"
+            ],
+            "label": [
+              "个追踪 SDK"
+            ]
+          },
+          {
+            "value": [
+              "28+"
+            ],
+            "label": [
+              "家 AI 模型供应商"
+            ]
+          }
         ]
       },
       "closing": {
