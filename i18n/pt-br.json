@@ -3382,11 +3382,47 @@
       "note": [
         "Toda conexão — local, LAN ou remota — usa QUIC/TLS 1.3. Os dois lados provam possuir o token fxe_ de 256 bits sem que ele jamais cruze a rede; o mDNS publica a porta e a impressão do certificado, nunca o token; cinco falhas bloqueiam o par por 60 segundos. O token tem o poder de uma chave SSH — e pode ser rotacionado a qualquer momento."
       ],
-      "commandsLabel": [
-        "Instale no host remoto e cole a URI impressa no FoxEditor:"
-      ],
       "cta": [
         "Ler FoxEditorAgent no GitHub"
+      ],
+      "or": [
+        "ou"
+      ],
+      "moreInstall": [
+        "Mais métodos de instalação no GitHub"
+      ]
+    },
+    "agentInstall": {
+      "label": [
+        "FoxEditorAgent"
+      ],
+      "title": [
+        "Local, remoto —",
+        "um só FoxEditorAgent."
+      ],
+      "lede": [
+        "O FoxEditor roda no App Sandbox, então os serviços de linguagem — e qualquer espaço de trabalho hospedado em outro lugar — são fornecidos pelo FoxEditorAgent. Neste Mac é desenvolvimento local; em outra máquina, desenvolvimento remoto; a instalação é a mesma."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Desenvolvimento local"
+          ],
+          "body": [
+            "O FoxEditor roda no App Sandbox, então os serviços de linguagem precisam do FoxEditorAgent mesmo neste Mac. Instale-o localmente, cole a URI impressa e o agente hospeda os servidores de linguagem e ferramentas pelo endpoint loopback (127.0.0.1:58920)."
+          ]
+        },
+        {
+          "title": [
+            "Desenvolvimento remoto"
+          ],
+          "body": [
+            "Instale o mesmo agente no host remoto e conecte via LAN (mDNS), uma porta fixa, VPN ou um túnel SSH. Arquivos, servidores de linguagem, terminais, tarefas e portas ficam nessa máquina."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Instale neste Mac ou em um host remoto e cole a URI impressa no FoxEditor:"
       ]
     }
   }

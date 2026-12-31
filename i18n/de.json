@@ -3383,11 +3383,47 @@
       "note": [
         "Jede lokale, LAN- und Remote-Verbindung nutzt QUIC/TLS 1.3. Beide Seiten beweisen das 256-Bit-fxe_-Token, ohne es je über die Leitung zu schicken; mDNS veröffentlicht Port und Zertifikats-Fingerabdruck, niemals das Token; fünf Fehlversuche sperren den Peer für 60 Sekunden. Das Token ist so mächtig wie ein SSH-Schlüssel – und jederzeit rotierbar."
       ],
-      "commandsLabel": [
-        "Auf dem Remote-Host installieren und die ausgegebene URI in FoxEditor einfügen:"
-      ],
       "cta": [
         "FoxEditorAgent auf GitHub lesen"
+      ],
+      "or": [
+        "oder"
+      ],
+      "moreInstall": [
+        "Weitere Installationsmethoden auf GitHub"
+      ]
+    },
+    "agentInstall": {
+      "label": [
+        "FoxEditorAgent"
+      ],
+      "title": [
+        "Lokal, remote –",
+        "ein FoxEditorAgent."
+      ],
+      "lede": [
+        "FoxEditor läuft in der App-Sandbox, deshalb werden Sprachdienste – und jeder Workspace, der woanders gehostet wird – von FoxEditorAgent bereitgestellt. Auf diesem Mac ist es lokale Entwicklung, auf einer anderen Maschine Remote-Entwicklung; die Installation ist dieselbe."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Lokale Entwicklung"
+          ],
+          "body": [
+            "FoxEditor läuft in der App-Sandbox, deshalb brauchen Sprachdienste auch auf diesem Mac FoxEditorAgent. Installiere ihn lokal, füge die ausgegebene URI ein, und der Agent hostet Language-Server und Werkzeuge über den Loopback-Endpunkt (127.0.0.1:58920)."
+          ]
+        },
+        {
+          "title": [
+            "Remote-Entwicklung"
+          ],
+          "body": [
+            "Installiere denselben Agent auf dem Remote-Host und verbinde über LAN (mDNS), einen festen Port, VPN oder einen SSH-Tunnel. Dateien, Language-Server, Terminals, Tasks und Ports bleiben auf dieser Maschine."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Auf diesem Mac oder einem Remote-Host installieren und die ausgegebene URI in FoxEditor einfügen:"
       ]
     }
   }

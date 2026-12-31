@@ -3192,6 +3192,26 @@ input[type="submit"] {
 .agent-commands code + code {
   margin-top: 2px;
 }
+.agent-commands__or {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 0;
+  color: #71717a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.9;
+}
+.agent-commands__or::before,
+.agent-commands__or::after {
+  content: "";
+  width: 18px;
+  height: 1px;
+  flex: none;
+  background: rgba(255, 255, 255, 0.08);
+}
 
 /* Shared hover reaction for product logos inside links, lists and footers */
 .logo-pop {

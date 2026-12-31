@@ -3382,11 +3382,47 @@
       "note": [
         "Toda conexión — local, LAN o remota — usa QUIC/TLS 1.3. Ambos lados demuestran poseer el token fxe_ de 256 bits sin que cruce nunca la red; mDNS publica el puerto y la huella del certificado, nunca el token; cinco fallos bloquean al par durante 60 segundos. El token tiene el poder de una clave SSH — y puede rotarse en cualquier momento."
       ],
-      "commandsLabel": [
-        "Instálalo en el host remoto y pega la URI impresa en FoxEditor:"
-      ],
       "cta": [
         "Leer FoxEditorAgent en GitHub"
+      ],
+      "or": [
+        "o"
+      ],
+      "moreInstall": [
+        "Más métodos de instalación en GitHub"
+      ]
+    },
+    "agentInstall": {
+      "label": [
+        "FoxEditorAgent"
+      ],
+      "title": [
+        "Local, remoto —",
+        "un solo FoxEditorAgent."
+      ],
+      "lede": [
+        "FoxEditor se ejecuta en el App Sandbox, así que los servicios de lenguaje —y cualquier espacio de trabajo alojado en otro sitio— los proporciona FoxEditorAgent. En este Mac es desarrollo local; en otra máquina, desarrollo remoto; la instalación es la misma."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Desarrollo local"
+          ],
+          "body": [
+            "FoxEditor se ejecuta en el App Sandbox, por lo que los servicios de lenguaje necesitan FoxEditorAgent incluso en este Mac. Instálalo en local, pega la URI impresa y el agente aloja los servidores de lenguaje y las herramientas a través del endpoint loopback (127.0.0.1:58920)."
+          ]
+        },
+        {
+          "title": [
+            "Desarrollo remoto"
+          ],
+          "body": [
+            "Instala el mismo agente en el host remoto y conéctate por LAN (mDNS), un puerto fijo, VPN o un túnel SSH. Los archivos, servidores de lenguaje, terminales, tareas y puertos se quedan en esa máquina."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Instálalo en este Mac o en un host remoto y pega la URI impresa en FoxEditor:"
       ]
     }
   }

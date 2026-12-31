@@ -3521,11 +3521,47 @@
       "note": [
         "本机、局域网与远端的连接全部使用 QUIC/TLS 1.3。双方都在 Token 永不上线的前提下证明自己持有 256 位 fxe_ Token；mDNS 只发布端口与证书指纹，从不发布 Token；同一来源连续 5 次失败会锁定 60 秒。Token 的权限等同 SSH 私钥，并且可以随时轮换。"
       ],
-      "commandsLabel": [
-        "在远端主机安装，再把打印出的 URI 粘贴进 FoxEditor："
-      ],
       "cta": [
         "在 GitHub 查看 FoxEditorAgent"
+      ],
+      "or": [
+        "或"
+      ],
+      "moreInstall": [
+        "更多安装方式见 GitHub"
+      ]
+    },
+    "agentInstall": {
+      "label": [
+        "FoxEditorAgent"
+      ],
+      "title": [
+        "本地，远程，",
+        "同一个 FoxEditorAgent。"
+      ],
+      "lede": [
+        "FoxEditor 以沙盒方式运行，因此语言服务以及任何托管在别处的工作区，都由 FoxEditorAgent 提供。在同一台 Mac 上运行就是本地开发，在另一台机器上运行就是远程开发——安装方式完全相同。"
+      ],
+      "cards": [
+        {
+          "title": [
+            "本地开发"
+          ],
+          "body": [
+            "FoxEditor 运行在 App Sandbox 中，所以即使在同一台 Mac 上，语言服务也需要 FoxEditorAgent。在本机安装后粘贴打印出的 URI，Agent 通过回环端点（127.0.0.1:58920）托管语言服务器与工具。"
+          ]
+        },
+        {
+          "title": [
+            "远程开发"
+          ],
+          "body": [
+            "在远端主机安装同一个 Agent，通过局域网（mDNS）、固定端口、VPN 或 SSH 隧道连接。文件、语言服务器、终端、任务与端口都留在那台机器上。"
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "在本机或远端主机安装，再把打印出的 URI 粘贴进 FoxEditor："
       ]
     }
   }

@@ -3604,11 +3604,47 @@
       "note": [
         "Every local, LAN and remote connection is QUIC/TLS 1.3. Both sides prove the 256-bit fxe_ token without it ever crossing the wire; mDNS publishes the port and certificate fingerprint but never the token; five failed attempts lock the peer out for 60 seconds. The token is as powerful as an SSH key — and can be rotated at any time."
       ],
-      "commandsLabel": [
-        "Install on the remote host, then paste the printed URI into FoxEditor:"
-      ],
       "cta": [
         "Read FoxEditorAgent on GitHub"
+      ],
+      "or": [
+        "or"
+      ],
+      "moreInstall": [
+        "More install methods on GitHub"
+      ]
+    },
+    "agentInstall": {
+      "label": [
+        "FoxEditorAgent"
+      ],
+      "title": [
+        "Local, remote —",
+        "one FoxEditorAgent."
+      ],
+      "lede": [
+        "FoxEditor is sandboxed, so language services — and any workspace hosted elsewhere — are delivered by FoxEditorAgent. Run it on this Mac for local development, or on another machine for remote development; the install is identical."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Local development"
+          ],
+          "body": [
+            "FoxEditor runs in the App Sandbox, so language services need FoxEditorAgent even on this Mac. Install it locally, paste the printed URI, and the agent hosts the language servers and tools over the loopback endpoint (127.0.0.1:58920)."
+          ]
+        },
+        {
+          "title": [
+            "Remote development"
+          ],
+          "body": [
+            "Install the same agent on the remote host and connect over LAN (mDNS), a fixed port, a VPN or an SSH tunnel. Files, language servers, terminals, tasks and ports stay on that machine."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Install on this Mac or a remote host, then paste the printed URI into FoxEditor:"
       ]
     }
   }
