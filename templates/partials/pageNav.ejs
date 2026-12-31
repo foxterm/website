@@ -1,0 +1,40 @@
+<nav
+  class="page-nav"
+  data-page-nav
+  aria-label="<%= t['pageNav.title.0'] %>"
+>
+  <button
+    type="button"
+    class="page-nav__trigger"
+    data-page-nav-toggle
+    aria-expanded="false"
+    aria-controls="page-nav-panel"
+  >
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path
+        d="M5 4h8M3 8h10M5 12h8"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+      />
+    </svg>
+    <span><%= t["pageNav.title.0"] %></span>
+  </button>
+
+  <div class="page-nav__panel" id="page-nav-panel" data-page-nav-panel>
+    <div class="page-nav__title"><%= t["pageNav.title.0"] %></div>
+    <div class="page-nav__list">
+      <% for (let i = 0; i < pageNavItems.length; i++) { const item = pageNavItems[i]; %>
+      <a
+        class="page-nav__link<%= i === 0 ? ' is-active' : '' %>"
+        href="#<%= item.id %>"
+        data-page-nav-link="<%= item.id %>"
+        <%- i === 0 ? 'aria-current="location"' : '' %>
+      >
+        <span class="page-nav__dot" aria-hidden="true"></span>
+        <span class="page-nav__label"><%= item.label %></span>
+      </a>
+      <% } %>
+    </div>
+  </div>
+</nav>

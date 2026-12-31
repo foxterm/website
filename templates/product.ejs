@@ -33,7 +33,7 @@
 
     <main>
       <!-- Hero -->
-      <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14">
+      <section id="overview" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 scroll-mt-24">
         <a
           href="<%= homeHref %>"
           class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.14em] text-zinc-500 hover:text-zinc-200 transition-colors"
@@ -79,7 +79,7 @@
             </p>
 
             <div class="mt-6 flex flex-wrap gap-2">
-              <% for (let i = 0; i < 6; i++) { %>
+              <% for (let i = 0; i < (app.id === "foxeditor" ? 8 : 6); i++) { %>
               <span class="product-tag"><%= t["hero.tags." + i + ".0"] %></span>
               <% } %>
             </div>
@@ -322,6 +322,7 @@
       <% } %>
 
       <% if (app.id === "foxeditor") { %>
+      <%- include("partials/editorCapabilities") %>
       <%- include("partials/editorAi") %>
       <% } %>
 
@@ -474,6 +475,24 @@
           </div>
         </div>
       </section>
+      <%
+        const pageNavItems = [
+          { id: "overview", label: t["pageNav.overview.0"] },
+          { id: "features", label: t["pageNav.features.0"] },
+        ];
+        if (app.gallery && app.gallery.length)
+          pageNavItems.push({ id: "screenshots", label: t["pageNav.showcase.0"] });
+        if (app.id === "foxeditor") {
+          pageNavItems.push({ id: "language-services", label: t["languageServices.label.0"] });
+          pageNavItems.push({ id: "remote-development", label: t["remoteDev.label.0"] });
+        }
+        if (app.id === "foxgit" || app.id === "foxeditor")
+          pageNavItems.push({ id: "models", label: t["pageNav.models.0"] });
+        pageNavItems.push({ id: "standards", label: t["pageNav.standards.0"] });
+        pageNavItems.push({ id: "faq", label: t["pageNav.faq.0"] });
+        pageNavItems.push({ id: "download", label: t["site.nav.download"] });
+      %>
+      <%- include("partials/pageNav", { pageNavItems }) %>
     </main>
 
     <%- footer %>

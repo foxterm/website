@@ -72,6 +72,44 @@
           "body": "Uma política de privacidade e um conjunto de termos cobrem todos os produtos da família. Dizemos em linguagem simples o que os apps fazem e para onde se conectam."
         }
       ]
+    },
+    "pageNav": {
+      "title": [
+        "NESTA PÁGINA"
+      ],
+      "overview": [
+        "Visão geral"
+      ],
+      "features": [
+        "Recursos"
+      ],
+      "showcase": [
+        "Telas"
+      ],
+      "models": [
+        "Modelos"
+      ],
+      "standards": [
+        "Padrões"
+      ],
+      "architecture": [
+        "Arquitetura"
+      ],
+      "security": [
+        "Segurança"
+      ],
+      "guides": [
+        "Guias"
+      ],
+      "useCases": [
+        "Casos de uso"
+      ],
+      "pricing": [
+        "Preços"
+      ],
+      "faq": [
+        "Perguntas frequentes"
+      ]
     }
   },
   "_seo": {
@@ -2979,6 +3017,12 @@
         ],
         [
           "App Sandbox"
+        ],
+        [
+          "LSP via agente"
+        ],
+        [
+          "Dev remoto"
         ]
       ],
       "cta": [
@@ -3235,6 +3279,108 @@
       ],
       "note": [
         "O FoxEditor não inclui nem baixa pesos de modelos. Baixe o arquivo .gguf Q4_K_M único, importe-o em Ajustes e confira a licença antes de usar. O catálogo integrado também inclui Qwen2.5-Coder 0.5B, Llama 3.2 3B e DeepSeek-Coder 6.7B."
+      ]
+    },
+    "languageServices": {
+      "label": [
+        "SERVIÇOS DE LINGUAGEM"
+      ],
+      "title": [
+        "Servidores de linguagem de verdade,",
+        "via foxeditor-agent."
+      ],
+      "lede": [
+        "O FoxEditor não inclui servidores de linguagem — ele roda no App Sandbox. A inteligência de linguagem vem do foxeditor-agent, que hospeda o pool de processos stdio LSP 3.17 para vários espaços de trabalho e linguagens, neste Mac ou em um host remoto, com enquadramento Content-Length exato. Diagnósticos, autocompletar e navegação vão direto do servidor para o editor."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Servidores em um comando"
+          ],
+          "body": [
+            "No host do agente, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) e Lua são instalados em ~/.foxeditor/lsp/ com um comando; qualquer outro servidor pode ser apontado diretamente. O FoxEditor não inclui nem executa servidores de linguagem."
+          ]
+        },
+        {
+          "title": [
+            "Traga seu próprio servidor"
+          ],
+          "body": [
+            "Na configuração do agente, qualquer linguagem pode apontar para um binário próprio, com seus argumentos e ambiente. Ordem de resolução: sua configuração, a instalação gerenciada e depois o PATH do shell de login do agente — incluindo nvm, Homebrew, asdf e mise."
+          ]
+        },
+        {
+          "title": [
+            "Local ou remoto, o mesmo pool"
+          ],
+          "body": [
+            "Se o agente roda neste Mac ou em um host remoto, é ele quem hospeda os servidores; diagnósticos e autocompletar voltam ao FoxEditor pela mesma conexão QUIC criptografada."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Instale e inspecione servidores com o agente:"
+      ],
+      "serversLabel": [
+        "Servidores populares"
+      ]
+    },
+    "remoteDev": {
+      "label": [
+        "DESENVOLVIMENTO REMOTO"
+      ],
+      "title": [
+        "Espaços de trabalho remotos.",
+        "Sensação de local."
+      ],
+      "lede": [
+        "Conecte o FoxEditor ao foxeditor-agent — um único binário Go estático para macOS e Linux, arm64 e amd64 — por uma conexão QUIC/TLS 1.3 autenticada por token. Arquivos, servidores de linguagem, terminais, tarefas e portas ficam do outro lado; a edição continua aqui."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Arquivos limitados ao workspace, vigiados ao vivo"
+          ],
+          "body": [
+            "Ler, escrever, renomear e excluir dentro da raiz do workspace, com gravações atômicas e contenção de links simbólicos. A vigilância recursiva tem debounce e ignora .git, node_modules e outras pastas pesadas."
+          ]
+        },
+        {
+          "title": [
+            "Servidores de linguagem onde está o código"
+          ],
+          "body": [
+            "O mesmo pool LSP 3.17 roda no host remoto — até 16 processos por conexão, em vários espaços de trabalho e linguagens."
+          ]
+        },
+        {
+          "title": [
+            "Terminal, tarefas e redirecionamento de portas"
+          ],
+          "body": [
+            "Sessões PTY interativas com redimensionamento ao vivo, comandos de build/teste/Git em streaming canceláveis por grupo de processos e encaminhamento TCP por fluxos QUIC — loopback por padrão, mais via lista de permissões."
+          ]
+        },
+        {
+          "title": [
+            "Uma queda não mata o trabalho"
+          ],
+          "body": [
+            "Sessões de terminal, LSP, tarefa e vigilância pertencem ao daemon, não ao transporte. Elas sobrevivem a uma queda por uma janela de retomada de 300 segundos, e os eventos em buffer são reproduzidos em ordem."
+          ]
+        }
+      ],
+      "noteTitle": [
+        "Criptografado de ponta a ponta. Autenticado por token. Descoberto."
+      ],
+      "note": [
+        "Toda conexão — local, LAN ou remota — usa QUIC/TLS 1.3. Os dois lados provam possuir o token fxe_ de 256 bits sem que ele jamais cruze a rede; o mDNS publica a porta e a impressão do certificado, nunca o token; cinco falhas bloqueiam o par por 60 segundos. O token tem o poder de uma chave SSH — e pode ser rotacionado a qualquer momento."
+      ],
+      "commandsLabel": [
+        "Instale no host remoto e cole a URI impressa no FoxEditor:"
+      ],
+      "cta": [
+        "Ler foxeditor-agent no GitHub"
       ]
     }
   }

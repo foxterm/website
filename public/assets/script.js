@@ -557,3 +557,86 @@
     activate(0, { instant: true });
   });
 })();
+
+/* ===== Floating page navigation (anchor rail) ===== */
+(function () {
+  var nav = document.querySelector("[data-page-nav]");
+  if (!nav) return;
+  var toggle = nav.querySelector("[data-page-nav-toggle]");
+  var links = Array.prototype.slice.call(
+    nav.querySelectorAll("[data-page-nav-link]"),
+  );
+  var items = links
+    .map(function (link) {
+      return {
+        link: link,
+        el: document.getElementById(link.getAttribute("data-page-nav-link")),
+      };
+    })
+    .filter(function (item) {
+      return !!item.el;
+    });
+
+  function setOpen(open) {
+    nav.classList.toggle("is-open", open);
+    if (toggle) toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      setOpen(!nav.classList.contains("is-open"));
+    });
+  }
+  document.addEventListener("click", function (event) {
+    if (!nav.classList.contains("is-open")) return;
+    if (!nav.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") setOpen(false);
+  });
+  links.forEach(function (link) {
+    link.addEventListener("click", function () {
+      setOpen(false);
+    });
+  });
+
+  var activeId = "";
+  function update() {
+    nav.classList.toggle("is-visible", window.scrollY > 260);
+    if (!items.length) return;
+    var probe = window.scrollY + Math.min(window.innerHeight * 0.3, 260);
+    var current = items[0];
+    for (var i = 0; i < items.length; i++) {
+      var top = items[i].el.getBoundingClientRect().top + window.scrollY;
+      if (top <= probe) current = items[i];
+    }
+    if (
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 4
+    ) {
+      current = items[items.length - 1];
+    }
+    var nextId = current.link.getAttribute("data-page-nav-link");
+    if (nextId === activeId) return;
+    activeId = nextId;
+    items.forEach(function (item) {
+      var isActive = item.link === current.link;
+      item.link.classList.toggle("is-active", isActive);
+      if (isActive) item.link.setAttribute("aria-current", "location");
+      else item.link.removeAttribute("aria-current");
+    });
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      ticking = false;
+      update();
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  update();
+})();

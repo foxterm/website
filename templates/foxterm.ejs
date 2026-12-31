@@ -12,7 +12,7 @@
     <%- nav %>
     <main>
       <!-- Hero -->
-      <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-12 sm:pb-16">
+      <section id="overview" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-12 sm:pb-16 scroll-mt-24">
         <a
           href="<%= navCfg.logoHref %>"
           class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.14em] text-zinc-500 hover:text-zinc-200 transition-colors"
@@ -1450,6 +1450,21 @@
 
       <%- advisory %>
 
+      <%
+        const pageNavItems = [
+          { id: "overview", label: t["pageNav.overview.0"] },
+          { id: "architecture", label: t["pageNav.architecture.0"] },
+          { id: "security", label: t["pageNav.security.0"] },
+          { id: "features", label: t["pageNav.features.0"] },
+          { id: "gguf-guide", label: t["pageNav.guides.0"] },
+          { id: "use-cases", label: t["pageNav.useCases.0"] },
+          { id: "pricing", label: t["pageNav.pricing.0"] },
+          { id: "why-free", label: t["whyFree.badge.0"] },
+          { id: "faq", label: t["pageNav.faq.0"] },
+          { id: "download", label: t["site.nav.download"] },
+        ];
+      %>
+      <%- include("partials/pageNav", { pageNavItems }) %>
     </main>
 
     <!-- Footer -->

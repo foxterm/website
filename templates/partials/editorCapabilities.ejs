@@ -1,0 +1,152 @@
+<!-- Language services -->
+<section id="language-services" class="relative z-10 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+    <div class="max-w-3xl">
+      <div
+        class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+      >
+        <%= t["languageServices.label.0"] %>
+      </div>
+      <h2
+        class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]"
+      >
+        <%= t["languageServices.title.0"] %>
+        <span class="product-gradient-text"><%= t["languageServices.title.1"] %></span>
+      </h2>
+      <p class="mt-4 text-sm sm:text-base leading-relaxed text-zinc-400">
+        <%= t["languageServices.lede.0"] %>
+      </p>
+    </div>
+
+    <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <% for (let i = 0; i < 3; i++) { %>
+      <div class="product-feature">
+        <div class="product-feature__icon">
+          <% if (i === 0) { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-5 6 5 6M15 6l5 6-5 6" /></svg>
+          <% } else if (i === 1) { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /><circle cx="9" cy="7" r="2" /><circle cx="15" cy="12" r="2" /><circle cx="8" cy="17" r="2" /></svg>
+          <% } else { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M4 12h16" /><path d="M12 4c2.3 2.2 3.5 5 3.5 8s-1.2 5.8-3.5 8c-2.3-2.2-3.5-5-3.5-8s1.2-5.8 3.5-8Z" /></svg>
+          <% } %>
+        </div>
+        <h3 class="mt-5 text-base font-bold tracking-tight text-white">
+          <%= t["languageServices.cards." + i + ".title.0"] %>
+        </h3>
+        <p class="mt-2 text-xs sm:text-sm leading-relaxed text-zinc-400">
+          <%= t["languageServices.cards." + i + ".body.0"] %>
+        </p>
+      </div>
+      <% } %>
+    </div>
+
+    <div class="mt-7">
+      <div
+        class="font-mono text-[10px] font-semibold tracking-[0.14em] text-zinc-500"
+      >
+        <%= t["languageServices.serversLabel.0"] %>
+      </div>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <% const languageServers = ["Go · gopls", "TypeScript · typescript-language-server", "Python · Pyright", "PHP · Intelephense", "Rust · rust-analyzer", "C/C++ · clangd", "Lua · Lua Language Server"]; %>
+        <% for (const server of languageServers) { %>
+        <span class="product-tag"><%= server %></span>
+        <% } %>
+      </div>
+    </div>
+
+    <div class="agent-commands">
+      <div class="agent-commands__label">
+        <%= t["languageServices.commandsLabel.0"] %>
+      </div>
+      <code>foxeditor-agent lsp install &lt;language&gt;</code>
+      <code>foxeditor-agent lsp list</code>
+      <code>foxeditor-agent doctor</code>
+    </div>
+  </div>
+</section>
+
+<!-- Remote development -->
+<section id="remote-development" class="relative z-10 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+    <div class="max-w-3xl">
+      <div
+        class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+      >
+        <%= t["remoteDev.label.0"] %>
+      </div>
+      <h2
+        class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]"
+      >
+        <%= t["remoteDev.title.0"] %>
+        <span class="product-gradient-text"><%= t["remoteDev.title.1"] %></span>
+      </h2>
+      <p class="mt-4 text-sm sm:text-base leading-relaxed text-zinc-400">
+        <%= t["remoteDev.lede.0"] %>
+      </p>
+    </div>
+
+    <div class="mt-9 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+      <% for (let i = 0; i < 4; i++) { %>
+      <div class="product-feature">
+        <div class="product-feature__icon">
+          <% if (i === 0) { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" /></svg>
+          <% } else if (i === 1) { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 8 4.5-8 4.5-8-4.5L12 4Z" /><path d="m4 13 8 4.5 8-4.5" /></svg>
+          <% } else if (i === 2) { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2" /><path d="m7 9 3 3-3 3M13 15h4" /></svg>
+          <% } else { %>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6L20 8" /><path d="M20 4v4h-4" /></svg>
+          <% } %>
+        </div>
+        <h3 class="mt-5 text-base font-bold tracking-tight text-white">
+          <%= t["remoteDev.cards." + i + ".title.0"] %>
+        </h3>
+        <p class="mt-2 text-xs sm:text-sm leading-relaxed text-zinc-400">
+          <%= t["remoteDev.cards." + i + ".body.0"] %>
+        </p>
+      </div>
+      <% } %>
+    </div>
+
+    <div
+      class="mt-8 rounded-2xl border border-white/[0.07] bg-zinc-900/35 p-5 sm:p-6"
+    >
+      <div
+        class="font-mono text-[10px] font-semibold tracking-[0.14em] text-zinc-500"
+      >
+        <%= t["remoteDev.noteTitle.0"] %>
+      </div>
+      <p class="mt-3 text-xs sm:text-sm leading-relaxed text-zinc-400">
+        <%= t["remoteDev.note.0"] %>
+      </p>
+    </div>
+
+    <div class="agent-commands">
+      <div class="agent-commands__label">
+        <%= t["remoteDev.commandsLabel.0"] %>
+      </div>
+      <code>curl -fsSL https://raw.githubusercontent.com/foxterm/foxeditor-agent/main/scripts/install.sh | bash</code>
+      <code>foxeditor-agent token</code>
+    </div>
+
+    <div class="mt-7">
+      <a
+        href="https://github.com/foxterm/foxeditor-agent"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] hover:bg-white/[0.06] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
+      >
+        <img
+          src="/assets/github.svg"
+          alt=""
+          width="18"
+          height="18"
+          class="w-[18px] h-[18px] object-contain invert opacity-70"
+        />
+        <span><%= t["remoteDev.cta.0"] %></span>
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="w-3.5 h-3.5"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </a>
+    </div>
+  </div>
+</section>

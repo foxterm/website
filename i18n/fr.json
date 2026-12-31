@@ -72,6 +72,44 @@
           "body": "Une politique de confidentialité et un ensemble de conditions couvrent tous les produits de la famille. Nous expliquons simplement ce que font les apps et à quoi elles se connectent."
         }
       ]
+    },
+    "pageNav": {
+      "title": [
+        "SUR CETTE PAGE"
+      ],
+      "overview": [
+        "Aperçu"
+      ],
+      "features": [
+        "Fonctions"
+      ],
+      "showcase": [
+        "Écrans"
+      ],
+      "models": [
+        "Modèles"
+      ],
+      "standards": [
+        "Principes"
+      ],
+      "architecture": [
+        "Architecture"
+      ],
+      "security": [
+        "Sécurité"
+      ],
+      "guides": [
+        "Guides"
+      ],
+      "useCases": [
+        "Cas d’usage"
+      ],
+      "pricing": [
+        "Tarifs"
+      ],
+      "faq": [
+        "FAQ"
+      ]
     }
   },
   "_seo": {
@@ -2979,6 +3017,12 @@
         ],
         [
           "App Sandbox"
+        ],
+        [
+          "LSP via l’agent"
+        ],
+        [
+          "Dév. distant"
         ]
       ],
       "cta": [
@@ -3235,6 +3279,108 @@
       ],
       "note": [
         "FoxEditor n'inclut ni ne télécharge les poids des modèles. Téléchargez le fichier .gguf Q4_K_M unique, importez-le dans Réglages et vérifiez sa licence avant utilisation. Le catalogue intégré contient aussi Qwen2.5-Coder 0.5B, Llama 3.2 3B et DeepSeek-Coder 6.7B."
+      ]
+    },
+    "languageServices": {
+      "label": [
+        "SERVICES DE LANGAGE"
+      ],
+      "title": [
+        "De vrais serveurs de langage,",
+        "via foxeditor-agent."
+      ],
+      "lede": [
+        "FoxEditor n'embarque pas de serveurs de langage — il tourne dans le bac à sable (App Sandbox). L'intelligence de langage vient de foxeditor-agent : il héberge le pool de processus stdio LSP 3.17 pour plusieurs espaces de travail et langages, sur ce Mac ou un hôte distant, avec un cadrage Content-Length exact. Diagnostics, complétion et navigation vont directement du serveur à l'éditeur."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Des serveurs en une commande"
+          ],
+          "body": [
+            "Sur l'hôte de l'agent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) et Lua s'installent dans ~/.foxeditor/lsp/ en une commande ; tout autre serveur peut être pointé directement. FoxEditor n'embarque ni ne lance aucun serveur de langage."
+          ]
+        },
+        {
+          "title": [
+            "Apportez votre propre serveur"
+          ],
+          "body": [
+            "Dans la configuration de l'agent, chaque langage peut pointer vers le binaire de votre choix, avec ses arguments et son environnement. Ordre de résolution : votre configuration, l'installation gérée, puis le PATH du shell de connexion de l'agent — nvm, Homebrew, asdf et mise compris."
+          ]
+        },
+        {
+          "title": [
+            "En local ou à distance, le même pool"
+          ],
+          "body": [
+            "Que l'agent tourne sur le même Mac ou sur un hôte distant, c'est lui qui héberge les serveurs ; diagnostics et complétions reviennent dans FoxEditor par la même connexion QUIC chiffrée."
+          ]
+        }
+      ],
+      "commandsLabel": [
+        "Installez et inspectez les serveurs avec l'agent :"
+      ],
+      "serversLabel": [
+        "Serveurs populaires"
+      ]
+    },
+    "remoteDev": {
+      "label": [
+        "DÉVELOPPEMENT À DISTANCE"
+      ],
+      "title": [
+        "Des espaces de travail à distance.",
+        "La sensation du local."
+      ],
+      "lede": [
+        "Connectez FoxEditor à foxeditor-agent — un unique binaire Go statique pour macOS et Linux, arm64 et amd64 — via une seule connexion QUIC/TLS 1.3 authentifiée par jeton. Fichiers, serveurs de langage, terminaux, tâches et ports restent de l'autre côté ; l'édition reste ici."
+      ],
+      "cards": [
+        {
+          "title": [
+            "Des fichiers clos à l'espace de travail, surveillés en direct"
+          ],
+          "body": [
+            "Lire, écrire, renommer et supprimer dans la racine du workspace, avec écritures atomiques et confinement des liens symboliques. La surveillance récursive est dégroupée et ignore .git, node_modules et autres dossiers lourds."
+          ]
+        },
+        {
+          "title": [
+            "Les serveurs de langage là où est le code"
+          ],
+          "body": [
+            "Le même pool LSP 3.17 tourne sur l'hôte distant — jusqu'à 16 processus par connexion, sur plusieurs espaces de travail et langages."
+          ]
+        },
+        {
+          "title": [
+            "Terminal, tâches et redirections de ports"
+          ],
+          "body": [
+            "Sessions PTY interactives avec redimensionnement en direct, commandes de build/test/Git en streaming annulables par groupe de processus, et redirection TCP sur des flux QUIC — loopback par défaut, le reste sur liste blanche."
+          ]
+        },
+        {
+          "title": [
+            "Une coupure ne tue pas le travail"
+          ],
+          "body": [
+            "Les sessions terminal, LSP, tâches et surveillance appartiennent au démon, pas au transport. Elles survivent à une coupure pendant une fenêtre de reprise de 300 secondes, et les événements mis en mémoire sont rejoués dans l’ordre."
+          ]
+        }
+      ],
+      "noteTitle": [
+        "Chiffré de bout en bout. Authentifié par jeton. Découvrable."
+      ],
+      "note": [
+        "Chaque connexion — locale, LAN ou distante — utilise QUIC/TLS 1.3. Les deux côtés prouvent la possession du jeton fxe_ de 256 bits sans qu'il traverse jamais le réseau ; mDNS publie le port et l'empreinte du certificat, jamais le jeton ; cinq échecs bloquent le pair pendant 60 secondes. Le jeton a la puissance d'une clé SSH — et se fait tourner à tout moment."
+      ],
+      "commandsLabel": [
+        "Installez sur l'hôte distant, puis collez l'URI imprimée dans FoxEditor :"
+      ],
+      "cta": [
+        "Lire foxeditor-agent sur GitHub"
       ]
     }
   }
