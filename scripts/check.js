@@ -150,6 +150,22 @@ for (const [pageName, cfg] of PAGES) {
         );
       }
     }
+
+    const productCfg = (CFG.products || []).find((p) => p.page === pageName);
+
+    // FoxEditor 为预发布特色产品：不展示截图
+    if (pageName === "foxeditor") {
+      if (/id="screenshots"|data-showcase/.test(raw))
+        issues.push(`[待上架] ${code}/${pageName} 不应展示截图区域`);
+    }
+    // 所有预发布产品都不提供 App Store 下载入口
+    if (productCfg && productCfg.comingSoon) {
+      if (raw.includes("apps.apple.com"))
+        issues.push(`[待上架] ${code}/${pageName} 不应提供 App Store 链接`);
+      const comingSoon = packs[code]._shared?.site?.nav?.comingSoon;
+      if (comingSoon && !raw.includes(comingSoon))
+        issues.push(`[待上架] ${code}/${pageName} 缺少“${comingSoon}”状态`);
+    }
   }
 }
 
@@ -231,10 +247,10 @@ for (const p of CFG.products || []) {
     );
 }
 
-// 6) 品牌抽查：每种语言首页都必须出现三款产品名
+// 6) 品牌抽查：每种语言首页都必须出现全部产品名
 for (const [code] of LANGS) {
   const home = fs.readFileSync(outPath(code, "index"), "utf8");
-  for (const key of ["foxterm", "foxgit", "uchatAI"]) {
+  for (const key of ["foxterm", "foxgit", "foxeditor", "uchatAI"]) {
     const brand = packs[code]._shared?.brand?.[key]?.[0];
     if (brand && !home.includes(brand))
       issues.push(`[品牌] ${code} 首页缺少产品名 ${brand}`);
@@ -281,16 +297,34 @@ for (const [pageName, cfg] of PAGES) {
             issues.push(
               `[SEO] ${code}/${pageName} ${p.id} 缺少 DeveloperApplication`,
             );
-          if (
-            !app.offers ||
-            app.offers.price === undefined ||
-            !app.offers.priceCurrency
-          )
-            issues.push(`[SEO] ${code}/${pageName} ${p.id} 缺少 offers 价格`);
-          if (!app.downloadUrl || !app.downloadUrl.includes("/id" + p.storeId))
-            issues.push(
-              `[SEO] ${code}/${pageName} ${p.id} App Store 链接异常`,
-            );
+          if (p.comingSoon) {
+            if (app.offers)
+              issues.push(
+                `[SEO] ${code}/${pageName} ${p.id} 尚未上架，不应输出 offers`,
+              );
+            if (app.downloadUrl)
+              issues.push(
+                `[SEO] ${code}/${pageName} ${p.id} 尚未上架，不应输出 downloadUrl`,
+              );
+            if (app.screenshot)
+              issues.push(
+                `[SEO] ${code}/${pageName} ${p.id} 尚未上架，不应输出截图`,
+              );
+          } else {
+            if (
+              !app.offers ||
+              app.offers.price === undefined ||
+              !app.offers.priceCurrency
+            )
+              issues.push(`[SEO] ${code}/${pageName} ${p.id} 缺少 offers 价格`);
+            if (
+              !app.downloadUrl ||
+              !app.downloadUrl.includes("/id" + p.storeId)
+            )
+              issues.push(
+                `[SEO] ${code}/${pageName} ${p.id} App Store 链接异常`,
+              );
+          }
         }
       }
       if (!cfg.faq) continue;

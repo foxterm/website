@@ -211,10 +211,12 @@ function renderPage(langCode, pageName) {
     return {
       ...p,
       href: localizeHref(p.href),
+      comingSoon: !!p.comingSoon,
+      featured: !!p.featured,
       cardPreviewUrl: p.cardPreview || null,
       platform: p.platform || "",
       operatingSystem: p.operatingSystem || "macOS, iOS",
-      price: p.price || "0",
+      price: p.price ?? null,
       previewUrl: pickMedia(p.preview),
       gallery,
       phoneUrl: pickMedia(p.phone),
@@ -229,46 +231,65 @@ function renderPage(langCode, pageName) {
     };
   });
   const product = productLinks.find((p) => p.page === pageName) || null;
+  if (product && product.comingSoon)
+    navCfg.cta.labelKey = "site.nav.comingSoon";
 
   // 首页 JSON-LD 补充 FAQPage（语言包里的 jsonld 保持静态，构建时注入 FAQ）
   const seo = { ...(pack._seo[pageName] || {}) };
 
-  // 首页：在语言包基础节点（Organization / WebSite）之后，为三款应用输出
+  // 首页：在语言包基础节点（Organization / WebSite）之后，为每款产品输出
   // SoftwareApplication 节点。价格、平台与 App Store 链接都来自 config/site.json，
   // 因而每个语言/商店区域都会得到各自本地化的链接与定价说明。
   if (pageName === "index" && seo.jsonld) {
     try {
       const ld = JSON.parse(seo.jsonld);
       const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
-      const baseNodes = graph.filter(
-        (n) =>
-          n &&
-          n["@type"] !== "ItemList" &&
-          n["@type"] !== "SoftwareApplication",
-      );
-      const apps = productLinks.map((p) => ({
-        "@type": "SoftwareApplication",
-        "@id": `${canonicalUrl.split("#")[0]}#app-${p.id}`,
-        name: t[p.key],
-        description: (p.summary && p.summary[0]) || "",
-        operatingSystem: p.operatingSystem,
-        applicationCategory: "DeveloperApplication",
-        url: baseUrl + p.href,
-        image: baseUrl + p.logo,
-        screenshot: p.cardPreviewUrl ? baseUrl + p.cardPreviewUrl : undefined,
-        downloadUrl: p.storeUrl,
-        featureList: p.tags.map((tag) => tag[0]).join(", "),
-        inLanguage: lang.htmlLang,
-        publisher: { "@id": `${baseUrl}/#organization` },
-        offers: {
-          "@type": "Offer",
-          price: p.price,
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          url: p.storeUrl,
-          description: p.pricing,
-        },
-      }));
+      const baseNodes = graph
+        .filter(
+          (n) =>
+            n &&
+            n["@type"] !== "ItemList" &&
+            n["@type"] !== "SoftwareApplication",
+        )
+        .map((n) =>
+          n["@type"] === "WebSite"
+            ? {
+                ...n,
+                description: seo.description || n.description,
+                inLanguage: lang.htmlLang,
+              }
+            : n,
+        );
+      const apps = productLinks.map((p) => {
+        const node = {
+          "@type": "SoftwareApplication",
+          "@id": `${canonicalUrl.split("#")[0]}#app-${p.id}`,
+          name: t[p.key],
+          description: (p.summary && p.summary[0]) || "",
+          operatingSystem: p.operatingSystem,
+          applicationCategory: "DeveloperApplication",
+          url: baseUrl + p.href,
+          image: baseUrl + p.logo,
+          featureList: p.tags.map((tag) => tag[0]).join(", "),
+          inLanguage: lang.htmlLang,
+          publisher: { "@id": `${baseUrl}/#organization` },
+        };
+        if (!p.comingSoon) {
+          if (p.cardPreviewUrl)
+            node.screenshot = baseUrl + p.cardPreviewUrl;
+          if (p.storeUrl) node.downloadUrl = p.storeUrl;
+          if (p.price !== null)
+            node.offers = {
+              "@type": "Offer",
+              price: p.price,
+              priceCurrency: "USD",
+              availability: "https://schema.org/InStock",
+              url: p.storeUrl,
+              description: p.pricing,
+            };
+        }
+        return node;
+      });
       seo.jsonld = JSON.stringify({
         "@context": "https://schema.org",
         "@graph": [...baseNodes, ...apps],
@@ -276,6 +297,92 @@ function renderPage(langCode, pageName) {
     } catch (e) {
       console.warn(
         `  [seo] ${langCode}/${pageName} JSON-LD 基础节点解析失败: ${e.message}`,
+      );
+    }
+  }
+
+  // FoxEditor is pre-release: build its SoftwareApplication node without
+  // offers, downloadUrl, or screenshots until the App Store listing is live.
+  if (pageName === "foxeditor" && !seo.jsonld && product) {
+    seo.jsonld = JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          name: t[product.key],
+          description:
+            seo.description || (product.summary && product.summary[0]) || "",
+          operatingSystem: product.operatingSystem,
+          applicationCategory: "DeveloperApplication",
+          url: canonicalUrl,
+          image: baseUrl + product.logo,
+          featureList: product.tags.map((tag) => tag[0]).join(", "),
+          inLanguage: lang.htmlLang,
+          author: {
+            "@type": "Organization",
+            name: "FoxTerm",
+            url: baseUrl + "/",
+          },
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: t["site.nav.appsLabel"] || "Apps",
+              item: baseUrl + urlPath(lang.dir, ""),
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: t[product.key],
+              item: canonicalUrl,
+            },
+          ],
+        },
+      ],
+    });
+  }
+
+  // Any pre-release product page: remove store availability claims from the
+  // structured data until its App Store listing is live.
+  if (product && product.comingSoon && seo.jsonld) {
+    try {
+      const ld = JSON.parse(seo.jsonld);
+      const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
+      for (const n of graph) {
+        if (n && n["@type"] === "SoftwareApplication") {
+          delete n.offers;
+          delete n.downloadUrl;
+        }
+      }
+      seo.jsonld = JSON.stringify(
+        Array.isArray(ld["@graph"])
+          ? { "@context": ld["@context"], "@graph": graph }
+          : graph[0],
+      );
+    } catch (e) {
+      console.warn(
+        `  [seo] ${langCode}/${pageName} 预发布 JSON-LD 清理失败: ${e.message}`,
+      );
+    }
+  }
+
+  // About: keep the structured-data mentions in sync with config/site.json.
+  if (pageName === "about" && seo.jsonld) {
+    try {
+      const ld = JSON.parse(seo.jsonld);
+      ld.description = seo.description || ld.description;
+      ld.mentions = productLinks.map((p) => ({
+        "@type": "SoftwareApplication",
+        name: t[p.key],
+        url: baseUrl + p.href,
+      }));
+      seo.jsonld = JSON.stringify(ld);
+    } catch (e) {
+      console.warn(
+        `  [seo] ${langCode}/${pageName} About JSON-LD 解析失败: ${e.message}`,
       );
     }
   }
@@ -340,17 +447,21 @@ function renderPage(langCode, pageName) {
         ? "family"
         : pageName === "uchat"
           ? "ai"
-          : pageName === "foxgit"
-            ? "git"
-            : "fox",
+          : pageName === "foxeditor"
+            ? "editor"
+            : pageName === "foxgit"
+              ? "git"
+              : "fox",
   });
   if (cfg.localized) locals.head = ejs.render(PARTIALS.head, locals);
 
-  const tpl = fs.readFileSync(
-    path.join(TPL, (cfg.template || pageName) + ".ejs"),
-    "utf8",
+  const templatePath = path.join(
+    TPL,
+    (cfg.template || pageName) + ".ejs",
   );
-  return ejs.render(tpl, locals);
+  return ejs.render(fs.readFileSync(templatePath, "utf8"), locals, {
+    filename: templatePath,
+  });
 }
 
 // ---- 压缩三件套 ----

@@ -28,11 +28,12 @@
                 <p
                   class="font-mono text-[9px] sm:text-[10px] leading-[1.45] tracking-[0.12em] text-zinc-500"
                 >
-                  <span class="text-zinc-300">FoxTerm</span>
+                  <% for (let i = 0; i < productLinks.length; i++) { %>
+                  <span class="text-zinc-300"><%= t[productLinks[i].key] %></span>
+                  <% if (i < productLinks.length - 1) { %>
                   <span class="mx-1 text-zinc-700">×</span>
-                  <span class="text-zinc-300">FoxGit</span>
-                  <span class="mx-1 text-zinc-700">×</span>
-                  <span class="text-zinc-300">UChat AI</span>
+                  <% } %>
+                  <% } %>
                   <span class="mx-1.5 text-zinc-700">/</span>
                   <span class="advisory-brand-word"
                     ><%= t["brand.advisory.0"] %></span

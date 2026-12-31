@@ -1,16 +1,18 @@
 # website
 
-Multi-product website for the FoxTerm studio family: **FoxTerm**, **FoxGit**, and **UChat AI**.
+Multi-product website for the FoxTerm studio family: **FoxTerm**, **FoxGit**, **FoxEditor**, and **UChat AI**.
 
-- Homepage: three-product overview with brand-mark cards, an end-to-end workflow strip, App Store CTAs, pricing labels, shared standards and trust metrics, technical advisory promo, studio story
-- Product pages: `/foxterm`, `/foxgit`, `/uchat` (FoxTerm uses brand visuals; FoxGit and UChat AI add macOS App Store preview galleries)
+- Homepage: product-family overview with brand-mark cards, a full-width featured FoxEditor row, an end-to-end workflow strip, App Store and coming-soon CTAs, pricing labels, shared standards and trust metrics, technical advisory promo, studio story
+- Product pages: `/foxterm`, `/foxgit`, `/foxeditor`, `/uchat` (FoxTerm uses brand visuals; FoxGit and UChat AI add macOS App Store preview galleries)
+- FoxEditor: featured pre-release product, shown as its own full-width row beneath the regular card lineup. It combines the full UChat AI assistant and the full FoxGit Git workflow in one native macOS editor. It is marked coming soon, has no gallery or screenshots, and uses the App Store Connect ID from `config/site.json` only when its storefront link is enabled
+- FoxGit and UChat AI: currently marked coming soon. Their product pages keep their preview galleries, but App Store CTAs, download URLs, and purchase offers are hidden until `comingSoon` is cleared in `config/site.json`
 - FoxGit product page: local AI model recommendations sourced from the app's built-in GGUF catalog
 - Preview galleries: FoxGit and UChat AI show only macOS captures; `zh-hans` uses the Chinese App Store set, every other language uses the English set
-- About: three-product family, origin story, shared standards, stack and developer profile
+- About: studio story, shared standards, stack and developer profile
 - Shared legal pages: privacy policy and terms of service, with UChat AI and FoxGit appendices
 - Localized in English, Simplified Chinese, Traditional Chinese, Japanese, German, Russian, Spanish, French, Korean, and Brazilian Portuguese
 - Static build: EJS templates + i18n JSON → `out/`, with sitemap.xml, robots.txt, hreflang alternates, and SEO metadata
-- Homepage JSON-LD: `Organization`, `WebSite`, and three localized `SoftwareApplication` nodes with platform, offer, and App Store download data
+- Homepage JSON-LD: `Organization`, `WebSite`, and localized `SoftwareApplication` nodes for every product. Available apps include platform, offer, and App Store download data; pre-release products are emitted without offers, download URL, or screenshots
 - App Store rating in the homepage trust strip is opt-in through `socialProof.rating.enabled` in `config/site.json`; leave it off until a verified storefront rating is available
 
 Product routing, artwork, and App Store IDs live in `config/site.json`.

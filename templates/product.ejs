@@ -14,6 +14,9 @@
   const otherProducts = productLinks.filter((item) => item.id !== app.id);
   const homeHref = navCfg.logoHref;
   const contactHref = urlPath(lang.dir, "/contact");
+  const availabilityLabel = app.comingSoon
+    ? t["site.nav.comingSoon"]
+    : t["site.nav.available"];
 %>
 <!doctype html>
 <html lang="<%- htmlLang %>" class="dark scroll-smooth">
@@ -54,7 +57,7 @@
                   <%= t["hero.badge.0"] %>
                 </span>
                 <span class="text-[10px] font-mono uppercase tracking-[0.18em] text-zinc-500">
-                  <%= t["site.nav.available"] %>
+                  <%= availabilityLabel %>
                 </span>
               </div>
             </div>
@@ -82,6 +85,12 @@
             </div>
 
             <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <% if (app.comingSoon) { %>
+              <span class="coming-soon-cta inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-sm font-semibold">
+                <span class="coming-soon-cta__dot" aria-hidden="true"></span>
+                <span><%= t["hero.cta.0"] %></span>
+              </span>
+              <% } else { %>
               <a
                 href="<%= app.storeUrl %>"
                 target="_blank"
@@ -95,6 +104,7 @@
                 />
                 <span><%= t["hero.cta.0"] %></span>
               </a>
+              <% } %>
               <a
                 href="#features"
                 class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] hover:bg-white/[0.06] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
@@ -382,7 +392,7 @@
             <div class="relative z-10">
               <span class="product-badge">
                 <span class="w-1.5 h-1.5 rounded-full" style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"></span>
-                <%= t["site.nav.available"] %>
+                <%= availabilityLabel %>
               </span>
               <h2 class="mt-5 text-2xl sm:text-4xl font-extrabold tracking-tight">
                 <%= t["download.title.0"] %>
@@ -391,6 +401,12 @@
                 <%= t["download.body.0"] %>
               </p>
               <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <% if (app.comingSoon) { %>
+                <span class="coming-soon-cta inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-sm font-semibold">
+                  <span class="coming-soon-cta__dot" aria-hidden="true"></span>
+                  <span><%= t["hero.cta.0"] %></span>
+                </span>
+                <% } else { %>
                 <a
                   href="<%= app.storeUrl %>"
                   target="_blank"
@@ -400,6 +416,7 @@
                   <img src="/assets/apple.svg" alt="" class="w-5 h-5 brightness-0 invert object-contain" />
                   <span><%= t["hero.cta.0"] %></span>
                 </a>
+                <% } %>
                 <a
                   href="<%= contactHref %>"
                   class="inline-flex w-full sm:w-auto items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] px-5 py-3.5 text-sm font-semibold text-zinc-300 transition-colors"
@@ -440,7 +457,7 @@
                 <span class="flex items-center gap-2 text-sm font-bold text-white">
                   <%= t[item.key] %>
                   <span class="text-[9px] font-mono font-medium uppercase tracking-[0.12em] text-zinc-600">
-                    <%= t["site.nav.available"] %>
+                    <%= item.comingSoon ? t["site.nav.comingSoon"] : t["site.nav.available"] %>
                   </span>
                 </span>
                 <span class="mt-1.5 block text-[11px] leading-relaxed text-zinc-500 line-clamp-2">

@@ -20,6 +20,9 @@
       ],
       "foxgit": [
         "FoxGit"
+      ],
+      "foxeditor": [
+        "FoxEditor"
       ]
     },
     "site": {
@@ -38,10 +41,12 @@
         "privacy": "개인정보 처리방침",
         "terms": "이용약관",
         "seeFeatures": "작동 방식 보기",
-        "contact": "문의하기"
+        "contact": "문의하기",
+        "comingSoon": "출시 예정"
       },
       "familyLabel": "같은 스튜디오의 앱",
-      "appStoreCta": "App Store에서 다운로드"
+      "appStoreCta": "App Store에서 다운로드",
+      "featuredLabel": "추천 제품"
     },
     "standards": {
       "label": "공통 원칙",
@@ -72,9 +77,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
-      "description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
-      "keywords": "FoxTerm Studio, 네이티브 macOS SSH 클라이언트, libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, 텔레메트리 없음, iOS 네이티브 앱, 개발자 도구",
+      "title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 코드 편집기, 로컬 AI 에이전트",
+      "description": "네이티브 macOS SSH 클라이언트는 지금 사용할 수 있습니다. Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기가 곧 출시됩니다. 텔레메트리 없음.",
+      "keywords": "FoxTerm Studio, 네이티브 macOS SSH 클라이언트, libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, 네이티브 macOS 코드 편집기, FoxEditor, 텔레메트리 없음, iOS 네이티브 앱, 개발자 도구",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -83,25 +88,25 @@
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
-      "og:description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
+      "og:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 코드 편집기, 로컬 AI 에이전트",
+      "og:description": "네이티브 macOS SSH 클라이언트는 지금 사용할 수 있습니다. Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기가 곧 출시됩니다. 텔레메트리 없음.",
       "og:url": "https://foxterm.app/ko/",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
+      "og:image:alt": "FoxTerm, FoxGit, FoxEditor, UChat AI — Apple 네이티브 앱",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 로컬 AI 에이전트",
-      "twitter:description": "네이티브 macOS SSH 클라이언트, Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트. FoxTerm Studio가 만든 개인정보 우선 앱 3종. 텔레메트리 없음, 계정 불필요.",
+      "twitter:title": "FoxTerm Studio — macOS·iOS 네이티브 SSH 터미널, Git 클라이언트, 코드 편집기, 로컬 AI 에이전트",
+      "twitter:description": "네이티브 macOS SSH 클라이언트는 지금 사용할 수 있습니다. Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기가 곧 출시됩니다. 텔레메트리 없음.",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/ko/\",\"name\":\"FoxTerm\",\"description\":\"한 독립 스튜디오가 만든 Apple 네이티브 앱 3종. FoxTerm은 SSH·SFTP·VNC·컨테이너를, FoxGit은 로컬 우선 Git을, UChat AI는 어떤 모델이든 지원하는 AI 에이전트를 제공합니다. 계정 없음, 광고 없음, 추적 없음.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/ko/#apps\",\"name\":\"FoxTerm, FoxGit, UChat AI — Apple 네이티브 앱 3종, 하나의 원칙\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/ko/foxgit\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6854274081\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/ko/uchat\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6503210454\"}}]}]}"
+      "twitter:image:alt": "FoxTerm, FoxGit, FoxEditor, UChat AI — Apple 네이티브 앱",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/ko/\",\"name\":\"FoxTerm\",\"description\":\"네이티브 macOS SSH 클라이언트는 지금 사용할 수 있습니다. Mac·iOS용 libgit2 Git 클라이언트, 로컬 GGUF AI 에이전트, UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기가 곧 출시됩니다. 텔레메트리 없음.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"},\"inLanguage\":\"ko\"}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
-      "description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
+      "title": "소개 | FoxTerm, FoxGit, FoxEditor, UChat AI — 네이티브 앱, 하나의 원칙",
+      "description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트, 현재 사용 가능)과 곧 출시될 FoxGit, FoxEditor, UChat AI의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
       "keywords": "FoxTerm 소개, SSH 클라이언트, 터미널 에뮬레이터, macOS SSH, iOS 터미널, Swift SSH 클라이언트, 네이티브 터미널, 보안 터미널, FoxTerm 스토리, UChat AI, FoxGit",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -111,14 +116,14 @@
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
-      "og:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
+      "og:title": "소개 | FoxTerm, FoxGit, FoxEditor, UChat AI — 네이티브 앱, 하나의 원칙",
+      "og:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트, 현재 사용 가능)과 곧 출시될 FoxGit, FoxEditor, UChat AI의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.",
       "og:url": "https://foxterm.app/ko/about",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/ko/about\",\"inLanguage\":\"ko\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko//foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/ko//foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/ko//uchat\"}]}",
-      "twitter:title": "소개 | FoxTerm, FoxGit, UChat AI — 세 개의 네이티브 앱, 하나의 원칙",
-      "twitter:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음."
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/ko/about\",\"inLanguage\":\"ko\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트, 현재 사용 가능)과 곧 출시될 FoxGit, FoxEditor, UChat AI의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/ko/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxEditor\",\"url\":\"https://foxterm.app/ko/foxeditor\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/ko/uchat\"}]}",
+      "twitter:title": "소개 | FoxTerm, FoxGit, FoxEditor, UChat AI — 네이티브 앱, 하나의 원칙",
+      "twitter:description": "FoxTerm(네이티브 SSH/SFTP/VNC 클라이언트, 현재 사용 가능)과 곧 출시될 FoxGit, FoxEditor, UChat AI의 이야기와 엔지니어링 원칙. Swift, 텔레메트리 없음, 웹 래퍼 없음."
     },
     "contact": {
       "viewport": "width=device-width, initial-scale=1",
@@ -142,8 +147,8 @@
     },
     "privacy": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
-      "description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
+      "title": "개인정보 처리방침 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
       "keywords": "FoxTerm 개인정보, 제로 텔레메트리, 터미널 개인 정보, SSH 보안, 데이터 보호, Secure Enclave 암호화, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -153,19 +158,19 @@
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
-      "og:description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
+      "og:title": "개인정보 처리방침 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "og:description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙.",
       "og:url": "https://foxterm.app/ko/privacy",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"개인정보 처리방침 - FoxTerm\",\"url\":\"https://foxterm.app/ko/privacy\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 개인정보 처리방침: 제로 텔레메트리 보호, 로컬 암호화, 사용자 데이터의 완전한 주권을 설명합니다.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"개인정보 처리방침\",\"item\":\"https://foxterm.app/ko/privacy\"}]}}",
-      "twitter:title": "개인정보 처리방침 - FoxTerm, FoxGit, UChat AI",
-      "twitter:description": "FoxTerm, FoxGit, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙."
+      "twitter:title": "개인정보 처리방침 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "twitter:description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 개인정보 처리방침. 텔레메트리 없음, 기기 내 암호화, AI 제공업체·API 키·저장소·로컬 모델에 대한 명확한 규칙."
     },
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "이용약관 - FoxTerm, FoxGit, UChat AI",
-      "description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
+      "title": "이용약관 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
       "keywords": "FoxTerm 서비스 약관, EULA, 라이선스 계약, App Store 약관, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -175,14 +180,14 @@
       "og:type": "website",
       "og:locale": "ko_KR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
-      "og:title": "이용약관 - FoxTerm, FoxGit, UChat AI",
-      "og:description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
+      "og:title": "이용약관 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "og:description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항.",
       "og:url": "https://foxterm.app/ko/terms",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"서비스 약관 - FoxTerm\",\"url\":\"https://foxterm.app/ko/terms\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/ko/\"},\"description\":\"FoxTerm 서비스 약관: 무료 라이선스, 허용되는 사용, 법적 면책 조항.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"서비스 약관\",\"item\":\"https://foxterm.app/ko/terms\"}]}}",
-      "twitter:title": "이용약관 - FoxTerm, FoxGit, UChat AI",
-      "twitter:description": "FoxTerm, FoxGit, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항."
+      "twitter:title": "이용약관 - FoxTerm, FoxGit, FoxEditor, UChat AI",
+      "twitter:description": "FoxTerm, FoxGit, FoxEditor, UChat AI의 이용약관. 라이선스, 허용되는 사용, Git과 AI 책임, 면책 조항."
     },
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
@@ -267,20 +272,47 @@
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "UChat AI",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"description\":\"UChat AI는 28+ 모델 제공업체, 로컬 GGUF 모델, 실제 워크스페이스 도구, 개인 iCloud 동기화를 갖춘 승인 우선 네이티브 AI 에이전트입니다. 계정도 분석도 없습니다.\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 15+, iOS/iPadOS 18+\",\"featureList\":\"28+ 제공업체, 로컬 GGUF, 승인 우선, MCP, iCloud 동기화, 계정 불필요\",\"downloadUrl\":\"https://apps.apple.com/kr/app/id6503210454\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"앱\",\"item\":\"https://foxterm.app/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"UChat AI\",\"item\":\"https://foxterm.app/ko/uchat\"}]}]}"
+    },
+    "foxeditor": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "FoxEditor — UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기 (출시 예정)",
+      "description": "FoxEditor는 UChat AI 어시스턴트와 FoxGit Git 워크플로를 모두 내장한 네이티브 macOS 코드 편집기입니다. 거대한 파일을 열고 AI로 편집하며 한 앱에서 Git을 관리하세요. 출시 예정.",
+      "keywords": "FoxEditor, 네이티브 macOS 코드 편집기, UChat AI, FoxGit, 대용량 파일 편집기, AI 코딩, 로컬 AI, Git 클라이언트, Mac App Store, 출시 예정",
+      "author": "FoxTerm",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "한국어",
+      "revisit-after": "7 days",
+      "og:type": "website",
+      "og:locale": "ko_KR",
+      "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, pt_BR",
+      "og:title": "FoxEditor — UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기 (출시 예정)",
+      "og:description": "FoxEditor는 UChat AI 어시스턴트와 FoxGit Git 워크플로를 모두 내장한 네이티브 macOS 코드 편집기입니다. 거대한 파일을 열고 AI로 편집하며 한 앱에서 Git을 관리하세요. 출시 예정.",
+      "og:url": "https://foxterm.app/ko/foxeditor",
+      "og:site_name": "FoxTerm",
+      "og:image": "/assets/apple-touch-icon.png",
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxEditor",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxEditor — UChat AI와 FoxGit을 내장한 네이티브 macOS 코드 편집기 (출시 예정)",
+      "twitter:description": "FoxEditor는 UChat AI 어시스턴트와 FoxGit Git 워크플로를 모두 내장한 네이티브 macOS 코드 편집기입니다. 거대한 파일을 열고 AI로 편집하며 한 앱에서 Git을 관리하세요. 출시 예정.",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxEditor"
     }
   },
   "index": {
     "home": {
       "hero": {
         "badge": [
-          "독립 Apple 네이티브 소프트웨어 · 앱 3개 · 텔레메트리 없음"
+          "독립 Apple 네이티브 소프트웨어 · 텔레메트리 없음"
         ],
         "title": [
-          "세 개의 앱.",
-          "하나의 원칙."
+          "네이티브로 태어나",
+          "본질에 닿다"
         ],
         "subtitle": [
-          "FoxTerm, FoxGit, UChat AI는 같은 작은 스튜디오가 같은 규칙으로 만듭니다. 당신의 작업은 당신의 기기에. 계정도, 광고도, 추적도 없이 Mac, iPhone, iPad를 위해 만든 네이티브 도구뿐입니다."
+          "FoxTerm, FoxGit, FoxEditor, UChat AI는 하나의 독립 스튜디오와 하나의 믿음에서 태어났습니다. 소프트웨어는 가볍고 자연스러워야 하며, 데이터를 지키고, 당신의 작업을 당신의 손에 남겨야 합니다. 계정도 광고도 추적도 없이, Mac, iPhone, iPad를 위해 조용하고 정교하게 빚은 네이티브 도구만."
         ],
         "cta": [
           [
@@ -299,7 +331,7 @@
           "다음에 쓸 도구를 고르세요."
         ],
         "subtitle": [
-          "네이티브 터미널, 네이티브 Git 클라이언트, 네이티브 AI 에이전트. 각각 단독으로도 완전하고, 함께라면 터미널과 모델 사이의 일을 모두 다룹니다."
+          "네이티브 터미널, 네이티브 Git 클라이언트, 네이티브 AI 에이전트, 그리고 UChat AI와 FoxGit을 내장한 네이티브 편집기 FoxEditor. 각각 단독으로도 완성되어 있고, 함께 쓰면 터미널과 모델 사이의 작업을 모두 아우릅니다."
         ],
         "pricing": {
           "foxterm": "영구 무료",
@@ -312,12 +344,17 @@
           "엔드투엔드 워크플로"
         ],
         "title": [
-          "프롬프트. 리뷰. 배포."
+          "프롬프트. 편집. 리뷰. 배포."
         ],
         "steps": [
           {
             "title": [
-              "코드 생성 및 다듬기"
+              "코드를 생성하고 살펴보기"
+            ]
+          },
+          {
+            "title": [
+              "UChat AI + FoxGit 내장 환경에서 편집"
             ]
           },
           {
@@ -347,10 +384,10 @@
         "items": [
           {
             "value": [
-              "3"
+              "100%"
             ],
             "label": [
-              "Apple 네이티브 앱"
+              "네이티브 코드, 웹 래퍼 없음"
             ]
           },
           {
@@ -387,7 +424,7 @@
           "작은 스튜디오. 높은 기준."
         ],
         "body": [
-          "FoxTerm, FoxGit, UChat AI는 열 개의 급한 제품보다 세 개의 고민한 제품을 내놓고 싶은 독립 개발자가 만듭니다. 그래서 모든 화면이 네이티브이고, 모든 기본값이 개인정보를 우선하며, 모든 주장을 소스 코드에서 확인할 수 있습니다."
+          "FoxTerm, FoxGit, FoxEditor, UChat AI는 열 개의 급한 제품보다 몇 개의 고민한 제품을 내놓고 싶은 독립 개발자가 만듭니다. 그래서 모든 화면이 네이티브이고, 모든 기본값이 개인정보를 우선하며, 모든 주장을 소스 코드에서 확인할 수 있습니다."
         ],
         "cta": [
           "이야기 읽기"
@@ -492,7 +529,7 @@
         "빠르고, 프라이빗하고, 오래 가야 합니다."
       ],
       "lede": [
-        "세 개의 앱, 하나의 원칙. FoxTerm은 macOS와 iOS를 위한 네이티브 터미널 클라이언트, FoxGit은 macOS와 iOS를 위한 네이티브 로컬 우선 Git 클라이언트, UChat AI는 Mac, iPhone, iPad를 위한 네이티브 AI 에이전트입니다. 모두 Swift로 작성되었고 Electron도, 웹 래퍼도, 텔레메트리도 없습니다."
+        "하나의 원칙, 모든 앱. FoxTerm은 macOS와 iOS를 위한 네이티브 터미널 클라이언트로 지금 사용할 수 있습니다. 곧 출시: Mac과 iPhone을 위한 네이티브 Git 클라이언트 FoxGit, UChat AI 어시스턴트와 FoxGit 워크플로를 모두 내장한 macOS 코드 편집기 FoxEditor, 그리고 Mac, iPhone, iPad를 위한 AI 에이전트 UChat AI. 모두 Swift로 작성되었고 Electron도, 웹 래퍼도, 텔레메트리도 없습니다."
       ],
       "sections": [
         {
@@ -561,7 +598,7 @@
                 "가격"
               ],
               "value": [
-                "App Store 표시 기준"
+                "앱별"
               ]
             }
           ]
@@ -603,7 +640,7 @@
             "앱 살펴보기"
           ],
           "body": [
-            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료입니다. FoxGit은 네이티브 Git과 온디바이스 AI를 Mac, iPhone, iPad에 제공합니다. UChat AI도 모든 기능이 열린 무료 앱입니다."
+            "FoxTerm은 모든 기능과 무제한 노드를 포함해 완전 무료입니다. FoxGit, FoxEditor, UChat AI가 곧 출시됩니다. 네이티브 Git 클라이언트, UChat AI 어시스턴트와 FoxGit 워크플로를 모두 내장한 macOS 편집기, 그리고 무료 AI 에이전트."
           ],
           "links": [
             [
@@ -906,8 +943,8 @@
           "적용 범위: FoxTerm, FoxGit, UChat AI"
         ],
         "body": [
-          "이 문서는 FoxTerm이 배포하는 세 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
-          "특정 기능을 설명하는 조항은 해당 기능을 제공하는 앱에 적용됩니다. 아래 부록은 UChat AI와 FoxGit의 추가 조항을 설명합니다. 텔레메트리 없음 약속은 세 앱 모두에 적용됩니다."
+          "이 문서는 FoxTerm이 배포하는 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), FoxEditor(UChat AI와 FoxGit을 내장한 곧 출시될 네이티브 macOS 편집기), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
+          "특정 기능을 설명하는 조항은 해당 기능을 제공하는 앱에 적용됩니다. 아래 부록은 UChat AI와 FoxGit의 추가 조항을 설명합니다. 텔레메트리 없음 약속은 모든 앱에 적용됩니다."
         ]
       },
       "commitment": {
@@ -1201,8 +1238,7 @@
           "적용 범위: FoxTerm, FoxGit, UChat AI"
         ],
         "body": [
-          "이 문서는 FoxTerm이 배포하는 세 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다.",
-          "특정 기능을 설명하는 조항은 해당 기능을 제공하는 앱에 적용됩니다. 아래 부록은 UChat AI와 FoxGit의 추가 조항을 설명합니다."
+          "이 문서는 FoxTerm이 배포하는 앱인 FoxTerm(터미널 및 서버 관리), FoxGit(네이티브 Git 클라이언트), FoxEditor(UChat AI와 FoxGit을 내장한 곧 출시될 네이티브 macOS 편집기), UChat AI(네이티브 AI 에이전트)에 적용됩니다. 이를 함께 '앱'이라고 합니다."
         ]
       },
       "sections": [
@@ -1409,7 +1445,7 @@
             "FoxGit은 제3자가 게시한 모델 파일을 나열하거나 링크할 수 있습니다. 해당 모델에는 각자의 라이선스가 적용되며, FoxGit은 모델 가중치를 다운로드하거나 재배포하지 않습니다."
           ],
           [
-            "FoxGit은 App Store를 통해 배포됩니다. 제공 여부, 가격 및 구매는 Apple의 App Store 이용약관과 상점 페이지에 표시된 내용이 적용됩니다."
+            "FoxGit은 출시 후 App Store를 통해 배포됩니다. 제공 여부, 가격 및 구매는 Apple의 App Store 이용약관과 상점 페이지에 표시된 내용이 적용됩니다."
           ]
         ]
       }
@@ -2403,10 +2439,10 @@
         ]
       ],
       "cta": [
-        "App Store에서 다운로드"
+        "App Store 출시 예정"
       ],
       "note": [
-        "Mac과 iPhone에서 사용할 수 있습니다. Git 작업은 로컬에서, AI는 기기에서 실행됩니다."
+        "FoxGit은 Mac과 iPhone용 App Store에 곧 출시됩니다. Git 작업은 로컬에서, AI는 기기에서 실행됩니다."
       ]
     },
     "features": {
@@ -2508,10 +2544,10 @@
     },
     "download": {
       "title": [
-        "FoxGit을 받으세요."
+        "FoxGit이 App Store에 곧 출시됩니다."
       ],
       "body": [
-        "FoxGit은 App Store에서 macOS와 iOS용으로 제공됩니다. 로컬 저장소를 열거나 원하는 원격을 클론하세요."
+        "FoxGit은 macOS와 iOS용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다."
       ]
     },
     "footer": {
@@ -2645,6 +2681,11 @@
           "FoxGit은 모델 가중치를 포함하거나 다운로드하지 않습니다. 브라우저에서 단일 Q4_K_M .gguf 파일을 내려받아 파일 앱에서 가져오고, 사용 전에 라이선스를 확인하세요. 내장 카탈로그에는 Qwen2.5-Coder 0.5B, Llama 3.2 3B, DeepSeek-Coder 6.7B도 있습니다."
         ]
       }
+    },
+    "showcase": {
+      "lede": [
+        "실제 macOS 창 7개. 곧 출시될 앱을 미리 만나보세요."
+      ]
     }
   },
   "uchat": {
@@ -2680,10 +2721,10 @@
         ]
       ],
       "cta": [
-        "App Store에서 다운로드"
+        "App Store 출시 예정"
       ],
       "note": [
-        "Mac, iPhone, iPad, iPhone Duo에서 무료. 자신의 키를 쓰거나 로컬 모델로 시작하세요."
+        "UChat AI는 Mac, iPhone, iPad, iPhone Duo용 App Store에 곧 출시됩니다. 자신의 키를 쓰거나 로컬 모델로 시작하세요."
       ]
     },
     "features": {
@@ -2785,10 +2826,223 @@
     },
     "download": {
       "title": [
-        "에이전트를 어디든 데려가세요."
+        "UChat AI가 App Store에 곧 출시됩니다."
       ],
       "body": [
-        "UChat AI는 App Store에서 Mac, iPhone, iPad, iPhone Duo용으로 무료 제공됩니다. 자신의 키를 쓰거나 로컬 GGUF 모델로 시작하세요."
+        "UChat AI는 Mac, iPhone, iPad, iPhone Duo용 App Store 출시를 준비 중입니다. 이 페이지와 스크린샷은 출시 전 미리보기이며, App Store 등록이 시작되면 다운로드 링크가 표시됩니다."
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm."
+      ],
+      "links": [
+        [
+          "소개"
+        ],
+        [
+          "문의하기"
+        ],
+        [
+          "개인정보 처리방침"
+        ],
+        [
+          "서비스 약관"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "중국 미러:",
+        " | 글로벌:",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 서명"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    },
+    "showcase": {
+      "lede": [
+        "실제 macOS 창 6개. 곧 출시될 앱을 미리 만나보세요."
+      ]
+    }
+  },
+  "foxeditor": {
+    "hero": {
+      "badge": [
+        "네이티브 macOS 14+ 편집기 · UChat AI + FoxGit 내장"
+      ],
+      "title": [
+        "UChat AI + FoxGit,",
+        "하나의 네이티브 편집기."
+      ],
+      "subtitle": [
+        "FoxEditor는 UChat AI 어시스턴트와 FoxGit Git 워크플로를 모두 내장한 네이티브 macOS 코드 및 대용량 파일 편집기입니다. 거대한 파일을 열고 AI로 편집하며, 창을 떠나지 않고 모든 변경을 관리하세요."
+      ],
+      "tags": [
+        [
+          "UChat AI"
+        ],
+        [
+          "FoxGit"
+        ],
+        [
+          "대용량 파일"
+        ],
+        [
+          "네이티브 편집기"
+        ],
+        [
+          "WebView 없음"
+        ],
+        [
+          "App Sandbox"
+        ]
+      ],
+      "cta": [
+        "Mac App Store 출시 예정"
+      ],
+      "note": [
+        "FoxEditor는 사전 출시 단계입니다. 아직 스크린샷과 다운로드 링크가 없으며, App Store 등록이 시작되면 이 페이지가 다운로드 링크로 바뀝니다."
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / FOXEDITOR 내부"
+      ],
+      "title": [
+        "두 가지 완전한 도구, 하나의 네이티브 편집기."
+      ],
+      "items": [
+        {
+          "title": [
+            "대용량 파일을 위해"
+          ],
+          "body": [
+            "메모리 매핑 기반 piece table 엔진, 희소 구문 검사 지점, 글리프로 그린 미니맵이 큰 문서를 편집할 때마다 멈추지 않고 부드럽게 유지합니다."
+          ]
+        },
+        {
+          "title": [
+            "처음부터 네이티브"
+          ],
+          "body": [
+            "SwiftUI, AppKit, CoreText 편집기가 화면에 보이는 것만 렌더링합니다. WebView도 Electron도 내장 브라우저도 없습니다."
+          ]
+        },
+        {
+          "title": [
+            "UChat AI 내장"
+          ],
+          "body": [
+            "완전한 UChat AI 어시스턴트가 편집기에 포함됩니다. 공급자 카탈로그, 로컬 GGUF 모델, 채팅, 컨텍스트 설명, FIM 완성을 제공합니다. 원격 요청은 명시적 동의가 필요합니다."
+          ]
+        },
+        {
+          "title": [
+            "FoxGit 내장"
+          ],
+          "body": [
+            "완전한 FoxGit 워크플로가 내장 Git 센터에 있습니다. 파일·헝크·줄 단위 스테이징, 커밋 기록과 그래프, blame, 브랜치, 원격, 스태시, 서브모듈, Git LFS, 감사 기록."
+          ]
+        },
+        {
+          "title": [
+            "코드를 이해하는 구문"
+          ],
+          "body": [
+            "22개 TextMate 문법, Tree-sitter JSON을 지원하는 아웃라인, 프로젝트 전체 검색 및 바꾸기, 대형 워크스페이스를 위한 Quick Open을 제공합니다."
+          ]
+        },
+        {
+          "title": [
+            "기본값이 프라이버시"
+          ],
+          "body": [
+            "App Sandbox, Keychain 기반 자격 증명, 계정 없음, 분석 없음, 텔레메트리 없음. 직접 전송하지 않는 한 프로젝트 파일은 Mac에 남습니다."
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "FoxEditor, 알기 쉽게."
+      ],
+      "items": [
+        {
+          "q": [
+            "FoxEditor는 언제 다운로드할 수 있나요?"
+          ],
+          "answer": [
+            "FoxEditor는 아직 Mac App Store에 없습니다. 이 페이지는 사전 출시 홈이며, App Store 등록이 시작되면 다운로드 버튼과 링크가 추가됩니다."
+          ]
+        },
+        {
+          "q": [
+            "어떤 Mac을 지원하나요?"
+          ],
+          "answer": [
+            "FoxEditor는 macOS 14 이상을 대상으로 하며 Apple silicon과 Intel Mac을 위한 유니버설 앱으로 빌드됩니다. macOS 전용이며 iOS 버전은 없습니다."
+          ]
+        },
+        {
+          "q": [
+            "FoxEditor가 UChat AI나 FoxGit을 대체하나요?"
+          ],
+          "answer": [
+            "FoxEditor는 완전한 UChat AI 어시스턴트와 FoxGit Git 워크플로를 하나의 네이티브 macOS 편집기에 통합합니다. UChat AI와 FoxGit은 전용 에이전트나 Git 클라이언트를 원하는 사용자를 위해 독립 앱으로 남아 있으며, FoxEditor는 올인원 워크스페이스입니다."
+          ]
+        },
+        {
+          "q": [
+            "가격은 얼마인가요?"
+          ],
+          "answer": [
+            "가격은 App Store 출시와 함께 발표됩니다. 그 전까지 이 페이지에는 구매 옵션이나 다운로드 링크가 없습니다."
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "FoxEditor가 Mac App Store에 곧 출시됩니다."
+      ],
+      "body": [
+        "FoxEditor는 최종 준비 중입니다. App Store 등록이 시작되면 이 페이지가 다운로드 링크로 바뀝니다. 그때까지는 스튜디오를 팔로우하거나 문의해 주세요."
       ]
     },
     "footer": {

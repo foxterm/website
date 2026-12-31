@@ -166,6 +166,20 @@
       "template": "product",
       "faq": true
     },
+    "foxeditor": {
+      "path": "/foxeditor",
+      "changefreq": "weekly",
+      "priority": 0.7,
+      "enPriority": 0.8,
+      "sitemap": true,
+      "localized": true,
+      "nav": "product",
+      "template": "product",
+      "faq": true,
+      "cta": {
+        "labelKey": "site.nav.comingSoon"
+      }
+    },
     "uchat": {
       "path": "/uchat",
       "changefreq": "weekly",
@@ -257,6 +271,7 @@
       "href": "/foxgit",
       "logo": "/assets/FoxGit.svg",
       "key": "brand.foxgit.0",
+      "comingSoon": true,
       "cardPreview": "/assets/preview-foxgit.webp",
       "platform": "macOS + iOS",
       "operatingSystem": "macOS, iOS",
@@ -294,11 +309,34 @@
       "storeId": "6854274081"
     },
     {
+      "id": "foxeditor",
+      "page": "foxeditor",
+      "href": "/foxeditor",
+      "logo": "/assets/FoxEditor.svg",
+      "key": "brand.foxeditor.0",
+      "featured": true,
+      "comingSoon": true,
+      "platform": "macOS",
+      "operatingSystem": "macOS 14+",
+      "storeId": "6854451518",
+      "accent": "#10b981",
+      "accentRgb": "16, 185, 129",
+      "icons": [
+        "layers",
+        "devices",
+        "list",
+        "merge",
+        "sparkles",
+        "shield"
+      ]
+    },
+    {
       "id": "uchat",
       "page": "uchat",
       "href": "/uchat",
       "logo": "/assets/uchat-ai.png",
       "key": "brand.uchatAI.0",
+      "comingSoon": true,
       "cardPreview": "/assets/preview-uchat.webp",
       "platform": "macOS + iOS",
       "operatingSystem": "macOS, iOS",

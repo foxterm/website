@@ -20,6 +20,9 @@
       ],
       "foxgit": [
         "FoxGit"
+      ],
+      "foxeditor": [
+        "FoxEditor"
       ]
     },
     "site": {
@@ -38,10 +41,12 @@
         "privacy": "隐私政策",
         "terms": "服务条款",
         "seeFeatures": "了解工作方式",
-        "contact": "联系我们"
+        "contact": "联系我们",
+        "comingSoon": "即将上架"
       },
       "familyLabel": "来自同一工作室",
-      "appStoreCta": "在 App Store 下载"
+      "appStoreCta": "在 App Store 下载",
+      "featuredLabel": "特色产品"
     },
     "standards": {
       "label": "共同标准",
@@ -72,9 +77,9 @@
   "_seo": {
     "index": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
-      "description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
-      "keywords": "FoxTerm Studio, 原生 macOS SSH 客户端, libgit2 Git 客户端, 本地 GGUF AI 智能体, 零遥测, 原生 iOS 应用, 开发者工具",
+      "title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端、代码编辑器与本地 AI 智能体",
+      "description": "原生 macOS SSH 客户端现已上线；适用于 Mac 与 iOS 的 libgit2 Git 客户端、本地 GGUF AI 智能体，以及内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器即将上架。零遥测。",
+      "keywords": "FoxTerm Studio, 原生 macOS SSH 客户端, libgit2 Git 客户端, 本地 GGUF AI 智能体, 原生 macOS 代码编辑器, FoxEditor, 零遥测, 原生 iOS 应用, 开发者工具",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -83,25 +88,25 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
-      "og:description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
+      "og:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端、代码编辑器与本地 AI 智能体",
+      "og:description": "原生 macOS SSH 客户端现已上线；适用于 Mac 与 iOS 的 libgit2 Git 客户端、本地 GGUF AI 智能体，以及内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器即将上架。零遥测。",
       "og:url": "https://foxterm.app/zh-hans/",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
+      "og:image:alt": "FoxTerm、FoxGit、FoxEditor 与 UChat AI — Apple 原生应用",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端与本地 AI 智能体",
-      "twitter:description": "原生 macOS SSH 客户端、适用于 Mac 与 iOS 的 libgit2 Git 客户端，以及本地 GGUF AI 智能体——三款隐私优先应用均由 FoxTerm Studio 打造。零遥测，无需账号。",
+      "twitter:title": "FoxTerm Studio — 原生 macOS 与 iOS SSH 终端、Git 客户端、代码编辑器与本地 AI 智能体",
+      "twitter:description": "原生 macOS SSH 客户端现已上线；适用于 Mac 与 iOS 的 libgit2 Git 客户端、本地 GGUF AI 智能体，以及内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器即将上架。零遥测。",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/zh-hans/\",\"name\":\"FoxTerm\",\"description\":\"一个独立工作室打造的三款 Apple 原生应用：FoxTerm 管理 SSH、SFTP、VNC 与容器，FoxGit 做本地优先的 Git，UChat AI 提供任意模型的原生智能体。无账号、无广告、无追踪。\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"}},{\"@type\":\"ItemList\",\"@id\":\"https://foxterm.app/zh-hans/#apps\",\"name\":\"FoxTerm、FoxGit 与 UChat AI — 三款 Apple 原生应用，同一种标准\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxterm\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 14+, iOS 17+\",\"url\":\"https://foxterm.app/zh-hans/foxgit\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"url\":\"https://foxterm.app/zh-hans/uchat\"}}]}]}"
+      "twitter:image:alt": "FoxTerm、FoxGit、FoxEditor 与 UChat AI — Apple 原生应用",
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/zh-hans/\",\"name\":\"FoxTerm\",\"description\":\"原生 macOS SSH 客户端现已上线；适用于 Mac 与 iOS 的 libgit2 Git 客户端、本地 GGUF AI 智能体，以及内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器即将上架。零遥测。\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"},\"inLanguage\":\"zh-Hans\"}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
-      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
+      "title": "关于 | FoxTerm、FoxGit、FoxEditor 与 UChat AI — 原生应用，同一种标准",
+      "description": "FoxTerm（原生 SSH/SFTP/VNC 客户端，现已上线）以及即将上架的 FoxGit、FoxEditor 与 UChat AI 背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
       "keywords": "FoxTerm 关于, SSH 客户端, 终端模拟器, macOS SSH, iOS 终端, Swift SSH 客户端, 原生终端, 安全终端, FoxTerm 故事, 橙狐终端, UChat AI, FoxGit",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -111,14 +116,14 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
-      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
+      "og:title": "关于 | FoxTerm、FoxGit、FoxEditor 与 UChat AI — 原生应用，同一种标准",
+      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端，现已上线）以及即将上架的 FoxGit、FoxEditor 与 UChat AI 背后的故事与工程原则。Swift、零遥测、没有网页套壳。",
       "og:url": "https://foxterm.app/zh-hans/about",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/about\",\"inLanguage\":\"zh-Hans\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans//foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/zh-hans//foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/zh-hans//uchat\"}]}",
-      "twitter:title": "关于 | FoxTerm、FoxGit 与 UChat AI — 三款原生应用，同一种标准",
-      "twitter:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）背后的故事与工程原则。Swift、零遥测、没有网页套壳。"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/about\",\"inLanguage\":\"zh-Hans\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm（原生 SSH/SFTP/VNC 客户端，现已上线）以及即将上架的 FoxGit、FoxEditor 与 UChat AI 背后的故事与工程原则。Swift、零遥测、没有网页套壳。\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hans/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/zh-hans/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxEditor\",\"url\":\"https://foxterm.app/zh-hans/foxeditor\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/zh-hans/uchat\"}]}",
+      "twitter:title": "关于 | FoxTerm、FoxGit、FoxEditor 与 UChat AI — 原生应用，同一种标准",
+      "twitter:description": "FoxTerm（原生 SSH/SFTP/VNC 客户端，现已上线）以及即将上架的 FoxGit、FoxEditor 与 UChat AI 背后的故事与工程原则。Swift、零遥测、没有网页套壳。"
     },
     "contact": {
       "viewport": "width=device-width, initial-scale=1",
@@ -142,8 +147,8 @@
     },
     "privacy": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
-      "description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
+      "title": "隐私政策 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
       "keywords": "FoxTerm (橙狐终端) 隐私, 零遥测, 终端隐私, SSH 安全, 数据保护, Secure Enclave 加密, UChat AI",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -153,19 +158,19 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
-      "og:description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
+      "og:title": "隐私政策 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "og:description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。",
       "og:url": "https://foxterm.app/zh-hans/privacy",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"隐私政策 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/privacy\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm (橙狐终端) 隐私政策，说明零遥测保护、本地加密与用户数据完全自主。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"隐私政策\",\"item\":\"https://foxterm.app/zh-hans/privacy\"}]}}",
-      "twitter:title": "隐私政策 - FoxTerm、FoxGit 与 UChat AI",
-      "twitter:description": "FoxTerm、FoxGit 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。"
+      "twitter:title": "隐私政策 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的隐私政策。零遥测、设备端加密，以及针对 AI 服务商、API Key、仓库与本地模型的清晰规则。"
     },
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
-      "description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
+      "title": "服务条款 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
       "keywords": "FoxTerm 服务条款, EULA, 许可协议, App Store 条款, UChat AI",
       "author": "FoxTerm (橙狐终端)",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -175,14 +180,14 @@
       "og:type": "website",
       "og:locale": "zh_CN",
       "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
-      "og:description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
+      "og:title": "服务条款 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "og:description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。",
       "og:url": "https://foxterm.app/zh-hans/terms",
       "og:site_name": "FoxTerm (橙狐终端)",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服务条款 - FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/terms\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm (橙狐终端)\",\"url\":\"https://foxterm.app/zh-hans/\"},\"description\":\"FoxTerm 服务条款：免费许可、可接受使用与法律免责声明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服务条款\",\"item\":\"https://foxterm.app/zh-hans/terms\"}]}}",
-      "twitter:title": "服务条款 - FoxTerm、FoxGit 与 UChat AI",
-      "twitter:description": "FoxTerm、FoxGit 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。"
+      "twitter:title": "服务条款 - FoxTerm、FoxGit、FoxEditor 与 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit、FoxEditor 与 UChat AI 的服务条款。授权、可接受使用、Git 与 AI 责任以及免责声明。"
     },
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
@@ -267,20 +272,47 @@
       "twitter:image": "/assets/apple-touch-icon.png",
       "twitter:image:alt": "UChat AI",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"description\":\"UChat AI 是一款原生、审批优先的 AI 智能体，支持 28+ 模型供应商、本地 GGUF 模型、真实工作区工具与私人 iCloud 同步。无需账号，不含分析统计。\",\"operatingSystem\":\"macOS 15+, iOS/iPadOS 18+\",\"applicationCategory\":\"DeveloperApplication\",\"softwareRequirements\":\"macOS 15+, iOS/iPadOS 18+\",\"featureList\":\"28+ 模型供应商, 本地 GGUF, 审批优先, MCP, iCloud 同步, 无需账号\",\"author\":{\"@type\":\"Organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\"},\"downloadUrl\":\"https://apps.apple.com/cn/app/id6503210454\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Apps\",\"item\":\"https://foxterm.app/zh-hans/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"UChat AI\",\"item\":\"https://foxterm.app/zh-hans/uchat\"}]}]}"
+    },
+    "foxeditor": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "FoxEditor — 内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器（即将上架）",
+      "description": "FoxEditor 是一款内置完整 UChat AI 助手与 FoxGit Git 工作流的原生 macOS 代码编辑器。打开超大文件、用 AI 编辑，并在一款应用里管理 Git。即将上架。",
+      "keywords": "FoxEditor, 原生 macOS 代码编辑器, UChat AI, FoxGit, 大文件编辑器, AI 编程, 本地 AI, Git 客户端, Mac App Store, 即将上架",
+      "author": "FoxTerm (橙狐终端)",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "googlebot": "index, follow",
+      "language": "简体中文",
+      "revisit-after": "7 days",
+      "og:type": "website",
+      "og:locale": "zh_CN",
+      "og:locale:alternate": "en_US, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
+      "og:title": "FoxEditor — 内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器（即将上架）",
+      "og:description": "FoxEditor 是一款内置完整 UChat AI 助手与 FoxGit Git 工作流的原生 macOS 代码编辑器。打开超大文件、用 AI 编辑，并在一款应用里管理 Git。即将上架。",
+      "og:url": "https://foxterm.app/zh-hans/foxeditor",
+      "og:site_name": "FoxTerm (橙狐终端)",
+      "og:image": "/assets/apple-touch-icon.png",
+      "og:image:width": "180",
+      "og:image:height": "180",
+      "og:image:alt": "FoxEditor",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FoxEditor — 内置 UChat AI 与 FoxGit 的原生 macOS 代码编辑器（即将上架）",
+      "twitter:description": "FoxEditor 是一款内置完整 UChat AI 助手与 FoxGit Git 工作流的原生 macOS 代码编辑器。打开超大文件、用 AI 编辑，并在一款应用里管理 Git。即将上架。",
+      "twitter:image": "/assets/apple-touch-icon.png",
+      "twitter:image:alt": "FoxEditor"
     }
   },
   "index": {
     "home": {
       "hero": {
         "badge": [
-          "独立 Apple 原生软件 · 三款应用 · 零遥测"
+          "独立 Apple 原生软件 · 零遥测"
         ],
         "title": [
-          "三款应用。",
-          "同一种坚持。"
+          "原生之作",
+          "为重要而生"
         ],
         "subtitle": [
-          "FoxTerm、FoxGit 与 UChat AI 出自同一个独立工作室，遵循同一条规则：你的工作属于你的设备。没有账号、没有广告、没有追踪——只有为 Mac、iPhone 与 iPad 打造的原生工具。"
+          "FoxTerm、FoxGit、FoxEditor 与 UChat AI，出自同一间独立工作室，也出自同一种信念：软件应当轻盈顺手，让数据留在你手中，也让你的工作始终属于你。没有账号、没有广告、没有追踪——只有为 Mac、iPhone 与 iPad 静心打磨的原生工具。"
         ],
         "cta": [
           [
@@ -293,13 +325,13 @@
       },
       "apps": {
         "label": [
-          "01 / 三款应用"
+          "01 / 应用"
         ],
         "title": [
           "选择你的下一件工具。"
         ],
         "subtitle": [
-          "一个原生终端、一个原生 Git 客户端、一个原生 AI 智能体。每款都能独当一面，合在一起，覆盖从终端到模型之间的工作。"
+          "一个原生终端、一个原生 Git 客户端、一个原生 AI 智能体，以及 FoxEditor——一款内置完整 UChat AI 与 FoxGit 的原生代码编辑器。每款都能独当一面，合在一起，覆盖从终端到模型之间的工作。"
         ],
         "pricing": {
           "foxterm": "永久免费",
@@ -312,12 +344,17 @@
           "端到端工作流"
         ],
         "title": [
-          "提示、审查、上线。"
+          "提示、编辑、审查、上线。"
         ],
         "steps": [
           {
             "title": [
-              "生成并打磨代码"
+              "生成并检查代码"
+            ]
+          },
+          {
+            "title": [
+              "用内置的 UChat AI 与 FoxGit 编辑"
             ]
           },
           {
@@ -347,10 +384,10 @@
         "items": [
           {
             "value": [
-              "3"
+              "100%"
             ],
             "label": [
-              "款原生 Apple 应用"
+              "原生代码，无网页套壳"
             ]
           },
           {
@@ -387,7 +424,7 @@
           "小工作室，高要求。"
         ],
         "body": [
-          "FoxTerm、FoxGit 与 UChat AI 由一位独立开发者打造。比起赶十个粗糙的产品，他更愿意打磨三件经得起推敲的工具。所以每个界面都是原生的，每个默认选项都优先保护隐私，每项说法都能在源码里核对。"
+          "FoxTerm、FoxGit、FoxEditor 与 UChat AI 由一位独立开发者打造。比起赶十个粗糙的产品，他更愿意打磨几件经得起推敲的工具。所以每个界面都是原生的，每个默认选项都优先保护隐私，每项说法都能在源码里核对。"
         ],
         "cta": [
           "阅读故事"
@@ -492,7 +529,7 @@
         "快速、私密、经久耐用。"
       ],
       "lede": [
-        "三款应用，同一种标准。FoxTerm 是面向 macOS 与 iOS 的原生终端客户端；FoxGit 是面向 macOS 与 iOS 的原生、本地优先 Git 客户端；UChat AI 是面向 Mac、iPhone 与 iPad 的原生 AI 智能体。它们都用 Swift 编写，没有 Electron，没有网页套壳，也没有遥测。"
+        "同一种标准，每一款应用。FoxTerm 现已上线：面向 macOS 与 iOS 的原生终端客户端。即将上架的是 FoxGit——面向 Mac 与 iPhone 的原生 Git 客户端；FoxEditor——内置完整 UChat AI 助手与 FoxGit 工作流的 macOS 代码编辑器；以及 UChat AI——面向 Mac、iPhone 与 iPad 的 AI 智能体。它们都用 Swift 编写，没有 Electron，没有网页套壳，也没有遥测。"
       ],
       "sections": [
         {
@@ -561,7 +598,7 @@
                 "定价模式"
               ],
               "value": [
-                "以 App Store 页面为准"
+                "按应用"
               ]
             }
           ]
@@ -603,7 +640,7 @@
             "探索应用"
           ],
           "body": [
-            "FoxTerm 完全免费，包含全部功能且节点数量不限；FoxGit 把原生 Git 与端侧 AI 带到 Mac、iPhone 与 iPad；UChat AI 同样免费，所有功能均已解锁。"
+            "FoxTerm 完全免费，包含全部功能与无限节点。FoxGit、FoxEditor 与 UChat AI 即将上架：原生 Git 客户端、内置完整 UChat AI 助手与 FoxGit 工作流的 macOS 编辑器，以及免费的 AI 智能体。"
           ],
           "links": [
             [
@@ -905,8 +942,8 @@
           "适用范围：FoxTerm、FoxGit 与 UChat AI"
         ],
         "body": [
-          "本文件适用于由 FoxTerm 发布的三款应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。",
-          "描述特定功能的条款适用于提供该功能的应用。下文附录列出了 UChat AI 与 FoxGit 的补充条款。零遥测承诺适用于全部三款应用。"
+          "本文件适用于由 FoxTerm 发布的应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）、FoxEditor（内置 UChat AI 与 FoxGit、即将上架的原生 macOS 编辑器）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。",
+          "描述特定功能的条款适用于提供该功能的应用。下文附录列出了 UChat AI 与 FoxGit 的补充条款。零遥测承诺适用于全部应用。"
         ]
       },
       "commitment": {
@@ -1200,8 +1237,7 @@
           "适用范围：FoxTerm、FoxGit 与 UChat AI"
         ],
         "body": [
-          "本文件适用于由 FoxTerm 发布的三款应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。",
-          "描述特定功能的条款适用于提供该功能的应用。下文附录列出了 UChat AI 与 FoxGit 的补充条款。"
+          "本文件适用于由 FoxTerm 发布的应用：FoxTerm（终端与服务器管理）、FoxGit（原生 Git 客户端）、FoxEditor（内置 UChat AI 与 FoxGit、即将上架的原生 macOS 编辑器）与 UChat AI（原生 AI 智能体）。以下统称“本应用”。"
         ]
       },
       "sections": [
@@ -1408,7 +1444,7 @@
             "FoxGit 可能列出或链接第三方发布的模型文件。这些模型适用其各自的许可，FoxGit 不会下载或再分发模型权重。"
           ],
           [
-            "FoxGit 通过 App Store 分发。可用性、价格与任何购买均适用 Apple 的 App Store 服务条款及商店页面所示内容。"
+            "FoxGit 上架后将通过 App Store 分发。可用性、价格与任何购买将适用 Apple 的 App Store 服务条款及商店页面所示内容。"
           ]
         ]
       }
@@ -2403,10 +2439,10 @@
         ]
       ],
       "cta": [
-        "在 App Store 下载"
+        "即将上架 App Store"
       ],
       "note": [
-        "支持 Mac 与 iPhone。Git 操作留在本地，AI 在设备上运行。"
+        "FoxGit 即将上架 App Store，支持 Mac 与 iPhone。Git 操作留在本地，AI 在设备上运行。"
       ]
     },
     "features": {
@@ -2478,7 +2514,7 @@
         "Git，近看更清楚。"
       ],
       "lede": [
-        "七张 macOS 真实窗口截图，全都来自你下载的正式版本——没有模拟稿。"
+        "七张 macOS 真实窗口截图，来自这款即将上架的应用——先睹为快。"
       ],
       "prev": [
         "上一张截图"
@@ -2586,10 +2622,10 @@
     },
     "download": {
       "title": [
-        "下载 FoxGit。"
+        "FoxGit 即将上架 App Store。"
       ],
       "body": [
-        "FoxGit 已在 App Store 提供，支持 macOS 与 iOS。打开本地仓库，或克隆你选择的远程仓库。"
+        "FoxGit 正在准备 macOS 与 iOS 的 App Store 发布。本页与截图是上线前的预览；App Store 页面上线后，这里会出现下载链接。"
       ]
     },
     "footer": {
@@ -2758,10 +2794,10 @@
         ]
       ],
       "cta": [
-        "在 App Store 下载"
+        "即将上架 App Store"
       ],
       "note": [
-        "Mac、iPhone、iPad 与 iPhone Duo 均可免费使用。自带 Key，或运行本地模型。"
+        "UChat AI 即将上架 App Store，支持 Mac、iPhone、iPad 与 iPhone Duo。自带 Key，或运行本地模型。"
       ]
     },
     "features": {
@@ -2833,7 +2869,7 @@
         "智能体，近看更清楚。"
       ],
       "lede": [
-        "六张 macOS 真实窗口截图。计划、审批与差异，都是你下载到的那一个。"
+        "六张 macOS 真实窗口截图，来自这款即将上架的应用——先睹为快。"
       ],
       "prev": [
         "上一张截图"
@@ -2933,10 +2969,218 @@
     },
     "download": {
       "title": [
-        "把你的智能体带在身边。"
+        "UChat AI 即将上架 App Store。"
       ],
       "body": [
-        "UChat AI 已在 App Store 免费提供，支持 Mac、iPhone、iPad 与 iPhone Duo。自带 API Key，或从本地 GGUF 模型开始。"
+        "UChat AI 正在准备 Mac、iPhone、iPad 与 iPhone Duo 的 App Store 发布。本页与截图是上线前的预览；App Store 页面上线后，这里会出现下载链接。"
+      ]
+    },
+    "footer": {
+      "copyright": [
+        " FoxTerm (橙狐终端)."
+      ],
+      "links": [
+        [
+          "关于"
+        ],
+        [
+          "联系我们"
+        ],
+        [
+          "隐私政策"
+        ],
+        [
+          "服务条款"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "GitHub"
+        ],
+        [
+          "Blog"
+        ],
+        [
+          "Security Intel"
+        ]
+      ],
+      "icp": [
+        "蜀ICP备2024075062号"
+      ],
+      "mirror": [
+        "中国镜像：",
+        " | 全球官网：",
+        "foxterm.cn",
+        "foxterm.app"
+      ],
+      "badges": [
+        {
+          "alt": "Apple 签名"
+        },
+        {
+          "alt": "Secure Enclave"
+        },
+        {
+          "alt": "App Sandbox"
+        },
+        {
+          "alt": "Zero Telemetry"
+        },
+        {
+          "alt": "Native Swift & C"
+        },
+        {
+          "alt": "SAST Passed"
+        }
+      ]
+    }
+  },
+  "foxeditor": {
+    "hero": {
+      "badge": [
+        "原生 macOS 14+ 编辑器 · 内置 UChat AI + FoxGit"
+      ],
+      "title": [
+        "UChat AI + FoxGit，",
+        "一个原生编辑器。"
+      ],
+      "subtitle": [
+        "FoxEditor 是一款原生 macOS 代码与大文件编辑器，内置完整的 UChat AI 助手与 FoxGit Git 工作流。打开超大文件、用 AI 编辑，并在同一个窗口里管理所有变更。"
+      ],
+      "tags": [
+        [
+          "UChat AI"
+        ],
+        [
+          "FoxGit"
+        ],
+        [
+          "大文件"
+        ],
+        [
+          "原生编辑器"
+        ],
+        [
+          "无 WebView"
+        ],
+        [
+          "App Sandbox"
+        ]
+      ],
+      "cta": [
+        "即将上架 Mac App Store"
+      ],
+      "note": [
+        "FoxEditor 目前处于预发布阶段，暂时没有截图和下载链接；App Store 页面上线后，此处会切换为下载入口。"
+      ]
+    },
+    "features": {
+      "label": [
+        "01 / 走进 FOXEDITOR"
+      ],
+      "title": [
+        "两套完整工具，一个原生编辑器。"
+      ],
+      "items": [
+        {
+          "title": [
+            "为大文件而生"
+          ],
+          "body": [
+            "内存映射的 piece-table 引擎、稀疏语法检查点与字形缓存缩略图，让超大文档保持流畅，而不是每次编辑都卡住。"
+          ]
+        },
+        {
+          "title": [
+            "原生，而非套壳"
+          ],
+          "body": [
+            "SwiftUI、AppKit 与 CoreText 编辑器只渲染屏幕上的内容。没有 WebView，没有 Electron，也没有内嵌浏览器。"
+          ]
+        },
+        {
+          "title": [
+            "内置 UChat AI"
+          ],
+          "body": [
+            "完整的 UChat AI 助手就在编辑器中：供应商目录、本地 GGUF 模型、对话、上下文解释与 FIM 补全。远程请求必须经过明确同意。"
+          ]
+        },
+        {
+          "title": [
+            "内置 FoxGit"
+          ],
+          "body": [
+            "完整的 FoxGit 工作流就在内置 Git 中心：按文件、Hunk 与行暂存，查看提交历史与图谱、blame、分支、远端、暂存区、子模块、Git LFS 与审计记录。"
+          ]
+        },
+        {
+          "title": [
+            "真正理解代码的语法"
+          ],
+          "body": [
+            "内置 22 套 TextMate 语法、支持 Tree-sitter JSON 的大纲、项目级搜索替换，以及面向大型工作区的 Quick Open。"
+          ]
+        },
+        {
+          "title": [
+            "默认保护隐私"
+          ],
+          "body": [
+            "App Sandbox、Keychain 凭据存储，无账号、无分析、无遥测。除非你主动发送，项目文件始终留在你的 Mac 上。"
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": [
+        "FoxEditor，说清楚。"
+      ],
+      "items": [
+        {
+          "q": [
+            "什么时候可以下载 FoxEditor？"
+          ],
+          "answer": [
+            "FoxEditor 尚未上架 Mac App Store。本页是它的预发布主页；App Store 页面上线后，这里会加入下载按钮和链接。"
+          ]
+        },
+        {
+          "q": [
+            "支持哪些 Mac？"
+          ],
+          "answer": [
+            "FoxEditor 面向 macOS 14 或更高版本，并为 Apple 芯片与 Intel Mac 提供通用二进制。它仅支持 macOS，没有 iOS 版本。"
+          ]
+        },
+        {
+          "q": [
+            "FoxEditor 会取代 UChat AI 或 FoxGit 吗？"
+          ],
+          "answer": [
+            "FoxEditor 将完整的 UChat AI 助手与 FoxGit Git 工作流集成进一个原生 macOS 编辑器。UChat AI 与 FoxGit 仍作为独立应用提供，适合需要专用智能体或 Git 客户端的用户；FoxEditor 则是一体化工作区。"
+          ]
+        },
+        {
+          "q": [
+            "价格是多少？"
+          ],
+          "answer": [
+            "价格将随 App Store 上架一同公布。在此之前，本页不提供购买选项或下载链接。"
+          ]
+        }
+      ]
+    },
+    "download": {
+      "title": [
+        "FoxEditor 即将上架 Mac App Store。"
+      ],
+      "body": [
+        "FoxEditor 正在进行最后准备。App Store 页面上线后，本页会切换为下载链接。在此之前，欢迎关注工作室或联系我们。"
       ]
     },
     "footer": {

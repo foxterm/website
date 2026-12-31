@@ -13,6 +13,7 @@
     <%
       const uchatLink = productLinks.find((p) => p.key === "brand.uchatAI.0") || { href: "https://uchat.cn/" };
       const foxgitLink = productLinks.find((p) => p.key === "brand.foxgit.0") || { href: "/foxgit" };
+      const foxeditorLink = productLinks.find((p) => p.key === "brand.foxeditor.0") || { href: "/foxeditor" };
     %>
 
     <!-- Main Content -->
@@ -48,7 +49,7 @@
         >
           <%= t["brand.productsLabel.0"] %>
         </h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <% for (const p of productLinks) { %>
           <a
             href="<%= p.href %>"
@@ -67,6 +68,9 @@
             <h3 class="about-app-card__name"><%= t[p.key] %></h3>
             <p class="about-app-card__summary"><%= p.summary[0] %></p>
             <div class="about-app-card__tags">
+              <% if (p.comingSoon) { %>
+              <span class="about-app-card__tag about-app-card__tag--soon"><%= t["site.nav.comingSoon"] %></span>
+              <% } %>
               <% for (const tag of p.tags.slice(0, 2)) { %>
               <span class="about-app-card__tag"><%= tag[0] %></span>
               <% } %>
@@ -315,6 +319,18 @@
                 class="w-4 h-4 rounded-[4px]"
               />
               <span><%= t["brand.foxgit.0"] %></span>
+            </a>
+            <a
+              href="<%= foxeditorLink.href %>"
+              class="px-6 py-3 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 font-semibold text-sm transition-all duration-300 active:scale-95 flex items-center gap-2"
+            >
+              <img
+                src="/assets/FoxEditor.svg"
+                alt=""
+                class="w-4 h-4 rounded-[4px]"
+              />
+              <span><%= t["brand.foxeditor.0"] %></span>
+              <span class="text-[9px] font-mono font-medium uppercase tracking-[0.1em] text-emerald-300/70"><%= t["site.nav.comingSoon"] %></span>
             </a>
             <a
               href="<%= uchatLink.href %>"

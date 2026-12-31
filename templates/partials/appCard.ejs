@@ -1,0 +1,124 @@
+<article
+  class="app-card<%= p.comingSoon ? ' app-card--soon' : '' %><%= p.featured ? ' app-card--featured' : '' %>"
+  style="--accent-rgb: <%= p.accentRgb %>"
+>
+  <div class="app-card__media">
+    <span class="app-card__status">
+      <span class="app-card__status-dot"></span>
+      <%= p.comingSoon ? t["site.nav.comingSoon"] : t["site.nav.available"] %>
+    </span>
+    <span class="app-card__platform"><%= p.platform %></span>
+    <div class="app-card__brand">
+      <span class="app-card__brand-grid" aria-hidden="true"></span>
+      <span class="app-card__brand-ring" aria-hidden="true"></span>
+      <svg
+        class="app-card__brand-branch"
+        viewBox="0 0 420 260"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M74 206V92c0-30 18-46 46-46h38"
+          stroke="currentColor"
+          stroke-width="1.4"
+        />
+        <path
+          d="M120 142c0-28 20-44 48-44h30c28 0 44 16 44 44v18"
+          stroke="currentColor"
+          stroke-width="1.4"
+        />
+        <circle cx="74" cy="214" r="7" fill="currentColor" />
+        <circle cx="158" cy="46" r="7" fill="currentColor" />
+        <circle cx="242" cy="160" r="7" fill="currentColor" />
+        <circle cx="336" cy="206" r="7" fill="currentColor" />
+      </svg>
+      <img
+        src="<%= p.logo %>"
+        alt=""
+        class="app-card__brand-icon"
+        loading="lazy"
+      />
+      <span class="app-card__brand-label"><%= t[p.key] %></span>
+    </div>
+  </div>
+  <div class="app-card__body">
+    <div class="app-card__heading">
+      <img
+        src="<%= p.logo %>"
+        alt=""
+        width="38"
+        height="38"
+        class="app-card__icon"
+        loading="lazy"
+      />
+      <div class="min-w-0">
+        <% if (p.featured) { %>
+        <span class="app-card__featured-label">
+          <span class="app-card__featured-dot" aria-hidden="true"></span>
+          <%= t["site.featuredLabel"] %>
+        </span>
+        <% } %>
+        <h3 class="text-xl font-extrabold tracking-tight text-white">
+          <a class="app-card__title-link" href="<%= p.href %>"><%= t[p.key] %></a>
+        </h3>
+        <div class="mt-1 text-[10px] font-mono text-zinc-500">
+          <%= p.badge[0] %>
+        </div>
+      </div>
+    </div>
+    <p class="app-card__subtitle">
+      <%= p.summary[0] %>
+    </p>
+    <div class="app-card__tags">
+      <% for (const tag of p.tags.slice(0, p.featured ? 6 : 3)) { %>
+      <span class="app-card__tag"><%= tag[0] %></span>
+      <% } %>
+      <% if (p.pricing) { %>
+      <span class="app-card__tag app-card__tag--price">
+        <%= p.pricing %>
+      </span>
+      <% } %>
+    </div>
+    <div class="app-card__actions">
+      <% if (p.comingSoon) { %>
+      <span class="app-card__soon">
+        <span class="app-card__soon-dot" aria-hidden="true"></span>
+        <span><%= t["site.nav.comingSoon"] %></span>
+      </span>
+      <% } else if (p.storeUrl) { %>
+      <a
+        href="<%= p.storeUrl %>"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="app-store-button"
+        aria-label="<%= t["site.appStoreCta"] %> — <%= t[p.key] %>"
+      >
+        <img
+          src="/assets/apple.svg"
+          alt=""
+          width="16"
+          height="16"
+          class="app-store-button__icon"
+        />
+        <span><%= t["site.appStoreCta"] %></span>
+      </a>
+      <% } %>
+      <a href="<%= p.href %>" class="app-card__explore">
+        <span><%= t["site.nav.learnMore"] %></span>
+        <svg
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M3 8h10M9 4l4 4-4 4"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </a>
+    </div>
+  </div>
+</article>
