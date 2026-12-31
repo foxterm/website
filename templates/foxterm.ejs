@@ -168,61 +168,67 @@
             >
           </div>
 
-          <!-- ===== SSH Panel ===== -->
-          <div data-ft-panel="ssh" class="ft-panel ft-panel-active">
+          <%
+            const ftTools = [
+              { id: "ssh", label: "SSH", active: true },
+              { id: "sftp", label: "SFTP", active: false },
+              { id: "vnc", label: "VNC", active: false },
+              { id: "docker", label: "Docker", active: false },
+            ];
+          %>
+          <% for (const tool of ftTools) { %>
+          <!-- ===== <%= tool.label %> Panel ===== -->
+          <div
+            data-ft-panel="<%= tool.id %>"
+            class="ft-panel<%= tool.active ? " ft-panel-active" : "" %>"
+          >
             <div class="relative bg-zinc-950/90 aspect-[16/10]">
-              <div class="ft-skeleton absolute inset-0"></div>
-              <img
-                src="/assets/macos/ssh.png"
-                alt="FoxTerm SSH Terminal"
-                class="w-full h-full object-contain block opacity-0 transition-opacity duration-300"
-                loading="eager"
-                onload="this.style.opacity = '1';this.previousElementSibling.style.display = 'none';"
-              />
+              <div
+                class="ft-stage"
+                style="--accent-rgb: <%= product.accentRgb %>;"
+              >
+                <span class="product-mark__grid" aria-hidden="true"></span>
+                <span class="product-mark__ring" aria-hidden="true"></span>
+                <svg
+                  class="product-mark__branch"
+                  viewBox="0 0 520 320"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M96 260V118c0-38 24-58 62-58h50"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M148 178c0-34 24-54 60-54h42c34 0 54 20 54 54v26"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="96" cy="268" r="8" fill="currentColor" />
+                  <circle cx="208" cy="60" r="8" fill="currentColor" />
+                  <circle cx="304" cy="204" r="8" fill="currentColor" />
+                  <circle cx="424" cy="260" r="8" fill="currentColor" />
+                </svg>
+                <span class="ft-stage__tool" aria-hidden="true"
+                  ><%= tool.label %></span
+                >
+                <img
+                  src="/assets/FoxTerm.svg"
+                  alt=""
+                  class="product-mark__icon"
+                  width="240"
+                  height="240"
+                  loading="eager"
+                  decoding="async"
+                />
+                <span class="product-mark__label" aria-hidden="true"
+                  >FOXTERM</span
+                >
+              </div>
             </div>
           </div>
-
-          <!-- ===== SFTP Panel ===== -->
-          <div data-ft-panel="sftp" class="ft-panel">
-            <div class="relative bg-zinc-950/90 aspect-[16/10]">
-              <div class="ft-skeleton absolute inset-0"></div>
-              <img
-                src="/assets/macos/sftp.png"
-                alt="FoxTerm SFTP File Transfer"
-                class="w-full h-full object-contain block opacity-0 transition-opacity duration-300"
-                loading="lazy"
-                onload="this.style.opacity = '1';this.previousElementSibling.style.display = 'none';"
-              />
-            </div>
-          </div>
-
-          <!-- ===== VNC Panel ===== -->
-          <div data-ft-panel="vnc" class="ft-panel">
-            <div class="relative bg-zinc-950/90 aspect-[16/10]">
-              <div class="ft-skeleton absolute inset-0"></div>
-              <img
-                src="/assets/macos/vnc.png"
-                alt="FoxTerm VNC Remote Desktop"
-                class="w-full h-full object-contain block opacity-0 transition-opacity duration-300"
-                loading="lazy"
-                onload="this.style.opacity = '1';this.previousElementSibling.style.display = 'none';"
-              />
-            </div>
-          </div>
-
-          <!-- ===== Docker Panel ===== -->
-          <div data-ft-panel="docker" class="ft-panel">
-            <div class="relative bg-zinc-950/90 aspect-[16/10]">
-              <div class="ft-skeleton absolute inset-0"></div>
-              <img
-                src="/assets/macos/docker.png"
-                alt="FoxTerm Docker Container Management"
-                class="w-full h-full object-contain block opacity-0 transition-opacity duration-300"
-                loading="lazy"
-                onload="this.style.opacity = '1';this.previousElementSibling.style.display = 'none';"
-              />
-            </div>
-          </div>
+          <% } %>
 
           <!-- Connection Status Bars -->
           <div

@@ -3,7 +3,7 @@
 Multi-product website for the FoxTerm studio family: **FoxTerm**, **FoxGit**, and **UChat AI**.
 
 - Homepage: three-product overview, shared standards, technical advisory promo, studio story
-- Product pages: `/foxterm`, `/foxgit`, `/uchat` (FoxGit and UChat AI use brand visuals instead of screenshots)
+- Product pages: `/foxterm`, `/foxgit`, `/uchat` (all three use brand visuals instead of screenshots)
 - FoxGit product page: local AI model recommendations sourced from the app's built-in GGUF catalog
 - About: three-product family, origin story, shared standards, stack and developer profile
 - Shared legal pages: privacy policy and terms of service, with UChat AI and FoxGit appendices
