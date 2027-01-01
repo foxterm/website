@@ -3278,7 +3278,7 @@
             "Native by construction"
           ],
           "body": [
-            "SwiftUI, AppKit and CoreText draw only what is on screen — no WebView, no Electron."
+            "SwiftUI, AppKit and Core Text draw only what is on screen — no WebView, no Electron."
           ]
         },
         {
@@ -3624,6 +3624,73 @@
       "linuxNote": [
         "Local use is macOS only. A Linux build for remote development is in development."
       ]
+    },
+    "architecture": {
+      "title": [
+        "Fast, because",
+        "nothing sits in between"
+      ],
+      "question": [
+        "Why do some editors routinely use 1 GB of memory, while FoxEditor uses only tens of megabytes?"
+      ],
+      "answer": [
+        "Many modern editors live inside a browser: they carry a JavaScript engine, a virtual DOM and a whole layout-and-compositing pipeline, and they pay for all of it in memory. Every keystroke also has to pass through those layers before it reaches the screen. FoxEditor removes the whole browser engine — Swift talks directly to Core Text, from keystroke to pixels, with no layer in between."
+      ],
+      "compare": {
+        "label": [
+          "Architecture stack"
+        ],
+        "input": [
+          "Keyboard input"
+        ],
+        "screen": [
+          "Screen"
+        ],
+        "web": {
+          "badge": [
+            "Web stack"
+          ],
+          "title": [
+            "Traditional editor"
+          ],
+          "step": [
+            [
+              "JavaScript engine"
+            ],
+            [
+              "Virtual DOM"
+            ],
+            [
+              "Browser layout"
+            ],
+            [
+              "Paint & composite"
+            ]
+          ],
+          "note": [
+            "4 layers of latency · 500 MB+ memory"
+          ]
+        },
+        "native": {
+          "badge": [
+            "Native"
+          ],
+          "note": [
+            "Straight to Core Text · millisecond response"
+          ]
+        },
+        "footnote": [
+          "Memory figures are typical and vary with the project and extensions."
+        ]
+      },
+      "core": {
+        "title": [
+          "Drop the stock control, rewrite every pixel"
+        ],
+        "body": [
+          "Many native Mac apps rely on NSTextView, the stock text view; on very large files, it hits its limit. To put every bit of Apple Silicon performance to work on every keystroke, we went down to the Core Text C API and wrote the cursor tracking, glyph layout and highlighting pipeline from scratch."
+        ]
+      }
     }
   }
 }

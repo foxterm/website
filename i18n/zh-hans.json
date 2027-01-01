@@ -3194,7 +3194,7 @@
             "原生，而非套壳"
           ],
           "body": [
-            "SwiftUI、AppKit 与 CoreText 只画屏幕上的内容——没有 WebView，没有 Electron。"
+            "SwiftUI、AppKit 与 Core Text 只画屏幕上的内容——没有 WebView，没有 Electron。"
           ]
         },
         {
@@ -3540,6 +3540,73 @@
       "linuxNote": [
         "本机仅支持 macOS；Linux 版本面向远程开发，正在开发中。"
       ]
+    },
+    "architecture": {
+      "title": [
+        "快，是因为",
+        "中间没有壳"
+      ],
+      "question": [
+        "为什么有的编辑器动辄 1 GB，而 FoxEditor 只要几十兆？"
+      ],
+      "answer": [
+        "许多现代编辑器住在浏览器里：它们要带着 JavaScript 引擎、虚拟 DOM 与整套排版与合成管线，也要为这些层付出内存；每一次按键，还要穿过所有这些层才抵达屏幕。FoxEditor 拿掉整个浏览器内核——Swift 直连 Core Text，从按键到像素，中间不再转译。"
+      ],
+      "compare": {
+        "label": [
+          "架构对比"
+        ],
+        "input": [
+          "键盘输入"
+        ],
+        "screen": [
+          "屏幕"
+        ],
+        "web": {
+          "badge": [
+            "Web 技术栈"
+          ],
+          "title": [
+            "传统编辑器"
+          ],
+          "step": [
+            [
+              "JS 引擎"
+            ],
+            [
+              "虚拟 DOM"
+            ],
+            [
+              "浏览器排版"
+            ],
+            [
+              "绘制与合成"
+            ]
+          ],
+          "note": [
+            "4 层延迟 · 500 MB+ 内存"
+          ]
+        },
+        "native": {
+          "badge": [
+            "原生"
+          ],
+          "note": [
+            "直达 Core Text · 毫秒级响应"
+          ]
+        },
+        "footnote": [
+          "内存占用为典型值，随项目与扩展变化。"
+        ]
+      },
+      "core": {
+        "title": [
+          "放弃现成控件，从零重写每一个像素"
+        ],
+        "body": [
+          "许多原生 Mac 应用直接调用系统文本视图 NSTextView，一遇到超大文件就触到上限。为了把 Apple Silicon 的每一分性能压进每一次按键，我们下沉到 Core Text 的 C 接口，手写光标追踪、字形排布与高亮管线。"
+        ]
+      }
     }
   }
 }

@@ -3056,7 +3056,7 @@
             "原生，而非套殼"
           ],
           "body": [
-            "SwiftUI、AppKit 與 CoreText 只畫螢幕上的內容——沒有 WebView，沒有 Electron。"
+            "SwiftUI、AppKit 與 Core Text 只畫螢幕上的內容——沒有 WebView，沒有 Electron。"
           ]
         },
         {
@@ -3402,6 +3402,73 @@
       "linuxNote": [
         "本機僅支援 macOS；Linux 版本面向遠端開發，正在開發中。"
       ]
+    },
+    "architecture": {
+      "title": [
+        "快，因為",
+        "中間沒有殼"
+      ],
+      "question": [
+        "為什麼有些編輯器動輒佔用 1 GB 記憶體，而 FoxEditor 只要幾十 MB？"
+      ],
+      "answer": [
+        "許多現代編輯器住在瀏覽器裡：它們背著一個 JavaScript 引擎、一個虛擬 DOM，以及整套排版與合成管線，而這一切，都要用記憶體來換。每一次按鍵，也得先穿過這些層，才能抵達螢幕。FoxEditor 拿掉整個瀏覽器引擎——Swift 直接與 Core Text 對話，從按鍵到像素，中間不隔任何一層。"
+      ],
+      "compare": {
+        "label": [
+          "架構堆疊"
+        ],
+        "input": [
+          "鍵盤輸入"
+        ],
+        "screen": [
+          "螢幕"
+        ],
+        "web": {
+          "badge": [
+            "Web 技術棧"
+          ],
+          "title": [
+            "傳統編輯器"
+          ],
+          "step": [
+            [
+              "JavaScript 引擎"
+            ],
+            [
+              "虛擬 DOM"
+            ],
+            [
+              "瀏覽器排版"
+            ],
+            [
+              "繪製與合成"
+            ]
+          ],
+          "note": [
+            "4 層延遲 · 500 MB+ 記憶體"
+          ]
+        },
+        "native": {
+          "badge": [
+            "原生"
+          ],
+          "note": [
+            "直達 Core Text · 毫秒級回應"
+          ]
+        },
+        "footnote": [
+          "記憶體用量為典型值，會隨專案與擴充功能而異。"
+        ]
+      },
+      "core": {
+        "title": [
+          "捨棄現成控制項，重寫每一個像素"
+        ],
+        "body": [
+          "許多原生 Mac 應用程式都依賴 NSTextView 這個現成的文字檢視；一遇到超大檔案，它就會碰到上限。為了在每一次按鍵上發揮 Apple Silicon 的每一分效能，我們下探到 Core Text 的 C API，並從零寫出游標追蹤、字形排版與高亮管線。"
+        ]
+      }
     }
   }
 }

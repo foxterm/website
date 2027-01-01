@@ -3056,7 +3056,7 @@
             "Von Grund auf nativ"
           ],
           "body": [
-            "SwiftUI, AppKit und CoreText zeichnen nur das, was auf dem Schirm ist – kein WebView, kein Electron."
+            "SwiftUI, AppKit und Core Text zeichnen nur das, was auf dem Schirm ist – kein WebView, kein Electron."
           ]
         },
         {
@@ -3402,6 +3402,73 @@
       "linuxNote": [
         "Lokale Nutzung nur unter macOS. Ein Linux-Build für Remote-Entwicklung ist in Arbeit."
       ]
+    },
+    "architecture": {
+      "title": [
+        "Schnell, weil",
+        "nichts dazwischenliegt"
+      ],
+      "question": [
+        "Warum verbrauchen manche Editoren regelmäßig 1 GB Arbeitsspeicher, während FoxEditor mit nur ein paar Dutzend Megabyte auskommt?"
+      ],
+      "answer": [
+        "Viele moderne Editoren leben in einem Browser: Sie tragen eine JavaScript-Engine, ein virtuelles DOM und eine ganze Layout- und Compositing-Pipeline mit sich und bezahlen das alles mit Arbeitsspeicher. Auch jeder Tastenanschlag muss erst durch all diese Schichten wandern, bevor er den Bildschirm erreicht. FoxEditor entfernt die gesamte Browser-Engine — Swift spricht direkt mit Core Text, vom Tastenanschlag bis zum Pixel, ohne Schicht dazwischen."
+      ],
+      "compare": {
+        "label": [
+          "Architektur-Stack"
+        ],
+        "input": [
+          "Tastatureingabe"
+        ],
+        "screen": [
+          "Bildschirm"
+        ],
+        "web": {
+          "badge": [
+            "Web-Stack"
+          ],
+          "title": [
+            "Traditioneller Editor"
+          ],
+          "step": [
+            [
+              "JavaScript-Engine"
+            ],
+            [
+              "Virtuelles DOM"
+            ],
+            [
+              "Browser-Layout"
+            ],
+            [
+              "Paint & Composite"
+            ]
+          ],
+          "note": [
+            "4 Latenzschichten · 500 MB+ Arbeitsspeicher"
+          ]
+        },
+        "native": {
+          "badge": [
+            "Nativ"
+          ],
+          "note": [
+            "Direkt zu Core Text · Antwort in Millisekunden"
+          ]
+        },
+        "footnote": [
+          "Die Speicherwerte sind typisch und variieren je nach Projekt und Erweiterungen."
+        ]
+      },
+      "core": {
+        "title": [
+          "Auf das Standard-Steuerelement verzichten, jeden Pixel neu schreiben"
+        ],
+        "body": [
+          "Viele native Mac-Apps setzen auf NSTextView, die Standard-Textansicht; bei sehr großen Dateien stößt sie an ihre Grenzen. Um bei jedem Tastenanschlag das Letzte aus Apple Silicon herauszuholen, sind wir bis zur C-API von Core Text hinabgestiegen und haben die Cursor-Verfolgung, das Glyphen-Layout und die Highlighting-Pipeline von Grund auf selbst geschrieben."
+        ]
+      }
     }
   }
 }
