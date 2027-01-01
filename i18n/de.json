@@ -29,7 +29,7 @@
       "nav": {
         "appsLabel": "Apps",
         "studio": "App-Studio",
-        "about": "Über",
+        "about": "Über uns",
         "explore": "Apps entdecken",
         "download": "Herunterladen",
         "openMenu": "Menü öffnen",
@@ -46,30 +46,30 @@
       },
       "familyLabel": "Mehr aus dem Studio",
       "appStoreCta": "Im App Store laden",
-      "featuredLabel": "Hervorgehoben"
+      "featuredLabel": "Ausgewählt"
     },
     "standards": {
       "label": "Gemeinsame Standards",
       "title": "Andere Werkzeuge · Dieselben Grundsätze",
-      "subtitle": "Alles, was wir ausliefern, folgt denselben Regeln für Technik und Datenschutz. Das sind keine Versprechen für die Zukunft — der Code arbeitet bereits so.",
+      "subtitle": "Jedes Produkt folgt denselben Regeln für Technik und Datenschutz. Das sind keine Zukunftsversprechen; der Code arbeitet bereits so.",
       "privacyLink": "Gemeinsame Datenschutzerklärung lesen",
       "termsLink": "Nutzungsbedingungen lesen",
       "items": [
         {
           "title": "Standardmäßig auf deinem Gerät",
-          "body": "Repositorys, Prompts und Serverdaten bleiben dort, wo du sie ablegst. Wenn eine Funktion das Netzwerk braucht, verbindet sie sich nur mit Zielen, die du wählst."
+          "body": "Repositorys, Prompts und Serverdetails bleiben dort, wo du sie ablegst. Wenn eine Funktion das Netzwerk braucht, verbindet sie sich nur mit Zielen, die du wählst."
         },
         {
           "title": "Nativ, nicht verpackt",
-          "body": "Swift, SwiftUI und Metal — für Apple-Plattformen gebaut, nicht als Browser im App-Gewand. Schneller Start, geringer Overhead und Bedienelemente, die sich zu Hause fühlen."
+          "body": "Swift, SwiftUI und Metal, für Apple-Plattformen gebaut statt in einen Browser verpackt. Schneller Start, geringer Overhead, Bedienelemente, die sich wie die des Systems verhalten."
         },
         {
           "title": "Kein Konto · Kein Tracking",
-          "body": "Keine Registrierung, keine Analyse-SDKs, kein Werbenetzwerk und kein Profil über Apps hinweg. Wir betreiben keinen Server zwischen dir und deiner Arbeit."
+          "body": "Keine Registrierung, keine Analyse-SDKs, kein Werbenetzwerk, kein Profil über Apps hinweg. Wir betreiben keinen Server zwischen dir und deiner Arbeit."
         },
         {
           "title": "Klare, gemeinsame Regeln",
-          "body": "Eine Datenschutzerklärung und ein Satz Nutzungsbedingungen gelten für alle Produkte der Familie. Wir sagen in klarer Sprache, was die Apps tun und wohin sie sich verbinden."
+          "body": "Eine Datenschutzerklärung, ein Satz Nutzungsbedingungen, jedes Produkt. Wir sagen in klarer Sprache, was die Apps tun und wie sie sich verbinden."
         }
       ]
     },
@@ -102,7 +102,7 @@
         "Anleitungen"
       ],
       "useCases": [
-        "Anwendungen"
+        "Einsatzbereiche"
       ],
       "pricing": [
         "Preise"
@@ -349,14 +349,14 @@
     "home": {
       "hero": {
         "badge": [
-          "100% native Apple-Software · Keine Telemetrie"
+          "100 % native Apple-Software · Keine Telemetrie"
         ],
         "title": [
           "Nativ gebaut",
           "Für das, was zählt"
         ],
         "subtitle": [
-          "Vier Apps, ein Standard: nativ, kostenlos, keine Telemetrie. Werkzeuge, die sich auf deinem Mac, iPhone und iPad zu Hause fühlen; Daten, die bei dir bleiben."
+          "Vier Apps, ein Standard: nativ, kostenlos, keine Telemetrie. Werkzeuge, die auf deinen Mac, dein iPhone und dein iPad gehören. Deine Daten bleiben bei dir."
         ],
         "cta": [
           [
@@ -372,10 +372,10 @@
           "01 / DIE APPS"
         ],
         "title": [
-          "Wähle dein nächstes Werkzeug"
+          "Vier Werkzeuge, eine Werkbank"
         ],
         "subtitle": [
-          "Ein Terminal, ein Git-Client, ein KI-Agent — und der Editor, der Git und KI in ein Fenster bringt."
+          "Ein Terminal, ein Git-Client, ein KI-Agent und der Editor, der Git und KI in ein Fenster bringt."
         ],
         "pricing": {
           "foxterm": "Kostenlos",
@@ -389,22 +389,22 @@
           "DURCHGEHENDER WORKFLOW"
         ],
         "title": [
-          "Prompt · Bearbeiten · Review · Ship"
+          "Prompt · Bearbeiten · Prüfen · Ausliefern"
         ],
         "steps": [
           {
             "title": [
-              "Code generieren und prüfen"
+              "Generieren, dann genau lesen"
             ]
           },
           {
             "title": [
-              "Mit integriertem UChat AI + FoxGit bearbeiten"
+              "Mit KI und Git in einem Fenster bearbeiten"
             ]
           },
           {
             "title": [
-              "Diff prüfen und Zeile für Zeile committen"
+              "Diff prüfen, zeilenweise stagen, dann committen"
             ]
           },
           {
@@ -429,7 +429,7 @@
         "items": [
           {
             "value": [
-              "100%"
+              "100 %"
             ],
             "label": [
               "nativer Code, keine Web-Wrapper"
@@ -469,7 +469,7 @@
           "Kleines Studio · Hoher Anspruch"
         ],
         "body": [
-          "Von einem Entwickler gebaut, der lieber ein paar Werkzeuge schleift, bis sie standhalten, als zehn überstürzt herauszubringen. Jeder Bildschirm ist nativ, jede Voreinstellung privat."
+          "Ein Entwickler, ein paar Werkzeuge und die Zeit, sie so weit zu schleifen, dass sie standhalten. Jeder Bildschirm nativ; jede Voreinstellung privat."
         ],
         "cta": [
           "Die Geschichte lesen"
@@ -484,7 +484,7 @@
           "Vier Marken"
         ],
         "lede": [
-          "Vier Marken, geschnitten aus einem Low-Poly-Raster: klare Vektorflächen, bewusste Winkel, keine ornamentalen Kurven."
+          "Vier Marken, geschnitten aus einem Low-Poly-Raster: klare Facetten, bewusste Winkel, keine ornamentalen Kurven."
         ],
         "points": [
           {
@@ -492,7 +492,7 @@
               "Aus Flächen geschnitten"
             ],
             "body": [
-              "Jede Marke setzt sich aus wenigen flachen Ebenen zusammen. Die Geometrie bestimmt die Form; Dekoration hat keine Stimme."
+              "Jede Marke setzt sich aus wenigen flachen Ebenen zusammen. Die Geometrie entscheidet; Dekoration hat keine Stimme."
             ]
           },
           {
@@ -500,7 +500,7 @@
               "Scharf in jeder Größe"
             ],
             "body": [
-              "Reine Vektoren auf festem Raster – vom Werkzeugleisten-Button bis zum Vollbild bleiben Kanten sauber."
+              "Reine Vektoren auf festem Raster. Kanten bleiben in jeder Größe sauber, vom Symbolleisten-Button bis zum Vollbild."
             ]
           },
           {
@@ -508,13 +508,13 @@
               "Vier Formen, eine Hand"
             ],
             "body": [
-              "Eine scharfe Terminal-Fläche, ein verzweigtes Git-Zeichen, eine Editor-Klammer, eine KI-Kugel: unterschiedliche Silhouetten, ein Regelwerk."
+              "Eine scharfe Terminal-Fläche, ein verzweigtes Git-Zeichen, eine Editor-Klammer, eine KI-Kugel. Unterschiedliche Silhouetten, ein Regelwerk."
             ]
           }
         ],
         "specs": [
           [
-            "GRID-GITTER: EIN"
+            "HILFSRASTER: EIN"
           ],
           [
             "VEKTOR · SVG"
@@ -591,10 +591,10 @@
     "advisory": {
       "title": [
         "Die Technik hinter FoxTerm",
-        "Jetzt für Ihr Team"
+        "Jetzt auf Ihrer Seite"
       ],
       "body": [
-        "Das Team hinter FoxTerm, FoxGit und UChat AI übernimmt auch native Apple-Entwicklung: App-Sandbox-Architektur, On-Device-KI, Swift/C++-Leistung."
+        "Neben FoxTerm, FoxGit, FoxEditor und UChat AI übernehme ich auch native Apple-Entwicklung: App-Sandbox-Architektur, On-Device-KI, Swift/C++-Leistung."
       ],
       "cta": [
         "Beratung entdecken"
@@ -616,14 +616,14 @@
     },
     "content": {
       "badge": [
-        "SWIFT · C · KEINE KOMPROMISSE"
+        "SWIFT · C · VON HAND GESCHRIEBEN"
       ],
       "title": [
         "Software sollte",
         "schnell, privat und für die Ewigkeit gebaut sein"
       ],
       "lede": [
-        "Ein Standard, jede App. FoxTerm ist verfügbar; FoxGit, FoxEditor und UChat AI sind unterwegs. Alle in Swift geschrieben: kein Electron, keine Web-Wrapper, keine Telemetrie."
+        "Ein Standard, jede App. FoxTerm ist da; FoxGit, FoxEditor und UChat AI sind unterwegs. Alle in Swift und C geschrieben: kein Electron, keine Web-Wrapper, keine Telemetrie."
       ],
       "sections": [
         {
@@ -636,7 +636,7 @@
           "body": [
             "SSH ist der Ort, an dem Infrastruktur läuft: nächtliche Deploys, Server-Debugging, Notfall-Fixes. Jeder Client, den ich ausprobiert habe, fühlte sich entweder nach 2004 an oder verlangte ein Abo für Funktionen, die nativ sein sollten.",
             "FoxTerm begann als persönliches Werkzeug: ein Terminal, das die Designsprache von macOS und iOS respektiert, auf nativen Frameworks läuft und nie nach Hause telefoniert. Am Ende war es wert, geteilt zu werden.",
-            "Keine Telemetrie. Keine Konten. Keine Funktionssperren, die sich hinter Paywalls verstecken. Einfach ein Werkzeug, das seinen Job macht und dir nicht im Weg steht."
+            "Keine Telemetrie, kein Konto, keine Funktionen hinter einer Paywall. Es öffnet sich mit einem Prompt und fragt nach nichts weiterem."
           ]
         },
         {
@@ -644,7 +644,7 @@
             "03 / UNTER DER HAUBE"
           ],
           "title": [
-            "Der Tech-Stack — weil er zählt"
+            "Warum der Stack zählt"
           ],
           "specs": [
             {
@@ -702,8 +702,8 @@
             "04 / DER ENTWICKLER"
           ],
           "body": [
-            "Ich bin Softwareentwickler und arbeite mit Swift, Go und React. Diese Apps liegen mir am meisten am Herzen; jede Zeile folgt dem Standard, den ich an Werkzeuge anlege, die ich täglich nutze.",
-            "Neben diesen Apps übernehme ich ausgewählte Auftragsprojekte — Arbeit, bei der Handwerklichkeit zählt und die Latte hoch liegt. Wenn du etwas baust, das diese Aufmerksamkeit verdient,",
+            "Ich schreibe Software in Swift, Go und React. Diese Apps sind die Arbeit, die mir am meisten am Herzen liegt; jede Zeile muss dem standhalten, was ich von den Werkzeugen erwarte, die ich täglich nutze.",
+            "Neben diesen Apps übernehme ich ein paar Auftragsprojekte: Arbeit, bei der Handwerk zählt und die Latte hoch liegt. Wenn du etwas baust, das diese Aufmerksamkeit verdient,",
             "."
           ],
           "links": [
@@ -734,7 +734,7 @@
             "Die Apps entdecken"
           ],
           "body": [
-            "Vier native Apps, alle kostenlos. Vom Terminal bis zum Editor — wähl eine und leg los."
+            "Vier native Apps, alle kostenlos. Starte dort, wo deine Arbeit beginnt."
           ],
           "links": [
             [
@@ -820,42 +820,42 @@
     },
     "content": {
       "badge": [
-        "INDIE-MANUFAKTUR · DIREKTE LEITUNG"
+        "UNABHÄNGIG · DIREKTER DRAHT"
       ],
       "title": [
         "Rede direkt mit",
         "dem Entwickler"
       ],
       "lede": [
-        "FoxTerm wird von einem unabhängigen Ingenieur gebaut — keine Kompromisse, keine Mittelsmänner.",
-        "Einen Bug gefunden, ein Performance-Problem oder eine kühne Idee? Schreib direkt an die Person, die den Code schreibt."
+        "FoxTerm wird von einem unabhängigen Ingenieur gebaut. Keine Agentur, keine Mittelsmänner.",
+        "Einen Bug gefunden, ein Performance-Problem oder eine kühne Idee? Schreib mir direkt."
       ],
       "sections": {
         "0": {
           "badge": [
-            "Auftragsarbeit · SELECT ENGAGEMENTS"
+            "Ausgewählte Aufträge"
           ],
           "title": [
             "Übergeben Sie Ihr Projekt an",
             "den Entwickler hinter FoxTerm"
           ],
           "body": [
-            "Ihr Projekt erhält denselben Standard: keine Untervergabe, keine Vorlagen, kein Code, der bloß läuft. Nur Arbeit, in die es sich zu vertiefen lohnt, und direkte Verantwortung für das Ergebnis.",
+            "Sie arbeiten direkt mit mir: keine Untervergabe, keine Vorlagen, kein Code, der bloß läuft. Ich übernehme nur Projekte, in die es sich zu vertiefen lohnt, und ich stehe für das Ergebnis ein.",
             "Moderne Web-Frontends, produktionsreife Oberflächen mit komplexen Interaktionen",
-            "iOS / Android Cross-Platform: eine Codebasis für beide Plattformen",
-            "Hochparallele Dienste, APIs, Cloud-native und Developer-Tooling",
-            "Web-Geschäftssysteme, CMS und schnell umsetzbare Server-Lösungen",
+            "iOS / Android plattformübergreifend: eine Codebasis, zwei Plattformen",
+            "Hochgradig nebenläufige Dienste, APIs, Cloud-native und Developer-Tooling",
+            "Web-Geschäftssysteme, CMS und schnell lieferbare Backends",
             "Native Entwicklung im Apple-Ökosystem: macOS / iOS",
-            "Performance-kritischer Code, Low-Level-Module und Embedded-Systeme",
-            "Beschreiben Sie kurz den Hintergrund, die Ziele und den Zeitrahmen per E-Mail. Je konkreter, desto besser.",
-            "Technische Lösung und klare Offerte innerhalb von 48 Stunden. Keine vagen Aussagen.",
-            "Git-basierte, stufenweise Lieferung; Code prüfbar, auditierbar, übergabebereit.",
-            "Angemessene Wartungsphase nach der Übergabe. Ich verschwinde nicht.",
-            "Wir sprechen, bevor wir bauen. Wenn ein Projekt nicht wirklich passt, sage ich es Ihnen offen — lieber sage ich Ihnen die Wahrheit, als Arbeit anzunehmen, die nicht zu Ihnen passt."
+            "Performance-kritische Pfade, Low-Level-Module und Embedded-Systeme",
+            "Schicken Sie mir eine kurze Beschreibung per E-Mail: Hintergrund, Ziele, Zeitrahmen. Je konkreter, desto besser.",
+            "Technischer Plan und klares Angebot innerhalb von 48 Stunden. Keine vagen Aussagen.",
+            "Git-basierte Lieferung in Meilensteinen; Code prüfbar, auditierbar, übergabebereit.",
+            "Eine faire Wartungsphase nach der Übergabe. Ich verschwinde nicht.",
+            "Wir sprechen, bevor etwas gebaut wird. Wenn es nicht passt, sage ich es Ihnen frühzeitig."
           ],
           "label": [
             "01 / Anwendungen",
-            "02 / Backend & Services",
+            "02 / Backend & Dienste",
             "03 / Systeme & Native",
             "01 / Kontakt",
             "02 / Angebot",
@@ -865,7 +865,7 @@
           "specs": [
             {
               "label": [
-                "Application"
+                "UI & plattformübergreifend"
               ],
               "value": [
                 "React",
@@ -874,7 +874,7 @@
             },
             {
               "label": [
-                "APIs & Systems"
+                "APIs & Systeme"
               ],
               "value": [
                 "Go",
@@ -883,7 +883,7 @@
             },
             {
               "label": [
-                "Systems & Embedded"
+                "Performance & Embedded"
               ],
               "value": [
                 "Swift",
@@ -929,7 +929,7 @@
             "01 / BUG-MELDUNGEN"
           ],
           "body": [
-            "Gib bitte deine macOS-/iOS-Version, das Verbindungsprotokoll (SSH, SFTP, VNC, Docker) und die Schritte zur Reproduktion an."
+            "Gib bitte deine macOS-/iOS-Version, das Verbindungsprotokoll (SSH, SFTP, VNC), die Container-Engine (Docker oder Podman) und die Schritte zur Reproduktion an."
           ]
         },
         {
@@ -937,15 +937,15 @@
             "02 / FUNKTIONSWÜNSCHE"
           ],
           "body": [
-            "Hast du eine Idee für Terminals, Schriften oder Container? Uns liegt am meisten an Workflows, die Geeks wirklich nutzen."
+            "Hast du eine Idee für Terminals, Schriften oder Container? Mir liegt am meisten an Workflows, die wirklich jemand nutzt."
           ]
         },
         {
           "title": [
-            "03 / SUPPORT & FEEDBACK"
+            "03 / SUPPORT & RÜCKMELDUNGEN"
           ],
           "body": [
-            "Jede App ist vollständig kostenlos — keine Pro-Version, keine Abrechnung, kein Abonnement und keine Aktivierungscodes. Für Einrichtungshilfe, Bugs oder Funktionsideen: Schreib uns direkt."
+            "Jede App ist kostenlos: keine Pro-Version, kein Abonnement, kein Aktivierungscode. Für Einrichtungshilfe, Bugs oder Ideen: Schreib mir."
           ]
         }
       ]
@@ -1149,7 +1149,7 @@
             "5. Keine Käufe oder Abonnements"
           ],
           "body": [
-            "Alle unsere Apps sind vollständig kostenlos und bieten keine Abonnements, In-App-Käufe, Aktivierungscodes oder Pro-Version. Wir fragen keine App Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
+            "Alle unsere Apps sind vollständig kostenlos und bieten keine Abonnements, In-App-Käufe, Aktivierungscodes oder Pro-Version. Wir fordern keine App-Store-Belege an, validieren oder speichern sie nicht und verarbeiten keine Kauf- oder Abrechnungsdaten."
           ],
           "items": []
         },
@@ -1431,7 +1431,7 @@
             "7. Gewährleistungsausschluss"
           ],
           "body": [
-            "DIE APP WIRD OHNE JEGLICHE GEWÄHRLEISTUNG, WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND, „WIE VORHANDEN\" UND „WIE VERFÜGBAR\" BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF STILLSCHWEIGENDE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DES EIGENTUMSRECHTS UND DER NICHTVERLETZUNG VON RECHTEN. Wir übernehmen keine Gewähr dafür, dass:"
+            "DIE APP WIRD OHNE JEGLICHE GEWÄHRLEISTUNG, WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND, „WIE VORHANDEN“ UND „WIE VERFÜGBAR“ BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF STILLSCHWEIGENDE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DES EIGENTUMSRECHTS UND DER NICHTVERLETZUNG VON RECHTEN. Wir übernehmen keine Gewähr dafür, dass:"
           ],
           "items": [
             [
@@ -1513,7 +1513,7 @@
             "AI-generierte Ausgaben können ungenau, unvollständig oder unangemessen sein und dienen nur als Referenz. Du bist für die Prüfung sowie für alle darauf basierenden Entscheidungen oder Handlungen verantwortlich."
           ],
           [
-            "UChat AI ist komplett kostenlos: Alle Funktionen sind freigeschaltet. Es gibt keine Pro-Version, keine Abonnements, keine Werbung und keine In-App-Käufe; ein Kauf ist nicht erforderlich. Ollama und selbst gehostete Endpunkte konfigurierst und betreibst du selbst; wir sind dafür nicht verantwortlich."
+            "UChat AI ist komplett kostenlos: Alle Funktionen sind enthalten. Es gibt keine Pro-Version, keine Abonnements, keine Werbung und keine In-App-Käufe; ein Kauf ist nicht erforderlich. Ollama und selbst gehostete Endpunkte konfigurierst und betreibst du selbst; wir sind dafür nicht verantwortlich."
           ]
         ]
       },
@@ -1538,7 +1538,7 @@
             "FoxGit kann Modelldateien Dritter auflisten oder verlinken. Diese Modelle unterliegen ihren eigenen Lizenzen; FoxGit lädt keine Modellgewichte herunter und gibt sie nicht weiter."
           ],
           [
-            "FoxGit ist kostenlos. Nach der Veröffentlichung wird es über den App Store vertrieben. Die Verfügbarkeit unterliegt den App Store-Nutzungsbedingungen von Apple und dem dort angezeigten Eintrag."
+            "FoxGit ist kostenlos. Nach der Veröffentlichung wird es über den App Store vertrieben. Die Verfügbarkeit unterliegt den App-Store-Nutzungsbedingungen von Apple und dem dort angezeigten Eintrag."
           ]
         ]
       }
@@ -1604,7 +1604,7 @@
   "foxterm": {
     "hero": {
       "badge": [
-        "100 % nativ für Apple-Plattformen · KI auf dem Gerät · Keine Telemetrie · Kostenlos"
+        "100 % nativ · Apple-Plattformen · Lokale KI · Keine Telemetrie · Kostenlos"
       ],
       "title": [
         "Deine Infrastruktur,",
@@ -1631,11 +1631,11 @@
         ]
       ],
       "subtitle": [
-        "SSH, SFTP, VNC, Container, Monitoring und On-Device-KI — sechs Werkzeuge, ein natives Fenster."
+        "SSH, SFTP, VNC, Container, Monitoring, lokale KI: sechs Werkzeuge, ein natives Fenster."
       ],
       "cta": [
         {
-          "alt": "Laden im Apple App Store",
+          "alt": "Im App Store laden",
           "caption": [
             "Alles kostenlos"
           ],
@@ -1652,7 +1652,7 @@
             "6-in-1"
           ],
           "body": [
-            "SSH · SFTP · VNC · Container · Telemetrie · lokale KI in einem Fenster"
+            "SSH · SFTP · VNC · Container · Monitoring · lokale KI in einem Fenster"
           ]
         },
         {
@@ -1667,56 +1667,56 @@
         },
         {
           "body": [
-            "auf macOS, iPhone und iPad — alle Funktionen, kein Knotenlimit"
+            "Alle Funktionen auf macOS, iPhone und iPad. Kein Serverlimit."
           ]
         }
       ]
     },
     "architecture": {
       "title": [
-        "Performance perfektioniert · ",
+        "Schnell im Unterbau · ",
         "",
-        "Klarheit gestaltet"
+        "Klar an der Oberfläche"
       ],
       "lede": [
-        "Kein Web-Wrapper, keine zusätzliche Schicht. Swift und Metal bringen jeden Tastenanschlag und jedes Frame direkt auf deinen Bildschirm."
+        "Kein Web-Wrapper. Keine zusätzliche Schicht. Swift und Metal bringen jeden Tastenanschlag und jedes Frame direkt auf den Bildschirm."
       ],
       "cards": [
         {
           "title": [
-            "Native Performance",
-            "Durch scharfe Kanten definiert",
-            "Gemacht für",
+            "Native Geschwindigkeit",
+            "Aus Winkeln geschnitten",
+            "Gemacht, um zu",
             "",
-            "Agilität",
+            "bewegen",
             "01 / SCHARFE KANTEN"
           ],
           "body": [
-            "Auf Swift und Metal-Beschleunigung aufgebaut, für nahezu latenzfreie Befehlseingabe und flüssige Bildschirmdarstellung.",
-            "Das Markenzeichen verwendet ein Low-Poly-Geometrie-Design und ersetzt komplexe Kurven durch präzise berechnete Vektor-Facetten, die Präzision und Geschwindigkeit symbolisieren.",
-            "Diese Designsprache spiegelt direkt unsere Software-Philosophie wider:",
-            "Kein Bloat, reine native Ausführung und maximale Effizienz.",
-            "Saubere Vektorlinien, die sofortige Terminal-Reaktionsfähigkeit betonen."
+            "Swift und Metal sorgen für nahezu sofortiges Tippen und flüssiges Scrollen.",
+            "Die Marke ist aus flachen Ebenen geschnitten: scharfe, bewusste Facetten statt fließender Kurven, die sich als Präzision und Geschwindigkeit lesen.",
+            "Dieselbe Regel prägt die Software:",
+            "weniger Schichten, nativer Code, keine verschwendete Bewegung.",
+            "Klare Linien, die ihr eigenes Tempo tragen."
           ]
         },
         {
           "title": [
-            "Geometrische Präzision",
+            "Jede Kante hat einen Grund",
             "02 / HIERARCHIE"
           ],
           "body": [
-            "Saubere Low-Poly-Facetten, die visuelles Rauschen eliminieren und eine scharfe, ablenkungsfreie Entwicklerumgebung bieten.",
-            "Kontrastreiche Schattierung, gestaltet für Dark-Mode-Umgebungen."
+            "Low-Poly-Facetten räumen das Rauschen weg und hinterlassen einen scharfen Arbeitsbereich, in dem nichts Überflüssiges zu lesen ist.",
+            "Tiefer Kontrast, für den Dark Mode gezeichnet."
           ]
         },
         {
           "title": [
-            "Vereinigter Workflow",
+            "Ein Fenster, jedes Protokoll",
             "03 / STABILITÄT"
           ],
           "body": [
-            "Vereinigt Remote-Shell, Dateiübertragung, GUI-Desktop und Container-Verwaltung in einer einzigen, kohärenten Oberfläche.",
-            "Ineinandergreifende Geometrie, die sichere Netzwerkprotokolle widerspiegelt."
+            "Remote-Shell, Dateiübertragung, Desktop und Container teilen sich eine Oberfläche.",
+            "Ineinandergreifende Geometrie, die widerspiegelt, wie sichere Protokolle sich verzahnen."
           ]
         },
         {
@@ -1724,12 +1724,12 @@
             "04 / EFFIZIENZ"
           ],
           "body": [
-            "Zusammenlaufende Linien, die Komplexität in mühelose Workflows bündeln."
+            "Zusammenlaufende Linien, die Komplexität in einen Fluss verwandeln."
           ]
         },
         {
           "badge": [
-            "GRID-GITTER: EIN",
+            "HILFSRASTER: EIN",
             "RENDER: TTF-SCHRIFT",
             "⬇ TTF",
             "⬇ SVG"
@@ -1738,19 +1738,19 @@
       ],
       "badge": [
         " VEKTORGEOMETRIE & IKONOGRAFIE",
-        "TYP: IKONEN-SCHRIFT"
+        "TYP: IKONENSCHRIFT"
       ]
     },
     "security": {
       "badge": [
-        "Zero-Trust-Sicherheitsarchitektur"
+        "Local-First-Sicherheit"
       ],
       "title": [
-        "Lokalisierte Verschlüsselung,",
-        "Vollständige Datenhoheit"
+        "Hier verschlüsselt,",
+        "bleibt deins"
       ],
       "lede": [
-        "Deine Schlüssel sind dein wichtigstes Gut. Null-Telemetrie, 100 % lokale Verschlüsselung, Private Keys, die die Secure Enclave in Hardware versiegelt."
+        "Null-Telemetrie. Verschlüsselung bleibt lokal. Schlüssel liegen im Schlüsselbund."
       ],
       "cards": [
         {
@@ -1758,7 +1758,7 @@
             "01 / KEINE TELEMETRIE"
           ],
           "body": [
-            "Keine Telemetrie oder Aktivitätsverfolgung. Verbindungs-Logs verlassen niemals deine lokale Umgebung, und lokale KI-Prompts bleiben auf deinem Gerät."
+            "Keine Aktivitätsverfolgung. Verbindungsprotokolle bleiben auf diesem Gerät; lokale KI-Prompts ebenso."
           ]
         },
         {
@@ -1766,7 +1766,7 @@
             "02 / SECURE ENCLAVE"
           ],
           "body": [
-            "Nutzt Apple Keychain & Secure Enclave Hardware-Isolierung für die Private-Key-Speicherung."
+            "Private Schlüssel liegen im Schlüsselbund und werden, wo die Hardware es erlaubt, im Secure Enclave versiegelt."
           ]
         },
         {
@@ -1774,7 +1774,7 @@
             "03 / NATIVE KRYPTOGRAFIE"
           ],
           "body": [
-            "Angetrieben von C-nativen Engines mit voller Unterstützung für Ed25519 und moderne Cipher-Suites."
+            "C-native Krypto-Engines mit Ed25519 und modernen Cipher-Suites."
           ]
         },
         {
@@ -1782,7 +1782,7 @@
             "04 / ICLOUD-SYNC"
           ],
           "body": [
-            "Nahtlose Konfigurationssynchronisierung ausschließlich über deinen privaten, verschlüsselten iCloud-Container."
+            "Konfiguration synchronisiert über deinen eigenen verschlüsselten iCloud-Container."
           ]
         }
       ],
@@ -1791,7 +1791,7 @@
           "Jeder Build läuft in der App Sandbox"
         ],
         "body": [
-          "FoxTerm wird mit der App-Sandbox-Berechtigung ausgeliefert: Es arbeitet in seinem eigenen Container, statt auf Ihrem Mac umherzustreifen, und Konfigurations- und Sitzungsdaten bleiben dort, wo das System sie isoliert. Serverpasswörter und SSH-Private Schlüssel existieren nie als einfache Dateien — sie liegen im Schlüsselbund und werden, wo die Hardware es erlaubt, im Secure Enclave versiegelt."
+          "FoxTerm läuft in der App Sandbox: Es arbeitet in seinem eigenen Container, statt auf deinem Mac umherzustreifen, und seine Konfigurations- und Sitzungsdaten bleiben dort. Serverpasswörter und private SSH-Schlüssel existieren nie als einfache Dateien. Sie liegen im Schlüsselbund und werden, wo die Hardware es erlaubt, im Secure Enclave versiegelt."
         ],
         "tags": [
           [
@@ -1808,10 +1808,10 @@
     },
     "features": {
       "title": [
-        "Alles, was du brauchst, in einem Terminal"
+        "Mehr als ein Prompt"
       ],
       "lede": [
-        "Vom ersten Login bis zum Container-Neustart: ein Workflow. Vorschläge kommen von On-Device-KI; Prompts verlassen das Gerät nie."
+        "Vom ersten Login bis zum Container-Neustart: ein Workflow. Lokale KI schlägt den nächsten Befehl vor; Prompts verlassen das Gerät nie."
       ],
       "cards": [
         {
@@ -1819,7 +1819,7 @@
             "SSH"
           ],
           "title": [
-            "Hochperformantes SSH"
+            "SSH, das mithält"
           ],
           "body": [
             "Ed25519-Schlüssel, Split-Tabs, Befehlsschnipsel und automatische Wiederverbindung."
@@ -1830,7 +1830,7 @@
             "MON"
           ],
           "title": [
-            "Echtzeit-Überwachung"
+            "Live-Systemmonitor"
           ],
           "body": [
             "CPU, Speicher, Disk-I/O, Netzwerk und GPU/VRAM, in Echtzeit."
@@ -1855,7 +1855,7 @@
             "Metal-beschleunigtes VNC"
           ],
           "body": [
-            "Metal-Hardwarebeschleunigung hält den Remote-Desktop flüssig, abgestimmt auf Touch und Gesten."
+            "Metal-Beschleunigung hält den Remote-Desktop flüssig, abgestimmt auf Touch und Gesten."
           ]
         },
         {
@@ -1863,7 +1863,7 @@
             "CTL"
           ],
           "title": [
-            "Container-Orchestrierung"
+            "Containerverwaltung"
           ],
           "body": [
             "Ein visuelles Panel für Container, Images und Volumes, mit Rootless-Runtimes und Live-Log-Streaming."
@@ -1916,7 +1916,7 @@
         "für die SSH-Vervollständigung"
       ],
       "lede": [
-        "Sofortige Befehlsvervollständigung am Cursor, auf Basis von llama.cpp und Metal. Wähle den Q4_K_M-Build, der zum Arbeitsspeicher deines Geräts passt:"
+        "Vervollständigung am Cursor, auf Basis von llama.cpp und Metal. Wähle den Q4_K_M-Build, der zum Arbeitsspeicher deines Geräts passt:"
       ],
       "labels": {
         "size": [
@@ -1938,7 +1938,7 @@
             "iPhone / iPad (6–8 GB RAM) & Mac (8 GB RAM)"
           ],
           "feature": [
-            "Blitzschnelle Inline-Vervollständigung ohne Speicherdruck auf iOS."
+            "Schnelle Inline-Vervollständigung, die auf iPhone und iPad leicht bleibt."
           ]
         },
         {
@@ -1949,7 +1949,7 @@
             "Mac (16 GB RAM) & iPad (12–16 GB RAM)"
           ],
           "feature": [
-            "Beste Balance aus Tempo und Genauigkeit für Docker, Regex und komplexe Flags."
+            "Eine gute Balance aus Tempo und Genauigkeit für Docker, Regex und knifflige Flags."
           ]
         },
         {
@@ -1960,7 +1960,7 @@
             "Mac (24 GB+ RAM)"
           ],
           "feature": [
-            "Höchste Genauigkeit für verschachtelte Shell-Skripte und exotische CLI-Tools."
+            "Die stärkste Wahl für lange Shell-Skripte und ungewöhnliche CLI-Tools."
           ]
         }
       ],
@@ -1969,10 +1969,10 @@
       ],
       "warning": {
         "title": [
-          "Übergroße Modelle und Thinking-Modelle meiden"
+          "Übergroße und Reasoning-Modelle meiden"
         ],
         "body": [
-          "Lade nur die einzelne Datei mit der Endung -q4_k_m.gguf herunter. Meide allgemeine Modelle mit 8B+, Q8-/FP16-Dateien sowie Thinking- oder Reasoning-Modelle — sie laden langsamer und lassen deinem Terminal weniger Speicher."
+          "Lade nur die einzelne Datei mit der Endung -q4_k_m.gguf herunter. Meide allgemeine 8B+-Modelle, Q8-/FP16-Dateien und Reasoning-Modelle mit langen Denkketten. Sie laden langsamer und lassen deinem Terminal weniger Speicher."
         ]
       }
     },
@@ -1993,10 +1993,10 @@
             "OPS"
           ],
           "title": [
-            "SRE & DevOps On-Call"
+            "SRE & DevOps in Bereitschaft"
           ],
           "body": [
-            "Öffne eine Sitzung in Sekunden, verfolge Container-Logs und lese Live-Werte für CPU, Arbeitsspeicher und Disk-I/O, bevor aus einer Kleinigkeit ein Ausfall wird."
+            "Öffne in Sekunden eine Sitzung, verfolge Container-Logs und sieh dir CPU, Arbeitsspeicher und Disk-I/O live an, bevor aus einem Aussetzer ein Ausfall wird."
           ]
         },
         {
@@ -2007,7 +2007,7 @@
             "Homelab & Self-Hoster"
           ],
           "body": [
-            "Betreibe Router, NAS-Geräte und Docker/Podman-Stacks von deinem Mac oder Telefon aus — kein Jump-Host, kein Cloud-Gateway, kein Mittelsmann."
+            "Betreibe Router, NAS-Geräte und Docker/Podman-Stacks von deinem Mac oder Telefon aus, ohne Jump-Host, Cloud-Gateway oder Mittelsmann."
           ]
         },
         {
@@ -2018,7 +2018,7 @@
             "Netzwerk- & Edge-Ingenieure"
           ],
           "body": [
-            "Erreiche OpenWrt-, IoT- und Remote-Edge-Geräte über SSH, SFTP und flüssiges Metal-VNC — selbst über eine unzuverlässige Mobilfunkverbindung."
+            "Erreiche OpenWrt-, IoT- und Remote-Edge-Geräte über SSH, SFTP und Metal VNC, selbst wenn die Mobilfunkverbindung immer wieder abreißt."
           ]
         },
         {
@@ -2029,7 +2029,7 @@
             "Mobile-First-Admins"
           ],
           "body": [
-            "Steuere ein vollwertiges Terminal, übertrage Dateien und starte einen Container neu vom iPhone oder iPad aus — mit nativem Touch, Gesten und Shortcuts."
+            "Steuere ein vollwertiges Terminal, übertrage Dateien und starte einen Container neu vom iPhone oder iPad aus, mit nativem Touch, Gesten und Shortcuts."
           ]
         }
       ]
@@ -2044,7 +2044,7 @@
       "table": {
         "head": [
           [
-            "Dimension"
+            "Merkmal"
           ],
           [
             "FoxTerm"
@@ -2073,7 +2073,7 @@
           ],
           [
             [
-              "Schlüssel-Schutz"
+              "Schlüsselschutz"
             ],
             [
               "✓ Secure-Enclave-Hardware"
@@ -2093,7 +2093,7 @@
               "✓ Native Docker- & Podman-GUI"
             ],
             [
-              "✗ Nur CLI-Kommandozeile"
+              "✗ Nur Kommandozeile"
             ],
             [
               "~ Einfacher Log-Viewer"
@@ -2104,13 +2104,13 @@
               "Render-Engine"
             ],
             [
-              "✓ Natives Swift & Metal"
+              "✓ Nativ mit Swift & Metal"
             ],
             [
-              "~ Einfache Text-Darstellung"
+              "~ Einfache Textdarstellung"
             ],
             [
-              "✗ Schwerer Electron-Wrapper"
+              "✗ Electron-basierte App"
             ]
           ],
           [
@@ -2152,7 +2152,7 @@
         "Jede Funktion ist kostenlos"
       ],
       "lede": [
-        "Alle Funktionen, alle Plattformen, unbegrenzte Server — alles kostenlos. Keine Abos, keine In-App-Käufe, keine Aktivierungscodes."
+        "Alle Funktionen, alle Plattformen, unbegrenzte Server: alles kostenlos. Keine Abos, keine In-App-Käufe, keine Aktivierungscodes."
       ],
       "free": {
         "title": [
@@ -2162,14 +2162,14 @@
           "Kein Abo"
         ],
         "lede": [
-          "Alle Funktionen, unbegrenzte Knoten, auf macOS, iOS und iPadOS."
+          "Alle Funktionen, unbegrenzte Server, auf macOS, iOS und iPadOS."
         ],
         "items": [
           [
             "Vollwertiges SSH-Terminal mit Split-Panes, Tabs und Snippets"
           ],
           [
-            "SFTP-Übertragungen, Metal-VNC und Echtzeit-Telemetrie"
+            "SFTP-Übertragungen, Metal-VNC und Live-Systemüberwachung"
           ],
           [
             "Visuelle Docker & Podman-Verwaltung"
@@ -2178,10 +2178,10 @@
             "Lokale GGUF-Modelle und private SSH-Befehlsvorschläge"
           ],
           [
-            "Secure-Enclave Keys, keine Telemetrie, iCloud-Sync"
+            "Secure-Enclave-Schlüssel, keine Telemetrie, iCloud-Sync"
           ],
           [
-            "Unbegrenzte Knoten (Server) auf macOS, iPhone und iPad"
+            "Unbegrenzte Server auf macOS, iPhone und iPad."
           ]
         ],
         "button": [
@@ -2206,7 +2206,7 @@
             "Beratung finanziert die Entwicklung"
           ],
           "body": [
-            "Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, nicht aus der App. Es gibt keinen Druck, Paywalls, Knotenlimits oder Aktivierungscodes einzubauen."
+            "Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, nicht aus der App. Deshalb brauchen wir keine Paywalls, keine Serverlimits und keine Aktivierungscodes."
           ]
         },
         {
@@ -2214,7 +2214,7 @@
             "Keine Werbung · Kein Tracking"
           ],
           "body": [
-            "Kein Ad-SDK, keine Analyse, kein Konto. Schlüssel und Sitzungen bleiben auf deinen Geräten – kostenlos kostet dich nicht deine Privatsphäre."
+            "Kein Ad-SDK, keine Analyse, kein Konto. Schlüssel und Sitzungen bleiben auf deinen Geräten: Eine kostenlose App sollte dich nicht deine Privatsphäre kosten."
           ]
         },
         {
@@ -2222,7 +2222,7 @@
             "Eine Edition, alle Funktionen"
           ],
           "body": [
-            "Kein Pro-Tarif, kein Upgrade-Button, keine Funktionssperren. SSH, SFTP, VNC, Live-Telemetrie und Container sind für alle enthalten."
+            "Kein Pro-Tarif, kein Upgrade-Button, keine Funktionssperren. SSH, SFTP, VNC, Live-Systemüberwachung und Container sind für alle enthalten."
           ]
         }
       ],
@@ -2240,63 +2240,63 @@
         ", ganz offen"
       ],
       "lede": [
-        "Kostenlos, sicher und nativ — einfach erklärt."
+        "Kostenlos, sicher und nativ, Frage für Frage."
       ],
       "items": [
         {
           "q": [
-            " Was ist FoxTerm und welche Kernfunktionen bietet es?"
+            "Was ist FoxTerm und was kann es?"
           ],
           "answer": [
-            "FoxTerm ist eine All-in-One, datenschutzfreundliche Server-Verwaltungs-App, nativ für macOS und iOS entwickelt. Sie vereint hochperformanten",
+            "FoxTerm ist eine native Serververwaltung für macOS und iOS. Ein Fenster vereint",
             ",",
             ",",
             ",",
-            " und visuelle",
-            ". Außerdem bietet FoxTerm private KI-Befehlsvorschläge direkt auf dem Gerät, angetrieben von lokalen GGUF-Modellen.",
-            "SSH-Terminal-Zugriff",
+            " sowie",
+            ". Dazu kommen KI-Befehlsvorschläge auf dem Gerät, die auf lokalen GGUF-Modellen beruhen.",
+            "SSH-Terminalzugriff",
             "SFTP-Dateiverwaltung",
             "Metal-beschleunigtes VNC-Remote-Desktop",
-            "Echtzeit-Systemtelemetrie",
-            "Docker-&-Podman-Steuerung von Containern"
+            "Live-Systemüberwachung",
+            "Docker- und Podman-Containerverwaltung"
           ]
         },
         {
           "q": [
-            " Ist FoxTerm wirklich komplett kostenlos, ohne kostenpflichtige Tarife oder Knotenlimits?"
+            "Ist FoxTerm wirklich kostenlos, ohne kostenpflichtige Tarife oder Serverlimits?"
           ],
           "answer": [
-            "FoxTerm ist auf macOS, iPhone und iPad komplett kostenlos. Alle Funktionen sind enthalten — SSH-Terminal, SFTP, Metal-beschleunigtes VNC, Echtzeit-Telemetrie, Docker- und Podman-Verwaltung sowie lokale KI-Befehlsvorschläge — mit unbegrenzten Knoten. Es gibt keine Abos, Aktivierungscodes, In-App-Käufe oder Knotenlimits. Die Konfiguration wird sicher über Ihren privaten iCloud-Container synchronisiert."
+            "Kostenlos auf macOS, iPhone und iPad. Alle Funktionen sind enthalten: SSH, SFTP, Metal-beschleunigtes VNC, Live-Systemüberwachung, Docker- und Podman-Verwaltung sowie lokale KI-Befehlsvorschläge. Keine Abos, Aktivierungscodes, In-App-Käufe oder Serverlimits. Die Konfiguration wird über deinen privaten iCloud-Container synchronisiert."
           ]
         },
         {
           "q": [
-            " Wie sichert FoxTerm meine Server-Schlüssel und Verbindungsdaten?"
+            "Wie sichert FoxTerm meine Server-Schlüssel und Zugangsdaten?"
           ],
           "answer": [
-            "FoxTerm arbeitet unter einer strikten",
-            " mit 100 % lokalisierter Datenverschlüsselung. Server-Zugangsdaten und SSH-Private-Keys sind hardware-isoliert in Apples",
-            ", wobei niemals Daten an Drittanbieter-Server gesendet werden.",
-            "Null-Telemetrie-Richtlinie",
-            "Secure Enclave und Keychain"
+            "FoxTerm folgt einer strikten",
+            "Server-Zugangsdaten und private SSH-Schlüssel bleiben in Apples",
+            ", und nichts gelangt an Drittanbieter-Servern.",
+            "Null-Telemetrie-Richtlinie.",
+            "Secure Enclave und Schlüsselbund"
           ]
         },
         {
           "q": [
-            " Worin unterscheidet sich FoxTerm von Terminal-Clients, die auf Electron basieren?"
+            "Wie unterscheidet sich FoxTerm von Electron-basierten Terminal-Clients?"
           ],
           "answer": [
-            "FoxTerm ist kein Electron-Wrapper. Es wurde von Grund auf mit",
-            " entwickelt und bietet nahezu sofortigen Start, extrem geringen Ressourcenverbrauch und native iOS-Optimierung.",
-            "Nativem Swift, Metal-Hardwarebeschleunigung und C-nativen Bibliotheken (OpenSSL, libssh, libvncclient)"
+            "FoxTerm ist kein Electron-Wrapper. Es ist direkt in",
+            ". Das Ergebnis: schneller Start, geringer Overhead und native Optimierung auf iOS.",
+            "nativem Swift, mit Metal-Beschleunigung und C-Bibliotheken (OpenSSL, libssh, libvncclient)"
           ]
         },
         {
           "q": [
-            " Welche Plattformen und Betriebssysteme werden unterstützt?"
+            "Auf welchen Plattformen läuft FoxTerm?"
           ],
           "answer": [
-            "FoxTerm ist nativ für Apple-Plattformen entwickelt: Es läuft auf macOS 14.0 oder neuer und iOS/iPadOS 17.0 oder neuer, einschließlich iPhone und iPad, mit allen Funktionen komplett kostenlos und ohne Knotenlimits. Es gibt keine Windows-, Android- oder Linux-Desktop-Version — FoxTerm ist ausschließlich für den nativen Apple-Stack entwickelt."
+            "FoxTerm läuft auf macOS 14 oder neuer und auf iOS/iPadOS 17 oder neuer, einschließlich iPhone und iPad. Alle Funktionen sind kostenlos, ohne Serverlimit. Es gibt keine Windows-, Android- oder Linux-Version: FoxTerm ist ausschließlich für Apple-Plattformen gebaut."
           ]
         },
         {
@@ -2304,15 +2304,15 @@
             " Welche Protokolle und Authentifizierungsmethoden werden unterstützt?"
           ],
           "answer": [
-            "FoxTerm unterstützt SSH-, SFTP- und VNC-Verbindungen und verwaltet Docker- und Podman-Engines über SSH. Es bringt moderne Chiffren und Schlüsseltypen wie Ed25519 mit, Split-Pane-Terminal-Sitzungen, Befehls-Snippets, Drag-&-Drop-SFTP-Übertragungen sowie die visuelle Verwaltung von Containern, Images und Volumes."
+            "FoxTerm verbindet sich über SSH, SFTP und VNC und verwaltet Docker- und Podman-Engines über SSH. Es unterstützt moderne Chiffren und Schlüsseltypen wie Ed25519. Das Terminal ergänzt Split-Panes, Snippets und Drag-and-Drop-SFTP; Container, Images und Volumes lassen sich visuell verwalten."
           ]
         },
         {
           "q": [
-            " Erhebt FoxTerm Daten oder leitet meine Verbindungen über seine Server?"
+            "Erhebt FoxTerm Daten oder leitet es meine Verbindungen weiter?"
           ],
           "answer": [
-            "Nein. FoxTerm verbindet sich direkt von deinem Gerät mit deinen eigenen Servern und leitet deinen Datenverkehr niemals weiter. Es erzwingt eine strikte Null-Telemetrie-Richtlinie — keine Analysen, keine Aktivitätsverfolgung und keine Verbindungs-Logs. Zugangsdaten und Private-Keys werden auf dem Gerät verschlüsselt und in Apples Keychain und Secure Enclave isoliert."
+            "Nein. FoxTerm verbindet sich direkt von deinem Gerät mit deinen Servern und leitet deinen Datenverkehr niemals weiter. Keine Analysen, keine Aktivitätsverfolgung, keine Verbindungsprotokolle. Zugangsdaten und private Schlüssel werden auf dem Gerät verschlüsselt und in Apples Schlüsselbund und Secure Enclave aufbewahrt."
           ]
         },
         {
@@ -2320,7 +2320,7 @@
             " Wie installiere ich FoxTerm auf macOS, und ist iOS kostenlos?"
           ],
           "answer": [
-            "Installieren Sie FoxTerm auf macOS aus dem Mac App Store. Die iPhone- und iPad-App ist ebenfalls kostenlos im App Store. Alle Funktionen und unbegrenzte Knoten sind enthalten, ohne Abo, Aktivierungscode oder Knotenlimit."
+            "Installiere FoxTerm aus dem Mac App Store. Die iPhone- und iPad-App ist ebenfalls kostenlos im App Store. Alle Funktionen und unbegrenzte Server sind enthalten: kein Abo, kein Aktivierungscode, kein Serverlimit."
           ]
         },
         {
@@ -2328,7 +2328,7 @@
             " Warum ist FoxTerm kostenlos?"
           ],
           "answer": [
-            "FoxTerm wird durch unsere Engineering-Beratung finanziert – nicht durch Abos, Werbung oder deine Daten. Unsere Einnahmen stammen aus nativer Apple-Engineering-Beratung, daher gibt es keinen Druck, Paywalls, Knotenlimits oder Aktivierungscodes einzubauen. Alle Funktionen sind auf macOS, iPhone und iPad kostenlos."
+            "FoxTerm wird durch unsere Engineering-Beratung finanziert, nicht durch Abos, Werbung oder deine Daten. Wir verdienen an nativer Apple-Engineering-Beratung, deshalb gibt es keinen Grund, Funktionen hinter eine Paywall zu sperren, Server zu begrenzen oder Aktivierungscodes zu verkaufen. Alle Funktionen sind auf macOS, iPhone und iPad kostenlos."
           ]
         },
         {
@@ -2341,10 +2341,10 @@
         },
         {
           "q": [
-            "Warum werden nur lokale Modelle unterstützt?"
+            "Warum nur lokale Modelle?"
           ],
           "answer": [
-            "Aus Gründen der Privatsphäre müssen Prompts und Befehls-Kontext auf deinem Gerät bleiben. Cloud-KI würde bedeuten, sie an einen Modellanbieter zu senden — zusammen mit Konto, API-Schlüssel und Netzwerkverbindung. FoxTerm geht diesen Weg bewusst nicht: Die KI nutzt ausschließlich die von dir importierten lokalen GGUF-Modelle und läuft vollständig auf dem Gerät über llama.cpp. Kein Konto, kein API-Schlüssel, kein Cloud-KI-Dienst, keine Prompt-Uploads. In der gesamten App bedeutet das null Telemetrie, null Analytics und null Drittanbieter-Tracker — maximale Privatsphäre durch Architektur, nicht durch eine Einstellung. Dein Modell, dein Gerät, deine Daten."
+            "Weil der Prompt dein Gerät nicht verlassen soll. Cloud-KI heißt: ein Konto, ein API-Schlüssel, eine Netzwerkverbindung – und dein Befehlskontext geht an einen Anbieter. FoxTerm nimmt den anderen Weg: lokale GGUF-Modelle, llama.cpp, kein Konto, kein Schlüssel, kein Cloud-Dienst, keine Uploads. Die Telemetrie bleibt bei null, und Datenschutz ist eine Eigenschaft der Architektur, keine Einstellung. Dein Modell, dein Gerät, deine Daten."
           ]
         },
         {
@@ -2357,18 +2357,18 @@
         },
         {
           "q": [
-            "Welche GGUF-Modellgröße kann mein Mac, iPhone oder iPad ausführen?"
+            "Wie große GGUF-Modelle kann mein Mac, iPhone oder iPad ausführen?"
           ],
           "answer": [
-            "Das hängt vom Arbeitsspeicher des Geräts ab. Modelldatei, KV-Cache sowie Metal- und Systemreserven müssen gleichzeitig hineinpassen; ein längerer Kontext lässt also weniger Platz für die Gewichte. Grobe Orientierung bei 4K–8K Kontext: Ein Mac mit 8 GB schafft etwa 3 GB GGUF, 16 GB etwa 10 GB, 24 GB etwa 15 GB, 32 GB etwa 21 GB, 48 GB etwa 32 GB, 64 GB etwa 44 GB, 96 GB etwa 68 GB, 128 GB etwa 90 GB und 192 GB etwa 135 GB. iPhone und iPad brauchen mehr Reserve fürs System: rund 2 GB bei 6 GB, 3 GB bei 8 GB, 6 GB bei 12 GB und 8 GB bei 16 GB. FoxTerm hält jeweils nur ein Modell aktiv und begrenzt den Kontext abhängig vom Trainingskontext des Modells automatisch auf 512–2048 Tokens; der KV-Cache-Bedarf ist daher geringer als bei den 4K–8K-Schätzungen oben – die Werte sind konservativ. Das sind Schätzwerte, keine harten Grenzen: Ein zu großes Modell lädt langsam, schlägt beim Laden fehl oder wird vom System beendet. Auch die Quantisierung zählt – ein Q4-Build ist ungefähr halb so groß wie ein Q8-Build desselben Modells."
+            "Das hängt vom Arbeitsspeicher des Geräts ab. Modelldatei, KV-Cache sowie Metal- und Systemreserven müssen gleichzeitig hineinpassen; ein längerer Kontext lässt also weniger Platz für die Gewichte. Grobe Orientierung bei 4K–8K Kontext: Mac mit 8 GB etwa 3 GB, 16 GB etwa 10 GB, 24 GB etwa 15 GB, 32 GB etwa 21 GB, 48 GB etwa 32 GB, 64 GB etwa 44 GB, 96 GB etwa 68 GB, 128 GB etwa 90 GB, 192 GB etwa 135 GB. iPhone und iPad brauchen mehr Reserve: rund 2 GB bei 6 GB, 3 GB bei 8 GB, 6 GB bei 12 GB und 8 GB bei 16 GB. FoxTerm lädt jeweils nur ein Modell und begrenzt den Kontext abhängig vom Trainingskontext des Modells auf 512–2048 Tokens; der KV-Cache-Bedarf ist daher geringer, als die 4K–8K-Schätzungen annehmen. Das sind Schätzwerte, keine harten Grenzen: Ein zu großes Modell lädt langsam, schlägt beim Laden fehl oder wird vom System beendet. Auch die Quantisierung zählt: Ein Q4-Build ist ungefähr halb so groß wie ein Q8-Build desselben Modells."
           ]
         },
         {
           "q": [
-            "Welches GGUF-Modell sollte ich für die besten SSH-Befehlsvorschläge herunterladen?"
+            "Welches GGUF-Modell sollte ich für SSH-Befehlsvorschläge herunterladen?"
           ],
           "answer": [
-            "Für die Inline-Vervollständigung im Terminal sind kleine Code-Instruct-Modelle großen Allroundern bei Latenz und Genauigkeit überlegen. Wir empfehlen die Qwen2.5-Coder-Instruct-Serie in Q4_K_M: 1.5B (ca. 1,12 GB) für iPhone, iPad und Macs mit 8 GB; 3B (ca. 2,0 GB) für Macs mit 16 GB; 7B (ca. 4,7 GB) für Macs mit 24 GB oder mehr. Vermeide Reasoning-Modelle mit langen Thinking-Ketten, da sie kurze Befehlsvorschläge unnötig verlangsamen."
+            "Bei der Inline-Vervollständigung in der Shell schlagen kleine Code-Instruct-Modelle große Allrounder meist bei Latenz und Genauigkeit. Wir empfehlen die Qwen2.5-Coder-Instruct-Serie in Q4_K_M: 1.5B (ca. 1,12 GB) für iPhone, iPad und Macs mit 8 GB; 3B (ca. 2,0 GB) für Macs mit 16 GB; 7B (ca. 4,7 GB) für Macs mit 24 GB oder mehr. Vermeide Reasoning-Modelle mit langen Denkketten; sie verlangsamen kurze Vervollständigungen."
           ]
         }
       ]
@@ -2378,7 +2378,7 @@
         "FoxTerm laden, in Sekunden verbunden"
       ],
       "subtitle": [
-        "Auf Mac, iPhone und iPad. Alle Funktionen kostenlos, unbegrenzte Server."
+        "Auf Mac, iPhone und iPad. Alle Funktionen kostenlos. Kein Serverlimit."
       ],
       "buttons": [
         {
@@ -2407,7 +2407,7 @@
         },
         {
           "label": [
-            "Licensing"
+            "Lizenz"
           ],
           "value": [
             "Kostenlos auf macOS, iOS & iPadOS"
@@ -2415,7 +2415,7 @@
         },
         {
           "label": [
-            "Trust"
+            "Sicherheit"
           ],
           "value": [
             "Signiert & sandbox-isoliert"
@@ -2489,10 +2489,10 @@
     "advisory": {
       "title": [
         "Die Technik hinter FoxTerm",
-        "Jetzt für Ihr Team"
+        "Jetzt auf Ihrer Seite"
       ],
       "body": [
-        "Das Team hinter FoxTerm, FoxGit und UChat AI übernimmt auch native Apple-Entwicklung: App-Sandbox-Architektur, On-Device-KI, Swift/C++-Leistung."
+        "Neben FoxTerm, FoxGit, FoxEditor und UChat AI übernehme ich auch native Apple-Entwicklung: App-Sandbox-Architektur, On-Device-KI, Swift/C++-Leistung."
       ],
       "cta": [
         "Beratung entdecken"
@@ -2502,14 +2502,14 @@
   "foxgit": {
     "hero": {
       "badge": [
-        "100% natives Git · macOS 14+ & iOS 17+"
+        "100 % natives Git · macOS 14+ & iOS 17+"
       ],
       "title": [
         "Git, zu Hause auf",
         "Apple-Geräten"
       ],
       "subtitle": [
-        "Zeile für Zeile stagen, Historie lesen, Konflikte lösen — und ein lokales Modell erklärt jede Änderung."
+        "Zeile für Zeile stagen, Historie lesen, Konflikte lösen. Ein lokales Modell erklärt jede Änderung."
       ],
       "tags": [
         [
@@ -2535,7 +2535,7 @@
         "Bald im App Store"
       ],
       "note": [
-        "Für Mac und iPhone. Git bleibt lokal; KI läuft auf deinem Gerät."
+        "Für Mac, iPhone und iPad. Git bleibt lokal; KI läuft auf deinem Gerät."
       ]
     },
     "features": {
@@ -2548,7 +2548,7 @@
       "items": [
         {
           "title": [
-            "Eine echte Git-Engine"
+            "Git, im Prozess"
           ],
           "body": [
             "Jeder Schritt läuft prozessintern über libgit2 und libssh2. Kein /usr/bin/git, keine Shell, keine versteckten Unterprozesse."
@@ -2583,7 +2583,7 @@
             "KI, die lokal bleibt"
           ],
           "body": [
-            "Bring dein eigenes GGUF-Modell mit: Commit-Nachrichten schreiben, Änderungen prüfen, Diffs erklären, Release Notes entwerfen. Der Quellcode bleibt auf deinem Mac."
+            "Bring dein eigenes GGUF-Modell mit: Commit-Nachrichten schreiben, Änderungen prüfen, Diffs erklären, Release Notes entwerfen. Der Quellcode bleibt auf deinem Gerät."
           ]
         },
         {
@@ -2611,7 +2611,7 @@
         },
         {
           "q": [
-            "Führt es den Befehl git aus?"
+            "Führt FoxGit den Befehl git aus?"
           ],
           "answer": [
             "Nein. Git-Operationen rufen libgit2 direkt auf, SSH nutzt libssh2. FoxGit startet nie git, eine Shell oder einen anderen Prozess."
@@ -2640,7 +2640,7 @@
         "FoxGit kommt in den App Store"
       ],
       "body": [
-        "FoxGit kommt in den App Store für Mac und iPhone. Diese Screenshots sind eine Vorschau; der Download-Link erscheint hier, sobald das Listing live ist. Alle Funktionen kostenlos."
+        "FoxGit kommt in den App Store für Mac, iPhone und iPad. Diese Screenshots sind eine Vorschau; der Download-Link erscheint hier, sobald das Listing live ist. Alle Funktionen kostenlos."
       ]
     },
     "footer": {
@@ -2715,7 +2715,7 @@
         "für lokale Git-KI"
       ],
       "lede": [
-        "Die gesamte KI läuft auf dem Gerät — über llama.cpp und Metal. Diese Q4_K_M-Modelle schreiben Commit-Nachrichten, erklären Diffs, prüfen Code und entwerfen Release Notes; lade eines separat herunter und importiere es unter Einstellungen → KI-Modelle."
+        "Die KI läuft lokal über llama.cpp und Metal. Diese Q4_K_M-Modelle schreiben Commit-Nachrichten, erklären Diffs, prüfen Code und entwerfen Release Notes; lade eines separat herunter und importiere es unter Einstellungen → KI-Modelle."
       ],
       "labels": {
         "size": [
@@ -2748,7 +2748,7 @@
             "Mac (16 GB RAM) & iPad (12–16 GB RAM)"
           ],
           "feature": [
-            "Mehr Code-Denkfähigkeit für Audits und Release Notes."
+            "Mehr Code-Verständnis für Audits und Release Notes."
           ]
         },
         {
@@ -2776,15 +2776,88 @@
       }
     },
     "showcase": {
+      "label": [
+        "02 / VORSCHAU"
+      ],
+      "badge": [
+        "macOS · Echte Aufnahmen"
+      ],
+      "title": [
+        "Git, ganz nah"
+      ],
       "lede": [
-        "Sieben echte macOS-Fenster — ein erster Blick."
+        "Sieben echte macOS-Fenster. Ein erster Blick."
+      ],
+      "prev": [
+        "Vorheriger Screenshot"
+      ],
+      "next": [
+        "Nächster Screenshot"
+      ],
+      "items": [
+        {
+          "title": [
+            "KI-Audit"
+          ],
+          "body": [
+            "Schweregrad, Fundstelle und eine Korrektur für jeden Fund, bevor er einen Branch erreicht."
+          ]
+        },
+        {
+          "title": [
+            "Diff-Erklärung"
+          ],
+          "body": [
+            "Verstehe in klarer Sprache, Commit für Commit, warum eine Änderung da ist."
+          ]
+        },
+        {
+          "title": [
+            "Commit-Entwurf"
+          ],
+          "body": [
+            "Ein Conventional Commit, geschrieben aus den gestagten Änderungen, bereit zum Bearbeiten und Übernehmen."
+          ]
+        },
+        {
+          "title": [
+            "Zeilen-Staging"
+          ],
+          "body": [
+            "Dateien, Hunks oder einzelne Zeilen – mit syntaxhervorgehobenen Diffs und nichts Verborgenem."
+          ]
+        },
+        {
+          "title": [
+            "Verlaufsgraph"
+          ],
+          "body": [
+            "Branches, Tags und Merge-Spuren in einer durchgehenden Ansicht, mit Diffs für jeden Commit."
+          ]
+        },
+        {
+          "title": [
+            "Lokale Modelle"
+          ],
+          "body": [
+            "Importiere dein eigenes GGUF-Modell. Die Inferenz läuft über llama.cpp und Metal; der Quellcode bleibt auf deinem Gerät."
+          ]
+        },
+        {
+          "title": [
+            "Nativer Arbeitsbereich"
+          ],
+          "body": [
+            "macOS-Arbeitsbereich mit mehreren Tabs, native Menüs und ein syntaxhervorgehobener Code-Reader."
+          ]
+        }
       ]
     }
   },
   "uchat": {
     "hero": {
       "badge": [
-        "100% nativer KI-Agent · macOS 15+ & iOS/iPadOS 18+"
+        "100 % nativer KI-Agent · macOS 15+ & iOS/iPadOS 18+"
       ],
       "title": [
         "Jedes Modell · Echte Werkzeuge",
@@ -2838,15 +2911,15 @@
         },
         {
           "title": [
-            "Echte Werkzeuge, echter Arbeitsbereich"
+            "Werkzeuge, die Arbeit erledigen"
           ],
           "body": [
-            "Dateien lesen, einen Arbeitsbereich bearbeiten, mit Git arbeiten, im Web browsen, PDFs extrahieren, OCR ausführen und Bilder verstehen. Der Zugriff auf Arbeitsbereiche ist ausdrücklich und plattformbewusst."
+            "Dateien lesen, einen Arbeitsbereich bearbeiten, mit Git arbeiten, im Web browsen, PDFs extrahieren, OCR ausführen und Bilder verstehen. Der Zugriff auf Arbeitsbereiche ist ausdrücklich und wird pro Plattform geregelt."
           ]
         },
         {
           "title": [
-            "Zustimmung zuerst"
+            "Erst zustimmen, dann handeln"
           ],
           "body": [
             "Schreibvorgänge, Uploads, Netzwerkanfragen und MCP-Aufrufe warten auf deine Zustimmung. Arbeitsbereiche starten schreibgeschützt; private und lokale Hosts fragen immer."
@@ -2854,10 +2927,10 @@
         },
         {
           "title": [
-            "Arbeit, die man sieht"
+            "Arbeit, der man zusehen kann"
           ],
           "body": [
-            "Aufgabenpläne, klärende Auswahlmöglichkeiten, eine geordnete Spur und echte Dateidiffs — jeder Schritt sichtbar, vorher und nachher."
+            "Aufgabenpläne, klärende Auswahlmöglichkeiten, eine geordnete Spur und echte Dateidiffs. Jeder Schritt bleibt vorher und nachher sichtbar."
           ]
         },
         {
@@ -2888,7 +2961,7 @@
             "Braucht UChat AI ein Konto?"
           ],
           "answer": [
-            "Nein. Es gibt kein UChat-Konto, keinen Chat-Relay des Entwicklers und keine Analyse. Die Synchronisierung folgt deinem eigenen iCloud-Konto."
+            "Nein. Es gibt kein UChat-Konto, keinen Chat-Relay von uns und keine Analyse. Die Synchronisierung bleibt in deinem eigenen iCloud-Konto."
           ]
         },
         {
@@ -2912,7 +2985,7 @@
             "Ist UChat AI kostenlos?"
           ],
           "answer": [
-            "Ja. Alle Funktionen sind frei: kein Pro-Tarif, kein Abo, keine Werbung und keine In-App-Käufe. Gebühren Dritter fallen separat an."
+            "Ja. Alle Funktionen sind enthalten: kein Pro-Tarif, kein Abo, keine Werbung und keine In-App-Käufe. Gebühren Dritter fallen separat an."
           ]
         }
       ]
@@ -2989,8 +3062,73 @@
       ]
     },
     "showcase": {
+      "label": [
+        "02 / VORSCHAU"
+      ],
+      "badge": [
+        "macOS · Echte Aufnahmen"
+      ],
+      "title": [
+        "Der Agent, ganz nah"
+      ],
       "lede": [
-        "Sechs echte macOS-Fenster — ein erster Blick."
+        "Sechs echte macOS-Fenster. Ein erster Blick."
+      ],
+      "prev": [
+        "Vorheriger Screenshot"
+      ],
+      "next": [
+        "Nächster Screenshot"
+      ],
+      "items": [
+        {
+          "title": [
+            "Jedes Modell"
+          ],
+          "body": [
+            "Bring einen Schlüssel für 28+ Anbieter, ein lokales GGUF-Modell oder deinen eigenen Endpunkt mit."
+          ]
+        },
+        {
+          "title": [
+            "Aufgabenplan"
+          ],
+          "body": [
+            "Erst planen. Dann handeln. Jeder Schritt bleibt sichtbar, während er läuft."
+          ]
+        },
+        {
+          "title": [
+            "Zustimmung zuerst"
+          ],
+          "body": [
+            "Schreibvorgänge, Uploads, Netzwerkanfragen und MCP-Aufrufe warten auf deine Zustimmung."
+          ]
+        },
+        {
+          "title": [
+            "Fragen stellen"
+          ],
+          "body": [
+            "Wenn eine Anfrage mehrdeutig ist, fragt der Agent nach, statt zu raten."
+          ]
+        },
+        {
+          "title": [
+            "Verlauf"
+          ],
+          "body": [
+            "Jeder Werkzeugaufruf, jedes Ergebnis und jede Entscheidung, der Reihe nach festgehalten."
+          ]
+        },
+        {
+          "title": [
+            "Dateiänderungen"
+          ],
+          "body": [
+            "Echte Dateidiffs, geprüft, bevor etwas in den Arbeitsbereich geschrieben wird."
+          ]
+        }
       ]
     }
   },
@@ -3003,7 +3141,7 @@
         "Nativer Editor, Intelligenz inklusive"
       ],
       "subtitle": [
-        "100 % nativ in der App-Sandbox, mit eingebautem AI und Git. Für eine Zeile Code ein Editor, für ein ganzes Projekt eine IDE."
+        "Nativ, in der App-Sandbox, mit KI und Git an Bord. Für eine Zeile Code ein Editor, für ein ganzes Projekt eine IDE."
       ],
       "tags": [
         [
@@ -3053,10 +3191,10 @@
         },
         {
           "title": [
-            "Von Grund auf nativ"
+            "Von Haus aus nativ"
           ],
           "body": [
-            "SwiftUI, AppKit und Core Text zeichnen nur das, was auf dem Schirm ist – kein WebView, kein Electron."
+            "SwiftUI, AppKit und Core Text zeichnen nur das, was auf dem Schirm ist. Kein WebView, kein Electron."
           ]
         },
         {
@@ -3064,7 +3202,7 @@
             "UChat AI integriert"
           ],
           "body": [
-            "Der volle UChat-AI-Assistent im Editor: Chat, Erklärungen, FIM-Vervollständigung; lokales GGUF oder 28+ Cloud-Anbieter. Remote-Anfragen fragen zuerst."
+            "Der volle UChat-AI-Assistent lebt im Editor: Chat, Erklärungen, FIM-Vervollständigung. Lokales GGUF oder 28+ Cloud-Anbieter; Remote-Anfragen warten auf deine Zustimmung."
           ]
         },
         {
@@ -3077,7 +3215,7 @@
         },
         {
           "title": [
-            "Syntax, die Code versteht"
+            "Syntax mit Struktur im Unterbau"
           ],
           "body": [
             "190+ TextMate-Grammatiken, Tree-sitter-Outline, projektweite Suche und Ersetzung, Quick Open."
@@ -3085,17 +3223,17 @@
         },
         {
           "title": [
-            "Privat by default"
+            "Standardmäßig privat"
           ],
           "body": [
-            "App Sandbox und Keychain; kein Konto, keine Telemetrie – Projektdateien bleiben auf deinem Mac."
+            "App Sandbox und Keychain. Kein Konto, keine Telemetrie; Projektdateien bleiben auf deinem Mac."
           ]
         }
       ]
     },
     "faq": {
       "title": [
-        "FoxEditor, einfach erklärt"
+        "FoxEditor, ganz offen"
       ],
       "items": [
         {
@@ -3135,7 +3273,7 @@
             "Ersetzt FoxEditor UChat AI oder FoxGit?"
           ],
           "answer": [
-            "FoxEditor bringt UChat AI und FoxGit in einen nativen macOS-Editor; beide bleiben eigenständige Apps. FoxEditor ist ein All-in-one-Workspace – und lässt sich nur als Editor nutzen."
+            "FoxEditor bringt UChat AI und FoxGit in einen nativen macOS-Editor; beide bleiben eigenständige Apps. Nutze es als vollständige IDE oder nur als Editor."
           ]
         },
         {
@@ -3143,7 +3281,7 @@
             "Ist FoxEditor kostenlos?"
           ],
           "answer": [
-            "Ja. FoxEditor ist kostenlos und jede Funktion ist freigeschaltet: keine Pro-Version, keine Abonnements, keine In-App-Käufe."
+            "Ja. FoxEditor ist kostenlos, und alle Funktionen sind enthalten: keine Pro-Version, kein Abonnement, keine In-App-Käufe."
           ]
         }
       ]
@@ -3153,7 +3291,7 @@
         "FoxEditor kommt in den Mac App Store"
       ],
       "body": [
-        "FoxEditor kommt in den Mac App Store. Diese Seite wird zu einem Download-Link, sobald das Listing live ist; bis dahin kannst du dem Studio folgen oder Kontakt aufnehmen. Alle Funktionen kostenlos."
+        "FoxEditor kommt in den Mac App Store. Diese Seite wird zu einem Download-Link, sobald das Listing live ist. Bis dahin kannst du dem Studio folgen oder Kontakt aufnehmen. Alle Funktionen kostenlos."
       ]
     },
     "footer": {
@@ -3228,7 +3366,7 @@
         "Jede Cloud, die du wählst"
       ],
       "lede": [
-        "KI läuft über llama.cpp auf deinem Mac oder über einen konfigurierten Anbieter; nichts verlässt die Maschine, bis du es erlaubst."
+        "KI läuft über llama.cpp auf deinem Mac oder über einen Anbieter, den du konfigurierst. Nichts verlässt den Mac, bis du es erlaubst."
       ],
       "download": [
         "Auf Hugging Face herunterladen"
@@ -3249,7 +3387,7 @@
           "KI-Assistent"
         ],
         "body": [
-          "Für Chat, Erklärungen und Refactorings ist größer besser. Wähle nach dem Speicher, den dein Mac entbehren kann."
+          "Für Chat, Erklärungen und Refactorings ist größer besser. Wähle nach dem Speicher, den dein Mac erübrigen kann."
         ],
         "use": [
           [
@@ -3268,7 +3406,7 @@
           "Inline-FIM-Vervollständigung"
         ],
         "body": [
-          "FIM füllt beim Tippen die Mitte deines Codes. Hier gewinnen kleine, schnelle Modelle — Latenz zählt mehr als Größe."
+          "FIM füllt beim Tippen die Mitte deines Codes. Hier gewinnen kleine, schnelle Modelle; Latenz zählt mehr als Größe."
         ],
         "use": [
           [
@@ -3287,7 +3425,7 @@
           "Die Modelle, die du schon nutzt"
         ],
         "body": [
-          "FoxEditor unterstützt nativ über 28 Anbieter — von OpenAI, Anthropic und Google Gemini bis DeepSeek, OpenRouter, Ollama und LM Studio — plus jeden OpenAI-kompatiblen Endpunkt. Schlüssel bleiben im System-Schlüsselbund und gehen direkt an den Anbieter deiner Wahl. Remote-Anfragen warten auf deine ausdrückliche Freigabe."
+          "FoxEditor spricht nativ mit 28+ Anbietern: von OpenAI, Anthropic und Google Gemini bis DeepSeek, OpenRouter, Ollama und LM Studio, plus jedem OpenAI-kompatiblen Endpunkt. Schlüssel bleiben im System-Schlüsselbund und gehen direkt an den Anbieter deiner Wahl. Remote-Anfragen warten auf deine Zustimmung."
         ],
         "compatible": [
           "Jeder OpenAI-kompatible Endpunkt"
@@ -3305,16 +3443,16 @@
         "SPRACHDIENSTE"
       ],
       "title": [
-        "Echte Language-Server,",
+        "Language-Server,",
         "über den Entwicklungsbegleiter"
       ],
       "lede": [
-        "FoxEditor läuft in der App-Sandbox, deshalb hostet der Entwicklungsbegleiter die Language-Server auf diesem Mac: LSP 3.17, mehrere Workspaces und Sprachen, Diagnosen und Vervollständigung direkt am Cursor."
+        "FoxEditor läuft in der App Sandbox, deshalb hostet der Entwicklungsbegleiter die Language-Server auf diesem Mac: LSP 3.17, mehrere Arbeitsbereiche und Sprachen, Diagnosen und Vervollständigung direkt am Cursor."
       ],
       "cards": [
         {
           "title": [
-            "Sprachserver mit einem Befehl"
+            "Sprachserver mit einem Befehl installieren"
           ],
           "body": [
             "Go, TypeScript, PHP, Python, Rust, C/C++, Lua und mehr landen mit einem Befehl in ~/.foxeditor/lsp/; andere Server trägst du einfach in der Konfiguration ein. FoxEditor selbst bringt keine Language-Server mit."
@@ -3322,10 +3460,10 @@
         },
         {
           "title": [
-            "Bring deinen eigenen Server"
+            "Bring deinen eigenen Sprachserver mit"
           ],
           "body": [
-            "In der Konfiguration des Entwicklungsbegleiters zeigst du für jede Sprache auf ein Binary deiner Wahl, mit eigenen Argumenten und Umgebung. Reihenfolge: deine Konfiguration → verwaltete Installation → Login-Shell-PATH."
+            "In der Konfiguration des Entwicklungsbegleiters legst du für jede Sprache ein Binary deiner Wahl fest, mit eigenen Argumenten und Umgebung. Reihenfolge: deine Konfiguration → verwaltete Installation → Login-Shell-PATH."
           ]
         },
         {
@@ -3350,10 +3488,10 @@
       ],
       "title": [
         "Lokale Entwicklung,",
-        "bereitgestellt vom Entwicklungsbegleiter"
+        "gehostet vom Entwicklungsbegleiter"
       ],
       "lede": [
-        "Sprachdienste liefert der Entwicklungsbegleiter auf diesem Mac – installieren, starten, verbinden."
+        "Sprachdienste kommen vom Entwicklungsbegleiter auf diesem Mac: installieren, starten, verbinden."
       ],
       "steps": [
         {
@@ -3377,7 +3515,7 @@
             "Verbinden"
           ],
           "body": [
-            "Der token-Befehl gibt eine URI mit Host, Port und Token aus – füge sie in FoxEditor ein. Die Verbindung nutzt den Loopback-Endpunkt (127.0.0.1:58920)."
+            "Der token-Befehl gibt eine URI mit Host, Port und Token aus. Füge sie in FoxEditor ein; die Verbindung nutzt den Loopback-Endpunkt (127.0.0.1:58920)."
           ]
         }
       ],
@@ -3466,7 +3604,7 @@
           "Auf das Standard-Steuerelement verzichten, jeden Pixel neu schreiben"
         ],
         "body": [
-          "Viele native Mac-Apps setzen auf NSTextView, die Standard-Textansicht; bei sehr großen Dateien stößt sie an ihre Grenzen. Um bei jedem Tastenanschlag das Letzte aus Apple Silicon herauszuholen, sind wir bis zur C-API von Core Text hinabgestiegen und haben die Cursor-Verfolgung, das Glyphen-Layout und die Highlighting-Pipeline von Grund auf selbst geschrieben."
+          "Viele native Mac-Apps setzen auf NSTextView, die Standard-Textansicht; bei sehr großen Dateien stößt sie an ihre Grenzen. Um jeden Funken Apple Silicon in schnellere Tastenanschläge zu verwandeln, sind wir bis zur C-API von Core Text hinabgestiegen und haben die Cursor-Verfolgung, das Glyphen-Layout und die Highlighting-Pipeline von Grund auf selbst geschrieben."
         ]
       }
     }

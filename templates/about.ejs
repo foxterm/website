@@ -14,6 +14,8 @@
       const uchatLink = productLinks.find((p) => p.key === "brand.uchatAI.0") || { href: "https://uchat.cn/" };
       const foxgitLink = productLinks.find((p) => p.key === "brand.foxgit.0") || { href: "/foxgit" };
       const foxeditorLink = productLinks.find((p) => p.key === "brand.foxeditor.0") || { href: "/foxeditor" };
+      // Chinese and Japanese run inline links straight on from the preceding punctuation.
+      const wordSpace = ["zh-hans", "zh-hant", "ja"].includes(lang.code) ? "" : " ";
     %>
 
     <!-- Main Content -->
@@ -227,9 +229,7 @@
             class="space-y-4 text-zinc-300 text-sm sm:text-base leading-relaxed"
           >
             <p><%= t["content.sections.2.body.0"] %></p>
-            <p>
-              <%= t["content.sections.2.body.1"] %>
-              <a
+            <p><%= t["content.sections.2.body.1"] %><%= wordSpace %><a
                 href="<%= urlPath(lang.dir, '/contact') %>"
                 class="text-fox-500 hover:text-fox-400 underline underline-offset-2 transition-colors"
                 ><%= t["content.sections.2.links.0.0"] %></a

@@ -77,21 +77,21 @@
   };
 
   const CN_PROMPT = {
-    msg: "检测到您来自中国大陆，是否访问中国大陆域名以获得更好体验？",
+    msg: "检测到你在国内，要前往 foxterm.cn 吗？",
     go: "前往 foxterm.cn",
     dismiss: "不再提示",
     close: "关闭",
   };
 
   const INTL_PROMPT = {
-    msg: "You are currently on the China domain. Switch to the international site for a better experience?",
+    msg: "You're on the China site. Switch to foxterm.app?",
     go: "Go to foxterm.app",
     dismiss: "Don't show again",
     close: "Close",
   };
 
   const EN_PROMPT = {
-    msg: "Your region recommends the English version. Would you like to switch?",
+    msg: "Your region recommends the English version. Switch?",
     go: "Go to English version",
     dismiss: "Don't show again",
     close: "Close",
@@ -100,14 +100,14 @@
   const COPY = {
     "zh-hans": {
       name: "简体中文",
-      msg: "检测到您当前所在地区推荐使用{lang}版本，是否切换？",
+      msg: "你所在地区推荐使用{lang}版本，要切换吗？",
       go: "前往简体中文版",
       dismiss: "不再提示",
       close: "关闭",
     },
     "zh-hant": {
       name: "繁體中文",
-      msg: "偵測到您目前所在地區推薦使用{lang}版本，是否切換？",
+      msg: "你目前所在地區推薦使用{lang}版本，要切換嗎？",
       go: "前往繁體中文版",
       dismiss: "不再提示",
       close: "關閉",

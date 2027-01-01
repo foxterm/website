@@ -75,9 +75,12 @@ const FAQ_ANSWER_ORDER = {
   3: [0, 2, 1],
 };
 
-function faqAnswerText(t, i) {
+function faqAnswerText(t, i, langCode) {
   const hasMultipleParts = t[`faq.items.${i}.answer.1`] !== undefined;
   const order = hasMultipleParts ? FAQ_ANSWER_ORDER[i] : undefined;
+  // Chinese and Japanese run straight from one fragment to the next; other
+  // languages need a word space where the markup used to provide one.
+  const joinsTight = ["zh-hans", "zh-hant", "ja"].includes(langCode);
   // 未登记顺序的多段答案无法可靠还原，跳过而不是输出错乱文本
   if (hasMultipleParts && !order) return "";
   const parts = [];
@@ -97,7 +100,11 @@ function faqAnswerText(t, i) {
   let text = "";
   for (const part of parts) {
     if (!text) text = part;
-    else if (/\s$/.test(text) || /^[\s.,;:!?，。、；：！？)\]】}"']/.test(part))
+    else if (
+      joinsTight ||
+      /\s$/.test(text) ||
+      /^[\s.,;:!?，。、；：！？)\]】}"']/.test(part)
+    )
       text += part;
     else text += " " + part;
   }
@@ -105,12 +112,12 @@ function faqAnswerText(t, i) {
 }
 
 // 首页 FAQ → FAQPage 结构化数据
-function faqSchemaItems(t) {
+function faqSchemaItems(t, langCode) {
   const out = [];
   for (let i = 0; ; i++) {
     if (t[`faq.items.${i}.q.0`] === undefined) break;
     const question = String(t[`faq.items.${i}.q.0`]).trim();
-    const text = faqAnswerText(t, i);
+    const text = faqAnswerText(t, i, langCode);
     if (!question || !text) continue;
     out.push({
       "@type": "Question",
@@ -395,7 +402,7 @@ function renderPage(langCode, pageName) {
       const ld = JSON.parse(seo.jsonld);
       const graph = Array.isArray(ld["@graph"]) ? ld["@graph"] : [ld];
       if (!graph.some((n) => n && n["@type"] === "FAQPage")) {
-        const faq = faqSchemaItems(t);
+        const faq = faqSchemaItems(t, langCode);
         if (faq.length) {
           graph.push({
             "@type": "FAQPage",

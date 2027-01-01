@@ -9,6 +9,7 @@
 
     <!-- Navigation -->
     <%- nav %>
+    <% const wordSpace = ["zh-hans", "zh-hant", "ja"].includes(lang.code) ? "" : " "; %>
 
     <!-- Privacy Policy Content -->
     <main class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
@@ -59,11 +60,7 @@
           <h2 class="text-lg font-bold text-fox-400 mb-3 mt-0">
             <%= t["content.commitment.title.0"] %>
           </h2>
-          <p class="m-0 text-zinc-300">
-            <%= t["content.commitment.body.0"] %>
-            <strong><%= t["content.commitment.body.2"] %></strong>
-            <%= t["content.commitment.body.1"] %>
-          </p>
+          <p class="m-0 text-zinc-300"><%= t["content.commitment.body.0"] %><%= wordSpace %><strong><%= t["content.commitment.body.2"] %></strong><%= wordSpace %><%= t["content.commitment.body.1"] %></p>
         </div>
 
         <section>
@@ -144,11 +141,7 @@
             <li>
               <%= t["content.sections.3.items.1.0"] %>
             </li>
-            <li>
-              <%= t["content.sections.3.items.2.0"] %>
-              <strong><%= t["content.sections.3.items.2.2"] %></strong>
-              <%= t["content.sections.3.items.2.1"] %>
-            </li>
+            <li><%= t["content.sections.3.items.2.0"] %><%= wordSpace %><strong><%= t["content.sections.3.items.2.2"] %></strong><%= wordSpace %><%= t["content.sections.3.items.2.1"] %></li>
             <li>
               <%= t["content.sections.3.items.3.0"] %>
             </li>

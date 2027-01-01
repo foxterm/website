@@ -10,6 +10,7 @@
 
     <!-- Navigation -->
     <%- nav %>
+    <% const wordSpace = ["zh-hans", "zh-hant", "ja"].includes(lang.code) ? "" : " "; %>
     <main>
       <!-- Hero -->
       <section id="overview" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-12 sm:pb-16 scroll-mt-24">
@@ -196,8 +197,7 @@
           <h2
             class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4 leading-tight"
           >
-            <%= t["architecture.title.0"] %>
-            <span class="orange-gradient-text"><%= t["architecture.title.2"] %></span><%= t["architecture.title.1"] %>
+            <%= t["architecture.title.0"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["architecture.title.2"] %></span><%= t["architecture.title.1"] %>
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
             <%= t["architecture.lede.0"] %>
@@ -273,8 +273,7 @@
               <h3
                 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight"
               >
-                <%= t["architecture.cards.0.title.1"] %><br /><%= t["architecture.cards.0.title.2"] %>
-                <span class="orange-gradient-text"><%= t["architecture.cards.0.title.4"] %></span><%= t["architecture.cards.0.title.3"] %>
+                <%= t["architecture.cards.0.title.1"] %><br /><%= t["architecture.cards.0.title.2"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["architecture.cards.0.title.4"] %></span><%= t["architecture.cards.0.title.3"] %>
               </h3>
 
               <div
@@ -283,12 +282,7 @@
                 <p>
                   <%= t["architecture.cards.0.body.1"] %>
                 </p>
-                <p>
-                  <%= t["architecture.cards.0.body.2"] %>
-                  <strong class="text-zinc-200 font-semibold"
-                    ><%= t["architecture.cards.0.body.3"] %></strong
-                  >
-                </p>
+                <p><%= t["architecture.cards.0.body.2"] %><%= wordSpace %><strong class="text-zinc-200 font-semibold"><%= t["architecture.cards.0.body.3"] %></strong></p>
               </div>
 
               <!-- 4 Key Design Points -->
@@ -726,8 +720,7 @@
             <%= t["ggufGuide.badge.0"] %>
           </div>
           <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
-            <%= t["ggufGuide.title.0"] %>
-            <span class="orange-gradient-text"><%= t["ggufGuide.title.1"] %></span>
+            <%= t["ggufGuide.title.0"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["ggufGuide.title.1"] %></span>
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base">
             <%= t["ggufGuide.lede.0"] %>
@@ -875,8 +868,7 @@
             <%= t["useCases.badge.0"] %>
           </div>
           <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
-            <%= t["useCases.title.0"] %>
-            <span class="orange-gradient-text"><%= t["useCases.title.1"] %></span><%= t["useCases.title.2"] || "" %>
+            <%= t["useCases.title.0"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["useCases.title.1"] %></span><%= t["useCases.title.2"] || "" %>
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base">
             <%= t["useCases.lede.0"] %>
@@ -1117,8 +1109,7 @@
             <%= t["whyFree.badge.0"] %>
           </div>
           <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
-            <%= t["whyFree.title.0"] %>
-            <span class="orange-gradient-text"><%= t["whyFree.title.1"] %></span>
+            <%= t["whyFree.title.0"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["whyFree.title.1"] %></span>
           </h2>
           <p class="text-zinc-400 text-sm sm:text-base">
             <%= t["whyFree.lede.0"] %>
@@ -1187,8 +1178,7 @@
             <%= t["faq.badge.0"] %>
           </div>
           <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
-            <%= t["faq.title.0"] %>
-            <span class="orange-gradient-text"><%= t["faq.title.1"] %></span><%= t["faq.title.2"] || "" %>
+            <%= t["faq.title.0"] %><%= wordSpace %><span class="orange-gradient-text"><%= t["faq.title.1"] %></span><%= t["faq.title.2"] || "" %>
           </h2>
           <p class="text-zinc-400 text-xs sm:text-sm">
             <%= t["faq.lede.0"] %>
@@ -1219,19 +1209,7 @@
               </svg>
             </summary>
             <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              <p>
-                <%= t["faq.items.0.answer.0"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.0.answer.6"] %></strong><%= t["faq.items.0.answer.1"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.0.answer.7"] %></strong><%= t["faq.items.0.answer.2"] %>
-                <strong class="text-zinc-200"
-                  ><%= t["faq.items.0.answer.8"] %></strong
-                ><%= t["faq.items.0.answer.3"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.0.answer.9"] %></strong
-                ><%= t["faq.items.0.answer.4"] %>
-                <strong class="text-zinc-200"
-                  ><%= t["faq.items.0.answer.10"] %></strong
-                ><%= t["faq.items.0.answer.5"] %>
-              </p>
+              <p><%= t["faq.items.0.answer.0"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.0.answer.6"] %></strong><%= t["faq.items.0.answer.1"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.0.answer.7"] %></strong><%= t["faq.items.0.answer.2"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.0.answer.8"] %></strong><%= t["faq.items.0.answer.3"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.0.answer.9"] %></strong><%= t["faq.items.0.answer.4"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.0.answer.10"] %></strong><%= t["faq.items.0.answer.5"] %></p>
             </div>
           </details>
 
@@ -1287,14 +1265,7 @@
               </svg>
             </summary>
             <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              <p>
-                <%= t["faq.items.2.answer.0"] %>
-                <strong class="text-zinc-200"><%= t["faq.items.2.answer.3"] %></strong>
-                <%= t["faq.items.2.answer.1"] %>
-                <strong class="text-zinc-200"
-                  ><%= t["faq.items.2.answer.4"] %></strong
-                ><%= t["faq.items.2.answer.2"] %>
-              </p>
+              <p><%= t["faq.items.2.answer.0"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.2.answer.3"] %></strong><%= wordSpace %><%= t["faq.items.2.answer.1"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.2.answer.4"] %></strong><%= t["faq.items.2.answer.2"] %></p>
             </div>
           </details>
 
@@ -1321,12 +1292,7 @@
               </svg>
             </summary>
             <div class="px-5 pb-5 text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              <p>
-                <%= t["faq.items.3.answer.0"] %>
-                <strong class="text-zinc-200"
-                  ><%= t["faq.items.3.answer.2"] %></strong
-                ><%= t["faq.items.3.answer.1"] %>
-              </p>
+              <p><%= t["faq.items.3.answer.0"] %><%= wordSpace %><strong class="text-zinc-200"><%= t["faq.items.3.answer.2"] %></strong><%= t["faq.items.3.answer.1"] %></p>
             </div>
           </details>
 
