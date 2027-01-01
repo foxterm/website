@@ -3025,7 +3025,7 @@
           "App Sandbox"
         ],
         [
-          "LSP via FoxEditorAgent"
+          "LSP · Companheiro de desenvolvimento"
         ]
       ],
       "cta": [
@@ -3290,10 +3290,10 @@
       ],
       "title": [
         "Servidores de linguagem de verdade,",
-        "via FoxEditorAgent."
+        "pelo Companheiro de desenvolvimento."
       ],
       "lede": [
-        "O FoxEditor não inclui servidores de linguagem — ele roda no App Sandbox. A inteligência de linguagem vem do FoxEditorAgent, que hospeda o pool de processos stdio LSP 3.17 para vários espaços de trabalho e linguagens neste Mac, com enquadramento Content-Length exato. Diagnósticos, autocompletar e navegação vão direto do servidor para o editor."
+        "O FoxEditor não inclui servidores de linguagem — ele roda no App Sandbox. A inteligência de linguagem vem do Companheiro de desenvolvimento, que hospeda o pool de processos stdio LSP 3.17 para vários espaços de trabalho e linguagens neste Mac, com enquadramento Content-Length exato. Diagnósticos, autocompletar e navegação vão direto do servidor para o editor."
       ],
       "cards": [
         {
@@ -3301,7 +3301,7 @@
             "Servidores em um comando"
           ],
           "body": [
-            "No host do FoxEditorAgent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua e mais 13 servidores — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript e SQL — são instalados em ~/.foxeditor/lsp/ com um comando; qualquer outro servidor pode ser apontado diretamente. O FoxEditor não inclui nem executa servidores de linguagem."
+            "No host do Companheiro de desenvolvimento, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua e mais 13 servidores — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript e SQL — são instalados em ~/.foxeditor/lsp/ com um comando; qualquer outro servidor pode ser apontado diretamente. O FoxEditor não inclui nem executa servidores de linguagem."
           ]
         },
         {
@@ -3309,7 +3309,7 @@
             "Traga seu próprio servidor"
           ],
           "body": [
-            "Na configuração do FoxEditorAgent, qualquer linguagem pode apontar para um binário próprio, com seus argumentos e ambiente. Ordem de resolução: sua configuração, a instalação gerenciada e depois o PATH do shell de login do FoxEditorAgent — incluindo nvm, Homebrew, asdf e mise."
+            "Na configuração do Companheiro de desenvolvimento, qualquer linguagem pode apontar para um binário próprio, com seus argumentos e ambiente. Ordem de resolução: sua configuração, a instalação gerenciada e depois o PATH do shell de login do Companheiro de desenvolvimento — incluindo nvm, Homebrew, asdf e mise."
           ]
         },
         {
@@ -3317,12 +3317,12 @@
             "Um só pool, neste Mac"
           ],
           "body": [
-            "O FoxEditor se conecta ao FoxEditorAgent pelo endpoint loopback; o agente hospeda os servidores de linguagem, e diagnósticos e autocompletar voltam pela mesma conexão QUIC criptografada."
+            "O FoxEditor se conecta ao Companheiro de desenvolvimento pelo endpoint loopback; o Companheiro de desenvolvimento hospeda os servidores de linguagem, e diagnósticos e autocompletar voltam pela mesma conexão QUIC criptografada."
           ]
         }
       ],
       "commandsLabel": [
-        "Instale e inspecione servidores com o FoxEditorAgent:"
+        "Instale e inspecione servidores com o Companheiro de desenvolvimento:"
       ],
       "serversLabel": [
         "Servidores populares"
@@ -3330,14 +3330,14 @@
     },
     "agentInstall": {
       "label": [
-        "FoxEditorAgent"
+        "Companheiro de desenvolvimento"
       ],
       "title": [
         "Desenvolvimento local,",
-        "com o FoxEditorAgent."
+        "com o Companheiro de desenvolvimento."
       ],
       "lede": [
-        "O FoxEditor roda no App Sandbox, então os serviços de linguagem são fornecidos pelo FoxEditorAgent neste Mac. Instalação, início e conexão acontecem na mesma máquina."
+        "O FoxEditor roda no App Sandbox, então os serviços de linguagem são fornecidos pelo Companheiro de desenvolvimento neste Mac. Instalação, início e conexão acontecem na mesma máquina."
       ],
       "steps": [
         {
@@ -3345,7 +3345,7 @@
             "Instalar"
           ],
           "body": [
-            "O uso local é apenas no macOS. Homebrew ou uma linha no terminal instala o FoxEditorAgent."
+            "O uso local é apenas no macOS. Homebrew ou uma linha no terminal instala o Companheiro de desenvolvimento."
           ]
         },
         {
@@ -3381,7 +3381,7 @@
         "Mais métodos de instalação no GitHub"
       ],
       "cta": [
-        "Ler FoxEditorAgent no GitHub"
+        "Ler o Companheiro de desenvolvimento no GitHub"
       ],
       "linuxNote": [
         "O uso local é apenas no macOS. A versão para Linux, voltada ao desenvolvimento remoto, está em desenvolvimento."

@@ -3247,7 +3247,7 @@
           "App Sandbox"
         ],
         [
-          "LSP via FoxEditorAgent"
+          "LSP via Development Companion"
         ]
       ],
       "cta": [
@@ -3512,10 +3512,10 @@
       ],
       "title": [
         "Real language servers,",
-        "through FoxEditorAgent."
+        "through Development Companion."
       ],
       "lede": [
-        "FoxEditor itself ships no language servers — it runs inside the App Sandbox. Language intelligence comes from FoxEditorAgent, which hosts the LSP 3.17 stdio process pool for multiple workspaces and languages on this Mac, with exact Content-Length framing. Diagnostics, completion and navigation go straight from the server to the editor."
+        "FoxEditor itself ships no language servers — it runs inside the App Sandbox. Language intelligence comes from Development Companion, which hosts the LSP 3.17 stdio process pool for multiple workspaces and languages on this Mac, with exact Content-Length framing. Diagnostics, completion and navigation go straight from the server to the editor."
       ],
       "cards": [
         {
@@ -3523,7 +3523,7 @@
             "Install servers in one command"
           ],
           "body": [
-            "On the FoxEditorAgent host, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua and 13 more servers — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript and SQL — install into ~/.foxeditor/lsp/ with one command — and any other server can be pointed to directly. FoxEditor never bundles or runs a language server itself."
+            "On the host running Development Companion, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua and 13 more servers — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript and SQL — install into ~/.foxeditor/lsp/ with one command — and any other server can be pointed to directly. FoxEditor never bundles or runs a language server itself."
           ]
         },
         {
@@ -3531,7 +3531,7 @@
             "Bring your own server"
           ],
           "body": [
-            "In FoxEditorAgent's config, point any language at a binary of your choice, with its own arguments and environment. Resolution order: your config, the managed install, then FoxEditorAgent's login-shell PATH — nvm, Homebrew, asdf and mise included."
+            "In Development Companion's config, point any language at a binary of your choice, with its own arguments and environment. Resolution order: your config, the managed install, then Development Companion's login-shell PATH — nvm, Homebrew, asdf and mise included."
           ]
         },
         {
@@ -3539,12 +3539,12 @@
             "One pool, on this Mac"
           ],
           "body": [
-            "FoxEditor connects to FoxEditorAgent over the loopback endpoint; the agent hosts the language servers, and diagnostics and completions stream back over the same encrypted QUIC connection."
+            "FoxEditor connects to Development Companion over the loopback endpoint; Development Companion hosts the language servers, and diagnostics and completions stream back over the same encrypted QUIC connection."
           ]
         }
       ],
       "commandsLabel": [
-        "Install and inspect servers with FoxEditorAgent:"
+        "Install and inspect servers with Development Companion:"
       ],
       "serversLabel": [
         "Popular servers"
@@ -3552,14 +3552,14 @@
     },
     "agentInstall": {
       "label": [
-        "FoxEditorAgent"
+        "Development Companion"
       ],
       "title": [
         "Local development,",
-        "powered by FoxEditorAgent."
+        "powered by Development Companion."
       ],
       "lede": [
-        "FoxEditor is sandboxed, so language services are provided by FoxEditorAgent on this Mac. Install, start and connect locally — the agent and the editor run on the same machine."
+        "FoxEditor is sandboxed, so language services are provided by Development Companion on this Mac. Install, start and connect locally — Development Companion and the editor run on the same machine."
       ],
       "steps": [
         {
@@ -3567,7 +3567,7 @@
             "Install"
           ],
           "body": [
-            "Local use is macOS only. Homebrew or one line in the terminal installs FoxEditorAgent."
+            "Local use is macOS only. Homebrew or one line in the terminal installs Development Companion."
           ]
         },
         {
@@ -3603,7 +3603,7 @@
         "More install methods on GitHub"
       ],
       "cta": [
-        "Read FoxEditorAgent on GitHub"
+        "Read Development Companion on GitHub"
       ],
       "linuxNote": [
         "Local use is macOS only. A Linux build for remote development is in development."

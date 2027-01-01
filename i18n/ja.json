@@ -3027,7 +3027,7 @@
           "App Sandbox"
         ],
         [
-          "FoxEditorAgent 経由の LSP"
+          "開発コンパニオン経由の LSP"
         ]
       ],
       "cta": [
@@ -3292,10 +3292,10 @@
       ],
       "title": [
         "本物の言語サーバーを、",
-        "FoxEditorAgent 経由で。"
+        "開発コンパニオン経由で。"
       ],
       "lede": [
-        "FoxEditor 自体は言語サーバーを同梱しておらず、App Sandbox の中で動作します。言語知能は FoxEditorAgent が提供します。この Mac 上でマルチワークスペース・マルチ言語の LSP 3.17 stdio プロセスプールをホストし、Content-Length フレームを正確に扱います。診断、補完、移動は言語サーバーから直接エディタへ届きます。"
+        "FoxEditor 自体は言語サーバーを同梱しておらず、App Sandbox の中で動作します。言語知能は開発コンパニオンが提供します。この Mac 上でマルチワークスペース・マルチ言語の LSP 3.17 stdio プロセスプールをホストし、Content-Length フレームを正確に扱います。診断、補完、移動は言語サーバーから直接エディタへ届きます。"
       ],
       "cards": [
         {
@@ -3303,7 +3303,7 @@
             "言語サーバーを、コマンドひとつで"
           ],
           "body": [
-            "FoxEditorAgent のホスト上で、Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua とさらに 13 のサーバー — Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript、SQL — をコマンド 1 つで ~/.foxeditor/lsp/ にインストールできます。ほかのサーバーも直接指定できます。FoxEditor 自体が言語サーバーを同梱・実行することはありません。"
+            "開発コンパニオンのホスト上で、Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua とさらに 13 のサーバー — Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript、SQL — をコマンド 1 つで ~/.foxeditor/lsp/ にインストールできます。ほかのサーバーも直接指定できます。FoxEditor 自体が言語サーバーを同梱・実行することはありません。"
           ]
         },
         {
@@ -3311,7 +3311,7 @@
             "自分のサーバーを使う"
           ],
           "body": [
-            "FoxEditorAgent の設定で、好きなバイナリ、引数、環境変数を言語ごとに指定できます。解決順は「ユーザー設定 → 管理インストール → FoxEditorAgent のログインシェル PATH」——nvm、Homebrew、asdf、mise も見つかります。"
+            "開発コンパニオンの設定で、好きなバイナリ、引数、環境変数を言語ごとに指定できます。解決順は「ユーザー設定 → 管理インストール →開発コンパニオンのログインシェル PATH」——nvm、Homebrew、asdf、mise も見つかります。"
           ]
         },
         {
@@ -3319,12 +3319,12 @@
             "同じプールが、この Mac に"
           ],
           "body": [
-            "FoxEditor はループバックエンドポイント経由で FoxEditorAgent に接続します。言語サーバーはエージェントがホストし、診断と補完は同じ暗号化 QUIC 接続で戻ってきます。"
+            "FoxEditor はループバックエンドポイント経由で開発コンパニオンに接続します。言語サーバーは開発コンパニオンがホストし、診断と補完は同じ暗号化 QUIC 接続で戻ってきます。"
           ]
         }
       ],
       "commandsLabel": [
-        "FoxEditorAgent で言語サーバーをインストール・確認："
+        "開発コンパニオンで言語サーバーをインストール・確認："
       ],
       "serversLabel": [
         "主なサーバー"
@@ -3332,14 +3332,14 @@
     },
     "agentInstall": {
       "label": [
-        "FoxEditorAgent"
+        "開発コンパニオン"
       ],
       "title": [
         "ローカル開発を、",
-        "FoxEditorAgent が支える。"
+        "開発コンパニオンが支える。"
       ],
       "lede": [
-        "FoxEditor は App Sandbox の中で動くため、言語サービスは FoxEditorAgent がこの Mac 上で提供します。インストール、起動、接続はすべて同じ Mac の中で完結します。"
+        "FoxEditor は App Sandbox の中で動くため、言語サービスは開発コンパニオンがこの Mac 上で提供します。インストール、起動、接続はすべて同じ Mac の中で完結します。"
       ],
       "steps": [
         {
@@ -3347,7 +3347,7 @@
             "インストール"
           ],
           "body": [
-            "ローカル利用は macOS のみ。Homebrew か 1 行のコマンドで FoxEditorAgent をインストールできます。"
+            "ローカル利用は macOS のみ。Homebrew か 1 行のコマンドで開発コンパニオンをインストールできます。"
           ]
         },
         {
@@ -3383,7 +3383,7 @@
         "そのほかのインストール方法は GitHub で"
       ],
       "cta": [
-        "GitHub で FoxEditorAgent を読む"
+        "GitHub で開発コンパニオンを読む"
       ],
       "linuxNote": [
         "ローカル利用は macOS のみ。Linux ビルドはリモート開発向けで、現在開発中です。"

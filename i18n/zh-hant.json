@@ -3026,7 +3026,7 @@
           "App Sandbox"
         ],
         [
-          "語言服務經 FoxEditorAgent"
+          "語言服務經開發伴侶"
         ]
       ],
       "cta": [
@@ -3291,10 +3291,10 @@
       ],
       "title": [
         "真正的語言伺服器，",
-        "由 FoxEditorAgent 提供。"
+        "由開發伴侶提供。"
       ],
       "lede": [
-        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自 FoxEditorAgent：它在目前的這台 Mac 上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
+        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自開發伴侶：它在目前的這台 Mac 上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
       ],
       "cards": [
         {
@@ -3302,7 +3302,7 @@
             "一條指令，裝好語言伺服器"
           ],
           "body": [
-            "在 FoxEditorAgent 主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua 以及另外 13 種伺服器——Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript 與 SQL——可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
+            "在開發伴侶主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua 以及另外 13 種伺服器——Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript 與 SQL——可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
           ]
         },
         {
@@ -3310,7 +3310,7 @@
             "也可以用自己的伺服器"
           ],
           "body": [
-            "在 FoxEditorAgent 設定中，任何語言都可以指定你自己的二進位、參數與環境變數。查找順序是：使用者設定 → 託管安裝 → FoxEditorAgent 登入 Shell 的 PATH——nvm、Homebrew、asdf 與 mise 都能找到。"
+            "在開發伴侶設定中，任何語言都可以指定你自己的二進位、參數與環境變數。查找順序是：使用者設定 → 託管安裝 →開發伴侶登入 Shell 的 PATH——nvm、Homebrew、asdf 與 mise 都能找到。"
           ]
         },
         {
@@ -3318,12 +3318,12 @@
             "同一個行程池，就在本機"
           ],
           "body": [
-            "FoxEditor 透過本機回環端點連線 FoxEditorAgent；語言伺服器由它託管，診斷與補全經同一條加密 QUIC 連線傳回。"
+            "FoxEditor 透過本機回環端點連線開發伴侶；語言伺服器由它託管，診斷與補全經同一條加密 QUIC 連線傳回。"
           ]
         }
       ],
       "commandsLabel": [
-        "用 FoxEditorAgent 安裝與檢查語言伺服器："
+        "用開發伴侶安裝與檢查語言伺服器："
       ],
       "serversLabel": [
         "常用語言伺服器"
@@ -3331,14 +3331,14 @@
     },
     "agentInstall": {
       "label": [
-        "FoxEditorAgent"
+        "開發伴侶"
       ],
       "title": [
         "本地開發，",
-        "由 FoxEditorAgent 驅動。"
+        "由開發伴侶驅動。"
       ],
       "lede": [
-        "FoxEditor 以沙盒方式執行，因此語言服務由 FoxEditorAgent 在本機提供。安裝、啟動、連線都在同一台 Mac 上完成——Agent 與編輯器執行在同一台機器。"
+        "FoxEditor 以沙盒方式執行，因此語言服務由開發伴侶在本機提供。安裝、啟動、連線都在同一台 Mac 上完成——開發伴侶與編輯器執行在同一台機器。"
       ],
       "steps": [
         {
@@ -3346,7 +3346,7 @@
             "安裝"
           ],
           "body": [
-            "本機支援 macOS。用 Homebrew 或一行指令即可安裝 FoxEditorAgent。"
+            "本機支援 macOS。用 Homebrew 或一行指令即可安裝開發伴侶。"
           ]
         },
         {
@@ -3382,7 +3382,7 @@
         "更多安裝方式見 GitHub"
       ],
       "cta": [
-        "在 GitHub 查看 FoxEditorAgent"
+        "在 GitHub 查看開發伴侶"
       ],
       "linuxNote": [
         "本機僅支援 macOS；Linux 版本面向遠端開發，正在開發中。"

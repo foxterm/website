@@ -3025,7 +3025,7 @@
           "App Sandbox"
         ],
         [
-          "LSP via FoxEditorAgent"
+          "LSP · Compagnon de développement"
         ]
       ],
       "cta": [
@@ -3290,10 +3290,10 @@
       ],
       "title": [
         "De vrais serveurs de langage,",
-        "via FoxEditorAgent."
+        "via le Compagnon de développement."
       ],
       "lede": [
-        "FoxEditor n'embarque pas de serveurs de langage — il tourne dans le bac à sable (App Sandbox). L'intelligence de langage vient de FoxEditorAgent, qui héberge le pool de processus stdio LSP 3.17 pour plusieurs espaces de travail et langages sur ce Mac, avec un cadrage Content-Length exact. Diagnostics, complétion et navigation vont directement du serveur à l'éditeur."
+        "FoxEditor n'embarque pas de serveurs de langage — il tourne dans le bac à sable (App Sandbox). L'intelligence de langage vient du Compagnon de développement, qui héberge le pool de processus stdio LSP 3.17 pour plusieurs espaces de travail et langages sur ce Mac, avec un cadrage Content-Length exact. Diagnostics, complétion et navigation vont directement du serveur à l'éditeur."
       ],
       "cards": [
         {
@@ -3301,7 +3301,7 @@
             "Des serveurs en une commande"
           ],
           "body": [
-            "Sur l'hôte FoxEditorAgent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua et 13 serveurs supplémentaires — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript et SQL — s'installent dans ~/.foxeditor/lsp/ en une commande ; tout autre serveur peut être pointé directement. FoxEditor n'embarque ni ne lance aucun serveur de langage."
+            "Sur l'hôte du Compagnon de développement, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua et 13 serveurs supplémentaires — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript et SQL — s'installent dans ~/.foxeditor/lsp/ en une commande ; tout autre serveur peut être pointé directement. FoxEditor n'embarque ni ne lance aucun serveur de langage."
           ]
         },
         {
@@ -3309,7 +3309,7 @@
             "Apportez votre propre serveur"
           ],
           "body": [
-            "Dans la configuration de FoxEditorAgent, chaque langage peut pointer vers le binaire de votre choix, avec ses arguments et son environnement. Ordre de résolution : votre configuration, l'installation gérée, puis le PATH du shell de connexion de FoxEditorAgent — nvm, Homebrew, asdf et mise compris."
+            "Dans la configuration du Compagnon de développement, chaque langage peut pointer vers le binaire de votre choix, avec ses arguments et son environnement. Ordre de résolution : votre configuration, l'installation gérée, puis le PATH du shell de connexion du Compagnon de développement — nvm, Homebrew, asdf et mise compris."
           ]
         },
         {
@@ -3317,12 +3317,12 @@
             "Un seul pool, sur ce Mac"
           ],
           "body": [
-            "FoxEditor se connecte à FoxEditorAgent via le point de terminaison loopback ; l'agent héberge les serveurs de langage, et diagnostics et complétions reviennent par la même connexion QUIC chiffrée."
+            "FoxEditor se connecte au Compagnon de développement via le point de terminaison loopback ; le Compagnon de développement héberge les serveurs de langage, et diagnostics et complétions reviennent par la même connexion QUIC chiffrée."
           ]
         }
       ],
       "commandsLabel": [
-        "Installez et inspectez les serveurs avec FoxEditorAgent :"
+        "Installez et inspectez les serveurs avec le Compagnon de développement :"
       ],
       "serversLabel": [
         "Serveurs populaires"
@@ -3330,14 +3330,14 @@
     },
     "agentInstall": {
       "label": [
-        "FoxEditorAgent"
+        "Compagnon de développement"
       ],
       "title": [
         "Le développement local,",
-        "via FoxEditorAgent."
+        "via le Compagnon de développement."
       ],
       "lede": [
-        "FoxEditor tourne dans le bac à sable, donc les services de langage sont fournis par FoxEditorAgent sur ce Mac. Installation, démarrage et connexion se font sur la même machine."
+        "FoxEditor tourne dans le bac à sable, donc les services de langage sont fournis par le Compagnon de développement sur ce Mac. Installation, démarrage et connexion se font sur la même machine."
       ],
       "steps": [
         {
@@ -3345,7 +3345,7 @@
             "Installer"
           ],
           "body": [
-            "L'usage local est réservé à macOS. Homebrew ou une ligne dans le terminal installe FoxEditorAgent."
+            "L'usage local est réservé à macOS. Homebrew ou une ligne dans le terminal installe le Compagnon de développement."
           ]
         },
         {
@@ -3381,7 +3381,7 @@
         "Plus de méthodes d’installation sur GitHub"
       ],
       "cta": [
-        "Lire FoxEditorAgent sur GitHub"
+        "Lire le Compagnon de développement sur GitHub"
       ],
       "linuxNote": [
         "L'usage local est réservé à macOS. Une version Linux pour le développement à distance est en cours de développement."
