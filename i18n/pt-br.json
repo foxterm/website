@@ -3124,6 +3124,14 @@
         },
         {
           "q": [
+            "Por que uma conexão local com o Companheiro de desenvolvimento ainda usa QUIC/TLS 1.3?"
+          ],
+          "answer": [
+            "Local não significa confiável. O loopback não é uma fronteira de confiança: outros processos no Mac também alcançam portas em 127.0.0.1, e outro app, script ou código malicioso pode tentar se passar por qualquer um dos lados. QUIC/TLS 1.3 mantém a conexão criptografada e detecta alterações; os dois lados se autenticam sem enviar o token, e cinco falhas bloqueiam a origem por 60 segundos. O token é como uma chave SSH — rotacione quando quiser. Conexões locais não têm atalho."
+          ]
+        },
+        {
+          "q": [
             "O FoxEditor substitui o UChat AI ou o FoxGit?"
           ],
           "answer": [
