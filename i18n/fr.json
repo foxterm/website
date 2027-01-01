@@ -115,6 +115,9 @@
       ],
       "studio": [
         "Studio"
+      ],
+      "largeFiles": [
+        "Gros fichiers"
       ]
     }
   },
@@ -3605,6 +3608,89 @@
         ],
         "body": [
           "De nombreuses apps natives pour Mac s'appuient sur NSTextView, la vue texte fournie par le système ; sur les fichiers très volumineux, elle atteint ses limites. Pour transformer chaque parcelle de performance Apple Silicon en une frappe plus rapide, nous sommes descendus jusqu'à l'API C de Core Text et avons écrit de zéro la chaîne de suivi du curseur, de disposition des glyphes et de surlignage."
+        ]
+      }
+    },
+    "largeFiles": {
+      "title": [
+        "Les gros fichiers",
+        "ne sont pas l'exception"
+      ],
+      "lede": [
+        "Certains fichiers ne sont pas faits pour être ouverts en entier."
+      ],
+      "cases": [
+        {
+          "title": [
+            "5 Mo · .min.js d'une seule ligne"
+          ],
+          "body": [
+            "Le backtracking des regex s'emballe ; le thread principal se fige pendant dix secondes."
+          ]
+        },
+        {
+          "title": [
+            "2 Go · journal ou dump SQL"
+          ],
+          "body": [
+            "La mémoire grimpe à 4 Go ; le défilement perd des images, l'une après l'autre."
+          ]
+        },
+        {
+          "title": [
+            "Quelques octets · binaire"
+          ],
+          "body": [
+            "Un avertissement de texte illisible, puis encore un éditeur Hex lourd à installer."
+          ]
+        }
+      ],
+      "turn": [
+        "Dans l'éditeur natif macOS FoxEditor,",
+        "tout cela tient dans quelques dizaines de mégaoctets, à 120 Hz constants."
+      ],
+      "pillars": [
+        {
+          "tag": [
+            "Dessin de la zone visible à 120 Hz, sans allocation"
+          ],
+          "title": [
+            "Seulement ce qui est à l'écran"
+          ],
+          "body": [
+            "Un pool de glyphes précaché et un découpage horizontal de la fenêtre permettent un dessin de la zone visible sans allocation. Même sur une seule ligne de trois millions de caractères, chaque trame ne dessine que les quelques centaines de glyphes visibles ; le temps de trame reste sous 2 ms."
+          ]
+        },
+        {
+          "tag": [
+            "Partitionnement logique de 500 Ko · pont LSP à paliers"
+          ],
+          "title": [
+            "Découpés, mais toujours reliés"
+          ],
+          "body": [
+            "Les fichiers source volumineux sont découpés en fenêtres glissantes de 500 Ko, en respectant les frontières UTF-8 et les fins de ligne ; le Compagnon de développement se connecte via QUIC et les relie au LSP, en basculant automatiquement entre le mappage complet du fichier, les documents miroirs et un disjoncteur de fichiers volumineux. La complétion et les diagnostics restent disponibles ; le processus LSP ne s'arrête jamais par manque de mémoire."
+          ]
+        },
+        {
+          "tag": [
+            "Éditeur Hex sémantique intégré"
+          ],
+          "title": [
+            "Les octets ont aussi leur syntaxe"
+          ],
+          "body": [
+            "Les octets nuls 0x00, les caractères ASCII, les caractères de contrôle et les octets de poids fort sont colorés selon leur sens. Les modes écrasement et insertion sont tous deux pris en charge ; seules les plages modifiées sont réécrites via pwrite, en quelques secondes."
+          ]
+        }
+      ],
+      "closing": {
+        "tags": [
+          "100 % natif en Swift et C · App Sandbox · Gratuit, sans achat intégré"
+        ],
+        "line": [
+          "La vitesse pour laquelle Apple Silicon",
+          "a été conçu."
         ]
       }
     }

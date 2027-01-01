@@ -184,6 +184,9 @@
       ],
       "studio": [
         "Studio"
+      ],
+      "largeFiles": [
+        "Large files"
       ]
     }
   },
@@ -3689,6 +3692,89 @@
         ],
         "body": [
           "Many native Mac apps rely on NSTextView, the stock text view; on very large files, it hits its limit. To turn every bit of Apple Silicon into a faster keystroke, we went down to the Core Text C API and wrote the cursor tracking, glyph layout and highlighting pipeline from scratch."
+        ]
+      }
+    },
+    "largeFiles": {
+      "title": [
+        "Large files",
+        "are not the exception"
+      ],
+      "lede": [
+        "Some files were never meant to be opened whole."
+      ],
+      "cases": [
+        {
+          "title": [
+            "5 MB · single-line .min.js"
+          ],
+          "body": [
+            "Regex backtracking runs away; the main thread freezes for ten seconds."
+          ]
+        },
+        {
+          "title": [
+            "2 GB · log or SQL dump"
+          ],
+          "body": [
+            "Memory climbs to 4 GB; scrolling drops frame by frame."
+          ]
+        },
+        {
+          "title": [
+            "A few bytes · binary"
+          ],
+          "body": [
+            "A garbled-text warning, then another heavy Hex editor to install."
+          ]
+        }
+      ],
+      "turn": [
+        "Inside the native macOS editor FoxEditor,",
+        "all of this stays within tens of megabytes, at a full 120Hz."
+      ],
+      "pillars": [
+        {
+          "tag": [
+            "120Hz zero-allocation viewport drawing"
+          ],
+          "title": [
+            "Only what is on screen"
+          ],
+          "body": [
+            "A precached glyph pool and horizontal window clipping keep viewport drawing allocation-free. Even on a single line of three million characters, each frame draws only the few hundred glyphs in view; frame time stays under 2 ms."
+          ]
+        },
+        {
+          "tag": [
+            "500 KB logical sharding · tiered LSP bridge"
+          ],
+          "title": [
+            "Cut, and still connected"
+          ],
+          "body": [
+            "Large source files are cut into 500 KB sliding windows along UTF-8 and newline boundaries; Development Companion connects over QUIC and bridges them to LSP, switching automatically among full-file mapping, shadow documents and a large-file circuit breaker. Completion and diagnostics stay available; the LSP process never runs out of memory and exits."
+          ]
+        },
+        {
+          "tag": [
+            "Built-in semantic Hex editor"
+          ],
+          "title": [
+            "Bytes have syntax, too"
+          ],
+          "body": [
+            "0x00 nulls, ASCII characters, control characters and high bytes are colored by meaning. Overwrite and insert modes are both supported; only the changed spans are written back through pwrite, in seconds."
+          ]
+        }
+      ],
+      "closing": {
+        "tags": [
+          "100% native Swift & C · App Sandbox · Free, no in-app purchases"
+        ],
+        "line": [
+          "The speed Apple Silicon",
+          "was built for."
         ]
       }
     }

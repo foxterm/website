@@ -1,0 +1,70 @@
+<!-- Large files -->
+<section id="large-files" class="relative z-10 scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
+    <div class="max-w-3xl">
+      <div
+        class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+      >
+        03 / <%= t["pageNav.largeFiles.0"] %>
+      </div>
+      <h2
+        class="mt-4 text-2xl sm:text-4xl font-extrabold tracking-tight leading-[1.1]"
+      >
+        <span class="block"><%= t["largeFiles.title.0"] %></span>
+        <span class="product-gradient-text block"><%= t["largeFiles.title.1"] %></span>
+      </h2>
+      <p class="mt-5 max-w-2xl text-base sm:text-lg leading-relaxed text-zinc-400">
+        <%= t["largeFiles.lede.0"] %>
+      </p>
+    </div>
+
+    <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <% for (let i = 0; i < 3; i++) { %>
+      <article class="lf-case">
+        <h3 class="lf-case__title">
+          <%= t["largeFiles.cases." + i + ".title.0"] %>
+        </h3>
+        <p class="lf-case__body">
+          <%= t["largeFiles.cases." + i + ".body.0"] %>
+        </p>
+      </article>
+      <% } %>
+    </div>
+
+    <div class="lf-turn mt-10 sm:mt-12">
+      <p class="max-w-2xl text-sm sm:text-base leading-relaxed text-zinc-400">
+        <%= t["largeFiles.turn.0"] %>
+      </p>
+      <p
+        class="mt-2 max-w-4xl text-xl sm:text-3xl font-extrabold tracking-tight leading-[1.15] text-white text-balance"
+      >
+        <%= t["largeFiles.turn.1"] %>
+      </p>
+    </div>
+
+    <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <% for (let i = 0; i < 3; i++) { %>
+      <article class="lf-pillar">
+        <div class="lf-pillar__num" aria-hidden="true"><%= String(i + 1).padStart(2, "0") %></div>
+        <h3 class="lf-pillar__title">
+          <%= t["largeFiles.pillars." + i + ".title.0"] %>
+        </h3>
+        <p class="lf-pillar__tag">
+          <%= t["largeFiles.pillars." + i + ".tag.0"] %>
+        </p>
+        <p class="lf-pillar__body">
+          <%= t["largeFiles.pillars." + i + ".body.0"] %>
+        </p>
+      </article>
+      <% } %>
+    </div>
+
+    <div class="lf-finale">
+      <p class="lf-finale__tags"><%= t["largeFiles.closing.tags.0"] %></p>
+      <p class="lf-finale__line">
+        <span class="block"><%= t["largeFiles.closing.line.0"] %></span>
+        <span class="product-gradient-text block"><%= t["largeFiles.closing.line.1"] %></span>
+      </p>
+    </div>
+  </div>
+</section>

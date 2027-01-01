@@ -115,6 +115,9 @@
       ],
       "studio": [
         "Estudio"
+      ],
+      "largeFiles": [
+        "Archivos grandes"
       ]
     }
   },
@@ -3605,6 +3608,89 @@
         ],
         "body": [
           "Muchas apps nativas de Mac dependen de NSTextView, la vista de texto estándar; con archivos muy grandes, se topa con su límite. Para convertir cada bit de Apple Silicon en una pulsación más rápida, bajamos hasta la API C de Core Text y escribimos desde cero el pipeline de seguimiento del cursor, disposición de glifos y resaltado."
+        ]
+      }
+    },
+    "largeFiles": {
+      "title": [
+        "Los archivos grandes",
+        "no son la excepción"
+      ],
+      "lede": [
+        "Algunos archivos no están hechos para abrirse enteros."
+      ],
+      "cases": [
+        {
+          "title": [
+            "5 MB · .min.js de una sola línea"
+          ],
+          "body": [
+            "El backtracking de las expresiones regulares se descontrola y el hilo principal se congela durante diez segundos."
+          ]
+        },
+        {
+          "title": [
+            "2 GB · log o volcado SQL"
+          ],
+          "body": [
+            "La memoria sube hasta 4 GB; el desplazamiento pierde fotogramas uno tras otro."
+          ]
+        },
+        {
+          "title": [
+            "Unos pocos bytes · binario"
+          ],
+          "body": [
+            "Un aviso de texto ilegible y, después, otro pesado editor Hex que instalar."
+          ]
+        }
+      ],
+      "turn": [
+        "Dentro del editor nativo de macOS FoxEditor,",
+        "todo esto se queda en decenas de megabytes, a 120Hz completos."
+      ],
+      "pillars": [
+        {
+          "tag": [
+            "Dibujo del viewport a 120Hz sin asignaciones"
+          ],
+          "title": [
+            "Solo lo que hay en pantalla"
+          ],
+          "body": [
+            "Un pool de glifos precargado y el recorte horizontal de ventana mantienen el dibujo del viewport sin asignaciones. Incluso en una sola línea de tres millones de caracteres, cada fotograma dibuja solo los pocos cientos de glifos visibles; el tiempo de fotograma se queda por debajo de 2 ms."
+          ]
+        },
+        {
+          "tag": [
+            "Fragmentación lógica de 500 KB · puente LSP por niveles"
+          ],
+          "title": [
+            "Cortado, aún conectado"
+          ],
+          "body": [
+            "Los archivos fuente grandes se cortan en ventanas deslizantes de 500 KB que respetan los límites de UTF-8 y de salto de línea; el Compañero de desarrollo se conecta por QUIC y hace de puente con LSP, alternando automáticamente entre el mapeado del archivo completo, los documentos sombra y un disyuntor para archivos grandes. El autocompletado y los diagnósticos siguen disponibles; el proceso LSP nunca se queda sin memoria ni se cierra."
+          ]
+        },
+        {
+          "tag": [
+            "Editor Hex semántico integrado"
+          ],
+          "title": [
+            "Los bytes también tienen su sintaxis"
+          ],
+          "body": [
+            "Los bytes nulos 0x00, los caracteres ASCII, los caracteres de control y los bytes altos se colorean según su significado. Se admiten los modos de sobrescritura e inserción; solo los tramos modificados se escriben de vuelta mediante pwrite, en cuestión de segundos."
+          ]
+        }
+      ],
+      "closing": {
+        "tags": [
+          "100 % nativo en Swift y C · App Sandbox · Gratis, sin compras integradas"
+        ],
+        "line": [
+          "La velocidad para la que",
+          "está hecho Apple Silicon."
         ]
       }
     }

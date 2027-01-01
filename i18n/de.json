@@ -115,6 +115,9 @@
       ],
       "studio": [
         "Studio"
+      ],
+      "largeFiles": [
+        "Große Dateien"
       ]
     }
   },
@@ -3605,6 +3608,89 @@
         ],
         "body": [
           "Viele native Mac-Apps setzen auf NSTextView, die Standard-Textansicht; bei sehr großen Dateien stößt sie an ihre Grenzen. Um jeden Funken Apple Silicon in schnellere Tastenanschläge zu verwandeln, sind wir bis zur C-API von Core Text hinabgestiegen und haben die Cursor-Verfolgung, das Glyphen-Layout und die Highlighting-Pipeline von Grund auf selbst geschrieben."
+        ]
+      }
+    },
+    "largeFiles": {
+      "title": [
+        "Große Dateien",
+        "sind keine Ausnahme"
+      ],
+      "lede": [
+        "Manche Dateien waren nie dazu gedacht, als Ganzes geöffnet zu werden."
+      ],
+      "cases": [
+        {
+          "title": [
+            "5 MB · einzeilige .min.js"
+          ],
+          "body": [
+            "Regex-Backtracking gerät außer Kontrolle; der Main-Thread friert zehn Sekunden lang ein."
+          ]
+        },
+        {
+          "title": [
+            "2 GB · Log- oder SQL-Dump"
+          ],
+          "body": [
+            "Der Arbeitsspeicher klettert auf 4 GB; das Scrollen fällt Frame für Frame."
+          ]
+        },
+        {
+          "title": [
+            "Ein paar Bytes · Binärdatei"
+          ],
+          "body": [
+            "Eine Warnung vor Zeichensalat, dann noch ein weiterer schwerer Hex-Editor, den man installieren muss."
+          ]
+        }
+      ],
+      "turn": [
+        "Im nativen macOS-Editor FoxEditor,",
+        "bleibt all das innerhalb von ein paar Dutzend Megabyte, bei vollen 120Hz."
+      ],
+      "pillars": [
+        {
+          "tag": [
+            "120Hz · allokationsfreies Viewport-Zeichnen"
+          ],
+          "title": [
+            "Nur, was auf dem Schirm ist"
+          ],
+          "body": [
+            "Ein zwischengespeicherter Glyphen-Pool und horizontales Fenster-Clipping halten das Viewport-Zeichnen allokationsfrei. Selbst bei einer einzelnen Zeile mit drei Millionen Zeichen zeichnet jedes Frame nur die wenigen hundert Glyphen im sichtbaren Bereich; die Frame-Zeit bleibt unter 2 ms."
+          ]
+        },
+        {
+          "tag": [
+            "500 KB logisches Sharding · gestufte LSP-Brücke"
+          ],
+          "title": [
+            "Geschnitten, und doch verbunden"
+          ],
+          "body": [
+            "Große Quelldateien werden entlang von UTF-8- und Zeilenumbruch-Grenzen in gleitende 500-KB-Fenster geschnitten; der Entwicklungsbegleiter verbindet sich über QUIC und schaltet eine gestufte Brücke zu LSP dazwischen, die automatisch zwischen vollständigem Datei-Mapping, Schattendokumenten und einem Circuit Breaker für große Dateien wechselt. Vervollständigung und Diagnosen bleiben verfügbar; dem LSP-Prozess geht nie der Speicher aus, und er beendet sich nicht."
+          ]
+        },
+        {
+          "tag": [
+            "Eingebauter semantischer Hex-Editor"
+          ],
+          "title": [
+            "Auch Bytes haben Syntax"
+          ],
+          "body": [
+            "0x00-Nullbytes, ASCII-Zeichen, Steuerzeichen und hohe Bytes werden nach ihrer Bedeutung eingefärbt. Überschreib- und Einfügemodus werden beide unterstützt; nur die geänderten Bereiche werden per pwrite in Sekunden zurückgeschrieben."
+          ]
+        }
+      ],
+      "closing": {
+        "tags": [
+          "100 % nativ in Swift & C · App Sandbox · Kostenlos, keine In-App-Käufe"
+        ],
+        "line": [
+          "Die Geschwindigkeit,",
+          "für die Apple Silicon gebaut wurde."
         ]
       }
     }
