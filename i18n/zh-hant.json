@@ -3305,7 +3305,7 @@
             "一條指令，裝好語言伺服器"
           ],
           "body": [
-            "在 FoxEditorAgent 主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）與 Lua 可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
+            "在 FoxEditorAgent 主機上，Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua 以及另外 13 種伺服器——Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript 與 SQL——可以一條指令裝進 ~/.foxeditor/lsp/，其他語言伺服器也可以直接指定。FoxEditor 本身不攜帶、也不執行語言伺服器。"
           ]
         },
         {

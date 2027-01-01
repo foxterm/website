@@ -3304,7 +3304,7 @@
             "Servidores em um comando"
           ],
           "body": [
-            "No host do FoxEditorAgent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) e Lua são instalados em ~/.foxeditor/lsp/ com um comando; qualquer outro servidor pode ser apontado diretamente. O FoxEditor não inclui nem executa servidores de linguagem."
+            "No host do FoxEditorAgent, Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua e mais 13 servidores — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript e SQL — são instalados em ~/.foxeditor/lsp/ com um comando; qualquer outro servidor pode ser apontado diretamente. O FoxEditor não inclui nem executa servidores de linguagem."
           ]
         },
         {

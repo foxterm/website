@@ -47,7 +47,30 @@
         <%= t["languageServices.serversLabel.0"] %>
       </div>
       <div class="mt-3 flex flex-wrap gap-2">
-        <% const languageServers = ["Go · gopls", "TypeScript · typescript-language-server", "Python · Pyright", "PHP · Intelephense", "Rust · rust-analyzer", "C/C++ · clangd", "Lua · Lua Language Server"]; %>
+        <%
+          const languageServers = [
+            "Go · gopls",
+            "TypeScript · typescript-language-server",
+            "Python · Pyright",
+            "PHP · Intelephense",
+            "Rust · rust-analyzer",
+            "C/C++ · clangd",
+            "Lua · Lua Language Server",
+            "Bash · bash-language-server",
+            "YAML · yaml-language-server",
+            "JSON · vscode-json-language-server",
+            "HTML · vscode-html-language-server",
+            "CSS · vscode-css-language-server",
+            "Markdown · vscode-markdown-language-server",
+            "Dockerfile · docker-langserver",
+            "Vue · vue-language-server",
+            "Svelte · svelteserver",
+            "GraphQL · graphql-lsp",
+            "Prisma · prisma-language-server",
+            "Vimscript · vim-language-server",
+            "SQL · sql-language-server"
+          ];
+        %>
         <% for (const server of languageServers) { %>
         <span class="product-tag"><%= server %></span>
         <% } %>

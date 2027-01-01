@@ -3305,7 +3305,7 @@
             "Sprachserver mit einem Befehl"
           ],
           "body": [
-            "Auf dem FoxEditorAgent-Host werden Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) und Lua mit einem Befehl in ~/.foxeditor/lsp/ installiert – andere Server kannst du direkt angeben. FoxEditor selbst enthält und startet keine Language-Server."
+            "Auf dem FoxEditorAgent-Host werden Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua und 13 weitere Server – Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript und SQL – mit einem Befehl in ~/.foxeditor/lsp/ installiert – andere Server kannst du direkt angeben. FoxEditor selbst enthält und startet keine Language-Server."
           ]
         },
         {

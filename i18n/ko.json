@@ -3306,7 +3306,7 @@
             "언어 서버, 명령 하나로"
           ],
           "body": [
-            "FoxEditorAgent 호스트에서 Go(gopls), TypeScript, PHP(Intelephense), Python(Pyright), Rust(rust-analyzer), C/C++(clangd), Lua를 명령 하나로 ~/.foxeditor/lsp/에 설치합니다. 다른 서버도 직접 지정할 수 있습니다. FoxEditor 자체는 언어 서버를 포함하거나 실행하지 않습니다."
+            "FoxEditorAgent 호스트에서 Go(gopls), TypeScript, PHP(Intelephense), Python(Pyright), Rust(rust-analyzer), C/C++(clangd), Lua와 추가 13개 서버 — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript, SQL — 를 명령 하나로 ~/.foxeditor/lsp/에 설치합니다. 다른 서버도 직접 지정할 수 있습니다. FoxEditor 자체는 언어 서버를 포함하거나 실행하지 않습니다."
           ]
         },
         {

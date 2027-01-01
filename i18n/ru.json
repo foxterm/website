@@ -3304,7 +3304,7 @@
             "Языковые серверы — одной командой"
           ],
           "body": [
-            "На хосте FoxEditorAgent Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd) и Lua устанавливаются одной командой в ~/.foxeditor/lsp/; другие серверы можно указать напрямую. FoxEditor сам не включает и не запускает языковые серверы."
+            "На хосте FoxEditorAgent Go (gopls), TypeScript, PHP (Intelephense), Python (Pyright), Rust (rust-analyzer), C/C++ (clangd), Lua и ещё 13 серверов — Bash, YAML, JSON, HTML, CSS, Markdown, Dockerfile, Vue, Svelte, GraphQL, Prisma, Vimscript и SQL — устанавливаются одной командой в ~/.foxeditor/lsp/; другие серверы можно указать напрямую. FoxEditor сам не включает и не запускает языковые серверы."
           ]
         },
         {

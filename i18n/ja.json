@@ -3306,7 +3306,7 @@
             "言語サーバーを、コマンドひとつで"
           ],
           "body": [
-            "FoxEditorAgent のホスト上で、Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua をコマンド 1 つで ~/.foxeditor/lsp/ にインストールできます。ほかのサーバーも直接指定できます。FoxEditor 自体が言語サーバーを同梱・実行することはありません。"
+            "FoxEditorAgent のホスト上で、Go（gopls）、TypeScript、PHP（Intelephense）、Python（Pyright）、Rust（rust-analyzer）、C/C++（clangd）、Lua とさらに 13 のサーバー — Bash、YAML、JSON、HTML、CSS、Markdown、Dockerfile、Vue、Svelte、GraphQL、Prisma、Vimscript、SQL — をコマンド 1 つで ~/.foxeditor/lsp/ にインストールできます。ほかのサーバーも直接指定できます。FoxEditor 自体が言語サーバーを同梱・実行することはありません。"
           ]
         },
         {
