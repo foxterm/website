@@ -71,8 +71,10 @@
             <h1
               class="mt-3 text-4xl sm:text-5xl xl:text-[3.65rem] font-extrabold leading-[1.03] tracking-[-0.035em] text-balance"
             >
-              <span class="block"><%= t["hero.title.0"] %></span>
+              <span class="block<%= t["hero.title.1"] ? "" : " product-gradient-text" %>"><%= t["hero.title.0"] %></span>
+              <% if (t["hero.title.1"]) { %>
               <span class="product-gradient-text block"><%= t["hero.title.1"] %></span>
+              <% } %>
             </h1>
             <p class="mt-6 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-400">
               <%= t["hero.subtitle.0"] %>
