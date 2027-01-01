@@ -3026,9 +3026,6 @@
         ],
         [
           "LSP via FoxEditorAgent"
-        ],
-        [
-          "Dév. distant"
         ]
       ],
       "cta": [
@@ -3296,7 +3293,7 @@
         "via FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor n'embarque pas de serveurs de langage — il tourne dans le bac à sable (App Sandbox). L'intelligence de langage vient de FoxEditorAgent : il héberge le pool de processus stdio LSP 3.17 pour plusieurs espaces de travail et langages, sur ce Mac ou un hôte distant, avec un cadrage Content-Length exact. Diagnostics, complétion et navigation vont directement du serveur à l'éditeur."
+        "FoxEditor n'embarque pas de serveurs de langage — il tourne dans le bac à sable (App Sandbox). L'intelligence de langage vient de FoxEditorAgent, qui héberge le pool de processus stdio LSP 3.17 pour plusieurs espaces de travail et langages sur ce Mac, avec un cadrage Content-Length exact. Diagnostics, complétion et navigation vont directement du serveur à l'éditeur."
       ],
       "cards": [
         {
@@ -3317,10 +3314,10 @@
         },
         {
           "title": [
-            "En local ou à distance, le même pool"
+            "Un seul pool, sur ce Mac"
           ],
           "body": [
-            "Que FoxEditorAgent tourne sur le même Mac ou sur un hôte distant, c'est lui qui héberge les serveurs ; diagnostics et complétions reviennent dans FoxEditor par la même connexion QUIC chiffrée."
+            "FoxEditor se connecte à FoxEditorAgent via le point de terminaison loopback ; l'agent héberge les serveurs de langage, et diagnostics et complétions reviennent par la même connexion QUIC chiffrée."
           ]
         }
       ],
@@ -3331,95 +3328,16 @@
         "Serveurs populaires"
       ]
     },
-    "remoteDev": {
-      "label": [
-        "DÉVELOPPEMENT À DISTANCE"
-      ],
-      "title": [
-        "Des espaces de travail à distance.",
-        "La sensation du local."
-      ],
-      "lede": [
-        "Connectez FoxEditor à FoxEditorAgent — un unique binaire Go statique pour macOS et Linux, arm64 et amd64 — via une seule connexion QUIC/TLS 1.3 authentifiée par jeton. Fichiers, serveurs de langage, terminaux, tâches et ports restent de l'autre côté ; l'édition reste ici."
-      ],
-      "cards": [
-        {
-          "title": [
-            "Des fichiers clos à l'espace de travail, surveillés en direct"
-          ],
-          "body": [
-            "Lire, écrire, renommer et supprimer dans la racine du workspace, avec écritures atomiques et confinement des liens symboliques. La surveillance récursive est dégroupée et ignore .git, node_modules et autres dossiers lourds."
-          ]
-        },
-        {
-          "title": [
-            "Les serveurs de langage là où est le code"
-          ],
-          "body": [
-            "Le même pool LSP 3.17 tourne sur l'hôte distant — jusqu'à 16 processus par connexion, sur plusieurs espaces de travail et langages."
-          ]
-        },
-        {
-          "title": [
-            "Terminal, tâches et redirections de ports"
-          ],
-          "body": [
-            "Sessions PTY interactives avec redimensionnement en direct, commandes de build/test/Git en streaming annulables par groupe de processus, et redirection TCP sur des flux QUIC — loopback par défaut, le reste sur liste blanche."
-          ]
-        },
-        {
-          "title": [
-            "Une coupure ne tue pas le travail"
-          ],
-          "body": [
-            "Les sessions terminal, LSP, tâches et surveillance appartiennent à FoxEditorAgent, pas au transport. Elles survivent à une coupure pendant une fenêtre de reprise de 300 secondes, et les événements mis en mémoire sont rejoués dans l’ordre."
-          ]
-        }
-      ],
-      "noteTitle": [
-        "Chiffré de bout en bout. Authentifié par jeton. Découvrable."
-      ],
-      "note": [
-        "Chaque connexion — locale, LAN ou distante — utilise QUIC/TLS 1.3. Les deux côtés prouvent la possession du jeton fxe_ de 256 bits sans qu'il traverse jamais le réseau ; mDNS publie le port et l'empreinte du certificat, jamais le jeton ; cinq échecs bloquent le pair pendant 60 secondes. Le jeton a la puissance d'une clé SSH — et se fait tourner à tout moment."
-      ],
-      "cta": [
-        "Lire FoxEditorAgent sur GitHub"
-      ],
-      "or": [
-        "ou"
-      ],
-      "moreInstall": [
-        "Plus de méthodes d’installation sur GitHub"
-      ]
-    },
     "agentInstall": {
       "label": [
         "FoxEditorAgent"
       ],
       "title": [
-        "Local, distant —",
-        "un seul FoxEditorAgent."
+        "Le développement local,",
+        "via FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor tourne dans le bac à sable, donc les services de langage — et tout espace de travail hébergé ailleurs — sont fournis par FoxEditorAgent. Sur ce Mac, c'est le développement local ; sur une autre machine macOS ou Linux, le développement à distance ; l'installation est la même."
-      ],
-      "cards": [
-        {
-          "title": [
-            "Développement local"
-          ],
-          "body": [
-            "FoxEditor tourne dans l'App Sandbox, donc les services de langage ont besoin de FoxEditorAgent même sur ce Mac. Installez-le en local, collez l'URI imprimée : l'agent héberge les serveurs de langage et les outils via le point de terminaison loopback (127.0.0.1:58920)."
-          ]
-        },
-        {
-          "title": [
-            "Développement à distance"
-          ],
-          "body": [
-            "Installez le même agent sur l'hôte distant (macOS ou Linux) et connectez-vous via le LAN (mDNS), un port fixe, un VPN ou un tunnel SSH. Fichiers, serveurs de langage, terminaux, tâches et ports restent sur cette machine."
-          ]
-        }
+        "FoxEditor tourne dans le bac à sable, donc les services de langage sont fournis par FoxEditorAgent sur ce Mac. Installation, démarrage et connexion se font sur la même machine."
       ],
       "steps": [
         {
@@ -3427,7 +3345,7 @@
             "Installer"
           ],
           "body": [
-            "macOS et Linux sont tous deux pris en charge. Homebrew ou une ligne dans le terminal installe FoxEditorAgent sur ce Mac ou un hôte distant."
+            "macOS et Linux sont tous deux pris en charge. Homebrew ou une ligne dans le terminal installe FoxEditorAgent."
           ]
         },
         {
@@ -3443,12 +3361,27 @@
             "Connecter"
           ],
           "body": [
-            "La commande token affiche une URI avec hôte, port et jeton — collez-la dans FoxEditor. En local, c’est le point de terminaison loopback ; pour un hôte distant, discover trouve le point LAN (ou un port fixe, un VPN, un tunnel SSH)."
+            "La commande token affiche une URI avec hôte, port et jeton — collez-la dans FoxEditor. La connexion utilise le point de terminaison loopback (127.0.0.1:58920)."
           ]
         }
       ],
       "stepsLabel": [
         "Démarrage rapide"
+      ],
+      "noteTitle": [
+        "Chiffré et authentifié par jeton — même en local."
+      ],
+      "note": [
+        "Les connexions locales utilisent aussi QUIC/TLS 1.3. Les deux côtés prouvent la possession du jeton fxe_ de 256 bits sans qu'il traverse jamais le réseau ; cinq échecs bloquent la source pendant 60 secondes. Le jeton a la puissance d'une clé SSH — et se fait tourner à tout moment."
+      ],
+      "or": [
+        "ou"
+      ],
+      "moreInstall": [
+        "Plus de méthodes d’installation sur GitHub"
+      ],
+      "cta": [
+        "Lire FoxEditorAgent sur GitHub"
       ]
     }
   }

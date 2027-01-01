@@ -79,7 +79,7 @@
             </p>
 
             <div class="mt-6 flex flex-wrap gap-2">
-              <% for (let i = 0; i < (app.id === "foxeditor" ? 8 : 6); i++) { %>
+              <% for (let i = 0; i < (app.id === "foxeditor" ? 7 : 6); i++) { %>
               <span class="product-tag"><%= t["hero.tags." + i + ".0"] %></span>
               <% } %>
             </div>
@@ -484,7 +484,6 @@
           pageNavItems.push({ id: "screenshots", label: t["pageNav.showcase.0"] });
         if (app.id === "foxeditor") {
           pageNavItems.push({ id: "language-services", label: t["languageServices.label.0"] });
-          pageNavItems.push({ id: "remote-development", label: t["remoteDev.label.0"] });
           pageNavItems.push({ id: "agent", label: "FoxEditorAgent" });
         }
         if (app.id === "foxgit" || app.id === "foxeditor")

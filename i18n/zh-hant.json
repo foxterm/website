@@ -3027,9 +3027,6 @@
         ],
         [
           "語言服務經 FoxEditorAgent"
-        ],
-        [
-          "遠端開發"
         ]
       ],
       "cta": [
@@ -3297,7 +3294,7 @@
         "由 FoxEditorAgent 提供。"
       ],
       "lede": [
-        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自 FoxEditorAgent：它在目前的 Mac 或遠端主機上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
+        "FoxEditor 本身不內建語言伺服器——它以 App Sandbox 方式執行。語言智慧來自 FoxEditorAgent：它在目前的這台 Mac 上託管 LSP 3.17 的 stdio 行程池，支援多工作區與多語言，並嚴格處理 Content-Length 幀。診斷、補全與跳轉直接由語言伺服器傳回編輯器。"
       ],
       "cards": [
         {
@@ -3318,10 +3315,10 @@
         },
         {
           "title": [
-            "本地或遠端，同一個行程池"
+            "同一個行程池，就在本機"
           ],
           "body": [
-            "無論 FoxEditorAgent 執行在同一台 Mac 還是遠端主機，語言伺服器都由它託管，診斷與補全透過同一條加密 QUIC 連線傳回 FoxEditor。"
+            "FoxEditor 透過本機回環端點連線 FoxEditorAgent；語言伺服器由它託管，診斷與補全經同一條加密 QUIC 連線傳回。"
           ]
         }
       ],
@@ -3332,95 +3329,16 @@
         "常用語言伺服器"
       ]
     },
-    "remoteDev": {
-      "label": [
-        "遠端開發"
-      ],
-      "title": [
-        "遠端工作區，",
-        "本機般順手。"
-      ],
-      "lede": [
-        "把 FoxEditor 連接到 FoxEditorAgent——一個面向 macOS 與 Linux（arm64、amd64）的純 Go 靜態二進位——透過一條經 Token 認證的 QUIC/TLS 1.3 連線。檔案、語言伺服器、終端、任務與連接埠都在遠端，編輯留在本機。"
-      ],
-      "cards": [
-        {
-          "title": [
-            "工作區內的檔案，即時監聽"
-          ],
-          "body": [
-            "在工作區根目錄內讀取、寫入、重新命名與刪除，寫入原子替換，符號連結不會越界。遞迴變更監聽帶防抖，並跳過 .git、node_modules 等重型目錄。"
-          ]
-        },
-        {
-          "title": [
-            "語言伺服器就在程式碼旁邊"
-          ],
-          "body": [
-            "同一套 LSP 3.17 行程池執行於遠端主機——每條連線最多 16 個行程，支援多工作區與多語言。"
-          ]
-        },
-        {
-          "title": [
-            "終端、任務與連接埠轉送"
-          ],
-          "body": [
-            "完整的互動式 PTY 工作階段與即時視窗調整，串流建置/測試/Git 指令可依行程群組取消，TCP 連接埠經 QUIC 串流轉送——預設只允許回環目標，可用白名單開放更多。"
-          ]
-        },
-        {
-          "title": [
-            "斷線不中斷工作"
-          ],
-          "body": [
-            "終端、LSP、任務與檔案監聽工作階段由 FoxEditorAgent 持有，而不是某條連線。斷線後預設保留 300 秒恢復視窗，重連後依序重播事件。"
-          ]
-        }
-      ],
-      "noteTitle": [
-        "全程加密，Token 認證，可被發現。"
-      ],
-      "note": [
-        "本機、區域網路與遠端的連線全部使用 QUIC/TLS 1.3。雙方都在 Token 永不上線的前提下證明自己持有 256 位 fxe_ Token；mDNS 只發布連接埠與憑證指紋，從不發布 Token；同一來源連續 5 次失敗會鎖定 60 秒。Token 的權限等同 SSH 私鑰，並且可以隨時輪換。"
-      ],
-      "cta": [
-        "在 GitHub 查看 FoxEditorAgent"
-      ],
-      "or": [
-        "或"
-      ],
-      "moreInstall": [
-        "更多安裝方式見 GitHub"
-      ]
-    },
     "agentInstall": {
       "label": [
         "FoxEditorAgent"
       ],
       "title": [
-        "本地，遠端，",
-        "同一個 FoxEditorAgent。"
+        "本地開發，",
+        "由 FoxEditorAgent 驅動。"
       ],
       "lede": [
-        "FoxEditor 以沙盒方式執行，因此語言服務以及任何託管在別處的工作區，都由 FoxEditorAgent 提供。在同一台 Mac 上執行就是本地開發，在另一台 macOS 或 Linux 機器上執行就是遠端開發——安裝方式完全相同。"
-      ],
-      "cards": [
-        {
-          "title": [
-            "本地開發"
-          ],
-          "body": [
-            "FoxEditor 執行於 App Sandbox 中，所以即使在同一台 Mac 上，語言服務也需要 FoxEditorAgent。在本機安裝後貼上列出的 URI，Agent 透過回環端點（127.0.0.1:58920）託管語言伺服器與工具。"
-          ]
-        },
-        {
-          "title": [
-            "遠端開發"
-          ],
-          "body": [
-            "在遠端主機（macOS 或 Linux）安裝同一個 Agent，透過區域網路（mDNS）、固定連接埠、VPN 或 SSH 通道連線。檔案、語言伺服器、終端、任務與連接埠都留在那台機器上。"
-          ]
-        }
+        "FoxEditor 以沙盒方式執行，因此語言服務由 FoxEditorAgent 在本機提供。安裝、啟動、連線都在同一台 Mac 上完成——Agent 與編輯器執行在同一台機器。"
       ],
       "steps": [
         {
@@ -3428,7 +3346,7 @@
             "安裝"
           ],
           "body": [
-            "同時支援 macOS 與 Linux。用 Homebrew 或一行指令，把 FoxEditorAgent 裝到這台 Mac 或遠端主機上。"
+            "同時支援 macOS 與 Linux。用 Homebrew 或一行指令即可安裝 FoxEditorAgent。"
           ]
         },
         {
@@ -3444,12 +3362,27 @@
             "連線"
           ],
           "body": [
-            "token 會列出包含主機、連接埠與 Token 的 URI，貼進 FoxEditor 即可。本機走回環端點；遠端用 discover 發現區域網路端點，或使用固定連接埠、VPN、SSH 通道。"
+            "token 會列出包含主機、連接埠與 Token 的 URI，貼進 FoxEditor 即可。連線走本機回環端點（127.0.0.1:58920）。"
           ]
         }
       ],
       "stepsLabel": [
         "快速開始"
+      ],
+      "noteTitle": [
+        "本機連線，同樣加密與認證。"
+      ],
+      "note": [
+        "本機連線同樣使用 QUIC/TLS 1.3。雙方都在 Token 永不上線的前提下證明自己持有 256 位 fxe_ Token；同一來源連續 5 次失敗會鎖定 60 秒。Token 的權限等同 SSH 私鑰，並且可以隨時輪換。"
+      ],
+      "or": [
+        "或"
+      ],
+      "moreInstall": [
+        "更多安裝方式見 GitHub"
+      ],
+      "cta": [
+        "在 GitHub 查看 FoxEditorAgent"
       ]
     }
   }

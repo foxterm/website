@@ -3248,9 +3248,6 @@
         ],
         [
           "LSP via FoxEditorAgent"
-        ],
-        [
-          "Remote dev"
         ]
       ],
       "cta": [
@@ -3518,7 +3515,7 @@
         "through FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor itself ships no language servers — it runs inside the App Sandbox. Language intelligence comes from FoxEditorAgent, which hosts the LSP 3.17 stdio process pool for multiple workspaces and languages, on this Mac or a remote host, with exact Content-Length framing. Diagnostics, completion and navigation go straight from the server to the editor."
+        "FoxEditor itself ships no language servers — it runs inside the App Sandbox. Language intelligence comes from FoxEditorAgent, which hosts the LSP 3.17 stdio process pool for multiple workspaces and languages on this Mac, with exact Content-Length framing. Diagnostics, completion and navigation go straight from the server to the editor."
       ],
       "cards": [
         {
@@ -3539,10 +3536,10 @@
         },
         {
           "title": [
-            "Local or remote, same pool"
+            "One pool, on this Mac"
           ],
           "body": [
-            "Whether FoxEditorAgent runs on the same Mac or a remote host, it hosts the servers and streams diagnostics and completions back to FoxEditor over the same encrypted QUIC connection."
+            "FoxEditor connects to FoxEditorAgent over the loopback endpoint; the agent hosts the language servers, and diagnostics and completions stream back over the same encrypted QUIC connection."
           ]
         }
       ],
@@ -3553,95 +3550,16 @@
         "Popular servers"
       ]
     },
-    "remoteDev": {
-      "label": [
-        "REMOTE DEVELOPMENT"
-      ],
-      "title": [
-        "Remote workspaces.",
-        "Local feel."
-      ],
-      "lede": [
-        "Connect FoxEditor to FoxEditorAgent — one static Go binary for macOS and Linux, arm64 and amd64 — over a single token-authenticated QUIC/TLS 1.3 connection. Files, language servers, terminals, tasks and ports live on the far side; the editing stays here."
-      ],
-      "cards": [
-        {
-          "title": [
-            "Workspace-scoped files, watched live"
-          ],
-          "body": [
-            "Read, write, rename and delete inside the workspace root, with atomic writes and symlink containment. Recursive change watching is debounced and skips .git, node_modules and other heavy folders."
-          ]
-        },
-        {
-          "title": [
-            "Language servers where the code is"
-          ],
-          "body": [
-            "The same LSP 3.17 pool runs on the remote host — up to 16 processes per connection, across multiple workspaces and languages."
-          ]
-        },
-        {
-          "title": [
-            "Terminal, tasks and port forwards"
-          ],
-          "body": [
-            "Interactive PTY sessions with live resize, streaming build/test/Git commands that cancel by process group, and TCP port forwarding over QUIC streams — loopback targets by default, more by allowlist."
-          ]
-        },
-        {
-          "title": [
-            "Drops don't kill work"
-          ],
-          "body": [
-            "Terminal, LSP, task and file-watch sessions belong to FoxEditorAgent, not the transport. They survive a dropped connection through a 300-second resume window, and buffered events replay in order."
-          ]
-        }
-      ],
-      "noteTitle": [
-        "Encrypted end to end. Token-authenticated. Discoverable."
-      ],
-      "note": [
-        "Every local, LAN and remote connection is QUIC/TLS 1.3. Both sides prove the 256-bit fxe_ token without it ever crossing the wire; mDNS publishes the port and certificate fingerprint but never the token; five failed attempts lock the peer out for 60 seconds. The token is as powerful as an SSH key — and can be rotated at any time."
-      ],
-      "cta": [
-        "Read FoxEditorAgent on GitHub"
-      ],
-      "or": [
-        "or"
-      ],
-      "moreInstall": [
-        "More install methods on GitHub"
-      ]
-    },
     "agentInstall": {
       "label": [
         "FoxEditorAgent"
       ],
       "title": [
-        "Local, remote —",
-        "one FoxEditorAgent."
+        "Local development,",
+        "powered by FoxEditorAgent."
       ],
       "lede": [
-        "FoxEditor is sandboxed, so language services — and any workspace hosted elsewhere — are delivered by FoxEditorAgent. Run it on this Mac for local development, or on another macOS or Linux machine for remote development; the install is identical."
-      ],
-      "cards": [
-        {
-          "title": [
-            "Local development"
-          ],
-          "body": [
-            "FoxEditor runs in the App Sandbox, so language services need FoxEditorAgent even on this Mac. Install it locally, paste the printed URI, and the agent hosts the language servers and tools over the loopback endpoint (127.0.0.1:58920)."
-          ]
-        },
-        {
-          "title": [
-            "Remote development"
-          ],
-          "body": [
-            "Install the same agent on the remote host (macOS or Linux) and connect over LAN (mDNS), a fixed port, a VPN or an SSH tunnel. Files, language servers, terminals, tasks and ports stay on that machine."
-          ]
-        }
+        "FoxEditor is sandboxed, so language services are provided by FoxEditorAgent on this Mac. Install, start and connect locally — the agent and the editor run on the same machine."
       ],
       "steps": [
         {
@@ -3649,7 +3567,7 @@
             "Install"
           ],
           "body": [
-            "macOS and Linux are both supported. Homebrew or one line in the terminal installs FoxEditorAgent on this Mac or a remote host."
+            "macOS and Linux are both supported. Homebrew or one line in the terminal installs FoxEditorAgent."
           ]
         },
         {
@@ -3665,12 +3583,27 @@
             "Connect"
           ],
           "body": [
-            "The token command prints a URI with host, port and token — paste it into FoxEditor. Local uses the loopback endpoint; for a remote host, discover finds the LAN endpoint (or use a fixed port, VPN or SSH tunnel)."
+            "The token command prints a URI with host, port and token — paste it into FoxEditor. The connection uses the loopback endpoint (127.0.0.1:58920)."
           ]
         }
       ],
       "stepsLabel": [
         "Quick start"
+      ],
+      "noteTitle": [
+        "Encrypted and token-authenticated — even locally."
+      ],
+      "note": [
+        "Local connections use QUIC/TLS 1.3 too. Both sides prove the 256-bit fxe_ token without it ever crossing the wire; five failed attempts lock the source out for 60 seconds. The token is as powerful as an SSH key — and can be rotated at any time."
+      ],
+      "or": [
+        "or"
+      ],
+      "moreInstall": [
+        "More install methods on GitHub"
+      ],
+      "cta": [
+        "Read FoxEditorAgent on GitHub"
       ]
     }
   }
