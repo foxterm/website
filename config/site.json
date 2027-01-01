@@ -252,6 +252,30 @@
   },
   "products": [
     {
+      "id": "foxeditor",
+      "page": "foxeditor",
+      "href": "/foxeditor",
+      "logo": "/assets/FoxEditor.svg",
+      "key": "brand.foxeditor.0",
+      "featured": true,
+      "comingSoon": true,
+      "platform": "macOS",
+      "operatingSystem": "macOS 14+",
+      "price": "0",
+      "storeId": "6854451518",
+      "accent": "#10b981",
+      "accentRgb": "16, 185, 129",
+      "icons": [
+        "layers",
+        "devices",
+        "list",
+        "merge",
+        "sparkles",
+        "shield"
+      ],
+      "navOrder": 2
+    },
+    {
       "id": "foxterm",
       "page": "foxterm",
       "href": "/foxterm",
@@ -263,7 +287,8 @@
       "price": "0",
       "accent": "#ff6a00",
       "accentRgb": "255, 106, 0",
-      "storeId": "6760452891"
+      "storeId": "6760452891",
+      "navOrder": 1
     },
     {
       "id": "foxgit",
@@ -306,30 +331,8 @@
           "/assets/products/foxgit/macos/zh/07-native-mac.webp"
         ]
       },
-      "storeId": "6854274081"
-    },
-    {
-      "id": "foxeditor",
-      "page": "foxeditor",
-      "href": "/foxeditor",
-      "logo": "/assets/FoxEditor.svg",
-      "key": "brand.foxeditor.0",
-      "featured": true,
-      "comingSoon": true,
-      "platform": "macOS",
-      "operatingSystem": "macOS 14+",
-      "price": "0",
-      "storeId": "6854451518",
-      "accent": "#10b981",
-      "accentRgb": "16, 185, 129",
-      "icons": [
-        "layers",
-        "devices",
-        "list",
-        "merge",
-        "sparkles",
-        "shield"
-      ]
+      "storeId": "6854274081",
+      "navOrder": 3
     },
     {
       "id": "uchat",
@@ -370,7 +373,8 @@
           "/assets/products/uchat/macos/zh/06-files.webp"
         ]
       },
-      "storeId": "6503210454"
+      "storeId": "6503210454",
+      "navOrder": 4
     }
   ],
   "footer": {

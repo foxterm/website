@@ -176,16 +176,16 @@
             const regularProducts = productLinks.filter((p) => !p.featured);
             const featuredProducts = productLinks.filter((p) => p.featured);
           %>
-          <div class="mt-8 sm:mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <% for (const p of featuredProducts) { %>
+          <div class="mt-8 sm:mt-10">
+            <%- include("partials/appCard", { p, t }) %>
+          </div>
+          <% } %>
+          <div class="mt-5 sm:mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             <% for (const p of regularProducts) { %>
             <%- include("partials/appCard", { p, t }) %>
             <% } %>
           </div>
-          <% for (const p of featuredProducts) { %>
-          <div class="mt-5 sm:mt-6">
-            <%- include("partials/appCard", { p, t }) %>
-          </div>
-          <% } %>
         </div>
       </section>
 

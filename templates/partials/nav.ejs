@@ -1,6 +1,9 @@
 <%
   const navBrand = t["nav.logo.0"] || t["brand.foxterm.0"];
   const ctaLabel = t[navCfg.cta.labelKey] || t["site.nav.explore"];
+  const navProducts = [...productLinks].sort(
+    (a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99),
+  );
 %>
 <header
   class="sticky top-0 z-50 w-full bg-zinc-950/70 backdrop-blur-xl border-b border-white/[0.06] transition-all duration-300"
@@ -37,7 +40,7 @@
     <div
       class="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1 mx-auto"
     >
-      <% for (const p of productLinks) { %>
+      <% for (const p of navProducts) { %>
       <a
         href="<%= p.href %>"
         class="site-nav-link<%= p.active ? ' is-active' : '' %>"
@@ -87,7 +90,7 @@
         <div class="mobile-menu-panel">
           <div class="mobile-menu-label"><%= t["site.nav.appsLabel"] %></div>
           <div class="space-y-1">
-            <% for (const p of productLinks) { %>
+            <% for (const p of navProducts) { %>
             <a
               href="<%= p.href %>"
               class="mobile-menu-link<%= p.active ? ' is-active' : '' %>"
