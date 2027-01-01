@@ -230,6 +230,9 @@ function renderPage(langCode, pageName) {
       active: p.page === pageName,
     };
   });
+  const navProductLinks = [...productLinks].sort(
+    (a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99),
+  );
   const product = productLinks.find((p) => p.page === pageName) || null;
   if (product && product.comingSoon)
     navCfg.cta.labelKey = "site.nav.comingSoon";
@@ -428,6 +431,7 @@ function renderPage(langCode, pageName) {
     navCfg,
     footerLinks,
     productLinks,
+    navProductLinks,
     product,
     socialProof: CFG.socialProof || {},
     currentPage: pageName,
