@@ -3347,7 +3347,7 @@
             "설치"
           ],
           "body": [
-            "macOS와 Linux를 모두 지원합니다. Homebrew 또는 터미널의 한 줄로 FoxEditorAgent를 설치합니다."
+            "로컬 사용은 macOS만 지원합니다. Homebrew 또는 터미널의 한 줄로 FoxEditorAgent를 설치합니다."
           ]
         },
         {
@@ -3355,7 +3355,7 @@
             "시작"
           ],
           "body": [
-            "Homebrew는 바이너리만 설치하며 서비스를 시작하지 않습니다. service install은 백그라운드 상주(macOS는 LaunchAgent, Linux에서는 sudo를 자동 요청), start는 임시 포그라운드 실행입니다."
+            "Homebrew는 바이너리만 설치하며 서비스를 시작하지 않습니다. service install은 백그라운드 상주(macOS는 LaunchAgent), start는 임시 포그라운드 실행입니다."
           ]
         },
         {
@@ -3384,6 +3384,9 @@
       ],
       "cta": [
         "GitHub에서 FoxEditorAgent 보기"
+      ],
+      "linuxNote": [
+        "로컬 사용은 macOS만 지원합니다. Linux 빌드는 원격 개발용으로 개발 중입니다."
       ]
     }
   }

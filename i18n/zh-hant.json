@@ -3346,7 +3346,7 @@
             "安裝"
           ],
           "body": [
-            "同時支援 macOS 與 Linux。用 Homebrew 或一行指令即可安裝 FoxEditorAgent。"
+            "本機支援 macOS。用 Homebrew 或一行指令即可安裝 FoxEditorAgent。"
           ]
         },
         {
@@ -3354,7 +3354,7 @@
             "啟動"
           ],
           "body": [
-            "Homebrew 只安裝二進位，不會啟動服務。用 service install 讓它在背景常駐（macOS 為 LaunchAgent，Linux 會自動要求 sudo），或用 start 臨時在前台執行。"
+            "Homebrew 只安裝二進位，不會啟動服務。用 service install 讓它在背景常駐（macOS 為 LaunchAgent），或用 start 臨時在前台執行。"
           ]
         },
         {
@@ -3383,6 +3383,9 @@
       ],
       "cta": [
         "在 GitHub 查看 FoxEditorAgent"
+      ],
+      "linuxNote": [
+        "本機僅支援 macOS；Linux 版本面向遠端開發，正在開發中。"
       ]
     }
   }

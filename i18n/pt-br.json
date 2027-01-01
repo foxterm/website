@@ -3345,7 +3345,7 @@
             "Instalar"
           ],
           "body": [
-            "macOS e Linux são ambos suportados. Homebrew ou uma linha no terminal instala o FoxEditorAgent."
+            "O uso local é apenas no macOS. Homebrew ou uma linha no terminal instala o FoxEditorAgent."
           ]
         },
         {
@@ -3353,7 +3353,7 @@
             "Iniciar"
           ],
           "body": [
-            "O Homebrew instala apenas o binário e não inicia nenhum serviço. service install o executa em segundo plano (LaunchAgent no macOS; no Linux pede sudo automaticamente); start inicia uma instância temporária em primeiro plano."
+            "O Homebrew instala apenas o binário e não inicia nenhum serviço. service install o executa em segundo plano (LaunchAgent no macOS); start inicia uma instância temporária em primeiro plano."
           ]
         },
         {
@@ -3382,6 +3382,9 @@
       ],
       "cta": [
         "Ler FoxEditorAgent no GitHub"
+      ],
+      "linuxNote": [
+        "O uso local é apenas no macOS. A versão para Linux, voltada ao desenvolvimento remoto, está em desenvolvimento."
       ]
     }
   }

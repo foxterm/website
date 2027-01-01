@@ -3347,7 +3347,7 @@
             "インストール"
           ],
           "body": [
-            "macOS と Linux の両方に対応。Homebrew か 1 行のコマンドで FoxEditorAgent をインストールできます。"
+            "ローカル利用は macOS のみ。Homebrew か 1 行のコマンドで FoxEditorAgent をインストールできます。"
           ]
         },
         {
@@ -3355,7 +3355,7 @@
             "起動"
           ],
           "body": [
-            "Homebrew はバイナリだけをインストールし、サービスは起動しません。service install でバックグラウンド常駐（macOS は LaunchAgent、Linux では sudo を自動要求）、または start で一時的にフォアグラウンド実行します。"
+            "Homebrew はバイナリだけをインストールし、サービスは起動しません。service install でバックグラウンド常駐（macOS は LaunchAgent）、または start で一時的にフォアグラウンド実行します。"
           ]
         },
         {
@@ -3384,6 +3384,9 @@
       ],
       "cta": [
         "GitHub で FoxEditorAgent を読む"
+      ],
+      "linuxNote": [
+        "ローカル利用は macOS のみ。Linux ビルドはリモート開発向けで、現在開発中です。"
       ]
     }
   }

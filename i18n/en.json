@@ -3567,7 +3567,7 @@
             "Install"
           ],
           "body": [
-            "macOS and Linux are both supported. Homebrew or one line in the terminal installs FoxEditorAgent."
+            "Local use is macOS only. Homebrew or one line in the terminal installs FoxEditorAgent."
           ]
         },
         {
@@ -3575,7 +3575,7 @@
             "Start"
           ],
           "body": [
-            "Homebrew installs only the binary. Use service install to run it in the background — a macOS LaunchAgent, with sudo requested on Linux — or start for a temporary foreground instance."
+            "Homebrew installs only the binary. Use service install to run it in the background — a macOS LaunchAgent — or start for a temporary foreground instance."
           ]
         },
         {
@@ -3604,6 +3604,9 @@
       ],
       "cta": [
         "Read FoxEditorAgent on GitHub"
+      ],
+      "linuxNote": [
+        "Local use is macOS only. A Linux build for remote development is in development."
       ]
     }
   }
