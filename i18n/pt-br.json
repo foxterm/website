@@ -3116,6 +3116,14 @@
         },
         {
           "q": [
+            "Por que o FoxEditor precisa do Companheiro de desenvolvimento para ser uma IDE completa?"
+          ],
+          "answer": [
+            "O FoxEditor roda no App Sandbox, então não inclui servidores de linguagem nem os inicia por conta própria. O Companheiro de desenvolvimento hospeda o pool de processos LSP 3.17 fora do sandbox, neste mesmo Mac, e envia diagnósticos, autocompletar e navegação ao editor por uma conexão loopback. Sem ele, o FoxEditor continua sendo um editor completo — arquivos grandes, Git e IA inclusos; com ele, se torna uma IDE completa."
+          ]
+        },
+        {
+          "q": [
             "O FoxEditor substitui o UChat AI ou o FoxGit?"
           ],
           "answer": [

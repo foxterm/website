@@ -3254,6 +3254,14 @@
         },
         {
           "q": [
+            "为什么 FoxEditor 需要开发伴侣，才能成为完整的 IDE？"
+          ],
+          "answer": [
+            "FoxEditor 运行在 App Sandbox 中，因此不内置、也不直接启动语言服务器。开发伴侣在沙盒之外、同一台 Mac 上托管 LSP 3.17 进程池，诊断、补全与跳转经本机回环连接送达编辑器。没有它，FoxEditor 仍是完整的编辑器——大文件、Git 与 AI 都在；有了它，才是完整的 IDE。"
+          ]
+        },
+        {
+          "q": [
             "FoxEditor 会取代 UChat AI 或 FoxGit 吗？"
           ],
           "answer": [

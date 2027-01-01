@@ -3116,6 +3116,14 @@
         },
         {
           "q": [
+            "Warum braucht FoxEditor den Entwicklungsbegleiter, um eine vollständige IDE zu sein?"
+          ],
+          "answer": [
+            "FoxEditor läuft in der App-Sandbox, bündelt daher keine Language-Server und startet sie auch nicht selbst. Der Entwicklungsbegleiter hostet den LSP-3.17-Prozesspool außerhalb der Sandbox auf demselben Mac und liefert Diagnosen, Vervollständigung und Code-Navigation über eine Loopback-Verbindung an den Editor. Ohne ihn bleibt FoxEditor ein vollständiger Editor — große Dateien, Git und KI inklusive; mit ihm wird er zur vollständigen IDE."
+          ]
+        },
+        {
+          "q": [
             "Ersetzt FoxEditor UChat AI oder FoxGit?"
           ],
           "answer": [

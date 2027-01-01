@@ -377,7 +377,7 @@
             <%= t["faq.title.0"] %>
           </h2>
           <div class="mt-7 space-y-3">
-            <% for (let i = 0; i < 4; i++) { %>
+            <% for (let i = 0; t["faq.items." + i + ".q.0"] !== undefined; i++) { %>
             <details class="group rounded-2xl border border-white/[0.07] bg-zinc-900/35 backdrop-blur-xl open:border-white/[0.12]">
               <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-zinc-100">
                 <span><%= t["faq.items." + i + ".q.0"] %></span>
