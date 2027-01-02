@@ -3225,10 +3225,11 @@
         "100% native macOS 14+ · App Sandbox · Free"
       ],
       "title": [
-        "Native editor, intelligence in tow"
+        "Pure Native Engine.",
+        "Razor-Sharp at 120Hz"
       ],
       "subtitle": [
-        "Native, sandboxed, with AI and Git built in. For a line of code, an editor; for a whole project, an IDE."
+        "No Electron. No WebView. No weight. Text layout runs on Core Text; Core Animation composites the layers on the GPU. Frame time is squeezed down to milliseconds, so millions of lines of code — or a single line millions of characters long — stay smooth."
       ],
       "tags": [
         [
@@ -3692,6 +3693,94 @@
         ],
         "body": [
           "Many native Mac apps rely on NSTextView, the stock text view; on very large files, it hits its limit. To turn every bit of Apple Silicon into a faster keystroke, we went down to the Core Text C API and wrote the cursor tracking, glyph layout and highlighting pipeline from scratch."
+        ]
+      },
+      "cards": [
+        {
+          "title": [
+            "Apple Core Text engine"
+          ],
+          "body": [
+            "Calls directly into macOS's system-level C text-layout core. Complex ligatures, multilingual runs, bidirectional text (RTL) and precise kerning come through at Retina sharpness — the same typographic lineage as Xcode and Pages."
+          ]
+        },
+        {
+          "title": [
+            "Zero-blocking async raster pipeline"
+          ],
+          "body": [
+            "Text rasterization runs asynchronously on a high-priority background thread. Horizontal culling and a millisecond-scale bitmap cache keep the main thread free, so even a minified .min.js with a single 100,000-character line scrolls smoothly."
+          ]
+        },
+        {
+          "title": [
+            "Core Animation hardware acceleration"
+          ],
+          "body": [
+            "Every UI view is split into its own hardware layer, with Apple's low-level Metal graphics engine handling compositing and animation. Minimal VRAM, zero fan noise, long battery life — a laptop can code at full speed even unplugged."
+          ]
+        }
+      ],
+      "matrix": {
+        "label": [
+          "Head to head"
+        ],
+        "head": [
+          [
+            "Experience"
+          ],
+          [
+            "Traditional editors (Electron / Chromium)"
+          ],
+          [
+            "FoxEditor (pure native macOS)"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Rendering pipeline"
+            ],
+            [
+              "HTML DOM + CSS reflow + browser compositing"
+            ],
+            [
+              "Core Text + async offscreen rasterization + GPU layer compositing"
+            ]
+          ],
+          [
+            [
+              "Scroll frame rate"
+            ],
+            [
+              "Drops frames when scrolling fast; white flashes and tearing"
+            ],
+            [
+              "Locked ProMotion 120Hz; pre-rendered, no white flashes"
+            ]
+          ],
+          [
+            [
+              "Ultra-long lines"
+            ],
+            [
+              "Stalls easily, or triggers an unresponsive main thread"
+            ],
+            [
+              "Dynamic viewport culling; millisecond response at any length"
+            ]
+          ],
+          [
+            [
+              "Power and heat"
+            ],
+            [
+              "Multiple gigabytes of memory; fans spin up"
+            ],
+            [
+              "Native system-level efficiency; silent, without draining the battery"
+            ]
+          ]
         ]
       }
     },

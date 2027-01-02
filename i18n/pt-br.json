@@ -3141,10 +3141,11 @@
         "100% nativo macOS 14+ · App Sandbox · Grátis"
       ],
       "title": [
-        "Um editor nativo, com inteligência dentro"
+        "Motor 100% nativo.",
+        "Nitidez de lâmina a 120Hz"
       ],
       "subtitle": [
-        "Nativo, no App Sandbox, com IA e Git integrados. Para uma linha de código, um editor; para um projeto inteiro, uma IDE."
+        "Sem Electron. Sem WebView. Sem peso. O layout do texto roda no Core Text; o Core Animation compõe as camadas na GPU. O tempo de quadro cai para a casa dos milissegundos, então milhões de linhas de código — ou uma única linha com milhões de caracteres — continuam fluidas."
       ],
       "tags": [
         [
@@ -3608,6 +3609,94 @@
         ],
         "body": [
           "Muitos apps nativos para Mac dependem do NSTextView, a view de texto padrão; em arquivos muito grandes, ele atinge o limite. Para transformar cada bit do Apple Silicon em uma tecla mais rápida, descemos até a C API do Core Text e escrevemos do zero o rastreamento do cursor, o layout de glifos e o pipeline de realce."
+        ]
+      },
+      "cards": [
+        {
+          "title": [
+            "Motor Core Text da Apple"
+          ],
+          "body": [
+            "Invoca diretamente o núcleo de layout de texto em C do sistema macOS. Ligaduras complexas, trechos em vários idiomas, texto bidirecional (RTL) e kerning preciso chegam com a nitidez do Retina — a mesma linhagem tipográfica do Xcode e do Pages."
+          ]
+        },
+        {
+          "title": [
+            "Pipeline de rasterização assíncrona sem bloqueios"
+          ],
+          "body": [
+            "A rasterização do texto roda de forma assíncrona em uma thread de alta prioridade em segundo plano. O recorte horizontal e um cache de bitmaps que responde em milissegundos mantêm a thread principal livre, então até um .min.js minificado com uma única linha de 100.000 caracteres rola sem travar."
+          ]
+        },
+        {
+          "title": [
+            "Aceleração de hardware do Core Animation"
+          ],
+          "body": [
+            "Cada view de interface é separada em sua própria camada de hardware, com o Metal, o motor gráfico de baixo nível da Apple, cuidando da composição e das animações. VRAM mínima, zero ruído de ventoinha, longa autonomia de bateria — dá para programar em velocidade máxima em um notebook mesmo desconectado da tomada."
+          ]
+        }
+      ],
+      "matrix": {
+        "label": [
+          "Cara a cara"
+        ],
+        "head": [
+          [
+            "Experiência"
+          ],
+          [
+            "Editores tradicionais (Electron / Chromium)"
+          ],
+          [
+            "FoxEditor (macOS 100% nativo)"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Pipeline de renderização"
+            ],
+            [
+              "HTML DOM + reflow de CSS + composição do navegador"
+            ],
+            [
+              "Core Text + rasterização assíncrona fora da tela + composição de camadas na GPU"
+            ]
+          ],
+          [
+            [
+              "Taxa de quadros na rolagem"
+            ],
+            [
+              "Perde quadros ao rolar rápido; clarões brancos e tearing"
+            ],
+            [
+              "ProMotion 120Hz travado; pré-renderizado, sem clarões brancos"
+            ]
+          ],
+          [
+            [
+              "Linhas ultralongas"
+            ],
+            [
+              "Trava com facilidade, ou deixa a thread principal sem resposta"
+            ],
+            [
+              "Recorte dinâmico da viewport; resposta em milissegundos em qualquer comprimento"
+            ]
+          ],
+          [
+            [
+              "Consumo e calor"
+            ],
+            [
+              "Vários gigabytes de memória; ventoinhas disparam"
+            ],
+            [
+              "Eficiência nativa em nível de sistema; silencioso, sem drenar a bateria"
+            ]
+          ]
         ]
       }
     },

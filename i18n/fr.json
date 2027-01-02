@@ -3141,10 +3141,11 @@
         "100 % natif macOS 14+ · App Sandbox · Gratuit"
       ],
       "title": [
-        "Un éditeur natif, l'intelligence à ses côtés"
+        "Moteur 100 % natif.",
+        "D'une netteté de lame à 120 Hz"
       ],
       "subtitle": [
-        "Natif, dans l'App Sandbox, avec l'IA et Git intégrés. Pour une ligne de code, un éditeur ; pour tout un projet, une IDE."
+        "Ni Electron, ni WebView, ni poids mort. La mise en page du texte tourne sur Core Text ; Core Animation compose les calques sur le GPU. Le temps de trame est ramené à quelques millisecondes : des millions de lignes de code — ou une seule ligne de plusieurs millions de caractères — restent fluides."
       ],
       "tags": [
         [
@@ -3608,6 +3609,94 @@
         ],
         "body": [
           "De nombreuses apps natives pour Mac s'appuient sur NSTextView, la vue texte fournie par le système ; sur les fichiers très volumineux, elle atteint ses limites. Pour transformer chaque parcelle de performance Apple Silicon en une frappe plus rapide, nous sommes descendus jusqu'à l'API C de Core Text et avons écrit de zéro la chaîne de suivi du curseur, de disposition des glyphes et de surlignage."
+        ]
+      },
+      "cards": [
+        {
+          "title": [
+            "Moteur Core Text d'Apple"
+          ],
+          "body": [
+            "Il s'adresse directement au moteur de mise en page de texte en C intégré à macOS. Les ligatures complexes, les segments multilingues, le texte bidirectionnel (RTL) et le crénage précis s'affichent avec une netteté Retina — la même lignée typographique que Xcode et Pages."
+          ]
+        },
+        {
+          "title": [
+            "Rastérisation asynchrone sans blocage"
+          ],
+          "body": [
+            "La rastérisation du texte s'exécute de manière asynchrone sur un thread d'arrière-plan à priorité élevée. Le découpage horizontal et un cache de bitmaps à l'échelle de la milliseconde libèrent le thread principal, si bien que même un .min.js minifié avec une seule ligne de 100 000 caractères défile sans accroc."
+          ]
+        },
+        {
+          "title": [
+            "Accélération matérielle Core Animation"
+          ],
+          "body": [
+            "Chaque vue de l'interface dispose de son propre calque matériel, et le moteur graphique bas niveau Metal d'Apple prend en charge la composition et l'animation. VRAM minimale, aucun bruit de ventilateur, longue autonomie — un portable peut coder à pleine vitesse même débranché."
+          ]
+        }
+      ],
+      "matrix": {
+        "label": [
+          "Face à face"
+        ],
+        "head": [
+          [
+            "Expérience"
+          ],
+          [
+            "Éditeurs traditionnels (Electron / Chromium)"
+          ],
+          [
+            "FoxEditor (100 % natif macOS)"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Pipeline de rendu"
+            ],
+            [
+              "HTML DOM + recalcul de mise en page CSS + composition du navigateur"
+            ],
+            [
+              "Core Text + rastérisation asynchrone hors écran + composition des calques sur le GPU"
+            ]
+          ],
+          [
+            [
+              "Fréquence d'images au défilement"
+            ],
+            [
+              "Perd des images lors d'un défilement rapide ; flashs blancs et déchirures"
+            ],
+            [
+              "ProMotion 120 Hz verrouillé ; pré-rendu, sans flashs blancs"
+            ]
+          ],
+          [
+            [
+              "Lignes ultra-longues"
+            ],
+            [
+              "Se fige facilement, ou rend le thread principal non réactif"
+            ],
+            [
+              "Découpage dynamique de la zone visible ; réponse en millisecondes, quelle que soit la longueur"
+            ]
+          ],
+          [
+            [
+              "Consommation et chaleur"
+            ],
+            [
+              "Plusieurs Go de mémoire ; les ventilateurs s'emballent"
+            ],
+            [
+              "Efficacité native au niveau système ; silencieux, sans vider la batterie"
+            ]
+          ]
         ]
       }
     },

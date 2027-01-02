@@ -3141,10 +3141,11 @@
         "100 % nativo macOS 14+ · App Sandbox · Gratis"
       ],
       "title": [
-        "Un editor nativo, con inteligencia dentro"
+        "Motor nativo en estado puro.",
+        "Nítido como una navaja a 120Hz"
       ],
       "subtitle": [
-        "Nativo, dentro del App Sandbox, con IA y Git integrados. Para una línea de código, un editor; para todo un proyecto, un IDE."
+        "Sin Electron. Sin WebView. Sin peso. La maquetación del texto corre sobre Core Text; Core Animation compone las capas en la GPU. El tiempo de fotograma se comprime hasta milisegundos, así que millones de líneas de código — o una sola línea de millones de caracteres — se mantienen fluidas."
       ],
       "tags": [
         [
@@ -3608,6 +3609,94 @@
         ],
         "body": [
           "Muchas apps nativas de Mac dependen de NSTextView, la vista de texto estándar; con archivos muy grandes, se topa con su límite. Para convertir cada bit de Apple Silicon en una pulsación más rápida, bajamos hasta la API C de Core Text y escribimos desde cero el pipeline de seguimiento del cursor, disposición de glifos y resaltado."
+        ]
+      },
+      "cards": [
+        {
+          "title": [
+            "Motor Core Text de Apple"
+          ],
+          "body": [
+            "Llama directamente al núcleo de maquetación de texto en C del sistema macOS. Las ligaduras complejas, los tramos multilingües, el texto bidireccional (RTL) y el kerning preciso se ven con la nitidez de Retina — la misma estirpe tipográfica que Xcode y Pages."
+          ]
+        },
+        {
+          "title": [
+            "Pipeline asíncrono de rasterización sin bloqueos"
+          ],
+          "body": [
+            "La rasterización del texto se ejecuta de forma asíncrona en un hilo en segundo plano de alta prioridad. El descarte horizontal y una caché de mapas de bits con latencia de milisegundos mantienen libre el hilo principal, así que incluso un .min.js minificado con una sola línea de 100.000 caracteres se desplaza con fluidez."
+          ]
+        },
+        {
+          "title": [
+            "Aceleración por hardware de Core Animation"
+          ],
+          "body": [
+            "Cada vista de la interfaz se divide en su propia capa de hardware, y el motor gráfico Metal de bajo nivel de Apple se encarga de la composición y la animación. VRAM mínima, cero ruido de ventiladores, larga autonomía — un portátil puede programar a toda velocidad incluso desenchufado."
+          ]
+        }
+      ],
+      "matrix": {
+        "label": [
+          "Cara a cara"
+        ],
+        "head": [
+          [
+            "Experiencia"
+          ],
+          [
+            "Editores tradicionales (Electron / Chromium)"
+          ],
+          [
+            "FoxEditor (macOS nativo en estado puro)"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Pipeline de renderizado"
+            ],
+            [
+              "HTML DOM + reflujo de CSS + composición del navegador"
+            ],
+            [
+              "Core Text + rasterización asíncrona fuera de pantalla + composición de capas en GPU"
+            ]
+          ],
+          [
+            [
+              "Frecuencia de fotogramas al desplazar"
+            ],
+            [
+              "Pierde fotogramas al desplazar rápido; destellos blancos y desgarro de imagen"
+            ],
+            [
+              "ProMotion 120Hz fijado; prerrenderizado, sin destellos blancos"
+            ]
+          ],
+          [
+            [
+              "Líneas ultralargas"
+            ],
+            [
+              "Se atasca con facilidad o bloquea el hilo principal"
+            ],
+            [
+              "Descarte dinámico por viewport; respuesta en milisegundos a cualquier longitud"
+            ]
+          ],
+          [
+            [
+              "Consumo y calor"
+            ],
+            [
+              "Varios gigabytes de memoria; los ventiladores se aceleran"
+            ],
+            [
+              "Eficiencia nativa a nivel de sistema; silencioso, sin drenar la batería"
+            ]
+          ]
         ]
       }
     },

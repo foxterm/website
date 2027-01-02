@@ -3141,10 +3141,11 @@
         "100 % nativ macOS 14+ · App Sandbox · Kostenlos"
       ],
       "title": [
-        "Nativer Editor, Intelligenz inklusive"
+        "Reine native Engine.",
+        "Rasiermesserscharf bei 120Hz"
       ],
       "subtitle": [
-        "Nativ, in der App-Sandbox, mit KI und Git an Bord. Für eine Zeile Code ein Editor, für ein ganzes Projekt eine IDE."
+        "Kein Electron. Kein WebView. Kein Ballast. Das Textlayout läuft auf Core Text; Core Animation setzt die Ebenen auf der GPU zusammen. Die Frame-Zeit wird in den Millisekundenbereich gedrückt, sodass Millionen Zeilen Code — oder eine einzelne Zeile mit Millionen Zeichen — flüssig bleiben."
       ],
       "tags": [
         [
@@ -3608,6 +3609,94 @@
         ],
         "body": [
           "Viele native Mac-Apps setzen auf NSTextView, die Standard-Textansicht; bei sehr großen Dateien stößt sie an ihre Grenzen. Um jeden Funken Apple Silicon in schnellere Tastenanschläge zu verwandeln, sind wir bis zur C-API von Core Text hinabgestiegen und haben die Cursor-Verfolgung, das Glyphen-Layout und die Highlighting-Pipeline von Grund auf selbst geschrieben."
+        ]
+      },
+      "cards": [
+        {
+          "title": [
+            "Apples Core Text Engine"
+          ],
+          "body": [
+            "Sie ruft direkt den systemnahen C-Textlayout-Kern von macOS auf. Komplexe Ligaturen, mehrsprachige Textläufe, bidirektionaler Text (RTL) und präzises Kerning erscheinen in Retina-Schärfe — dieselbe typografische Abstammung wie Xcode und Pages."
+          ]
+        },
+        {
+          "title": [
+            "Blockierungsfreie asynchrone Raster-Pipeline"
+          ],
+          "body": [
+            "Die Textrasterisierung läuft asynchron auf einem Hintergrund-Thread mit hoher Priorität. Horizontales Culling und ein Bitmap-Cache im Millisekundenbereich halten den Main-Thread frei, sodass selbst eine minifizierte .min.js mit einer einzigen 100.000-Zeichen-Zeile flüssig scrollt."
+          ]
+        },
+        {
+          "title": [
+            "Core Animation Hardwarebeschleunigung"
+          ],
+          "body": [
+            "Jede UI-Ansicht wird in eine eigene Hardware-Ebene aufgeteilt, wobei Apples Metal-Grafikengine auf niedriger Ebene Compositing und Animation übernimmt. Minimaler VRAM, kein Lüfterrauschen, lange Akkulaufzeit — ein Laptop kann selbst ohne Netzteil mit voller Geschwindigkeit programmieren."
+          ]
+        }
+      ],
+      "matrix": {
+        "label": [
+          "Direkt im Vergleich"
+        ],
+        "head": [
+          [
+            "Erfahrung"
+          ],
+          [
+            "Traditionelle Editoren (Electron / Chromium)"
+          ],
+          [
+            "FoxEditor (rein nativ für macOS)"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "Rendering-Pipeline"
+            ],
+            [
+              "HTML DOM + CSS-Reflow + Browser-Compositing"
+            ],
+            [
+              "Core Text + asynchrone Offscreen-Rasterisierung + GPU-Ebenen-Compositing"
+            ]
+          ],
+          [
+            [
+              "Scroll-Bildrate"
+            ],
+            [
+              "Verliert beim schnellen Scrollen Frames; weiße Blitze und Tearing"
+            ],
+            [
+              "Fest auf ProMotion 120Hz; vorgerendert, keine weißen Blitze"
+            ]
+          ],
+          [
+            [
+              "Ultralange Zeilen"
+            ],
+            [
+              "Stockt leicht oder lässt den Main-Thread nicht mehr reagieren"
+            ],
+            [
+              "Dynamisches Viewport-Culling; Antwort in Millisekunden bei jeder Länge"
+            ]
+          ],
+          [
+            [
+              "Verbrauch und Wärme"
+            ],
+            [
+              "Mehrere Gigabyte Speicher; die Lüfter drehen auf"
+            ],
+            [
+              "Native Effizienz auf Systemebene; leise, ohne den Akku zu leeren"
+            ]
+          ]
         ]
       }
     },

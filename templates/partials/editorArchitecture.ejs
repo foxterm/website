@@ -122,5 +122,112 @@
         <%= t["architecture.core.body.0"] %>
       </p>
     </div>
+
+    <div class="arch-engine max-w-5xl">
+      <% for (let i = 0; i < 3; i++) { %>
+      <article class="arch-engine__card">
+        <div class="arch-engine__top">
+          <span class="arch-engine__num" aria-hidden="true"
+            ><%= String(i + 1).padStart(2, "0") %></span
+          >
+          <span class="arch-engine__icon" aria-hidden="true">
+            <% if (i === 0) { %>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 7h12M12 7v10M8 17h8" />
+              <path d="M5 4v2M19 4v2" opacity="0.45" />
+            </svg>
+            <% } else if (i === 1) { %>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 6h16M4 10h8M4 14h11M4 18h6" />
+              <path d="M16 4v16" stroke-dasharray="2 3" opacity="0.5" />
+            </svg>
+            <% } else { %>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 4 20 8 12 12 4 8 12 4Z" />
+              <path d="m4 12 8 4 8-4M4 16l8 4 8-4" />
+            </svg>
+            <% } %>
+          </span>
+        </div>
+        <h3 class="arch-engine__title">
+          <%= t["architecture.cards." + i + ".title.0"] %>
+        </h3>
+        <p class="arch-engine__body">
+          <%= t["architecture.cards." + i + ".body.0"] %>
+        </p>
+      </article>
+      <% } %>
+    </div>
+
+    <div class="arch-matrix max-w-5xl">
+      <div class="flex items-center gap-3">
+        <span
+          id="arch-matrix-label"
+          class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500"
+        >
+          <%= t["architecture.matrix.label.0"] %>
+        </span>
+        <span class="h-px flex-1 bg-white/[0.07]" aria-hidden="true"></span>
+      </div>
+
+      <div class="arch-matrix__wrap">
+        <table class="arch-matrix__table" aria-labelledby="arch-matrix-label">
+          <colgroup>
+            <col class="arch-matrix__col--label" />
+            <col class="arch-matrix__col--legacy" />
+            <col class="arch-matrix__col--native" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col"><%= t["architecture.matrix.head.0.0"] %></th>
+              <th scope="col"><%= t["architecture.matrix.head.1.0"] %></th>
+              <th scope="col" class="arch-matrix__native-head">
+                <%= t["architecture.matrix.head.2.0"] %>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <% for (let r = 0; r < 4; r++) { %>
+            <tr>
+              <th scope="row">
+                <%= t["architecture.matrix.rows." + r + ".0.0"] %>
+              </th>
+              <td>
+                <span class="arch-matrix__cell-label"
+                  >Electron / Chromium</span
+                >
+                <span><%= t["architecture.matrix.rows." + r + ".1.0"] %></span>
+              </td>
+              <td class="arch-matrix__native-cell">
+                <span class="arch-matrix__cell-label">FoxEditor</span>
+                <span><%= t["architecture.matrix.rows." + r + ".2.0"] %></span>
+              </td>
+            </tr>
+            <% } %>
+          </tbody>
+        </table>
+      </div>
+    </div>
   </div>
 </section>
