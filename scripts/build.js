@@ -9,7 +9,7 @@ const ejs = require("ejs");
 const { minify } = require("html-minifier-terser");
 const { minify: terserMinify } = require("terser");
 const CleanCSS = require("clean-css");
-const { ROOT, readConfig } = require("./lib");
+const { ROOT, readConfig, pageFileName } = require("./lib");
 
 const CFG = readConfig();
 const LANGS = Object.entries(CFG.langs); // [code, {dir,label,...}]
@@ -311,7 +311,7 @@ function renderPage(langCode, pageName) {
     }
   }
 
-  // FoxEditor is pre-release: build its SoftwareApplication node without
+  // FoxCode is pre-release: build its SoftwareApplication node without
   // offers, downloadUrl, or screenshots until the App Store listing is live.
   if (pageName === "foxeditor" && !seo.jsonld && product) {
     seo.jsonld = JSON.stringify({
@@ -639,10 +639,7 @@ async function main() {
         CFG.langs[code].dir === "/" ? "" : CFG.langs[code].dir,
       );
       fs.mkdirSync(dir, { recursive: true });
-      const outFile =
-        pageName === "index"
-          ? path.join(dir, "index.html")
-          : path.join(dir, pageName + ".html");
+      const outFile = path.join(dir, pageFileName(pageName, cfg));
       jobs.push(
         (async () => {
           const html = await minifyHtml(renderPage(code, pageName));

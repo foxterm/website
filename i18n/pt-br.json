@@ -22,7 +22,7 @@
         "FoxGit"
       ],
       "foxeditor": [
-        "FoxEditor"
+        "FoxCode"
       ]
     },
     "site": {
@@ -129,7 +129,7 @@
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm Studio — terminal SSH, cliente Git, editor de código e agente de IA local nativos para macOS e iOS",
       "description": "Cliente SSH nativo para macOS já disponível; um cliente Git com libgit2 para Mac e iOS, um agente de IA local GGUF e um editor de código nativo para macOS com UChat AI + FoxGit chegam em breve. Zero telemetria.",
-      "keywords": "FoxTerm Studio, cliente SSH macOS nativo, cliente Git libgit2, agente de IA local GGUF, editor de código nativo macOS, FoxEditor, zero telemetria, apps iOS nativos, ferramentas para desenvolvedores",
+      "keywords": "FoxTerm Studio, cliente SSH macOS nativo, cliente Git libgit2, agente de IA local GGUF, editor de código nativo macOS, FoxCode, zero telemetria, apps iOS nativos, ferramentas para desenvolvedores",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -145,18 +145,18 @@
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxTerm, FoxGit, FoxEditor e UChat AI — apps Apple nativos",
+      "og:image:alt": "FoxTerm, FoxGit, FoxCode e UChat AI — apps Apple nativos",
       "twitter:card": "summary_large_image",
       "twitter:title": "FoxTerm Studio — terminal SSH, cliente Git, editor de código e agente de IA local nativos para macOS e iOS",
       "twitter:description": "Cliente SSH nativo para macOS já disponível; um cliente Git com libgit2 para Mac e iOS, um agente de IA local GGUF e um editor de código nativo para macOS com UChat AI + FoxGit chegam em breve. Zero telemetria.",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxTerm, FoxGit, FoxEditor e UChat AI — apps Apple nativos",
+      "twitter:image:alt": "FoxTerm, FoxGit, FoxCode e UChat AI — apps Apple nativos",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/pt-br/\",\"name\":\"FoxTerm\",\"description\":\"Cliente SSH nativo para macOS já disponível; um cliente Git com libgit2 para Mac e iOS, um agente de IA local GGUF e um editor de código nativo para macOS com UChat AI + FoxGit chegam em breve. Zero telemetria.\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"},\"inLanguage\":\"pt-BR\"}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "Sobre | FoxTerm, FoxGit, FoxEditor e UChat AI — apps nativos, um padrão",
-      "description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxEditor e UChat AI. Swift, zero telemetria, sem empacotamento web.",
+      "title": "Sobre | FoxTerm, FoxGit, FoxCode e UChat AI — apps nativos, um padrão",
+      "description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxCode e UChat AI. Swift, zero telemetria, sem empacotamento web.",
       "keywords": "Sobre FoxTerm, cliente SSH, emulador de terminal, macOS SSH, terminal iOS, cliente SSH Swift, terminal nativo, terminal seguro, história FoxTerm, UChat AI, FoxGit",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -166,14 +166,14 @@
       "og:type": "website",
       "og:locale": "pt_BR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR",
-      "og:title": "Sobre | FoxTerm, FoxGit, FoxEditor e UChat AI — apps nativos, um padrão",
-      "og:description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxEditor e UChat AI. Swift, zero telemetria, sem empacotamento web.",
+      "og:title": "Sobre | FoxTerm, FoxGit, FoxCode e UChat AI — apps nativos, um padrão",
+      "og:description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxCode e UChat AI. Swift, zero telemetria, sem empacotamento web.",
       "og:url": "https://foxterm.app/pt-br/about",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/pt-br/about\",\"inLanguage\":\"pt-BR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/\"},\"description\":\"A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxEditor e UChat AI. Swift, zero telemetria, sem empacotamento web.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/pt-br/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxEditor\",\"url\":\"https://foxterm.app/pt-br/foxeditor\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/pt-br/uchat\"}]}",
-      "twitter:title": "Sobre | FoxTerm, FoxGit, FoxEditor e UChat AI — apps nativos, um padrão",
-      "twitter:description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxEditor e UChat AI. Swift, zero telemetria, sem empacotamento web."
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/pt-br/about\",\"inLanguage\":\"pt-BR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/\"},\"description\":\"A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxCode e UChat AI. Swift, zero telemetria, sem empacotamento web.\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/pt-br/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxCode\",\"url\":\"https://foxterm.app/pt-br/foxcode\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/pt-br/uchat\"}]}",
+      "twitter:title": "Sobre | FoxTerm, FoxGit, FoxCode e UChat AI — apps nativos, um padrão",
+      "twitter:description": "A história e os princípios de engenharia por trás do FoxTerm (cliente SSH/SFTP/VNC nativo, disponível agora) e dos próximos FoxGit, FoxCode e UChat AI. Swift, zero telemetria, sem empacotamento web."
     },
     "contact": {
       "viewport": "width=device-width, initial-scale=1",
@@ -197,8 +197,8 @@
     },
     "privacy": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "Política de Privacidade - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "description": "Política de Privacidade do FoxTerm, FoxGit, FoxEditor e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais.",
+      "title": "Política de Privacidade - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "description": "Política de Privacidade do FoxTerm, FoxGit, FoxCode e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais.",
       "keywords": "privacidade FoxTerm, zero telemetria, privacidade de terminal, segurança SSH, proteção de dados, criptografia Secure Enclave, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -208,19 +208,19 @@
       "og:type": "website",
       "og:locale": "pt_BR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR",
-      "og:title": "Política de Privacidade - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "og:description": "Política de Privacidade do FoxTerm, FoxGit, FoxEditor e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais.",
+      "og:title": "Política de Privacidade - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "og:description": "Política de Privacidade do FoxTerm, FoxGit, FoxCode e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais.",
       "og:url": "https://foxterm.app/pt-br/privacy",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Política de Privacidade - FoxTerm\",\"url\":\"https://foxterm.app/pt-br/privacy\",\"inLanguage\":\"pt-BR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/\"},\"description\":\"Política de Privacidade do FoxTerm: proteção com zero telemetria, criptografia local e soberania total dos dados do usuário.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://foxterm.app/pt-br/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Política de Privacidade\",\"item\":\"https://foxterm.app/pt-br/privacy\"}]}}",
-      "twitter:title": "Política de Privacidade - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "twitter:description": "Política de Privacidade do FoxTerm, FoxGit, FoxEditor e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais."
+      "twitter:title": "Política de Privacidade - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "twitter:description": "Política de Privacidade do FoxTerm, FoxGit, FoxCode e UChat AI. Zero telemetria, criptografia no dispositivo e regras claras para provedores de IA, chaves de API, repositórios e modelos locais."
     },
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "Termos de Serviço - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "description": "Termos de Serviço do FoxTerm, FoxGit, FoxEditor e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia.",
+      "title": "Termos de Serviço - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "description": "Termos de Serviço do FoxTerm, FoxGit, FoxCode e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia.",
       "keywords": "Termos de serviço do FoxTerm, EULA, contrato de licença, termos da App Store, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -230,14 +230,14 @@
       "og:type": "website",
       "og:locale": "pt_BR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR",
-      "og:title": "Termos de Serviço - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "og:description": "Termos de Serviço do FoxTerm, FoxGit, FoxEditor e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia.",
+      "og:title": "Termos de Serviço - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "og:description": "Termos de Serviço do FoxTerm, FoxGit, FoxCode e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia.",
       "og:url": "https://foxterm.app/pt-br/terms",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Termos de Serviço - FoxTerm\",\"url\":\"https://foxterm.app/pt-br/terms\",\"inLanguage\":\"pt-BR\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/pt-br/\"},\"description\":\"Termos de Serviço do FoxTerm: licenciamento gratuito, uso aceitável e isenções legais.\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://foxterm.app/pt-br/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Termos de Serviço\",\"item\":\"https://foxterm.app/pt-br/terms\"}]}}",
-      "twitter:title": "Termos de Serviço - FoxTerm, FoxGit, FoxEditor e UChat AI",
-      "twitter:description": "Termos de Serviço do FoxTerm, FoxGit, FoxEditor e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia."
+      "twitter:title": "Termos de Serviço - FoxTerm, FoxGit, FoxCode e UChat AI",
+      "twitter:description": "Termos de Serviço do FoxTerm, FoxGit, FoxCode e UChat AI. Licenciamento, uso aceitável, responsabilidades de Git e IA e isenções de garantia."
     },
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
@@ -325,9 +325,9 @@
     },
     "foxeditor": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxEditor — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
-      "description": "FoxEditor é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
-      "keywords": "FoxEditor, editor de código nativo macOS, UChat AI, FoxGit, editor de arquivos grandes, programação com IA, IA local, cliente Git, Mac App Store, em breve",
+      "title": "FoxCode — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
+      "description": "FoxCode é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
+      "keywords": "FoxCode, editor de código nativo macOS, UChat AI, FoxGit, editor de arquivos grandes, programação com IA, IA local, cliente Git, Mac App Store, em breve",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -336,19 +336,19 @@
       "og:type": "website",
       "og:locale": "pt_BR",
       "og:locale:alternate": "en_US, zh_CN, zh_TW, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR",
-      "og:title": "FoxEditor — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
-      "og:description": "FoxEditor é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
-      "og:url": "https://foxterm.app/pt-br/foxeditor",
+      "og:title": "FoxCode — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
+      "og:description": "FoxCode é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
+      "og:url": "https://foxterm.app/pt-br/foxcode",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxEditor",
+      "og:image:alt": "FoxCode",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxEditor — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
-      "twitter:description": "FoxEditor é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
+      "twitter:title": "FoxCode — editor de código nativo para macOS com UChat AI e FoxGit integrados (em breve)",
+      "twitter:description": "FoxCode é um editor de código nativo para macOS com o assistente UChat AI completo e o fluxo de trabalho Git do FoxGit integrados. Abra arquivos enormes, edite com IA e gerencie o Git em um só app. Em breve.",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxEditor"
+      "twitter:image:alt": "FoxCode"
     }
   },
   "index": {
@@ -600,7 +600,7 @@
         "Agora do seu lado"
       ],
       "body": [
-        "Além do FoxTerm, do FoxGit, do FoxEditor e do UChat AI, também aceito projetos de engenharia Apple nativa: arquitetura App Sandbox, IA no dispositivo e desempenho em Swift/C++."
+        "Além do FoxTerm, do FoxGit, do FoxCode e do UChat AI, também aceito projetos de engenharia Apple nativa: arquitetura App Sandbox, IA no dispositivo e desempenho em Swift/C++."
       ],
       "cta": [
         "Conhecer a consultoria"
@@ -629,7 +629,7 @@
         "rápido, privado e feito para durar"
       ],
       "lede": [
-        "Um padrão, todos os apps. O FoxTerm já está disponível; FoxGit, FoxEditor e UChat AI chegam em breve. Todos escritos em Swift e C: sem Electron, sem wrappers web, sem telemetria."
+        "Um padrão, todos os apps. O FoxTerm já está disponível; FoxGit, FoxCode e UChat AI chegam em breve. Todos escritos em Swift e C: sem Electron, sem wrappers web, sem telemetria."
       ],
       "sections": [
         {
@@ -1035,14 +1035,14 @@
         "Política de Privacidade"
       ],
       "lede": [
-        "Última atualização: janeiro de 2027 · Aplica-se a FoxTerm, FoxGit, FoxEditor e UChat AI"
+        "Última atualização: janeiro de 2027 · Aplica-se a FoxTerm, FoxGit, FoxCode e UChat AI"
       ],
       "scope": {
         "title": [
-          "Escopo: FoxTerm, FoxGit, FoxEditor e UChat AI"
+          "Escopo: FoxTerm, FoxGit, FoxCode e UChat AI"
         ],
         "body": [
-          "Este documento se aplica aos apps publicados pela FoxTerm: FoxTerm (terminal e gerenciamento de servidores), FoxGit (cliente Git nativo), FoxEditor (editor nativo para macOS com UChat AI e FoxGit integrados, em breve) e UChat AI (agente de IA nativo). Em conjunto, são chamados de Apps.",
+          "Este documento se aplica aos apps publicados pela FoxTerm: FoxTerm (terminal e gerenciamento de servidores), FoxGit (cliente Git nativo), FoxCode (editor nativo para macOS com UChat AI e FoxGit integrados, em breve) e UChat AI (agente de IA nativo). Em conjunto, são chamados de Apps.",
           "Cláusulas que descrevem um recurso específico se aplicam ao app que o oferece. Os apêndices abaixo trazem as disposições adicionais para UChat AI e FoxGit. O compromisso de zero telemetria se aplica a todos os apps."
         ]
       },
@@ -1330,14 +1330,14 @@
         "Termos de Serviço"
       ],
       "lede": [
-        "Última atualização: janeiro de 2027 · Aplica-se a FoxTerm, FoxGit, FoxEditor e UChat AI"
+        "Última atualização: janeiro de 2027 · Aplica-se a FoxTerm, FoxGit, FoxCode e UChat AI"
       ],
       "scope": {
         "title": [
-          "Escopo: FoxTerm, FoxGit, FoxEditor e UChat AI"
+          "Escopo: FoxTerm, FoxGit, FoxCode e UChat AI"
         ],
         "body": [
-          "Este documento se aplica aos apps publicados pela FoxTerm: FoxTerm (terminal e gerenciamento de servidores), FoxGit (cliente Git nativo), FoxEditor (editor nativo para macOS com UChat AI e FoxGit integrados, em breve) e UChat AI (agente de IA nativo). Em conjunto, são chamados de Apps."
+          "Este documento se aplica aos apps publicados pela FoxTerm: FoxTerm (terminal e gerenciamento de servidores), FoxGit (cliente Git nativo), FoxCode (editor nativo para macOS com UChat AI e FoxGit integrados, em breve) e UChat AI (agente de IA nativo). Em conjunto, são chamados de Apps."
         ]
       },
       "sections": [
@@ -1365,7 +1365,7 @@
             "2. Licença gratuita — sem compras"
           ],
           "body": [
-            "Todos os apps — FoxTerm, FoxGit, FoxEditor e UChat AI — são totalmente gratuitos. Não há versão Pro, nem assinaturas, compras no app, códigos de ativação ou níveis pagos. Nenhuma compra é necessária para usar qualquer recurso. Cada app é distribuído pela App Store."
+            "Todos os apps — FoxTerm, FoxGit, FoxCode e UChat AI — são totalmente gratuitos. Não há versão Pro, nem assinaturas, compras no app, códigos de ativação ou níveis pagos. Nenhuma compra é necessária para usar qualquer recurso. Cada app é distribuído pela App Store."
           ]
         },
         {
@@ -2498,7 +2498,7 @@
         "Agora do seu lado"
       ],
       "body": [
-        "Além do FoxTerm, do FoxGit, do FoxEditor e do UChat AI, também aceito projetos de engenharia Apple nativa: arquitetura App Sandbox, IA no dispositivo e desempenho em Swift/C++."
+        "Além do FoxTerm, do FoxGit, do FoxCode e do UChat AI, também aceito projetos de engenharia Apple nativa: arquitetura App Sandbox, IA no dispositivo e desempenho em Swift/C++."
       ],
       "cta": [
         "Conhecer a consultoria"
@@ -3177,12 +3177,12 @@
         "Em breve na Mac App Store"
       ],
       "note": [
-        "O FoxEditor está em pré-lançamento; esta página passará a exibir um link de download quando a ficha da App Store estiver disponível."
+        "O FoxCode está em pré-lançamento; esta página passará a exibir um link de download quando a ficha da App Store estiver disponível."
       ]
     },
     "features": {
       "label": [
-        "01 / DENTRO DO FOXEDITOR"
+        "01 / DENTRO DO FOXCODE"
       ],
       "title": [
         "A leveza de um editor, a completude de uma IDE"
@@ -3240,15 +3240,15 @@
     },
     "faq": {
       "title": [
-        "FoxEditor, sem rodeios"
+        "FoxCode, sem rodeios"
       ],
       "items": [
         {
           "q": [
-            "Quando posso baixar o FoxEditor?"
+            "Quando posso baixar o FoxCode?"
           ],
           "answer": [
-            "O FoxEditor ainda não está na Mac App Store. Esta é a sua casa de pré-lançamento; o botão da App Store e o link de download serão adicionados quando a ficha estiver disponível."
+            "O FoxCode ainda não está na Mac App Store. Esta é a sua casa de pré-lançamento; o botão da App Store e o link de download serão adicionados quando a ficha estiver disponível."
           ]
         },
         {
@@ -3256,15 +3256,15 @@
             "Quais Macs serão compatíveis?"
           ],
           "answer": [
-            "O FoxEditor tem como alvo o macOS 14 ou posterior e é compilado como app universal para Macs Apple silicon e Intel. É exclusivo para macOS; não há versão para iOS."
+            "O FoxCode tem como alvo o macOS 14 ou posterior e é compilado como app universal para Macs Apple silicon e Intel. É exclusivo para macOS; não há versão para iOS."
           ]
         },
         {
           "q": [
-            "Por que o FoxEditor precisa do Companheiro de desenvolvimento para ser uma IDE completa?"
+            "Por que o FoxCode precisa do Companheiro de desenvolvimento para ser uma IDE completa?"
           ],
           "answer": [
-            "O FoxEditor roda no App Sandbox, então não inclui servidores de linguagem nem os inicia por conta própria. O Companheiro de desenvolvimento hospeda o pool de processos LSP 3.17 fora do sandbox, neste mesmo Mac, e envia diagnósticos, autocompletar e navegação ao editor por uma conexão loopback. Sem ele, o FoxEditor continua sendo um editor completo — arquivos grandes, Git e IA inclusos; com ele, se torna uma IDE completa."
+            "O FoxCode roda no App Sandbox, então não inclui servidores de linguagem nem os inicia por conta própria. O Companheiro de desenvolvimento hospeda o pool de processos LSP 3.17 fora do sandbox, neste mesmo Mac, e envia diagnósticos, autocompletar e navegação ao editor por uma conexão loopback. Sem ele, o FoxCode continua sendo um editor completo — arquivos grandes, Git e IA inclusos; com ele, se torna uma IDE completa."
           ]
         },
         {
@@ -3277,28 +3277,28 @@
         },
         {
           "q": [
-            "O FoxEditor substitui o UChat AI ou o FoxGit?"
+            "O FoxCode substitui o UChat AI ou o FoxGit?"
           ],
           "answer": [
-            "O FoxEditor reúne UChat AI e FoxGit em um editor macOS nativo; ambos continuam como apps independentes. Use como uma IDE completa ou apenas como editor."
+            "O FoxCode reúne UChat AI e FoxGit em um editor macOS nativo; ambos continuam como apps independentes. Use como uma IDE completa ou apenas como editor."
           ]
         },
         {
           "q": [
-            "O FoxEditor é gratuito?"
+            "O FoxCode é gratuito?"
           ],
           "answer": [
-            "Sim. O FoxEditor é gratuito, com todos os recursos incluídos: sem versão Pro, sem assinatura e sem compras no app."
+            "Sim. O FoxCode é gratuito, com todos os recursos incluídos: sem versão Pro, sem assinatura e sem compras no app."
           ]
         }
       ]
     },
     "download": {
       "title": [
-        "O FoxEditor está chegando à Mac App Store"
+        "O FoxCode está chegando à Mac App Store"
       ],
       "body": [
-        "O FoxEditor está chegando à Mac App Store. Esta página vira um link de download quando a ficha entrar no ar. Até lá, acompanhe o estúdio ou entre em contato. Todos os recursos, grátis."
+        "O FoxCode está chegando à Mac App Store. Esta página vira um link de download quando a ficha entrar no ar. Até lá, acompanhe o estúdio ou entre em contato. Todos os recursos, grátis."
       ]
     },
     "footer": {
@@ -3432,7 +3432,7 @@
           "Os modelos que você já usa"
         ],
         "body": [
-          "O FoxEditor fala nativamente com 28+ provedores, de OpenAI, Anthropic e Google Gemini a DeepSeek, OpenRouter, Ollama e LM Studio, além de qualquer endpoint compatível com OpenAI. As chaves ficam no Keychain do sistema e vão direto ao provedor que você escolher. Pedidos remotos aguardam sua aprovação."
+          "O FoxCode fala nativamente com 28+ provedores, de OpenAI, Anthropic e Google Gemini a DeepSeek, OpenRouter, Ollama e LM Studio, além de qualquer endpoint compatível com OpenAI. As chaves ficam no Keychain do sistema e vão direto ao provedor que você escolher. Pedidos remotos aguardam sua aprovação."
         ],
         "compatible": [
           "Qualquer endpoint compatível com OpenAI"
@@ -3442,7 +3442,7 @@
         "A IA é opcional. O modelo é seu."
       ],
       "note": [
-        "O FoxEditor não inclui nem baixa pesos de modelos. Baixe um único arquivo .gguf Q4_K_M, importe-o em Ajustes e confira a licença antes de usar. O catálogo integrado também inclui Qwen2.5-Coder 0.5B, Llama 3.2 3B e DeepSeek-Coder 6.7B."
+        "O FoxCode não inclui nem baixa pesos de modelos. Baixe um único arquivo .gguf Q4_K_M, importe-o em Ajustes e confira a licença antes de usar. O catálogo integrado também inclui Qwen2.5-Coder 0.5B, Llama 3.2 3B e DeepSeek-Coder 6.7B."
       ]
     },
     "languageServices": {
@@ -3454,7 +3454,7 @@
         "via Companheiro de desenvolvimento"
       ],
       "lede": [
-        "O FoxEditor roda no App Sandbox, então o Companheiro de desenvolvimento hospeda os servidores de linguagem neste Mac: LSP 3.17, vários espaços de trabalho e linguagens, com diagnósticos e autocompletar bem no cursor."
+        "O FoxCode roda no App Sandbox, então o Companheiro de desenvolvimento hospeda os servidores de linguagem neste Mac: LSP 3.17, vários espaços de trabalho e linguagens, com diagnósticos e autocompletar bem no cursor."
       ],
       "cards": [
         {
@@ -3462,7 +3462,7 @@
             "Servidores em um comando"
           ],
           "body": [
-            "Go, TypeScript, PHP, Python, Rust, C/C++, Lua e mais instalam em ~/.foxeditor/lsp/ com um comando; os demais servidores podem ser configurados direto. O FoxEditor não inclui servidor de linguagem."
+            "Go, TypeScript, PHP, Python, Rust, C/C++, Lua e mais instalam em ~/.foxeditor/lsp/ com um comando; os demais servidores podem ser configurados direto. O FoxCode não inclui servidor de linguagem."
           ]
         },
         {
@@ -3478,7 +3478,7 @@
             "Um só pool, neste Mac"
           ],
           "body": [
-            "O FoxEditor se conecta ao Companheiro de desenvolvimento pelo endpoint loopback; diagnósticos e autocompletar voltam pela mesma conexão QUIC criptografada."
+            "O FoxCode se conecta ao Companheiro de desenvolvimento pelo endpoint loopback; diagnósticos e autocompletar voltam pela mesma conexão QUIC criptografada."
           ]
         }
       ],
@@ -3522,7 +3522,7 @@
             "Conectar"
           ],
           "body": [
-            "O comando token imprime uma URI com host, porta e token. Cole no FoxEditor; a conexão usa o endpoint loopback (127.0.0.1:58920)."
+            "O comando token imprime uma URI com host, porta e token. Cole no FoxCode; a conexão usa o endpoint loopback (127.0.0.1:58920)."
           ]
         }
       ],
@@ -3554,10 +3554,10 @@
         "nada fica no meio"
       ],
       "question": [
-        "Por que alguns editores costumam usar 1 GB de memória, enquanto o FoxEditor usa apenas dezenas de MB?"
+        "Por que alguns editores costumam usar 1 GB de memória, enquanto o FoxCode usa apenas dezenas de MB?"
       ],
       "answer": [
-        "Muitos editores modernos vivem dentro de um navegador: carregam um motor JavaScript, um DOM virtual e um pipeline inteiro de layout e composição, e pagam por tudo isso em memória. Cada tecla também precisa atravessar essas camadas antes de chegar à tela. O FoxEditor elimina todo o motor do navegador — Swift fala direto com o Core Text, da tecla ao pixel, sem camada no meio."
+        "Muitos editores modernos vivem dentro de um navegador: carregam um motor JavaScript, um DOM virtual e um pipeline inteiro de layout e composição, e pagam por tudo isso em memória. Cada tecla também precisa atravessar essas camadas antes de chegar à tela. O FoxCode elimina todo o motor do navegador — Swift fala direto com o Core Text, da tecla ao pixel, sem camada no meio."
       ],
       "compare": {
         "label": [
@@ -3652,7 +3652,7 @@
             "Editores tradicionais (Electron / Chromium)"
           ],
           [
-            "FoxEditor (macOS 100% nativo)"
+            "FoxCode (macOS 100% nativo)"
           ]
         ],
         "rows": [
@@ -3738,7 +3738,7 @@
         }
       ],
       "turn": [
-        "No editor nativo FoxEditor para macOS,",
+        "No editor nativo FoxCode para macOS,",
         "tudo isso fica em dezenas de MB, a 120Hz cravados."
       ],
       "pillars": [
@@ -3792,7 +3792,7 @@
         "Seguimos pela nossa própria estrada"
       ],
       "lede": [
-        "Zed é um editor excelente e a faísca que inspirou o FoxEditor. A meta de desempenho do FoxEditor não é superá-lo, mas chegar o mais perto que pudermos."
+        "Zed é um editor excelente e a faísca que inspirou o FoxCode. A meta de desempenho do FoxCode não é superá-lo, mas chegar o mais perto que pudermos."
       ],
       "labels": [
         "Rota",

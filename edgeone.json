@@ -3,6 +3,166 @@
   "outputDirectory": "./out",
   "redirects": [
     {
+      "source": "/foxeditor",
+      "destination": "/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/foxeditor/",
+      "destination": "/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hans/foxeditor",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hans/foxeditor/",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hant/foxeditor",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hant/foxeditor/",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/foxeditor",
+      "destination": "/ja/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/foxeditor/",
+      "destination": "/ja/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/foxeditor",
+      "destination": "/de/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/foxeditor/",
+      "destination": "/de/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/foxeditor",
+      "destination": "/ru/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/foxeditor/",
+      "destination": "/ru/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/foxeditor",
+      "destination": "/fr/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/foxeditor/",
+      "destination": "/fr/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/foxeditor",
+      "destination": "/es/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/foxeditor/",
+      "destination": "/es/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/foxeditor",
+      "destination": "/ko/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/foxeditor/",
+      "destination": "/ko/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt-br/foxeditor",
+      "destination": "/pt-br/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt-br/foxeditor/",
+      "destination": "/pt-br/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh/foxeditor",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh/foxeditor/",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-cn/foxeditor",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-cn/foxeditor/",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-sg/foxeditor",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-sg/foxeditor/",
+      "destination": "/zh-hans/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/foxeditor",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/foxeditor/",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hk/foxeditor",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-hk/foxeditor/",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-mo/foxeditor",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-mo/foxeditor/",
+      "destination": "/zh-hant/foxcode",
+      "statusCode": 301
+    },
+    {
       "source": "/zh",
       "destination": "/zh-hans",
       "statusCode": 301

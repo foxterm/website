@@ -6,7 +6,13 @@
 // 用法：node scripts/check.js   （退出码 0=通过，1=有差异）
 const fs = require("fs");
 const path = require("path");
-const { ROOT, readConfig, parseHtml, collapse } = require("./lib");
+const {
+  ROOT,
+  readConfig,
+  parseHtml,
+  collapse,
+  pageFileName,
+} = require("./lib");
 
 const CFG = readConfig();
 const LANGS = Object.entries(CFG.langs);
@@ -15,11 +21,7 @@ const OUT = path.join(ROOT, CFG.site.outputDir || "out");
 
 function outPath(code, pageName) {
   const dir = CFG.langs[code].dir === "/" ? "" : CFG.langs[code].dir;
-  return path.join(
-    OUT,
-    dir,
-    pageName === "index" ? "index.html" : pageName + ".html",
-  );
+  return path.join(OUT, dir, pageFileName(pageName, CFG.pages[pageName]));
 }
 
 function urlPath(langDir, pageRel) {
@@ -153,7 +155,7 @@ for (const [pageName, cfg] of PAGES) {
 
     const productCfg = (CFG.products || []).find((p) => p.page === pageName);
 
-    // FoxEditor 为预发布特色产品：不展示截图
+    // FoxCode 为预发布特色产品：不展示截图
     if (pageName === "foxeditor") {
       if (/id="screenshots"|data-showcase/.test(raw))
         issues.push(`[待上架] ${code}/${pageName} 不应展示截图区域`);

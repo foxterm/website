@@ -22,7 +22,7 @@
         "FoxGit"
       ],
       "foxeditor": [
-        "FoxEditor"
+        "FoxCode"
       ]
     },
     "site": {
@@ -129,7 +129,7 @@
       "viewport": "width=device-width, initial-scale=1",
       "title": "FoxTerm Studio — 原生 macOS 與 iOS SSH 終端機、Git 用戶端、程式碼編輯器與本機 AI 代理",
       "description": "原生 macOS SSH 用戶端現已上線；適用於 Mac 與 iOS 的 libgit2 Git 用戶端、本機 GGUF AI 代理，以及內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器即將上架。零遙測。",
-      "keywords": "FoxTerm Studio, 原生 macOS SSH 用戶端, libgit2 Git 用戶端, 本機 GGUF AI 代理, 原生 macOS 程式碼編輯器, FoxEditor, 零遙測, 原生 iOS 應用程式, 開發者工具",
+      "keywords": "FoxTerm Studio, 原生 macOS SSH 用戶端, libgit2 Git 用戶端, 本機 GGUF AI 代理, 原生 macOS 程式碼編輯器, FoxCode, 零遙測, 原生 iOS 應用程式, 開發者工具",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -145,18 +145,18 @@
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxTerm、FoxGit、FoxEditor 與 UChat AI — Apple 原生應用程式",
+      "og:image:alt": "FoxTerm、FoxGit、FoxCode 與 UChat AI — Apple 原生應用程式",
       "twitter:card": "summary_large_image",
       "twitter:title": "FoxTerm Studio — 原生 macOS 與 iOS SSH 終端機、Git 用戶端、程式碼編輯器與本機 AI 代理",
       "twitter:description": "原生 macOS SSH 用戶端現已上線；適用於 Mac 與 iOS 的 libgit2 Git 用戶端、本機 GGUF AI 代理，以及內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器即將上架。零遙測。",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxTerm、FoxGit、FoxEditor 與 UChat AI — Apple 原生應用程式",
+      "twitter:image:alt": "FoxTerm、FoxGit、FoxCode 與 UChat AI — Apple 原生應用程式",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://foxterm.app/#organization\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/\",\"logo\":\"https://foxterm.app/assets/apple-touch-icon.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://foxterm.app/#website\",\"url\":\"https://foxterm.app/zh-hant/\",\"name\":\"FoxTerm\",\"description\":\"原生 macOS SSH 用戶端現已上線；適用於 Mac 與 iOS 的 libgit2 Git 用戶端、本機 GGUF AI 代理，以及內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器即將上架。零遙測。\",\"publisher\":{\"@id\":\"https://foxterm.app/#organization\"},\"inLanguage\":\"zh-Hant\"}]}"
     },
     "about": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "關於 | FoxTerm、FoxGit、FoxEditor 與 UChat AI — 原生應用程式，同一種標準",
-      "description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxEditor 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。",
+      "title": "關於 | FoxTerm、FoxGit、FoxCode 與 UChat AI — 原生應用程式，同一種標準",
+      "description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxCode 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。",
       "keywords": "FoxTerm 關於, SSH 用戶端, 終端機模擬器, macOS SSH, iOS 終端機, Swift SSH 用戶端, 原生終端機, 安全終端機, FoxTerm 故事, UChat AI, FoxGit",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -166,14 +166,14 @@
       "og:type": "website",
       "og:locale": "zh_TW",
       "og:locale:alternate": "en_US, zh_CN, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "關於 | FoxTerm、FoxGit、FoxEditor 與 UChat AI — 原生應用程式，同一種標準",
-      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxEditor 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。",
+      "og:title": "關於 | FoxTerm、FoxGit、FoxCode 與 UChat AI — 原生應用程式，同一種標準",
+      "og:description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxCode 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。",
       "og:url": "https://foxterm.app/zh-hant/about",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
-      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/about\",\"inLanguage\":\"zh-Hant\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\"},\"description\":\"FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxEditor 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/zh-hant/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxEditor\",\"url\":\"https://foxterm.app/zh-hant/foxeditor\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/zh-hant/uchat\"}]}",
-      "twitter:title": "關於 | FoxTerm、FoxGit、FoxEditor 與 UChat AI — 原生應用程式，同一種標準",
-      "twitter:description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxEditor 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。"
+      "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"About FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/about\",\"inLanguage\":\"zh-Hant\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\"},\"description\":\"FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxCode 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。\",\"mentions\":[{\"@type\":\"SoftwareApplication\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/foxterm\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxGit\",\"url\":\"https://foxterm.app/zh-hant/foxgit\"},{\"@type\":\"SoftwareApplication\",\"name\":\"FoxCode\",\"url\":\"https://foxterm.app/zh-hant/foxcode\"},{\"@type\":\"SoftwareApplication\",\"name\":\"UChat AI\",\"url\":\"https://foxterm.app/zh-hant/uchat\"}]}",
+      "twitter:title": "關於 | FoxTerm、FoxGit、FoxCode 與 UChat AI — 原生應用程式，同一種標準",
+      "twitter:description": "FoxTerm（原生 SSH/SFTP/VNC 用戶端，現已上線）以及即將上架的 FoxGit、FoxCode 與 UChat AI 背後的故事與工程原則。Swift、零遙測、沒有網頁包殼。"
     },
     "contact": {
       "viewport": "width=device-width, initial-scale=1",
@@ -197,8 +197,8 @@
     },
     "privacy": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "隱私權政策 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。",
+      "title": "隱私權政策 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。",
       "keywords": "FoxTerm 隱私, 零遙測, 終端機隱私, SSH 安全, 資料保護, Secure Enclave 加密, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -208,19 +208,19 @@
       "og:type": "website",
       "og:locale": "zh_TW",
       "og:locale:alternate": "en_US, zh_CN, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "隱私權政策 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "og:description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。",
+      "og:title": "隱私權政策 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "og:description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。",
       "og:url": "https://foxterm.app/zh-hant/privacy",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"隱私權政策 - FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/privacy\",\"inLanguage\":\"zh-Hant\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\"},\"description\":\"FoxTerm 隱私權政策，說明零遙測保護、本地加密與使用者資料完全自主。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首頁\",\"item\":\"https://foxterm.app/zh-hant/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"隱私權政策\",\"item\":\"https://foxterm.app/zh-hant/privacy\"}]}}",
-      "twitter:title": "隱私權政策 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "twitter:description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。"
+      "twitter:title": "隱私權政策 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的隱私權政策。零遙測、裝置端加密，以及針對 AI 服務商、API Key、儲存庫與本機模型的清晰規則。"
     },
     "terms": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "服務條款 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。",
+      "title": "服務條款 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。",
       "keywords": "FoxTerm 服務條款, EULA, 授權協議, App Store 條款, UChat AI",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -230,14 +230,14 @@
       "og:type": "website",
       "og:locale": "zh_TW",
       "og:locale:alternate": "en_US, zh_CN, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "服務條款 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "og:description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。",
+      "og:title": "服務條款 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "og:description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。",
       "og:url": "https://foxterm.app/zh-hant/terms",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "jsonld": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"服務條款 - FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/terms\",\"inLanguage\":\"zh-Hant\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"FoxTerm\",\"url\":\"https://foxterm.app/zh-hant/\"},\"description\":\"FoxTerm 服務條款：免費授權、可接受使用與法律免責聲明。\",\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首頁\",\"item\":\"https://foxterm.app/zh-hant/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"服務條款\",\"item\":\"https://foxterm.app/zh-hant/terms\"}]}}",
-      "twitter:title": "服務條款 - FoxTerm、FoxGit、FoxEditor 與 UChat AI",
-      "twitter:description": "FoxTerm、FoxGit、FoxEditor 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。"
+      "twitter:title": "服務條款 - FoxTerm、FoxGit、FoxCode 與 UChat AI",
+      "twitter:description": "FoxTerm、FoxGit、FoxCode 與 UChat AI 的服務條款。授權、可接受使用、Git 與 AI 責任以及免責聲明。"
     },
     "foxterm": {
       "viewport": "width=device-width, initial-scale=1",
@@ -325,9 +325,9 @@
     },
     "foxeditor": {
       "viewport": "width=device-width, initial-scale=1",
-      "title": "FoxEditor — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
-      "description": "FoxEditor 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
-      "keywords": "FoxEditor, 原生 macOS 程式碼編輯器, UChat AI, FoxGit, 大檔案編輯器, AI 程式設計, 本機 AI, Git 用戶端, Mac App Store, 即將上架",
+      "title": "FoxCode — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
+      "description": "FoxCode 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
+      "keywords": "FoxCode, 原生 macOS 程式碼編輯器, UChat AI, FoxGit, 大檔案編輯器, AI 程式設計, 本機 AI, Git 用戶端, Mac App Store, 即將上架",
       "author": "FoxTerm",
       "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "googlebot": "index, follow",
@@ -336,19 +336,19 @@
       "og:type": "website",
       "og:locale": "zh_TW",
       "og:locale:alternate": "en_US, zh_CN, ja_JP, de_DE, ru_RU, es_ES, fr_FR, ko_KR, pt_BR",
-      "og:title": "FoxEditor — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
-      "og:description": "FoxEditor 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
-      "og:url": "https://foxterm.app/zh-hant/foxeditor",
+      "og:title": "FoxCode — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
+      "og:description": "FoxCode 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
+      "og:url": "https://foxterm.app/zh-hant/foxcode",
       "og:site_name": "FoxTerm",
       "og:image": "/assets/apple-touch-icon.png",
       "og:image:width": "180",
       "og:image:height": "180",
-      "og:image:alt": "FoxEditor",
+      "og:image:alt": "FoxCode",
       "twitter:card": "summary_large_image",
-      "twitter:title": "FoxEditor — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
-      "twitter:description": "FoxEditor 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
+      "twitter:title": "FoxCode — 內建 UChat AI 與 FoxGit 的原生 macOS 程式碼編輯器（即將上架）",
+      "twitter:description": "FoxCode 是一款內建完整 UChat AI 助手與 FoxGit Git 工作流的原生 macOS 程式碼編輯器。開啟超大檔案、用 AI 編輯，並在一款應用程式裡管理 Git。即將上架。",
       "twitter:image": "/assets/apple-touch-icon.png",
-      "twitter:image:alt": "FoxEditor"
+      "twitter:image:alt": "FoxCode"
     }
   },
   "index": {
@@ -600,7 +600,7 @@
         "現在為你所用"
       ],
       "body": [
-        "除了 FoxTerm、FoxGit、FoxEditor 與 UChat AI，我也承接原生 Apple 工程：App Sandbox 架構、本地 AI、Swift/C++ 效能最佳化。"
+        "除了 FoxTerm、FoxGit、FoxCode 與 UChat AI，我也承接原生 Apple 工程：App Sandbox 架構、本地 AI、Swift/C++ 效能最佳化。"
       ],
       "cta": [
         "瞭解工程顧問服務"
@@ -629,7 +629,7 @@
         "快速、私密、經久耐用"
       ],
       "lede": [
-        "同一種標準，每一款應用程式。FoxTerm 現已上線；FoxGit、FoxEditor 與 UChat AI 即將上架。全部以 Swift 與 C 寫成：沒有 Electron，沒有網頁包殼，沒有遙測。"
+        "同一種標準，每一款應用程式。FoxTerm 現已上線；FoxGit、FoxCode 與 UChat AI 即將上架。全部以 Swift 與 C 寫成：沒有 Electron，沒有網頁包殼，沒有遙測。"
       ],
       "sections": [
         {
@@ -1035,14 +1035,14 @@
         "隱私權政策"
       ],
       "lede": [
-        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxEditor 與 UChat AI"
+        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxCode 與 UChat AI"
       ],
       "scope": {
         "title": [
-          "適用範圍：FoxTerm、FoxGit、FoxEditor 與 UChat AI"
+          "適用範圍：FoxTerm、FoxGit、FoxCode 與 UChat AI"
         ],
         "body": [
-          "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxEditor（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下合稱「本應用程式」。",
+          "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxCode（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下合稱「本應用程式」。",
           "描述特定功能的條款適用於提供該功能的應用程式。下文附錄列出 UChat AI 與 FoxGit 的補充條款。零遙測承諾適用於全部應用程式。"
         ]
       },
@@ -1330,14 +1330,14 @@
         "服務條款"
       ],
       "lede": [
-        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxEditor 與 UChat AI"
+        "最後更新：2027 年 1 月 · 適用於 FoxTerm、FoxGit、FoxCode 與 UChat AI"
       ],
       "scope": {
         "title": [
-          "適用範圍：FoxTerm、FoxGit、FoxEditor 與 UChat AI"
+          "適用範圍：FoxTerm、FoxGit、FoxCode 與 UChat AI"
         ],
         "body": [
-          "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxEditor（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下合稱「本應用程式」。"
+          "本文件適用於由 FoxTerm 發布的應用程式：FoxTerm（終端機與伺服器管理）、FoxGit（原生 Git 用戶端）、FoxCode（內建 UChat AI 與 FoxGit、即將上架的原生 macOS 編輯器）與 UChat AI（原生 AI 代理）。以下合稱「本應用程式」。"
         ]
       },
       "sections": [
@@ -1365,7 +1365,7 @@
             "2. 免費授權 — 無購買"
           ],
           "body": [
-            "FoxTerm、FoxGit、FoxEditor 與 UChat AI 每一款應用程式都完全免費。沒有 Pro 版本，也沒有訂閱、應用程式內購買、啟用碼或付費等級。使用任何功能都無需購買。每款應用程式均透過 App Store 散布。"
+            "FoxTerm、FoxGit、FoxCode 與 UChat AI 每一款應用程式都完全免費。沒有 Pro 版本，也沒有訂閱、應用程式內購買、啟用碼或付費等級。使用任何功能都無需購買。每款應用程式均透過 App Store 散布。"
           ]
         },
         {
@@ -2498,7 +2498,7 @@
         "現在為你所用"
       ],
       "body": [
-        "除了 FoxTerm、FoxGit、FoxEditor 與 UChat AI，我也承接原生 Apple 工程：App Sandbox 架構、本地 AI、Swift/C++ 效能最佳化。"
+        "除了 FoxTerm、FoxGit、FoxCode 與 UChat AI，我也承接原生 Apple 工程：App Sandbox 架構、本地 AI、Swift/C++ 效能最佳化。"
       ],
       "cta": [
         "瞭解工程顧問服務"
@@ -3177,12 +3177,12 @@
         "即將上架 Mac App Store"
       ],
       "note": [
-        "FoxEditor 目前處於預先發布階段；App Store 頁面上線後，本頁會改為下載連結。"
+        "FoxCode 目前處於預先發布階段；App Store 頁面上線後，本頁會改為下載連結。"
       ]
     },
     "features": {
       "label": [
-        "01 / 走進 FOXEDITOR"
+        "01 / 走進 FOXCODE"
       ],
       "title": [
         "編輯器的手感，IDE 的完整"
@@ -3240,15 +3240,15 @@
     },
     "faq": {
       "title": [
-        "FoxEditor，說清楚"
+        "FoxCode，說清楚"
       ],
       "items": [
         {
           "q": [
-            "什麼時候可以下載 FoxEditor？"
+            "什麼時候可以下載 FoxCode？"
           ],
           "answer": [
-            "FoxEditor 尚未上架 Mac App Store。這裡就是它上線前的落腳處；上架後，App Store 按鈕與下載連結會補在這裡。"
+            "FoxCode 尚未上架 Mac App Store。這裡就是它上線前的落腳處；上架後，App Store 按鈕與下載連結會補在這裡。"
           ]
         },
         {
@@ -3256,15 +3256,15 @@
             "支援哪些 Mac？"
           ],
           "answer": [
-            "FoxEditor 面向 macOS 14 或更高版本，並為 Apple 晶片與 Intel Mac 提供通用二進位檔。它僅支援 macOS，沒有 iOS 版本。"
+            "FoxCode 面向 macOS 14 或更高版本，並為 Apple 晶片與 Intel Mac 提供通用二進位檔。它僅支援 macOS，沒有 iOS 版本。"
           ]
         },
         {
           "q": [
-            "為什麼 FoxEditor 需要開發伴侶，才能成為完整的 IDE？"
+            "為什麼 FoxCode 需要開發伴侶，才能成為完整的 IDE？"
           ],
           "answer": [
-            "FoxEditor 執行在 App Sandbox 中，因此不內建、也不直接啟動語言伺服器。開發伴侶在沙盒之外、同一台 Mac 上託管 LSP 3.17 行程池，診斷、補全與跳轉經本機回環連線送達編輯器。沒有它，FoxEditor 仍是完整的編輯器——大型檔案、Git 與 AI 都在；有了它，才是完整的 IDE。"
+            "FoxCode 執行在 App Sandbox 中，因此不內建、也不直接啟動語言伺服器。開發伴侶在沙盒之外、同一台 Mac 上託管 LSP 3.17 行程池，診斷、補全與跳轉經本機回環連線送達編輯器。沒有它，FoxCode 仍是完整的編輯器——大型檔案、Git 與 AI 都在；有了它，才是完整的 IDE。"
           ]
         },
         {
@@ -3277,28 +3277,28 @@
         },
         {
           "q": [
-            "FoxEditor 會取代 UChat AI 或 FoxGit 嗎？"
+            "FoxCode 會取代 UChat AI 或 FoxGit 嗎？"
           ],
           "answer": [
-            "FoxEditor 把 UChat AI 與 FoxGit 放進同一個原生 macOS 編輯器；兩者仍是獨立應用程式。你可以把它當完整 IDE 用，也可以只當編輯器。"
+            "FoxCode 把 UChat AI 與 FoxGit 放進同一個原生 macOS 編輯器；兩者仍是獨立應用程式。你可以把它當完整 IDE 用，也可以只當編輯器。"
           ]
         },
         {
           "q": [
-            "FoxEditor 免費嗎？"
+            "FoxCode 免費嗎？"
           ],
           "answer": [
-            "是的。FoxEditor 免費，所有功能都在：沒有 Pro 版本、沒有訂閱，也沒有應用程式內購買。"
+            "是的。FoxCode 免費，所有功能都在：沒有 Pro 版本、沒有訂閱，也沒有應用程式內購買。"
           ]
         }
       ]
     },
     "download": {
       "title": [
-        "FoxEditor 即將上架 Mac App Store"
+        "FoxCode 即將上架 Mac App Store"
       ],
       "body": [
-        "FoxEditor 即將上架 Mac App Store。上線後，本頁會改為下載連結。在那之前，歡迎關注工作室，或與我們聯絡。全部功能，免費。"
+        "FoxCode 即將上架 Mac App Store。上線後，本頁會改為下載連結。在那之前，歡迎關注工作室，或與我們聯絡。全部功能，免費。"
       ]
     },
     "footer": {
@@ -3432,7 +3432,7 @@
           "你已經在用的模型"
         ],
         "body": [
-          "FoxEditor 原生支援 28+ 供應商：從 OpenAI、Anthropic、Google Gemini 到 DeepSeek、OpenRouter、Ollama 與 LM Studio，以及任何 OpenAI 相容端點。金鑰保存在系統鑰匙圈，直接傳送給你選擇的供應商。遠端請求會先等你批准。"
+          "FoxCode 原生支援 28+ 供應商：從 OpenAI、Anthropic、Google Gemini 到 DeepSeek、OpenRouter、Ollama 與 LM Studio，以及任何 OpenAI 相容端點。金鑰保存在系統鑰匙圈，直接傳送給你選擇的供應商。遠端請求會先等你批准。"
         ],
         "compatible": [
           "任意 OpenAI 相容端點"
@@ -3442,7 +3442,7 @@
         "AI 是可選項，模型屬於你。"
       ],
       "note": [
-        "FoxEditor 不內建模型，也不下載模型權重。請下載單一 Q4_K_M .gguf 檔案，在設定中匯入，並在使用前確認模型授權。內建目錄還收錄了 Qwen2.5-Coder 0.5B、Llama 3.2 3B 與 DeepSeek-Coder 6.7B。"
+        "FoxCode 不內建模型，也不下載模型權重。請下載單一 Q4_K_M .gguf 檔案，在設定中匯入，並在使用前確認模型授權。內建目錄還收錄了 Qwen2.5-Coder 0.5B、Llama 3.2 3B 與 DeepSeek-Coder 6.7B。"
       ]
     },
     "languageServices": {
@@ -3454,7 +3454,7 @@
         "由開發伴侶提供"
       ],
       "lede": [
-        "FoxEditor 執行在 App Sandbox 中，語言伺服器由開發伴侶在本機託管：LSP 3.17、多工作區與多語言，診斷與補全直達游標。"
+        "FoxCode 執行在 App Sandbox 中，語言伺服器由開發伴侶在本機託管：LSP 3.17、多工作區與多語言，診斷與補全直達游標。"
       ],
       "cards": [
         {
@@ -3462,7 +3462,7 @@
             "一條指令，裝好語言伺服器"
           ],
           "body": [
-            "Go、TypeScript、PHP、Python、Rust、C/C++、Lua 等，一條指令裝進 ~/.foxeditor/lsp/；其他伺服器直接指定即可。FoxEditor 本身不攜帶語言伺服器。"
+            "Go、TypeScript、PHP、Python、Rust、C/C++、Lua 等，一條指令裝進 ~/.foxeditor/lsp/；其他伺服器直接指定即可。FoxCode 本身不攜帶語言伺服器。"
           ]
         },
         {
@@ -3478,7 +3478,7 @@
             "同一個行程池，就在本機"
           ],
           "body": [
-            "FoxEditor 透過本機回環端點連線開發伴侶，診斷與補全經同一條加密 QUIC 連線傳回。"
+            "FoxCode 透過本機回環端點連線開發伴侶，診斷與補全經同一條加密 QUIC 連線傳回。"
           ]
         }
       ],
@@ -3522,7 +3522,7 @@
             "連線"
           ],
           "body": [
-            "token 指令會印出包含主機、連接埠與 Token 的 URI。貼進 FoxEditor 即可；連線會走本機回環端點（127.0.0.1:58920）。"
+            "token 指令會印出包含主機、連接埠與 Token 的 URI。貼進 FoxCode 即可；連線會走本機回環端點（127.0.0.1:58920）。"
           ]
         }
       ],
@@ -3554,10 +3554,10 @@
         "中間沒有殼"
       ],
       "question": [
-        "為什麼有些編輯器動輒佔用 1 GB 記憶體，而 FoxEditor 只要幾十 MB？"
+        "為什麼有些編輯器動輒佔用 1 GB 記憶體，而 FoxCode 只要幾十 MB？"
       ],
       "answer": [
-        "許多現代編輯器住在瀏覽器裡：它們背著一個 JavaScript 引擎、一個虛擬 DOM，以及整套排版與合成管線，而這一切，都要用記憶體來換。每一次按鍵，也得先穿過這些層，才能抵達螢幕。FoxEditor 拿掉整個瀏覽器引擎——Swift 直接與 Core Text 對話，從按鍵到像素，中間不隔任何一層。"
+        "許多現代編輯器住在瀏覽器裡：它們背著一個 JavaScript 引擎、一個虛擬 DOM，以及整套排版與合成管線，而這一切，都要用記憶體來換。每一次按鍵，也得先穿過這些層，才能抵達螢幕。FoxCode 拿掉整個瀏覽器引擎——Swift 直接與 Core Text 對話，從按鍵到像素，中間不隔任何一層。"
       ],
       "compare": {
         "label": [
@@ -3652,7 +3652,7 @@
             "傳統編輯器（Electron / Chromium）"
           ],
           [
-            "FoxEditor（純血 macOS 原生）"
+            "FoxCode（純血 macOS 原生）"
           ]
         ],
         "rows": [
@@ -3738,7 +3738,7 @@
         }
       ],
       "turn": [
-        "在原生 macOS 編輯器 FoxEditor 裡，",
+        "在原生 macOS 編輯器 FoxCode 裡，",
         "這一切只佔幾十 MB 記憶體，卻能跑滿 120Hz。"
       ],
       "pillars": [
@@ -3792,7 +3792,7 @@
         "走自己的路"
       ],
       "lede": [
-        "Zed 是一款出色的編輯器，也是點燃 FoxEditor 的那一點火花。FoxEditor 的效能目標不是超越它，而是盡可能向它靠近。"
+        "Zed 是一款出色的編輯器，也是點燃 FoxCode 的那一點火花。FoxCode 的效能目標不是超越它，而是盡可能向它靠近。"
       ],
       "labels": [
         "路線",

@@ -12,6 +12,17 @@ function readConfig() {
   );
 }
 
+// 页面产物文件名由公开路由末段决定（/foxcode → foxcode.html），
+// 这样内部页面 key 可以与对外 URL 分开演进。
+function pageFileName(pageName, cfg) {
+  if (pageName === "index") return "index.html";
+  const segment = String((cfg && cfg.path) || "/" + pageName)
+    .split("/")
+    .filter(Boolean)
+    .pop();
+  return segment + ".html";
+}
+
 function parseHtml(raw) {
   return parse5.parse(raw, { sourceCodeLocationInfo: true });
 }
@@ -371,6 +382,7 @@ module.exports = {
   ROOT,
   SRC,
   readConfig,
+  pageFileName,
   parseHtml,
   getAttr,
   hasClass,

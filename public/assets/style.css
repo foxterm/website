@@ -4299,6 +4299,9 @@ button:hover .logo-pop,
 }
 
 /* Zed comparison */
+.zed-lede {
+  text-wrap: balance;
+}
 .zed-duet {
   position: relative;
   display: grid;

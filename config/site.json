@@ -167,7 +167,7 @@
       "faq": true
     },
     "foxeditor": {
-      "path": "/foxeditor",
+      "path": "/foxcode",
       "changefreq": "weekly",
       "priority": 0.7,
       "enPriority": 0.8,
@@ -254,7 +254,7 @@
     {
       "id": "foxeditor",
       "page": "foxeditor",
-      "href": "/foxeditor",
+      "href": "/foxcode",
       "logo": "/assets/FoxEditor.svg",
       "key": "brand.foxeditor.0",
       "featured": true,
