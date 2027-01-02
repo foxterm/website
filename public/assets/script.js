@@ -639,3 +639,40 @@
   window.addEventListener("resize", onScroll);
   update();
 })();
+
+/* ===== Architecture and large-file cards: pointer-tracked spotlight ===== */
+(function () {
+  var cards = document.querySelectorAll("[data-spotlight-card]");
+  if (!cards.length) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  cards.forEach(function (card) {
+    var frame = 0;
+    var nextX = "50%";
+    var nextY = "0%";
+
+    card.addEventListener("pointermove", function (event) {
+      var rect = card.getBoundingClientRect();
+      nextX =
+        (((event.clientX - rect.left) / rect.width) * 100).toFixed(1) + "%";
+      nextY =
+        (((event.clientY - rect.top) / rect.height) * 100).toFixed(1) + "%";
+      if (frame) return;
+      frame = window.requestAnimationFrame(function () {
+        frame = 0;
+        card.style.setProperty("--spot-x", nextX);
+        card.style.setProperty("--spot-y", nextY);
+      });
+    });
+
+    card.addEventListener("pointerleave", function () {
+      if (frame) {
+        window.cancelAnimationFrame(frame);
+        frame = 0;
+      }
+      card.style.removeProperty("--spot-x");
+      card.style.removeProperty("--spot-y");
+    });
+  });
+})();

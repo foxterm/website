@@ -20,7 +20,7 @@
 
     <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
       <% for (let i = 0; i < 3; i++) { %>
-      <article class="lf-case">
+      <article class="lf-case" data-spotlight-card>
         <h3 class="lf-case__title">
           <%= t["largeFiles.cases." + i + ".title.0"] %>
         </h3>
@@ -44,7 +44,7 @@
 
     <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
       <% for (let i = 0; i < 3; i++) { %>
-      <article class="lf-pillar">
+      <article class="lf-pillar" data-spotlight-card>
         <div class="lf-pillar__num" aria-hidden="true"><%= String(i + 1).padStart(2, "0") %></div>
         <h3 class="lf-pillar__title">
           <%= t["largeFiles.pillars." + i + ".title.0"] %>

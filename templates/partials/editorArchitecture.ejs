@@ -36,6 +36,7 @@
       <div class="arch-compare mt-5">
         <article
           class="arch-card arch-card--web"
+          data-spotlight-card
           aria-labelledby="arch-web-title"
         >
           <div class="arch-card__head">
@@ -73,6 +74,7 @@
 
         <article
           class="arch-card arch-card--native"
+          data-spotlight-card
           aria-labelledby="arch-native-title"
         >
           <div class="arch-card__head">
@@ -125,7 +127,7 @@
 
     <div class="arch-engine">
       <% for (let i = 0; i < 3; i++) { %>
-      <article class="arch-engine__card">
+      <article class="arch-engine__card" data-spotlight-card>
         <div class="arch-engine__top">
           <span class="arch-engine__num" aria-hidden="true"
             ><%= String(i + 1).padStart(2, "0") %></span
