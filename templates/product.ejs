@@ -191,7 +191,7 @@
           </div>
           <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             <% for (let i = 0; i < 6; i++) { %>
-            <div class="product-feature">
+            <div class="product-feature" data-spotlight-card>
               <div class="product-feature__icon">
                 <%- iconMarkup[app.icons[i]] || "" %>
               </div>
@@ -347,7 +347,7 @@
             </div>
             <div class="relative z-10 mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               <% for (let i = 0; i < 4; i++) { %>
-              <div class="flex items-start gap-3 rounded-2xl border border-white/[0.06] bg-black/15 px-4 py-4">
+              <div class="flex items-start gap-3 rounded-2xl border border-white/[0.06] bg-black/15 px-4 py-4" data-spotlight-card>
                 <span
                   class="mt-1.5 w-1.5 h-1.5 rounded-full flex-none"
                   style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.8)"
@@ -380,7 +380,7 @@
           </h2>
           <div class="mt-7 space-y-3">
             <% for (let i = 0; t["faq.items." + i + ".q.0"] !== undefined; i++) { %>
-            <details class="group rounded-2xl border border-white/[0.07] bg-zinc-900/35 backdrop-blur-xl open:border-white/[0.12]">
+            <details class="group rounded-2xl border border-white/[0.07] bg-zinc-900/35 backdrop-blur-xl open:border-white/[0.12]" data-spotlight-card>
               <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-zinc-100">
                 <span><%= t["faq.items." + i + ".q.0"] %></span>
                 <svg class="w-4 h-4 flex-none text-zinc-500 transition-transform duration-200 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16m8-8H4" /></svg>
@@ -397,7 +397,7 @@
       <!-- Download -->
       <section id="download" class="relative z-10 scroll-mt-24">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">
-          <div class="download-panel px-6 py-10 sm:px-12 sm:py-14 text-center">
+          <div class="download-panel px-6 py-10 sm:px-12 sm:py-14 text-center" data-spotlight-card>
             <div class="relative z-10">
               <span class="product-badge">
                 <span class="w-1.5 h-1.5 rounded-full" style="background: rgb(var(--accent-rgb)); box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.9)"></span>
@@ -452,6 +452,7 @@
             <a
               href="<%= item.href %>"
               class="cross-card"
+              data-spotlight-card
               style="--accent-rgb: <%= item.accentRgb %>"
             >
               <img

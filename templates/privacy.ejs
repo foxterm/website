@@ -31,7 +31,7 @@
         class="prose prose-invert max-w-none space-y-8 text-zinc-300 text-sm sm:text-base leading-relaxed"
       >
         <!-- Scope: all products -->
-        <div class="p-6 rounded-2xl bg-sky-500/10 border border-sky-500/20">
+        <div data-spotlight-card class="p-6 rounded-2xl bg-sky-500/10 border border-sky-500/20">
           <div class="flex flex-wrap items-center gap-3 mb-4">
             <% for (const [idx, productItem] of productLinks.entries()) { %>
             <% if (idx > 0) { %><span class="text-zinc-600 text-xs">+</span><% } %>
@@ -56,7 +56,7 @@
           </p>
         </div>
 
-        <div class="p-6 rounded-2xl bg-fox-500/10 border border-fox-500/20">
+        <div data-spotlight-card class="p-6 rounded-2xl bg-fox-500/10 border border-fox-500/20">
           <h2 class="text-lg font-bold text-fox-400 mb-3 mt-0">
             <%= t["content.commitment.title.0"] %>
           </h2>
@@ -185,7 +185,7 @@
         </section>
 
         <!-- Appendix: UChat AI -->
-        <section
+        <section data-spotlight-card
           class="p-6 rounded-2xl bg-zinc-900/40 border border-sky-500/20"
         >
           <h2 class="text-xl font-bold text-sky-300 mb-4 mt-0">
@@ -201,7 +201,7 @@
         </section>
 
         <!-- Appendix: FoxGit -->
-        <section
+        <section data-spotlight-card
           class="p-6 rounded-2xl bg-zinc-900/40 border border-sky-500/20"
         >
           <h2 class="text-xl font-bold text-sky-300 mb-4 mt-0">

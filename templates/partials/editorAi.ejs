@@ -81,7 +81,7 @@
 
       <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
         <% for (let i = 0; i < group.models.length; i++) { const m = group.models[i]; %>
-        <div class="model-card">
+        <div class="model-card" data-spotlight-card>
           <div class="flex items-center justify-between gap-3">
             <span class="product-badge">
               <span
@@ -173,6 +173,7 @@
 
     <div
       class="mt-8 flex items-start gap-3 rounded-2xl bg-amber-500/5 border border-amber-500/20 p-5 sm:p-6"
+      data-spotlight-card
     >
       <span
         class="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-400 font-mono text-[11px] font-bold"

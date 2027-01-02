@@ -19,6 +19,34 @@
   });
 })();
 
+/* ===== Ambient background: pointer-tracked glow ===== */
+(function () {
+  var bg = document.querySelector(".ambient-bg");
+  if (!bg) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var frame = 0;
+  var x = "50vw";
+  var y = "50vh";
+
+  window.addEventListener(
+    "pointermove",
+    function (event) {
+      x = event.clientX + "px";
+      y = event.clientY + "px";
+      if (frame) return;
+      frame = window.requestAnimationFrame(function () {
+        frame = 0;
+        bg.style.setProperty("--pointer-x", x);
+        bg.style.setProperty("--pointer-y", y);
+        bg.classList.add("ambient-bg--pointer");
+      });
+    },
+    { passive: true },
+  );
+})();
+
 /* ===== Language / Domain Detection Banner (JS-injected) ===== */
 (function () {
   const LS_KEY = "foxterm.langPrompt.dismissed";

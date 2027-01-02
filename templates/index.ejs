@@ -136,6 +136,7 @@
             </ol>
             <a
               class="workflow-feature"
+              data-spotlight-card
               href="<%= urlPath(lang.dir, '/foxeditor') %>"
               style="--step-rgb: 16, 185, 129"
             >
@@ -312,7 +313,7 @@
 
             <div class="relative z-10 mt-9 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <% for (let i = 0; i < 4; i++) { %>
-              <div class="standard-card">
+              <div class="standard-card" data-spotlight-card>
                 <div class="standard-card__number">0<%= i + 1 %></div>
                 <div class="standard-card__icon">
                   <% if (i === 0) { %>

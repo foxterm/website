@@ -148,6 +148,31 @@ a.lang-dd-item:hover {
     radial-gradient(circle at 15% 10%, var(--ambient-glow-a), transparent 32%),
     radial-gradient(circle at 88% 5%, var(--ambient-glow-b), transparent 28%);
 }
+.ambient-pointer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(74vmax, 1100px);
+  height: min(74vmax, 1100px);
+  border-radius: 999px;
+  background: radial-gradient(
+    circle at center,
+    var(--ambient-glow-a),
+    transparent 68%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(
+    calc(var(--pointer-x, 50vw) - 50%),
+    calc(var(--pointer-y, 50vh) - 50%),
+    0
+  );
+  transition: opacity 0.8s ease;
+  will-change: transform;
+}
+.ambient-bg--pointer .ambient-pointer {
+  opacity: 0.6;
+}
 .ambient-grid {
   position: absolute;
   inset: 0;
@@ -4049,14 +4074,16 @@ button:hover .logo-pop,
   }
 }
 
-/* Pointer-responsive architecture and large-file cards */
+/* Pointer-responsive cards */
+[data-spotlight-card] {
+  --spot-rgb: var(--accent-rgb, 255, 106, 0);
+  position: relative;
+  isolation: isolate;
+}
 .arch-card,
 .arch-engine__card,
 .lf-case,
 .lf-pillar {
-  --spot-rgb: var(--accent-rgb);
-  position: relative;
-  isolation: isolate;
   transition:
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.35s ease,
@@ -4066,10 +4093,14 @@ button:hover .logo-pop,
 .lf-case {
   --spot-rgb: 248, 113, 113;
 }
-.arch-card::before,
-.arch-engine__card::before,
-.lf-case::before,
-.lf-pillar::before {
+.workflow-feature[data-spotlight-card] {
+  --spot-rgb: var(--step-rgb, 255, 106, 0);
+}
+[data-spotlight-card][class*="bg-sky-500/10"],
+[data-spotlight-card][class*="border-sky-500/20"] {
+  --spot-rgb: 56, 189, 248;
+}
+[data-spotlight-card]::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -4090,11 +4121,10 @@ button:hover .logo-pop,
   pointer-events: none;
   transition: opacity 0.35s ease;
 }
-.arch-card:hover::before,
-.arch-engine__card:hover::before,
-.lf-case:hover::before,
-.lf-pillar:hover::before {
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) {
+  [data-spotlight-card]:hover::before {
+    opacity: 1;
+  }
 }
 .arch-card:hover,
 .arch-engine__card:hover,
@@ -4198,6 +4228,15 @@ button:hover .logo-pop,
   color: #f4f4f5;
 }
 @media (prefers-reduced-motion: reduce) {
+  [data-spotlight-card] {
+    transition: none !important;
+  }
+  [data-spotlight-card]:hover {
+    transform: none !important;
+  }
+  .ambient-pointer {
+    display: none;
+  }
   .arch-card,
   .arch-engine__card,
   .lf-case,
@@ -4207,6 +4246,7 @@ button:hover .logo-pop,
   .lf-pillar__num,
   .lf-case__title::before,
   .arch-engine__card::after,
+  [data-spotlight-card]::before,
   .arch-matrix__wrap,
   .arch-matrix__table tbody th,
   .arch-matrix__table tbody td {
@@ -4223,10 +4263,37 @@ button:hover .logo-pop,
   .lf-case:hover .lf-case__title::before {
     transform: none;
   }
-  .arch-card::before,
-  .arch-engine__card::before,
-  .lf-case::before,
-  .lf-pillar::before {
+  [data-spotlight-card]::before {
     display: none;
+  }
+}
+
+/* Comparison table and FAQ hover */
+.comparison-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+.comparison-table tbody td {
+  transition: box-shadow 0.2s ease;
+}
+.comparison-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.025);
+}
+.comparison-table tbody tr:hover td:first-child {
+  box-shadow: inset 3px 0 0 rgba(var(--accent-rgb, 255, 106, 0), 0.7);
+}
+#faq details > summary {
+  transition: color 0.2s ease;
+}
+#faq details > summary:hover {
+  color: #fff;
+}
+#faq details > summary:hover svg {
+  color: rgb(var(--accent-rgb, 255, 106, 0));
+}
+@media (prefers-reduced-motion: reduce) {
+  .comparison-table tbody tr,
+  .comparison-table tbody td,
+  #faq details > summary {
+    transition: none !important;
   }
 }

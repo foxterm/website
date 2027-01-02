@@ -56,6 +56,7 @@
           <a
             href="<%= p.href %>"
             class="about-app-card"
+            data-spotlight-card
             style="--accent-rgb: <%= p.accentRgb %>"
             aria-label="<%= t[p.key] %> — <%= t['site.nav.learnMore'] %>"
           >
@@ -89,6 +90,7 @@
       <!-- The Origin Story -->
       <section class="mb-16">
         <div
+          data-spotlight-card
           class="p-6 sm:p-10 rounded-3xl bg-zinc-900/50 border border-zinc-800 backdrop-blur-xl relative overflow-hidden shadow-2xl"
         >
           <div
@@ -132,7 +134,7 @@
 
         <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
           <% for (let i = 0; i < 4; i++) { %>
-          <div class="standard-card">
+          <div class="standard-card" data-spotlight-card>
             <div class="standard-card__number">0<%= i + 1 %></div>
             <div class="standard-card__icon">
               <% if (i === 0) { %>
@@ -187,6 +189,7 @@
         </h2>
 
         <div
+          data-spotlight-card
           class="p-6 sm:p-8 rounded-3xl bg-zinc-900/50 border border-zinc-800 backdrop-blur-xl relative overflow-hidden shadow-2xl"
         >
           <div
@@ -219,6 +222,7 @@
         </div>
 
         <div
+          data-spotlight-card
           class="p-6 sm:p-10 rounded-3xl bg-zinc-900/50 border border-zinc-800 backdrop-blur-xl relative overflow-hidden shadow-2xl"
         >
           <div

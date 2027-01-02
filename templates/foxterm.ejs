@@ -136,7 +136,7 @@
         <div
           class="grid grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-800/60"
         >
-          <div class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
+          <div data-spotlight-card class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
             <div
               class="text-2xl sm:text-3xl font-extrabold font-mono orange-gradient-text"
             >
@@ -148,7 +148,7 @@
               <%= t["trust.items.0.body.0"] %>
             </div>
           </div>
-          <div class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
+          <div data-spotlight-card class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
             <div
               class="text-2xl sm:text-3xl font-extrabold font-mono orange-gradient-text"
             >
@@ -160,7 +160,7 @@
               <%= t["trust.items.1.body.0"] %>
             </div>
           </div>
-          <div class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
+          <div data-spotlight-card class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
             <div
               class="text-2xl sm:text-3xl font-extrabold font-mono orange-gradient-text"
             >
@@ -172,7 +172,7 @@
               <%= t["trust.items.2.body.0"] %>
             </div>
           </div>
-          <div class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
+          <div data-spotlight-card class="bg-zinc-950/80 px-4 py-6 sm:py-7 text-center">
             <div
               class="text-2xl sm:text-3xl font-extrabold font-mono orange-gradient-text"
             >
@@ -207,7 +207,7 @@
         <!-- Part 1: Three Core Value Cards -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 sm:mb-24">
           <!-- Card 1 -->
-          <div
+          <div data-spotlight-card
             class="p-6 sm:p-8 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 relative overflow-hidden group hover:border-fox-500/40 transition-all duration-300"
           >
             <div
@@ -224,7 +224,7 @@
           </div>
 
           <!-- Card 2 -->
-          <div
+          <div data-spotlight-card
             class="p-6 sm:p-8 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 relative overflow-hidden group hover:border-fox-500/40 transition-all duration-300"
           >
             <div
@@ -241,7 +241,7 @@
           </div>
 
           <!-- Card 3 -->
-          <div
+          <div data-spotlight-card
             class="p-6 sm:p-8 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 relative overflow-hidden group hover:border-fox-500/40 transition-all duration-300"
           >
             <div
@@ -354,7 +354,7 @@
                 ></div>
 
                 <!-- Display Box with Blueprint Overlay -->
-                <div
+                <div data-spotlight-card
                   class="w-full h-full border border-fox-500/30 rounded-3xl p-5 sm:p-8 bg-zinc-950/80 backdrop-blur-xl flex flex-col items-center justify-between relative overflow-hidden group"
                 >
                   <!-- 1. Background Grid Pattern -->
@@ -517,7 +517,7 @@
         id="security"
         class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20 border-t border-zinc-900 relative"
       >
-        <div
+        <div data-spotlight-card
           class="p-8 sm:p-12 rounded-3xl bg-zinc-900/50 border border-zinc-800 relative overflow-hidden hover:border-fox-500/40 transition-all duration-300"
         >
           <div
@@ -542,7 +542,7 @@
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <!-- Box 1 -->
-            <div
+            <div data-spotlight-card
               class="p-5 rounded-2xl bg-zinc-950/60 border border-zinc-800/80 group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
             >
               <div
@@ -556,7 +556,7 @@
             </div>
 
             <!-- Box 2 -->
-            <div
+            <div data-spotlight-card
               class="p-5 rounded-2xl bg-zinc-950/60 border border-zinc-800/80 group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
             >
               <div
@@ -570,7 +570,7 @@
             </div>
 
             <!-- Box 3 -->
-            <div
+            <div data-spotlight-card
               class="p-5 rounded-2xl bg-zinc-950/60 border border-zinc-800/80 group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
             >
               <div
@@ -584,7 +584,7 @@
             </div>
 
             <!-- Box 4 -->
-            <div
+            <div data-spotlight-card
               class="p-5 rounded-2xl bg-zinc-950/60 border border-zinc-800/80 group hover:border-fox-500/40 hover:-translate-y-0.5 hover:shadow-[0_0_24px_-8px_rgba(255,104,0,0.35)] transition-all duration-300"
             >
               <div
@@ -599,7 +599,7 @@
           </div>
 
           <!-- App Sandbox Highlight -->
-          <div
+          <div data-spotlight-card
             class="mt-6 p-6 sm:p-8 rounded-2xl bg-zinc-950/60 border border-fox-500/25 relative overflow-hidden hover:border-fox-500/45 transition-all duration-300"
           >
             <div
@@ -665,7 +665,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <% for (let i = 0; i < 8; i++) { %>
           <!-- Feature Card <%= i + 1 %> -->
-          <div
+          <div data-spotlight-card
             class="p-6 sm:p-8 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col justify-between"
           >
             <div>
@@ -753,7 +753,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <% for (let i = 0; i < 3; i++) { const m = ggufModels[i]; %>
           <!-- Recommended Model <%= i + 1 %> -->
-          <div
+          <div data-spotlight-card
             class="rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col"
           >
             <div class="p-6 sm:p-7 flex-1">
@@ -877,7 +877,7 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- SRE / DevOps -->
-          <div
+          <div data-spotlight-card
             class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col"
           >
             <div
@@ -894,7 +894,7 @@
           </div>
 
           <!-- Homelab -->
-          <div
+          <div data-spotlight-card
             class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col"
           >
             <div
@@ -911,7 +911,7 @@
           </div>
 
           <!-- Network / Edge -->
-          <div
+          <div data-spotlight-card
             class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col"
           >
             <div
@@ -928,7 +928,7 @@
           </div>
 
           <!-- Mobile-first -->
-          <div
+          <div data-spotlight-card
             class="p-6 rounded-2xl bg-zinc-900/40 border border-zinc-800/80 hover:border-fox-500/40 transition-all flex flex-col"
           >
             <div
@@ -960,7 +960,7 @@
         </div>
 
         <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse min-w-[650px]">
+          <table class="comparison-table w-full text-left border-collapse min-w-[650px]">
             <thead>
               <tr
                 class="border-b border-zinc-800 text-xs sm:text-sm text-zinc-400 font-mono"
@@ -1062,7 +1062,7 @@
 
         <div class="max-w-xl mx-auto">
           <!-- Free -->
-          <div
+          <div data-spotlight-card
             class="p-8 rounded-3xl bg-zinc-900/40 border border-zinc-800/80 flex flex-col"
           >
             <div class="flex items-center justify-between mb-6">
@@ -1118,7 +1118,7 @@
 
         <div class="grid gap-4 sm:gap-6 md:grid-cols-3">
           <% for (let i = 0; i < 3; i++) { %>
-          <div
+          <div data-spotlight-card
             class="relative rounded-2xl bg-zinc-900/40 border border-zinc-800/80 p-6 sm:p-7 hover:border-fox-500/40 transition-colors"
           >
             <div class="flex items-center justify-between mb-5">
@@ -1187,7 +1187,7 @@
 
         <div class="space-y-3">
           <!-- FAQ Item 1 -->
-          <details
+          <details data-spotlight-card
             class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
             <summary
@@ -1214,7 +1214,7 @@
           </details>
 
           <!-- FAQ Item 2 -->
-          <details
+          <details data-spotlight-card
             class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
             <summary
@@ -1243,7 +1243,7 @@
           </details>
 
           <!-- FAQ Item 3 -->
-          <details
+          <details data-spotlight-card
             class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
             <summary
@@ -1270,7 +1270,7 @@
           </details>
 
           <!-- FAQ Item 4 -->
-          <details
+          <details data-spotlight-card
             class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
             <summary
@@ -1298,7 +1298,7 @@
 
           <% for (let i = 4; i < 14; i++) { %>
           <!-- FAQ Item <%= i + 1 %> -->
-          <details
+          <details data-spotlight-card
             class="group rounded-2xl bg-zinc-900/40 border border-zinc-800/70 backdrop-blur-xl open:border-fox-500/30 transition-colors"
           >
             <summary
@@ -1334,7 +1334,7 @@
         id="download"
         class="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-20 text-center"
       >
-        <div
+        <div data-spotlight-card
           class="p-8 sm:p-12 rounded-2xl sm:rounded-3xl bg-zinc-900 border border-zinc-800 relative overflow-hidden hover:border-fox-500/40 transition-all duration-300"
         >
           <div
