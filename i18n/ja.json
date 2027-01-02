@@ -3224,7 +3224,7 @@
             "構文の下に、構造がある"
           ],
           "body": [
-            "190+ の TextMate 文法、Tree-sitter アウトライン、プロジェクト全体の検索置換、Quick Open。"
+            "190+ の TextMate 文法、LSP アウトライン、プロジェクト全体の検索置換、Quick Open。"
           ]
         },
         {

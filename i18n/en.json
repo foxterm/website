@@ -3306,7 +3306,7 @@
             "Syntax with structure underneath"
           ],
           "body": [
-            "190+ TextMate grammars, a Tree-sitter outline, project-wide search and replace, Quick Open."
+            "190+ TextMate grammars, an LSP outline, project-wide search and replace, Quick Open."
           ]
         },
         {

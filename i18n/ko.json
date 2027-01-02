@@ -3224,7 +3224,7 @@
             "구조가 받쳐 주는 구문"
           ],
           "body": [
-            "190개 이상의 TextMate 문법, Tree-sitter 아웃라인, 프로젝트 전체 검색·치환, Quick Open."
+            "190개 이상의 TextMate 문법, LSP 아웃라인, 프로젝트 전체 검색·치환, Quick Open."
           ]
         },
         {

@@ -3222,7 +3222,7 @@
             "语法之下，还有结构"
           ],
           "body": [
-            "190+ 套 TextMate 语法、Tree-sitter 大纲、项目级搜索替换，以及 Quick Open。"
+            "190+ 套 TextMate 语法、LSP 大纲、项目级搜索替换，以及 Quick Open。"
           ]
         },
         {

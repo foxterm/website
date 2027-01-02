@@ -3222,7 +3222,7 @@
             "Sintaxe com estrutura por baixo"
           ],
           "body": [
-            "190+ gramáticas TextMate, estrutura Tree-sitter, busca e substituição no projeto, Quick Open."
+            "190+ gramáticas TextMate, estrutura LSP, busca e substituição no projeto, Quick Open."
           ]
         },
         {

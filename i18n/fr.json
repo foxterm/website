@@ -3222,7 +3222,7 @@
             "Sous la syntaxe, la structure"
           ],
           "body": [
-            "190+ grammaires TextMate, plan Tree-sitter, recherche-remplacement dans le projet, Quick Open."
+            "190+ grammaires TextMate, plan LSP, recherche-remplacement dans le projet, Quick Open."
           ]
         },
         {

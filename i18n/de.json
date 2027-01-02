@@ -3222,7 +3222,7 @@
             "Syntax mit Struktur im Unterbau"
           ],
           "body": [
-            "190+ TextMate-Grammatiken, Tree-sitter-Outline, projektweite Suche und Ersetzung, Quick Open."
+            "190+ TextMate-Grammatiken, LSP-Outline, projektweite Suche und Ersetzung, Quick Open."
           ]
         },
         {
