@@ -118,6 +118,9 @@
       ],
       "largeFiles": [
         "Archivos grandes"
+      ],
+      "zed": [
+        "Zed"
       ]
     }
   },
@@ -3780,6 +3783,59 @@
         "line": [
           "La velocidad para la que",
           "está hecho Apple Silicon."
+        ]
+      }
+    },
+    "zed": {
+      "title": [
+        "Zed puso el listón.",
+        "Tomamos nuestro propio camino"
+      ],
+      "lede": [
+        "Zed es un editor excelente y la chispa que encendió FoxEditor. El objetivo de rendimiento de FoxEditor no es superarlo, sino acercarnos todo lo posible."
+      ],
+      "labels": [
+        "Camino",
+        "Rendimiento",
+        "Interfaz"
+      ],
+      "cards": [
+        {
+          "label": [
+            "El listón"
+          ],
+          "route": [
+            "Construye su propio motor y mantiene más partes del stack en sus propias manos."
+          ],
+          "performance": [
+            "Quien llegó primero marcó el ritmo."
+          ],
+          "interface": [
+            "Su interfaz es moderna, rápida y limpia."
+          ]
+        },
+        {
+          "label": [
+            "El otro camino"
+          ],
+          "route": [
+            "Se apoya en el sistema, sin reinventar la rueda: Core Text para la maquetación, Core Animation y Metal para la composición."
+          ],
+          "performance": [
+            "Cada fotograma nos acerca un poco más a Zed."
+          ],
+          "interface": [
+            "Su interfaz es bella, silenciosa e inconfundiblemente Apple."
+          ]
+        }
+      ],
+      "coda": {
+        "line": [
+          "Caminos distintos, la misma dirección."
+        ],
+        "strong": [
+          "Rápido según la medida de Zed.",
+          "Bello según el diseño de macOS."
         ]
       }
     }

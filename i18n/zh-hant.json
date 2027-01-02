@@ -118,6 +118,9 @@
       ],
       "largeFiles": [
         "大檔案"
+      ],
+      "zed": [
+        "Zed"
       ]
     }
   },
@@ -3780,6 +3783,59 @@
         "line": [
           "Apple Silicon 的速度，",
           "本該如此。"
+        ]
+      }
+    },
+    "zed": {
+      "title": [
+        "以 Zed 為尺，",
+        "走自己的路"
+      ],
+      "lede": [
+        "Zed 是一款出色的編輯器，也是點燃 FoxEditor 的那一點火花。FoxEditor 的效能目標不是超越它，而是盡可能向它靠近。"
+      ],
+      "labels": [
+        "路線",
+        "效能",
+        "介面"
+      ],
+      "cards": [
+        {
+          "label": [
+            "標竿"
+          ],
+          "route": [
+            "自建引擎，把更多技術堆疊握在自己手裡。"
+          ],
+          "performance": [
+            "先到的人，定下了速度。"
+          ],
+          "interface": [
+            "現代、迅捷、俐落。"
+          ]
+        },
+        {
+          "label": [
+            "另一條路"
+          ],
+          "route": [
+            "借力系統，不重複造輪子：Core Text 負責排版，Core Animation 與 Metal 負責合成。"
+          ],
+          "performance": [
+            "每一格，都離 Zed 更近一點。"
+          ],
+          "interface": [
+            "漂亮、安靜，Apple 風格一眼可辨。"
+          ]
+        }
+      ],
+      "coda": {
+        "line": [
+          "路不同，方向相同。"
+        ],
+        "strong": [
+          "速度，以 Zed 的尺度為準。",
+          "美感，以 macOS 的設計為本。"
         ]
       }
     }

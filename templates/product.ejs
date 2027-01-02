@@ -326,6 +326,7 @@
       <% if (app.id === "foxeditor") { %>
       <%- include("partials/editorArchitecture") %>
       <%- include("partials/editorLargeFiles") %>
+      <%- include("partials/editorZed") %>
       <%- include("partials/editorCapabilities") %>
       <%- include("partials/editorAi") %>
       <% } %>
@@ -489,6 +490,8 @@
           pageNavItems.push({ id: "architecture", label: t["pageNav.architecture.0"] });
         if (app.id === "foxeditor")
           pageNavItems.push({ id: "large-files", label: t["pageNav.largeFiles.0"] });
+        if (app.id === "foxeditor")
+          pageNavItems.push({ id: "zed", label: t["pageNav.zed.0"] });
         if (app.gallery && app.gallery.length)
           pageNavItems.push({ id: "screenshots", label: t["pageNav.showcase.0"] });
         if (app.id === "foxeditor") {

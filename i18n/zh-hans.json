@@ -118,6 +118,9 @@
       ],
       "largeFiles": [
         "大文件"
+      ],
+      "zed": [
+        "Zed"
       ]
     }
   },
@@ -3780,6 +3783,59 @@
         "line": [
           "Apple Silicon 的速度，",
           "本该如此。"
+        ]
+      }
+    },
+    "zed": {
+      "title": [
+        "以 Zed 为尺，",
+        "走自己的路"
+      ],
+      "lede": [
+        "Zed 非常优秀，也是 FoxEditor 的灵感来源。FoxEditor 的性能目标，不是超过它，而是无限接近它。"
+      ],
+      "labels": [
+        "路线",
+        "性能",
+        "界面"
+      ],
+      "cards": [
+        {
+          "label": [
+            "标尺"
+          ],
+          "route": [
+            "自建引擎，把更多环节握在自己手里。"
+          ],
+          "performance": [
+            "先到的人，定下了速度。"
+          ],
+          "interface": [
+            "现代、迅捷、利落。"
+          ]
+        },
+        {
+          "label": [
+            "另一条路"
+          ],
+          "route": [
+            "借力系统，不重复造轮子：Core Text 排版，Core Animation 与 Metal 合成。"
+          ],
+          "performance": [
+            "每一帧，都离 Zed 更近一点。"
+          ],
+          "interface": [
+            "漂亮、安静，有苹果味。"
+          ]
+        }
+      ],
+      "coda": {
+        "line": [
+          "路不同，方向相同。"
+        ],
+        "strong": [
+          "速度向 Zed 看齐，",
+          "样子向 macOS 靠拢。"
         ]
       }
     }
